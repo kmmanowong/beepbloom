@@ -1,0 +1,270 @@
+<title>เล่นเพลิน</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="เล่นเพลิน รวมเกมสั้นๆ เล่นจบในไม่กี่นาที เริ่มจากเกมทายเพลงจากอีโมจิ ไทยและสากลกว่า 3,000 เพลง">
+<meta name="theme-color" content="#15121f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="เล่นเพลิน">
+<meta property="og:title" content="เล่นเพลิน | รวมเกมสั้น เล่นจบใน 2 นาที">
+<meta property="og:description" content="รวมเกมสั้นๆ เล่นจบในไม่กี่นาที เริ่มจากเกมทายเพลงจากอีโมจิ ไทยและสากลกว่า 3,000 เพลง">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315121f'/%3E%3Crect x='10' y='14' width='44' height='30' rx='6' fill='%23ff5e8a'/%3E%3Crect x='16' y='20' width='32' height='18' rx='3' fill='%2315121f'/%3E%3Ccircle cx='26' cy='29' r='3.5' fill='%23ffd166'/%3E%3Ccircle cx='38' cy='29' r='3.5' fill='%233ee0a1'/%3E%3Crect x='18' y='48' width='28' height='5' rx='2.5' fill='%23ffd166'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Anuphan:wght@400;500;600&family=Noto+Color+Emoji&display=swap">
+<style>
+/* Layout: a game shelf. Header strip, a short pitch, one big "cartridge" for the featured game with a live clue screen, then a shelf of cartridges. Single deliberate night-arcade look. */
+:root{
+  --ink:#15121f;         /* page */
+  --shelf:#1e1a2c;       /* raised surfaces */
+  --shelf2:#282338;
+  --line:#3a3350;
+  --fg:#f4f0fa;
+  --muted:#b9b0cc;
+  --dim:#8f86a6;
+  --coral:#ff5e8a;       /* brand / primary action */
+  --coin:#ffd166;        /* badges, highlights */
+  --mint:#3ee0a1;        /* "playable now" */
+  --screen:#0c0a14;
+  --display:"Chakra Petch","Kanit","Leelawadee UI","Thonburi",system-ui,sans-serif;
+  --body:"Anuphan","Sarabun","Leelawadee UI","Thonburi",system-ui,sans-serif;
+  --emoji:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;
+  background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:18px 18px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:36px;height:36px;flex:none}
+.brand b{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.01em}
+.brand small{display:block;font-family:var(--display);font-size:11px;letter-spacing:.18em;color:var(--dim);text-transform:uppercase;line-height:1}
+.lang{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--shelf);border:1px solid var(--line)}
+.lang button{font:600 14px var(--display);color:var(--muted);background:none;border:0;border-radius:999px;min-height:40px;min-width:48px;padding:0 14px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--fg);color:var(--ink)}
+.lang button:focus-visible,.btn:focus-visible,.cart a:focus-visible{outline:2px solid var(--coin);outline-offset:3px}
+
+/* pitch */
+.pitch{padding-block:28px 26px;display:grid;gap:10px;max-width:46rem}
+.eyebrow{font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--coin)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,6.4vw,60px);line-height:1.08;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--coral)}
+.lede{margin:0;color:var(--muted);font-size:clamp(16px,2.2vw,18px);max-width:38rem}
+.hello{font-family:var(--display);font-weight:600;color:var(--fg);font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hello .tag{background:var(--shelf2);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* featured cartridge */
+.feat{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;
+  background:var(--shelf);border:1px solid var(--line);border-radius:22px;padding:26px;
+  clip-path:polygon(0 0,calc(50% - 70px) 0,calc(50% - 56px) 12px,calc(50% + 56px) 12px,calc(50% + 70px) 0,100% 0,100% 100%,0 100%)}
+.screen{position:relative;aspect-ratio:4/3;max-width:100%;border-radius:14px;background:var(--screen);border:6px solid var(--shelf2);box-shadow:inset 0 0 0 1px #000,inset 0 0 60px rgba(255,94,138,.12);overflow:hidden;display:grid;place-items:center;text-align:center;padding:18px}
+.screen::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);pointer-events:none}
+.scr-top{position:absolute;top:12px;left:14px;right:14px;display:flex;justify-content:space-between;font-family:var(--display);font-size:12px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+.scr-top .live{color:var(--mint)}
+.scr-top .live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin-right:6px;vertical-align:1px}
+.clue{font-family:var(--emoji);font-size:clamp(52px,9vw,84px);line-height:1.1;letter-spacing:.06em}
+.ask{font-family:var(--display);font-weight:600;font-size:15px;color:var(--fg);margin-top:6px}
+.meta{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.meta span{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+.timer{position:absolute;left:14px;right:14px;bottom:12px;height:4px;border-radius:2px;background:#221d33;overflow:hidden}
+.timer i{display:block;height:100%;width:100%;background:var(--coral);transform-origin:left}
+.info{display:grid;gap:14px;min-width:0}
+.info h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0;text-wrap:balance}
+.info p{margin:0;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:2px 0 4px}
+.facts div{background:var(--shelf2);border-radius:12px;padding:10px 12px}
+.facts b{display:block;font-family:var(--display);font-weight:700;font-size:22px;font-variant-numeric:tabular-nums;line-height:1.2}
+.facts small{color:var(--muted);font-size:13px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:14px;font:700 17px var(--display);text-decoration:none;background:var(--coral);color:#1a0d14;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 4px 0 #b83a60}
+.btn:hover{transform:translateY(-1px);box-shadow:0 5px 0 #b83a60}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b83a60}
+.best{font-family:var(--display);font-size:14px;color:var(--coin);font-variant-numeric:tabular-nums}
+
+/* shelf */
+.shelf-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:44px 0 14px;flex-wrap:wrap}
+.shelf-h h3{font-family:var(--display);font-weight:700;font-size:22px;margin:0}
+.shelf-h span{color:var(--dim);font-size:14px}
+.carts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.cart{position:relative;display:flex;flex-direction:column;background:var(--shelf);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0;transition:transform .2s,border-color .2s}
+.cart a{position:absolute;inset:0;z-index:2;border-radius:16px}
+.cart.on:hover{transform:translateY(-3px);border-color:var(--coral)}
+.cart .lbl{aspect-ratio:16/9;max-width:100%;display:grid;place-items:center;font-family:var(--emoji);font-size:44px;letter-spacing:.08em;border-bottom:1px solid var(--line)}
+.cart .body{padding:14px 16px 16px;display:grid;gap:6px;flex:1}
+.cart h4{font-family:var(--display);font-weight:700;font-size:18px;margin:0;line-height:1.25}
+.cart p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.cart .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:8px;font-size:13px;color:var(--dim)}
+.nw{white-space:nowrap}
+@media (max-width:560px){.cart .lbl{aspect-ratio:3/1;font-size:38px}}
+.chip{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.06em;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.chip.live{background:rgba(62,224,161,.14);color:var(--mint)}
+.chip.soon{background:rgba(255,209,102,.12);color:var(--coin)}
+.cart.off{opacity:.78}
+.cart.off .lbl{filter:saturate(.6)}
+.l1{background:linear-gradient(135deg,#3b1530,#1f1638)}
+.l2{background:linear-gradient(135deg,#13283a,#1d1a33)}
+.l3{background:linear-gradient(135deg,#1c2e22,#1d1a30)}
+.l4{background:linear-gradient(135deg,#33260f,#1f1a30)}
+
+footer{margin-top:56px;padding-block:22px 34px;border-top:1px solid var(--line);color:var(--dim);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer p{margin:0;max-width:40rem}
+
+@media (max-width:760px){
+  .feat{grid-template-columns:1fr;padding:18px;gap:20px;clip-path:polygon(0 0,calc(50% - 50px) 0,calc(50% - 40px) 10px,calc(50% + 40px) 10px,calc(50% + 50px) 0,100% 0,100% 100%,0 100%)}
+  .facts b{font-size:19px}
+  .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:no-preference){
+  .clue.pop{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+  @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+  .timer i.run{animation:drain var(--d,2.6s) linear forwards}
+  @keyframes drain{to{transform:scaleX(0)}}
+  .pitch>*{animation:up .5s both}
+  .pitch>*:nth-child(2){animation-delay:.06s}.pitch>*:nth-child(3){animation-delay:.12s}.pitch>*:nth-child(4){animation-delay:.18s}
+  @keyframes up{from{transform:translateY(8px)}to{transform:none}}
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="เล่นเพลิน">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1e1a2c"/><rect x="10" y="14" width="44" height="30" rx="6" fill="#ff5e8a"/><rect x="16" y="20" width="32" height="18" rx="3" fill="#15121f"/><circle cx="26" cy="29" r="3.5" fill="#ffd166"/><circle cx="38" cy="29" r="3.5" fill="#3ee0a1"/><rect x="18" y="48" width="28" height="5" rx="2.5" fill="#ffd166"/></svg>
+      <span><b>เล่นเพลิน</b><small>Len Ploen Games</small></span>
+    </a>
+    <div class="lang" role="group" aria-label="Language / ภาษา">
+      <button type="button" id="lg-th" data-lg="th" aria-pressed="true">ไทย</button>
+      <button type="button" id="lg-en" data-lg="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <section class="pitch">
+    <div class="eyebrow" data-i="eyebrow"></div>
+    <h1 data-i="h1" data-html></h1>
+    <p class="lede" data-i="lede"></p>
+    <div class="hello" id="hello" hidden></div>
+  </section>
+
+  <section class="feat" aria-labelledby="feat-h">
+    <div class="screen" aria-hidden="true">
+      <div class="scr-top"><span class="live" data-i="nowPlaying"></span><span id="scr-n">01 / 12</span></div>
+      <div>
+        <div class="clue" id="clue"></div>
+        <div class="ask" data-i="ask"></div>
+        <div class="meta" id="clue-meta"></div>
+      </div>
+      <div class="timer"><i id="bar"></i></div>
+    </div>
+    <div class="info">
+      <span class="chip live" style="justify-self:start" data-i="chipLive"></span>
+      <h2 id="feat-h" data-i="gTitle"></h2>
+      <p data-i="gDesc"></p>
+      <div class="facts">
+        <div><b id="f-n"></b><small data-i="fSongs"></small></div>
+        <div><b>10</b><small data-i="fQs"></small></div>
+        <div><b>7–15</b><small data-i="fSecs"></small></div>
+      </div>
+      <div class="row">
+        <a class="btn" id="play" href="games/emoji-song-quiz.html"><span data-i="play"></span><span aria-hidden="true">→</span></a>
+        <span class="best" id="best" hidden></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="shelf-h"><h3 data-i="allH"></h3><span data-i="allS"></span></div>
+  <div class="carts" id="carts"></div>
+
+  <footer>
+    <p data-i="privacy"></p>
+    <span>© <span id="yr"></span> เล่นเพลิน</span>
+  </footer>
+</div>
+
+<script>
+(()=>{"use strict";
+const DATA={"n": 3495, "th": 2093, "intl": 1402, "clues": [{"e": "🧩🤯", "c": "intl", "g": ["ร็อก", "Rock"], "y": ["ยุค 2000", "2000s"]}, {"e": "😭🤡", "c": "th", "g": ["ป๊อป", "Pop"], "y": ["ยุค 2020", "2020s"]}, {"e": "🛣️🐟", "c": "th", "g": ["เพื่อชีวิต", "Phuea chiwit"], "y": ["ก่อนยุค 90", "Pre-’90s"]}, {"e": "😢☁️", "c": "intl", "g": ["ร็อก", "Rock"], "y": ["ยุค 90", "’90s"]}, {"e": "👻📦", "c": "intl", "g": ["แดนซ์", "Dance"], "y": ["ยุค 2000", "2000s"]}, {"e": "🚫👨", "c": "th", "g": ["ป๊อป", "Pop"], "y": ["ยุค 2000", "2000s"]}, {"e": "😔💔", "c": "th", "g": ["ป๊อป", "Pop"], "y": ["ยุค 2020", "2020s"]}, {"e": "👧💔", "c": "th", "g": ["เพื่อชีวิต", "Phuea chiwit"], "y": ["ยุค 2000", "2000s"]}, {"e": "👨☀️↔️", "c": "intl", "g": ["ร็อก", "Rock"], "y": ["ยุค 2000", "2000s"]}, {"e": "💙💌", "c": "intl", "g": ["K-pop/T-pop", "K-pop/T-pop"], "y": ["ยุค 2020", "2020s"]}, {"e": "✊🚪☁️", "c": "intl", "g": ["ร็อก", "Rock"], "y": ["ก่อนยุค 90", "Pre-’90s"]}, {"e": "👌🙅😓", "c": "th", "g": ["แดนซ์", "Dance"], "y": ["ยุค 90", "’90s"]}]};
+// ---- รายชื่อเกม: เพิ่มเกมใหม่ที่นี่ (status: "live" หรือ "soon") ----
+const GAMES=[
+ {id:"emoji-song-quiz",href:"games/emoji-song-quiz.html",status:"live",em:"🎤🎶❓",cls:"l1",
+  th:{t:"ทายเพลงจากอีโมจิ",d:"ดูอีโมจิ เดาชื่อเพลงไทยและสากลให้ทันเวลา",k:"เพลง · ปาร์ตี้"},
+  en:{t:"Emoji Song Quiz",d:"Read the emoji and name the Thai or global hit before time runs out",k:"Music · Party"},mins:2},
+ {id:"emoji-movie",status:"soon",em:"🎬🍿🤔",cls:"l2",
+  th:{t:"ทายหนังจากอีโมจิ",d:"หนังไทย หนังฮอลลีวูด และซีรีส์ดัง เล่าด้วยอีโมจิ",k:"หนัง · ซีรีส์"},
+  en:{t:"Emoji Movie Quiz",d:"Thai films, Hollywood hits and big series told in emoji",k:"Movies · Series"},mins:2},
+ {id:"province",status:"soon",em:"🗺️🐘🏯",cls:"l3",
+  th:{t:"ทายจังหวัดไทย",d:"ดูคำใบ้ของดี ของกิน และสถานที่ แล้วตอบว่าเป็นจังหวัดไหน",k:"ความรู้รอบตัว"},
+  en:{t:"Guess the Province",d:"Spot the Thai province from its food, landmarks and famous goods",k:"Trivia"},mins:3},
+ {id:"typing",status:"soon",em:"⌨️⚡🏁",cls:"l4",
+  th:{t:"พิมพ์ไทยไว",d:"แข่งพิมพ์คำไทยให้ไวและแม่นที่สุดใน 60 วินาที",k:"ทักษะ · ความไว"},
+  en:{t:"Thai Speed Typing",d:"Type Thai words as fast and accurately as you can in 60 seconds",k:"Skill · Speed"},mins:1}
+];
+const I18N={
+ th:{eyebrow:"รวมเกมสั้น เล่นจบใน 2 นาที",h1:"เกมสั้นๆ ไว้<em>เล่นแก้เบื่อ</em> กับเพื่อน",
+  lede:"เปิดปุ๊บเล่นได้ทันที ไม่ต้องสมัคร ไม่ต้องโหลดแอป เล่นจบแล้วแชร์คะแนนไปท้าเพื่อนได้เลย",
+  hello:(n)=>`ยินดีต้อนรับกลับ ${n}`,bestTag:(b)=>`สถิติสูงสุด ${b} คะแนน`,
+  nowPlaying:"ตัวอย่างโจทย์",ask:"เพลงอะไรเอ่ย?",chipLive:"● เล่นได้แล้ว",
+  gTitle:"ทายเพลงจากอีโมจิ",gDesc:"ดูอีโมจิแล้วเลือกชื่อเพลงให้ถูกก่อนหมดเวลา ตอบไวได้คะแนนเยอะ เลือกยุคและแนวเพลงได้ตามใจ",
+  fSongs:"เพลง ไทย+สากล",fQs:"ข้อต่อเกม",fSecs:"วินาทีต่อข้อ",play:"เล่นเลย",best:(b)=>`★ สถิติของคุณ ${b} คะแนน`,
+  allH:"เกมทั้งหมด",allS:"เกมใหม่ทยอยเพิ่มเร็วๆ นี้",live:"เล่นได้แล้ว",soon:"เร็วๆ นี้",mins:(m)=>`~${m} นาที`,
+  privacy:"ชื่อผู้เล่นและคะแนนเก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น เราไม่ส่งข้อมูลส่วนตัวไปที่ไหน",
+  locale:"th-TH"},
+ en:{eyebrow:"Short games, done in 2 minutes",h1:"Quick games to <em>kill time</em> with friends",
+  lede:"Tap and play right away. No sign-up, no app to install. Finish a round, then share your score and challenge your friends.",
+  hello:(n)=>`Welcome back, ${n}`,bestTag:(b)=>`Best ${b} pts`,
+  nowPlaying:"Sample clue",ask:"Which song is it?",chipLive:"● Play now",
+  gTitle:"Emoji Song Quiz",gDesc:"Read the emoji and pick the right song before the clock runs out. Faster answers score more. Choose any era or genre.",
+  fSongs:"Thai + global songs",fQs:"questions a game",fSecs:"seconds each",play:"Play now",best:(b)=>`★ Your best ${b} pts`,
+  allH:"All games",allS:"New games are on the way",live:"Play now",soon:"Coming soon",mins:(m)=>`~${m} min`,
+  privacy:"Your player name and scores stay in your own browser. We don't send personal data anywhere.",
+  locale:"en-US"}
+};
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nl=(navigator.languages&&navigator.languages[0])||navigator.language||"th";
+let UI=store.get("esqLang",null)||(/^th/i.test(nl)?"th":"en"); if(!I18N[UI])UI="th";
+const L=k=>I18N[UI][k];
+
+// ข้อมูลจากเกมทายเพลง (เก็บในเครื่องผู้เล่น)
+const name=String(store.get("esqName","")||"").replace(/[\u0000-\u001f<>]/g,"").trim().slice(0,20);
+const bestMap=store.get("esq2best",{})||{};
+const bestVal=Object.values(bestMap).map(Number).filter(n=>isFinite(n)).reduce((a,b)=>Math.max(a,b),0);
+
+function render(){
+  document.documentElement.lang=UI;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=L(el.dataset.i);if(typeof v!=="string")return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lg===UI)));
+  $("f-n").textContent=DATA.n.toLocaleString(L("locale"));
+  const h=$("hello");
+  if(name){h.hidden=false;h.innerHTML=`<span>🎤 ${esc(L("hello")(name))}</span>`+(bestVal?`<span class="tag">${esc(L("bestTag")(bestVal.toLocaleString(L("locale"))))}</span>`:"")}else h.hidden=true;
+  const b=$("best");if(bestVal){b.hidden=false;b.textContent=L("best")(bestVal.toLocaleString(L("locale")))}else b.hidden=true;
+  $("carts").innerHTML=GAMES.map(g=>{const t=g[UI],on=g.status==="live";
+    return `<article class="cart ${on?"on":"off"}">${on?`<a href="${esc(g.href)}" aria-label="${esc(L("play")+": "+t.t)}"></a>`:""}
+      <div class="lbl ${g.cls}" aria-hidden="true">${g.em}</div>
+      <div class="body"><h4>${esc(t.t)}</h4><p>${esc(t.d)}</p>
+      <div class="foot"><span>${esc(t.k)} · <span class="nw">${esc(L("mins")(g.mins))}</span></span><span class="chip ${on?"live":"soon"}">${esc(L(on?"live":"soon"))}</span></div></div></article>`}).join("");
+  showClue(false);
+}
+$("yr").textContent=new Date().getFullYear();
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.lg===UI)return;UI=b.dataset.lg;store.set("esqLang",UI);render()});
+
+// จอตัวอย่างโจทย์: วนอีโมจิจากเพลงจริงในเกม (ไม่แสดงคำตอบ)
+const C=DATA.clues;let ci=0,timer=null;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function showClue(anim){
+  const c=C[ci],el=$("clue");el.textContent=c.e;
+  $("clue-meta").innerHTML=`<span>${esc(UI==="th"?(c.c==="th"?"เพลงไทย":"เพลงสากล"):(c.c==="th"?"Thai":"Global"))}</span><span>${esc(c.y[UI==="th"?0:1])}</span><span>${esc(c.g[UI==="th"?0:1])}</span>`;
+  $("scr-n").textContent=String(ci+1).padStart(2,"0")+" / "+String(C.length).padStart(2,"0");
+  if(anim&&!reduce){el.classList.remove("pop");void el.offsetWidth;el.classList.add("pop")}
+  const bar=$("bar");bar.classList.remove("run");void bar.offsetWidth;if(!reduce)bar.classList.add("run");
+}
+function loop(){clearInterval(timer);if(reduce)return;timer=setInterval(()=>{if(document.hidden)return;ci=(ci+1)%C.length;showClue(true)},2600)}
+render();loop();
+})();
+</script>

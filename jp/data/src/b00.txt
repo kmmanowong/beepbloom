@@ -1,0 +1,300 @@
+0|N5|n|明後日【あさって】|day after tomorrow; wrong (e.g. direction)
+1|N5|n|彼処【あそこ】|there; over there; that place; yonder; you-know-where; genitals; private parts; nether regions; that far…
+2|N5|n|彼方【あちら】|that way; that direction; over there; yonder; that (one); that person; there; over there…
+3|N5|n|貴方【あなた】|you (second person pronoun; used with equals or those of lower status, with light politeness); dear…
+4|N5|x|あの|um; er; uh; filler word used when hesitant, searching for words, or pausing; excuse me; say…
+5|N5|v|浴びる【あびる】|to dash over oneself (e.g. water); to take (e.g. shower); to bask in (e.g. the sun); to bathe in…
+6|N5|n|余り【あまり】|remainder; remnant; rest; balance; surplus; (not) very; (not) much; too much; excessively; overly; extreme…
+7|N5|v|有る【ある】|to be; to exist; to live; to have; to be located; to be equipped with; to happen; to come about…
+8|N5|n|彼【あれ】|that; that thing; that person; then; that time; that place (over there); down there (i.e. one's genitals)…
+9|N5|n|いい|good
+10|N5|x|いいえ|no; you're welcome; not at all; don't mention it
+11|N5|adv|如何【いかが】|how; in what way; how about; questionable
+12|N5|adv|幾つ【いくつ】|how many; how old
+13|N5|n|イクラ|salted salmon roe
+14|N5|n|椅子【いす】|chair; seat; stool; bench; post; position; seat; office
+15|N5|n|一番【いちばん】|number one; first; first place; best; most; game; round; bout; as a test; as an experiment…
+16|N5|n|何時【いつ】|when; at what time; how soon; normal times; ordinary days
+17|N5|adv|何時も【いつも】|always; all the time; at all times; never; usual; regular; habitual; customary
+18|N5|adj|色々【いろいろ】|various; a variety of; all sorts of; many (different); variously; in various ways; in many ways…
+19|N5|x|えぇぇ|what?; huh? (expression of surprise or disbelief, with elongation for emphasis); umm; err…
+20|N5|adj|美味しい【おいしい】|good(-tasting); nice; delicious; tasty; attractive (offer, opportunity, etc.); appealing; convenient…
+21|N5|n|お腹【おなか】|belly; abdomen; stomach
+22|N5|n|お祖母さん【おばあさん】|grandmother; old woman; female senior citizen
+23|N5|n|お巡りさん【おまわりさん】|police officer
+24|N5|adj|面白い【おもしろい】|interesting; fascinating; intriguing; enthralling; amusing; funny; comical; enjoyable; fun; entertaining…
+25|N5|n|お兄さん【おにいさん】|older brother; elder brother; young man; buddy; fella; laddie
+26|N5|n|お姉さん【おねえさん】|older sister; elder sister; young lady; miss; ma'am; older girl
+27|N5|n|お弁当【おべんとう】|bento; Japanese box lunch
+28|N5|n|お手洗い【おてあらい】|toilet; restroom; lavatory; bathroom
+29|N5|n|お母さん【おかあさん】|mother; mom; mum; ma; wife; you (of an elderly person older than the speaker); she; her
+30|N5|n|お父さん【おとうさん】|father; dad; papa; pa; pop; husband; you (of an elderly person older than the speaker); he; him
+31|N5|n|お皿【おさら】|plate; dish
+32|N5|n|お茶【おちゃ】|tea (esp. green or barley); tea break (at work); tea ceremony
+33|N5|n|お菓子【おかし】|confections; sweets; candy; cake
+34|N5|n|お酒【おさけ】|alcohol; sake
+35|N5|n|お金【おかね】|money
+36|N5|n|お風呂【おふろ】|bath
+37|N5|v|掛かる【かかる】|to hang; to be suspended; to take (time, money, effort); to cost; to require; to be locked…
+38|N5|n|鍵【かぎ】|key; lock; key (to a problem, success, etc.); clue
+39|N5|v|駈【かける】|to run, to gallop, to dash; to drive, to impel, to spur on
+40|N5|n|下番【かばん】|going off duty
+41|N5|adj|可愛い【かわいい】|cute; adorable; charming; lovely; pretty; dear; precious; darling; pet; innocent; childlike; childish…
+42|N5|adj|綺麗【きれい】|pretty; lovely; beautiful; fair; clean; clear; pure; tidy; neat; completely; entirely
+43|N5|x|下さい【ください】|please (give me); please (do for me)
+44|N5|x|ここ|coco- (prefix used in words relating to coconut or cocoa); coconut (short form)
+45|N5|n|此方【こちら】|this way; this direction; here; this (one); I; me; we; us; this person
+46|N5|adj|此の【この】|this (something close to the speaker); this (referring to something just mentioned)…
+47|N5|n|此れ【これ】|this; this one (something close to the speaker); this person; this one (introducing someone on one's side)…
+48|N5|adj|こんな|this sort of; this kind of; like this; such
+49|N5|x|さあ|come (on); come now; come along; here; all right; right; okay; now; here goes; well; hmm; uh; let's see…
+50|N5|n|再来年【さらいねん】|year after next
+51|N5|x|然し【しかし】|however; but
+52|N5|n|醤油【しょうゆ】|soy sauce; soya sauce; shoyu
+53|N5|n|じゃ|well then…
+54|N5|adv|直ぐに【すぐに】|immediately; right away; at once; instantly
+55|N5|v|為る【する】|to do; to carry out; to perform; to cause to become; to make (into); to turn (into); to serve as; to act as…
+56|N5|n|石鹸【せっけん】|soap
+57|N5|n|そうして|and
+58|N5|n|其処【そこ】|there (place relatively near listener); there (place just mentioned); that place…
+59|N5|n|其方【そちら】|that way; that direction; there; that (one); you; your family; your company; that person
+60|N5|n|そっち|that way; that direction (near the listener); there; that place (near the listener); you; your side…
+61|N5|adj|其の【その】|that; the; part (as in "part two"); um ...; er ...; uh ...
+62|N5|n|蕎麦【そば】|buckwheat (Fagopyrum esculentum); soba; Japanese buckwheat noodles; Chinese-style wheat noodles
+63|N5|n|其れ【それ】|that; it; then; that point (in time); that time; there; you
+64|N5|x|其れから【それから】|and then; after that
+65|N5|x|其れでは【それでは】|well, ...; right, ...; now, ...; so; then; that way (would mean ...); if that is the case; in that case…
+66|N5|adv|大変【たいへん】|very; greatly; terribly; awfully; immense; enormous; great; serious; grave; dreadful; terrible; difficult…
+67|N5|adj|沢山【たくさん】|a lot; lots; plenty; many; a large number; enough; sufficient; enough; too many; too much
+68|N5|n|館【やかた】|mansion; palace; manor house; castle; nobleman; noblewoman; dignitary; cabin (on a boat, carriage, etc.)
+69|N5|n|煙草【タバコ】|tobacco; cigarette; cigar; tobacco plant (Nicotiana tabacum)
+70|N5|n|他聞【たぶん】|informing
+71|N5|adv|段々【だんだん】|gradually; by degrees; little by little; more and more; increasingly; steps; stairs; staircase; terrace
+72|N5|n|茶碗【ちゃわん】|rice bowl; tea cup; teacup
+73|N5|adv|丁度【ちょうど】|exactly; precisely; just; right; opportunely; just (like); as if; as though
+74|N5|adv|一寸【ちょっと】|a little; a bit; slightly; just a minute; for a moment; briefly; somewhat; rather; fairly; pretty; quite…
+75|N5|v|就ける【つける】|to install (a king, emperor, etc.); to appoint (to a post); to promote; to assign (to study under)
+76|N5|adj|詰まらない【つまらない】|boring; dull; uninteresting; worthless; trivial; insignificant; absurd; pointless; not worth doing
+77|N5|v|出来る【できる】|to be able to do; to be up to the task; can; to be ready; to be completed; to be finished; to be made of…
+78|N5|x|では|then; well; so; well then; bye then; at; in; by; with; using; if not ...; unless ...
+79|N5|x|でも|but; however; though; nevertheless; still; even; however; no matter how; even if; even though…
+80|N5|adv|迚も【とても】|very; awfully; exceedingly; (not) at all; by no means; simply (cannot)
+81|N5|n|鶏肉【とりにく】|chicken meat; fowl; poultry; bird meat
+82|N5|adv|どー|how; in what way (casual/colloquial elongation of どう); what (used in questions about state or condition)
+83|N5|adv|如何して【どうして】|how; in what way; by what means; why; for what reason; for what purpose; what for; cannot possibly; no way
+84|N5|adv|どうぞ|please; kindly; pray; I beg (of you); by all means; certainly; of course; (go) ahead; (feel) free (to)…
+85|N5|x|どうも|thank you; thanks; much (thanks); very (sorry); quite (regret); quite; really; mostly; somehow…
+86|N5|n|何処【どこ】|where; what place; how much (long, far); what extent
+87|N5|n|何方【どちら】|which way; which direction; where; which one (esp. of two alternatives); who
+88|N5|n|何方【どなた】|who
+89|N5|x|殿【どの】|Mr.; Mrs.; Miss; Ms.
+90|N5|n|何れ【どれ】|which (of three or more); well; now; c'mon
+91|N5|adv|何故【なぜ】|why; how; for what reason
+92|N5|x|等【など】|et cetera; etc.; and the like; and so forth; or something; the likes of; for example; for instance; for one
+93|N5|v|成る【なる】|to become; to get; to grow; to turn; to reach; to result in; to turn out; to end up; to prove (to be)…
+94|N5|n|はい|high, tall, expensive; high-pitched, loud, prominent
+95|N5|v|吐く【はく】|to vomit; to throw up; to spit out; to breathe out; to exhale; to confess; to reveal (a secret)…
+96|N5|n|橋【はし】|bridge
+97|N5|n|風呂【ふろ】|bath; bathing; bathtub; bathroom; bathhouse; public bath; room for drying lacquerware…
+98|N5|n|他【ほか】|another place; some other place; somewhere else; outside; another (person or thing); other; different…
+99|N5|n|本島【ほんとう】|main island; this island
+100|N5|adj|不味い【まずい】|bad(-tasting); unpalatable; unsavoury; unsavory; awful; poor; unskillful; unskilful; bungling; clumsy; ugly…
+101|N5|n|股【また】|groin; thigh; crotch; crutch; fork (in a tree, road, river, etc.); tines (of a fork)
+102|N5|adv|未だ【まだ】|still; as yet; only; (not) yet; more; (more) still; at least; comparatively; relatively; unfinished…
+103|N5|adj|真っ直ぐ【まっすぐ】|straight (ahead); direct; upright; erect; straightforward; honest; frank
+104|N5|n|皆【みな】|everyone; everybody; all; everything; all
+105|N5|adv|もう|already; yet; by now; now; (not) any more; soon; shortly; before long; presently; further; more; again…
+106|N5|x|もう一度【もういちど】|once more; again
+107|N5|adv|もっと|(some) more; even more; longer; further
+108|N5|v|遣る【やる】|to do; to undertake; to perform; to play (a game); to study; to send; to dispatch; to despatch; to put…
+109|N5|n|ゆっくりと|slowly
+110|N5|n|欲【よく】|greed; craving; desire; appetite; hunger
+111|N5|adj|立派【りっぱ】|splendid; fine; handsome; elegant; imposing; praiseworthy; creditable; worthy; legal; legitimate; lawful…
+112|N5|n|アパート|apartment; apartment building; apartment house; a building divided into separate residential units for rent
+113|N5|n|エレベーター|elevator; lift; elevator
+114|N5|n|カップ|cup (drinking vessel, measure, brassiere, prize, etc.)
+115|N5|n|カメラ|camera
+116|N5|n|カレンダー|calendar; calender (machine for flattening things)
+117|N5|n|咖哩【カレー】|curry (esp. Japanese curry); rice and curry
+118|N5|n|キロ|kilogram
+119|N5|n|ギター|a six-stringed musical instrument played by plucking or strumming the strings; a guitar
+120|N5|n|クラス|class
+121|N5|n|瓦【グラム】|gram; gramme
+122|N5|n|コップ|a drinking glass; tumbler (cylindrical glass vessel for drinking water, etc.)…
+123|N5|v|コピーする|to copy
+124|N5|n|コート|coat; coating
+125|N5|n|珈琲【コーヒー】|coffee
+126|N5|n|シャツ|shirt (undergarment); undershirt; singlet; shirt (outerwear; usu. with collar and buttons)
+127|N5|n|シャワー|shower
+128|N5|n|スカート|skirt
+129|N5|n|ストーブ|heater; stove (for heating); room heater using coal, oil, gas, or electricity
+130|N5|n|スプーン|spoon
+131|N5|n|スポーツ|sport; sports
+132|N5|n|スリッパ|slipper; slippers
+133|N5|n|洋袴【ズボン】|trousers; pants
+134|N5|n|セーター|sweater; jumper
+135|N5|n|零【ゼロ】|zero; the number 0; the boundary between positive and negative numbers; nothing; nil; none…
+136|N5|n|タクシー|taxi
+137|N5|n|テスト|test (of ability, knowledge, etc.); exam; examination; quiz; test (of performance, quality, etc.); trial…
+138|N5|n|テレビ|television; TV (broadcasting system); television set; TV set (receiving device)
+139|N5|n|テーブル【てーぶる】|table; dining table; table; chart; list; spreadsheet
+140|N5|n|テープ|tape
+141|N5|n|テープレコーダー|tape recorder
+142|N5|n|デパート|department store; department
+143|N5|n|トイレ|toilet; restroom; bathroom; lavatory; going to the toilet; relieving oneself
+144|N5|n|ドア|door
+145|N5|n|ナイフ|knife
+146|N5|n|ニュース|news
+147|N5|n|ネクタイ|tie; necktie
+148|N5|n|ノート|Notebook; exercise book; a bound book of paper for writing.; Notes; memorandum…
+149|N5|n|ハンカチ|handkerchief
+150|N5|n|バス|bus
+151|N5|n|バター|butter
+152|N5|n|パン|bread; (sweet) pastry; staff of life; one's bread
+153|N5|n|パーティー|party (social gathering); party (group of people participating in an activity, esp. mountain climbing)…
+154|N5|n|フィルム|film
+155|N5|n|フォーク|fork; forkball
+156|N5|n|プール|(swimming) pool; pool (cue sport); pooling (money, resources, etc.); pool (price ring)
+157|N5|n|ベッド|bed (Western-style sleeping furniture); flowerbed; seedbed
+158|N5|n|ペット|pet; trumpet
+159|N5|n|ペン|pen
+160|N5|n|頁【ページ】|page; nth page; page ...
+161|N5|n|ホテル|hotel
+162|N5|n|釦【ボタン】|button (clothing); push-button; button
+163|N5|n|ボールペン|ball-point pen
+164|N5|n|ポケット|pocket
+165|N5|n|ポスト|postbox; mailbox; mail box; pillar box; post; position; post (e.g. goalpost); post- (e.g. post-Cold War)
+166|N5|n|燐寸【マッチ】|match (for lighting a fire)
+167|N5|n|米【メートル】|metre (unit of length); meter; meter; gauge
+168|N5|n|ラジオ|radio
+169|N5|n|ラジカセ|radio cassette player
+170|N5|n|レコード|record (e.g. LP); record (e.g. in sports); record (data structure)
+171|N5|n|レストラン|restaurant (esp. Western-style)
+172|N5|n|Ｙシャツ【ワイシャツ】|(formal) shirt; dress shirt; business shirt; button-up shirt
+173|N5|n|一【いち】|one; the number 1; first; foremost; best; top; the beginning; the start
+174|N5|n|一つ【ひとつ】|one; for one thing; only; (not) even; just (e.g. "just try it"); some kind of; one type of
+175|N5|n|一人【ひとり】|one person; being alone; being by oneself; being single; being unmarried; by oneself; alone; just; only…
+176|N5|n|一日【いちにち】|one day; all day (long); the whole day; from morning till night; first day of the month
+177|N5|n|一昨年【おととし】|year before last
+178|N5|n|一昨日【おととい】|day before yesterday
+179|N5|n|１月【いちがつ】|January; first month of the lunar calendar
+180|N5|n|一緒【いっしょ】|(doing) together; one lump; one mixture; the same category; the same; identical; (at) the same time
+181|N5|n|七【しち】|seven
+182|N5|n|七つ【ななつ】|seven; seven years of age; four o'clock (old time system)
+183|N5|n|７日【なのか】|7th day of the month; seven days
+184|N5|adv|万【ばん】|completely; absolutely; totally
+185|N5|n|万年筆【まんねんひつ】|fountain pen
+186|N5|adj|丈夫【じょうぶ】|healthy; robust; strong; solid; durable
+187|N5|n|三【さん】|three; 3
+188|N5|n|三つ【みっつ】|three; three years of age
+189|N5|n|３日【みっか】|3rd day of the month; three days
+190|N5|n|上【うえ】|above; over; up; top; summit; upper part; head (e.g. of a staircase); surface; on (top of)…
+191|N5|v|上げる【あげる】|to raise; to elevate; to move something (to a higher place); to put onto (e.g. a shelf)…
+192|N5|adj|上手【じょうず】|skillful; skilled; proficient; good (at); adept; flattery
+193|N5|n|上着【うわぎ】|coat; jacket; outerwear; top; upper-body garment
+194|N5|n|下【した】|below; down; under; younger (e.g. daughter); bottom; beneath; underneath; just after; right after…
+195|N5|n|下手【したて】|humble position; inferior; underarm grip on opponent's belt
+196|N5|n|両親【りょうしん】|parents; both parents
+197|N5|v|並ぶ【ならぶ】|to line up; to stand in a line; to rival; to match; to equal
+198|N5|v|並べる【ならべる】|to line up; to set up; to arrange in a line; to enumerate; to itemize; to be equal (to)…
+199|N5|n|中【じゅう】|middle; ten; soft; nine plus one; subordinate
+200|N5|n|丸い【まるい】|round; circular
+201|N5|v|乗る【のる】|to ride; to get on (a vehicle, horse, etc.); to board; to take (a bus, train, etc.); to get on top of…
+202|N5|n|九【きゅう】|nine; 9
+203|N5|n|九つ【ここのつ】|nine; nine years of age; twelve o'clock (old time system)
+204|N5|n|９日【ここのか】|9th day of the month; nine days
+205|N5|n|二【アル】|two (from Chinese); the number 2
+206|N5|n|二つ【ふたつ】|two
+207|N5|n|二人【ふたり】|two persons; two people; pair; couple
+208|N5|n|２０日【はつか】|20th day of the month; 20 days
+209|N5|n|２０歳【はたち】|20 years old; twenty
+210|N5|n|２日【ふつか】|2nd day of the month; two days
+211|N5|n|五【ご】|five; 5
+212|N5|n|五つ【いつつ】|five; five years of age; eight o'clock (old time system)
+213|N5|n|５日【いつか】|5th day of the month; five days
+214|N5|n|交差点【こうさてん】|crossing; intersection
+215|N5|n|交番【こうばん】|police box; koban; small neighborhood police station; alternation; alternating (current, stress, etc.)
+216|N5|x|人【じん】|-ian (e.g. Italian); -ite (e.g. Tokyoite); -er (e.g. performer, etc.); person working with ...; man; person…
+217|N5|n|今【いま】|now; the present time; just now; soon; immediately; another; more
+218|N5|n|今年【ことし】|this year
+219|N5|n|今日【きょう】|today; this day; these days; recently; nowadays
+220|N5|n|今晩【こんばん】|tonight; this evening
+221|N5|n|今月【こんげつ】|this month
+222|N5|n|今朝【けさ】|this morning
+223|N5|n|今週【こんしゅう】|this week
+224|N5|n|仕事【しごと】|work; job; task; business; occupation; profession; employment; work (in physics)…
+225|N5|n|休み【やすみ】|rest; recess; respite; vacation; holiday; absence; suspension; dormancy (of a silkworm prior to moulting)
+226|N5|v|休む【やすむ】|to be absent; to take a day off; to rest; to have a break; to go to bed; to (lie down to) sleep; to turn in…
+227|N5|v|逢う【あう】|to meet (someone); to see (someone); to have a reunion with; to encounter by chance; to come across…
+228|N5|n|会社【かいしゃ】|company; corporation; firm; one's workplace
+229|N5|n|伯母さん【おばさん】|aunt
+230|N5|n|伯父【おじ】|grandfather; male senior citizen
+231|N5|adj|低い【ひくい】|low (rank, degree, value, content, quality, etc.); low (position); close to the ground; short (height)…
+232|N5|v|住む【すむ】|to live (in); to reside; to inhabit; to dwell; (of animals) to inhabit; to nest; to make one's home…
+233|N5|n|体【からだ】|body; torso; trunk; build; physique; frame; figure; health; constitution
+234|N5|n|何【なに】|What (used to ask for information or specify a topic)…
+235|N5|v|作る【つくる】|to make; to produce; to manufacture; to create; to prepare (food); to cook; to grow; to cultivate…
+236|N5|n|作文【さくぶん】|writing (an essay, prose, etc.); composition; formal writing with little real meaning
+237|N5|v|使う【つかう】|to use, to employ, to utilize; to make someone do work, to send someone on an errand; to spend, to consume
+238|N5|adj|便利【べんり】|convenient; handy; useful
+239|N5|v|借りる【かりる】|to borrow; to rent; to hire; to make use of (another's help, wisdom, etc.); to obtain; to receive…
+240|N5|n|傘【かさ】|umbrella; parasol; something shaped like an umbrella or a conical hat; shade (of a lamp); mushroom cap; pileus
+241|N5|v|働く【はたらく】|to work; to labor; to function; to operate; to be effective; to commit (a crime, misdeed); to perpetrate
+242|N5|adj|元気【げんき】|lively; full of spirit; energetic; vigorous; vital; healthy; well; fit; in good health
+243|N5|n|兄【あに】|older brother; elder brother; brother-in-law (spouse's older brother or older sister's husband)
+244|N5|n|兄弟【きょうだい】|siblings; brothers and sisters; brothers; siblings-in-law; brothers-in-law; sisters-in-law; mate; friend
+245|N5|n|先【さっき】|a short while ago; a moment ago; just now; some time ago
+246|N5|n|先月【せんげつ】|last month
+247|N5|n|先生【せんせい】|teacher; instructor; master; sensei; title or form of address for a teacher, master, doctor, lawyer, etc.…
+248|N5|n|先週【せんしゅう】|last week; the week before
+249|N5|v|入る【はいる】|to enter; to go into; to get in; to come in; to flow into; to join; to enroll; to be admitted
+250|N5|v|入れる【いれる】|to put in; to let in; to take in; to bring in; to insert; to admit; to accept; to employ; to hire; to accept…
+251|N5|n|入り口【いりぐち】|entrance; entry; gate; approach; mouth
+252|N5|n|全部【ぜんぶ】|all; entire; whole; altogether
+253|N5|n|八【はち】|eight; 8
+254|N5|n|八つ【やっつ】|eight; eight years of age; two o'clock (old time system)
+255|N5|n|８日【ようか】|8th day of the month; eight days
+256|N5|n|八百屋【やおや】|greengrocer; fruit and vegetable shop; jack of all trades
+257|N5|n|公園【こうえん】|(public) park
+258|N5|n|六【ろく】|six; 6
+259|N5|n|六つ【むっつ】|six; six years of age; six o'clock (old time system)
+260|N5|n|６日【むいか】|6th day of the month; six days
+261|N5|n|写真【しゃしん】|photograph; photo; picture; photography; moving picture; movie
+262|N5|n|冬【ふゆ】|winter
+263|N5|adj|冷たい【つめたい】|cold (to the touch); chilly; icy; freezing; (emotionally) cold; coldhearted; unfeeling; indifferent…
+264|N5|n|冷蔵庫【れいぞうこ】|refrigerator; fridge
+265|N5|v|出かける【でかける】|to go out (e.g. on an excursion or outing); to leave; to depart; to start; to set out; to be about to leave…
+266|N5|n|出す【ださ】|Imperfective stem (未然形) of 出す (dasu); used before negative ない, passive れる, causative せる, etc.; to take out…
+267|N5|v|出る【でる】|to leave; to exit; to go out; to come out; to get out; to leave (on a journey); to depart; to start out…
+268|N5|n|出口【でぐち】|exit; way out; outlet; vent
+269|N5|v|判る【わかる】|to understand; to comprehend; to become clear; to be known; to be discovered; to be sympathetic…
+270|N5|v|切る【きる】|to cut; to cut through; to perform (surgery); to sever (connections, ties); to turn off (e.g. the light)…
+271|N5|n|切手【きって】|stamp (postage); merchandise certificate
+272|N5|n|切符【きっぷ】|ticket
+273|N5|n|初め【はじめ】|beginning
+274|N5|adv|初めて【はじめて】|for the first time; only after ... is it ...; only when ... do you ...; not until ... do you ...; first time…
+275|N5|n|禅【ぜん】|Zen (Buddhism); meditation; dhyana; all; whole; entire; complete; good; virtue; goodness; previous; former…
+276|N5|n|勉強【べんきょう】|study; diligence; working hard; experience; knowledge; lesson (for the future); discount; price reduction
+277|N5|n|動物【どうぶつ】|animal
+278|N5|v|勤める【つとめる】|to work (for); to be employed (at); to serve (in); to serve (as); to act (as); to fill (the position of)…
+279|N5|n|北【ほく】|North…
+280|N5|n|医者【いしゃ】|doctor; physician
+281|N5|n|１０日【とおか】|10th day of the month; ten days
+282|N5|n|千【せん】|thousand; 1,000
+283|N5|n|午前【ごぜん】|morning; a.m.
+284|N5|n|午後【ごご】|afternoon; p.m.
+285|N5|n|半【はん】|half; semi-; partial; half-past; odd number; han (unit of land area, approx. 595.8 m^2)
+286|N5|adv|半分【はんぶん】|half
+287|N5|n|南【みなみ】|south
+288|N5|adj|危ない【あぶない】|dangerous; hazardous; risky; unsafe; in danger; critical (of life, survival); precarious; unreliable…
+289|N5|n|卵【たまご】|eggs; egg; spawn; roe; (hen's) egg; a ... in the making; future (lawyer, doctor, etc.); budding ...…
+290|N5|adj|厚い【あつい】|thick; deep; heavy; kind; cordial; hospitable; warm; faithful; serious (of an illness); abundant
+291|N5|n|去年【きょねん】|last year
+292|N5|n|友達【ともだち】|friend; companion
+293|N5|v|取る【とる】|to take; to pick up; to grab; to catch; to hold; to pass; to hand; to give; to get; to obtain; to acquire…
+294|N5|n|口【くち】|mouth; opening; hole; gap; orifice; mouth (of a bottle); spout; nozzle; mouthpiece; gate; door; entrance…
+295|N5|adj|古い【ふるい】|old; aged; ancient; antiquated; antique; long; since long ago; time-honored; of the distant past; long-ago…
+296|N5|n|台所【だいどころ】|kitchen; financial situation; finances
+297|N5|n|右【みぎ】|right; right-hand side; right hand; the above (in a piece of vertical writing); above-mentioned…
+298|N5|adj|同じ【おなじ】|same; identical; equal; alike; equivalent; anyway; in any case; if one must ...; if one has to ...…
+299|N5|n|名前【なまえ】|name; given name; first name

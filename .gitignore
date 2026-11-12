@@ -1,0 +1,34 @@
+# Build output - rebuilt by: python build.py
+art/
+prod/
+
+# Cloudflare local cache
+.wrangler/
+
+# Local secrets - never commit (real keys live in Cloudflare)
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+*.pem
+*.key
+
+# Database dumps hold player data - keep out of git
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Python / OS junk
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
+node_modules/

@@ -1,0 +1,8 @@
+42181	FIX	คนขโมยของในร้านค้า	The shoplifter was caught by a guard.	Thai "ขโมยของในร้านค้า (คน)" reads as a verb phrase; noun for the person needed
+42358	FIX	อนุทวีป	Many languages are spoken on the Indian subcontinent.	"India is part of the subcontinent" is unnatural without "Indian"
+42445	FIX	หลังจากนั้น	He moved to Paris and shortly thereafter found a job.	Original example "soon thereafter married" is awkward
+42467	FIX	เชือกหรือลวดที่ขึงสำหรับไต่ (กายกรรม)	He walked along the tightrope high above the crowd.	"เชือกไต่" is not a natural Thai term
+42500	EXCLUDE			trample as a noun is very rare; the example "the trample of feet" is unnatural, so it makes an unfair quiz item
+42533	EXCLUDE			tropic as an adjective is not normal usage (tropical is used); "tropic climate" is unnatural
+42584	FIX	ที่ไม่เคยฝันถึง	Such wealth was undreamed of in those days.	"undreamed success" is ungrammatical; the word is used as "undreamed of"
+42606	FIX	ชัดเจน; ไม่มีทางผิดแน่นอน; เห็นได้ชัด	There was an unmistakable smell of gas.	Thai "ไม่ผิดพลาดแน่นอน" is unnatural for this sense

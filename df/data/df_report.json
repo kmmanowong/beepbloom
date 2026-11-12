@@ -1,0 +1,79 @@
+{
+ "ok": true,
+ "ver": "2874a677eb",
+ "source": "df.xlsx",
+ "fruits": 230,
+ "questions": 2300,
+ "playable": 2179,
+ "users": 229,
+ "excluded": {
+  "self_reference": 121
+ },
+ "by_category_questions": {
+  "para": 925,
+  "zoan": 257,
+  "ancient": 90,
+  "mythic": 145,
+  "logia": 130,
+  "mystery": 28,
+  "film": 604
+ },
+ "by_category_fruits": {
+  "para": 93,
+  "zoan": 31,
+  "ancient": 9,
+  "mythic": 18,
+  "logia": 13,
+  "mystery": 4,
+  "film": 62
+ },
+ "by_type": {
+  "a2f": 227,
+  "f2u": 208,
+  "cls": 221,
+  "u2f": 208,
+  "f2a": 227,
+  "cont": 229,
+  "comb": 209,
+  "pair": 210,
+  "prog": 230,
+  "exp": 210
+ },
+ "by_difficulty": {
+  "Easy": 444,
+  "Medium": 644,
+  "Hard": 665,
+  "Expert": 426
+ },
+ "by_spoiler_effective": {
+  "0": 1852,
+  "1": 123,
+  "2": 204
+ },
+ "stats": {
+  "f2a_th_distractor_mismatch": 230,
+  "src_hint_leak": 689,
+  "spoiler_raised_by_choices": 197,
+  "hint_leak_fixed": 93,
+  "unverified_fruit_q": 250
+ },
+ "artificial_supplement": 3,
+ "checks": [
+  "unique question IDs",
+  "unique fruit IDs",
+  "exactly 4 choices TH+EN",
+  "answer exists and matches Correct_Answer_EN",
+  "no duplicate choices",
+  "TH/EN complete (question, choices, hints, ability)",
+  "valid difficulty",
+  "valid type/subtype",
+  "valid canon status",
+  "valid spoiler level",
+  "fruit reference exists",
+  "hints never contain the answer",
+  "self-answering questions excluded"
+ ],
+ "errors": [],
+ "warnings": [],
+ "warnings_total": 0
+}

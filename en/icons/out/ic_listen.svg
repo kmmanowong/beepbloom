@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512"><defs>
+<linearGradient id="pu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99bff"/><stop offset="1" stop-color="#6b55e6"/></linearGradient>
+<linearGradient id="pu2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a76f5"/><stop offset="1" stop-color="#4d3bb8"/></linearGradient>
+<linearGradient id="li" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3dcff"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8f0b0"/><stop offset="1" stop-color="#4fbf6a"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset="1" stop-color="#f0a92e"/></linearGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe3ff"/><stop offset="1" stop-color="#4a9be0"/></linearGradient>
+<linearGradient id="re" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb08a"/><stop offset="1" stop-color="#f0533f"/></linearGradient>
+<linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc2e0"/><stop offset="1" stop-color="#e46aa8"/></linearGradient></defs><path d="M22 72 Q22 22 64 22 Q106 22 106 72" fill="none" stroke="#2a1e55" stroke-width="14" stroke-linecap="round"/>
+<path d="M22 72 Q22 22 64 22 Q106 22 106 72" fill="none" stroke="url(#pu)" stroke-width="7" stroke-linecap="round"/>
+<rect x="12" y="62" width="28" height="44" rx="12" fill="url(#pu)" stroke="#2a1e55" stroke-width="5"/>
+<rect x="88" y="62" width="28" height="44" rx="12" fill="url(#pu)" stroke="#2a1e55" stroke-width="5"/>
+<path d="M20 72 Q20 68 24 67" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/><path d="M96 72 Q96 68 100 67" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+<path d="M54 60 L54 92 M64 52 L64 100 M74 64 L74 88" stroke="url(#gr)" stroke-width="7" stroke-linecap="round"/>
+<path d="M54 60 L54 92 M64 52 L64 100 M74 64 L74 88" stroke="#2a1e55" stroke-width="2" stroke-linecap="round" opacity=".25"/></svg>

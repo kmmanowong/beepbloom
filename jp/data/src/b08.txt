@@ -1,0 +1,300 @@
+2400|N3|n|発展【はってん】|development; growth; expansion; extension; flourishing; development (of a situation, story, etc.)…
+2401|N3|n|発明【はつめい】|invention; intelligent; clever; smart
+2402|N3|n|発行【はっこう】|publication (of a newspaper, magazine, book, etc.); issue; issue (of banknotes, bonds, passport, etc.)…
+2403|N3|n|発表【はっぴょう】|announcement; publication; presenting; statement; communique
+2404|N3|n|発見【はっけん】|discovery; detection; finding
+2405|N3|n|発車【はっしゃ】|departure (of a train, car, etc.); starting; leaving
+2406|N3|n|発達【はったつ】|development; growth
+2407|N3|n|登山【とざん】|mountain climbing; mountaineering; ascent of a mountain
+2408|N3|n|皮【かわ】|skin; hide; pelt; fur; rind; peel; husk; bark; shell; sheath; wrapping; mask (hiding one's true nature)…
+2409|N3|n|皿【さら】|plate; dish; platter; disc; serving; helping; course; kanji radical 108 (at the bottom)
+2410|N3|n|盛り【さかり】|height (e.g. of summer); peak (e.g. of cherry blossom season); (in) season; full bloom…
+2411|N3|n|監督【かんとく】|supervision; control; superintendence; direction; director; superintendent; supervisor; coach; foreman
+2412|N3|n|目印【めじるし】|mark (for quick identification or recognition); sign; landmark; guide; trademark
+2413|N3|n|目的【もくてき】|purpose; goal; aim; objective; intention
+2414|N3|adj|直【なお】|straight; ordinary; common; doing nothing
+2415|N3|adv|直ちに【ただちに】|at once; immediately; right away; without delay; directly (face, lead to, etc.)…
+2416|N3|adv|直に【じかに】|directly; in person; firsthand
+2417|N3|adj|直接【ちょくせつ】|direct; immediate; personal; firsthand
+2418|N3|n|相当【そうとう】|corresponding to (in meaning, function, etc.); being equivalent to; appropriate; suitable; befitting…
+2419|N3|n|相手【あいて】|companion; partner; company; other party; addressee; counterparty; opponent (sports, etc.)
+2420|N3|n|相続【そうぞく】|succession; inheritance
+2421|N3|v|省く【はぶく】|to omit; to leave out; to exclude; to eliminate; to curtail; to save; to cut down; to economize; to economise
+2422|N3|n|県【けん】|prefecture (administrative division of Japan, of which there are 43); (in China) county…
+2423|N3|adj|真っ赤【まっか】|bright red; deep red; flushed (of face); downright (e.g. lie); complete; utter
+2424|N3|n|真似【まね】|imitating; copying; mimicry; behavior; behaviour; action; conduct
+2425|N3|adj|真剣【しんけん】|serious; earnest; real sword (as opposed to a wooden practice weapon)
+2426|N3|n|真面目【しんめんもく】|one's true character; one's true self; one's true worth; serious; earnest
+2427|N3|n|眺め【ながめ】|scene; view; prospect; outlook
+2428|N3|v|眺める【ながめる】|to look at; to gaze at; to watch; to stare at; to look out over; to get a view of…
+2429|N3|n|睡眠【すいみん】|sleep
+2430|N3|n|瞬間【しゅんかん】|moment; instant; second
+2431|N3|n|知らせ【しらせ】|news; word; tidings; notice; notification; omen; foreboding; premonition
+2432|N3|n|知事【ちじ】|prefectural governor
+2433|N3|n|知恵【ちえ】|wisdom; wit; sagacity; sense; intelligence; prajna (insight leading to enlightenment)
+2434|N3|n|知能【ちのう】|intelligence; intellect; brains
+2435|N3|n|知識【ちしき】|knowledge; information
+2436|N3|n|石油【せきゆ】|oil; petroleum; kerosene; paraffin
+2437|N3|n|石炭【せきたん】|coal
+2438|N3|n|砂漠【さばく】|desert
+2439|N3|n|破産【はさん】|bankruptcy; insolvency
+2440|N3|adj|硬い【かたい】|hard; solid; tough; stiff; tight; wooden; unpolished (e.g. writing); strong…
+2441|N3|n|硬貨【こうか】|coin; hard currency
+2442|N3|v|確かめる【たしかめる】|to make sure; to check; to ascertain; to confirm; to verify
+2443|N3|adj|確実【かくじつ】|certain; sure; definite; reliable; sound
+2444|N3|n|確認【かくにん】|confirmation; verification; validation; review; check
+2445|N3|v|示す【しめす】|to (take out and) show; to demonstrate; to tell; to exemplify; to make apparent…
+2446|N3|n|礼【れい】|thanks; gratitude; manners; etiquette; bow (i.e. bending of the body); bowing; reward; gift; ceremony; ritual…
+2447|N3|n|礼儀【れいぎ】|manners; courtesy; etiquette
+2448|N3|n|祝い【いわい】|congratulation; congratulations; celebration; festival; congratulatory gift; present
+2449|N3|v|祝う【いわう】|to celebrate; to congratulate; to observe (a festival); to present (a gift) in celebration…
+2450|N3|n|神【かみ】|god; deity; divinity; spirit; kami; incredible; fantastic; amazing; Emperor (of Japan); thunder
+2451|N3|n|神経【しんけい】|nerve; nerves; sensitivity
+2452|N3|n|祭り【まつり】|festival; feast; matsuri; harassment by an Internet pitchfork mob; online shaming; flaming…
+2453|N3|n|禁止【きんし】|prohibition; inhibition; ban
+2454|N3|n|禁煙【きんえん】|abstaining from smoking; quitting smoking; prohibition of smoking; No Smoking; Smoking Prohibited
+2455|N3|n|科目【かもく】|(school) subject; curriculum; course; item; heading; entry
+2456|N3|n|秒【びょう】|second (unit of time); arc second
+2457|N3|n|秘密【ひみつ】|secret; secrecy; confidentiality; privacy; mystery; secret (e.g. to success); esoteric teachings
+2458|N3|v|移す【うつす】|to transfer (to a different place, group, etc.); to change; to swap; to substitute…
+2459|N3|n|移動【いどう】|movement; transfer; migration; removal; travel; mobile; moving; traveling; travelling; roving
+2460|N3|n|程度【ていど】|degree; amount; grade; standard; of the order of (following a number)
+2461|N3|n|税金【ぜいきん】|tax; duty
+2462|N3|n|種【しゅ】|kind; variety; (biological) species; (logical) species
+2463|N3|n|種類【しゅるい】|variety; kind; type; category; counter for kinds, species, etc.
+2464|N3|n|稲【いね】|rice plant (Oryza sativa)
+2465|N3|v|稼ぐ【かせぐ】|to earn (money), to make a living; to score (points), to gain (an advantage); to buy (time), to stall for time
+2466|N3|n|穀物【こくもつ】|grain; cereal; corn
+2467|N3|v|積もる【つもる】|to pile up; to accumulate (of snow, dust, etc.); to build up; to accumulate (of emotions, grievances, etc.)…
+2468|N3|adj|積極的【せっきょくてき】|positive; assertive; active; proactive; aggressive
+2469|N3|adj|穏やか【おだやか】|calm; quiet; gentle; peaceful; mild; moderate; reasonable; amicable
+2470|N3|n|穴【あな】|hole; opening; orifice; perforation; pit; hollow; cavity; hole (e.g. in the ground); burrow; den; lair; holt…
+2471|N3|n|空き【あき】|space; room; gap; emptiness; vacancy; opening; empty seat; free time; time to spare; disuse; unused thing
+2472|N3|adj|突然【とつぜん】|abrupt; sudden; unexpected
+2473|N3|v|立ち上がる【たちあがる】|to stand up; to get up; to rise (to one's feet); to recover; to regain one's energy; to rise…
+2474|N3|n|立場【たちば】|position; situation; viewpoint; standpoint; point of view
+2475|N3|n|章【しょう】|chapter; section; medal; badge; insignia
+2476|N3|n|側【そば】|near; close; beside; vicinity; proximity; third person
+2477|N3|n|競技【きょうぎ】|game; match; contest; competition; sport
+2478|N3|n|笑い【わらい】|laugh; laughter; smile; sneer; sex aids (e.g. dildos, pornographic books, erotic woodblock prints, etc.)
+2479|N3|n|笑顔【えがお】|smiling face; smile
+2480|N3|n|笛【ふえ】|flute; fife; pipe; recorder; flageolet; whistle
+2481|N3|n|筆【ふで】|writing brush; paintbrush; pen; writing with a brush; drawing with a brush; penmanship…
+2482|N3|adj|等しい【ひとしい】|equal; identical; the same; no different (from); just like; equivalent
+2483|N3|n|筋【すじ】|muscle; tendon; sinew; vein; artery; fiber; fibre; string; line; stripe; streak; reason; logic; plot…
+2484|N3|n|筋肉【きんにく】|muscle
+2485|N3|n|答案【とうあん】|examination paper; examination script; answer sheet; answer (to an exam question)
+2486|N3|n|管【かん】|pipe; tube
+2487|N3|n|管理【かんり】|control; management (e.g. of a business)
+2488|N3|n|節【せつ】|occasion; time; section (of a literary work or piece of music); passage; paragraph; verse; stanza; clause…
+2489|N3|n|節約【せつやく】|economising; saving
+2490|N3|n|範囲【はんい】|extent; scope; sphere; range; span
+2491|N3|n|籠【かご】|basket (shopping, etc.); hamper; cage
+2492|N3|n|粉【こな】|flour; meal; powder; dust; heroin
+2493|N3|adj|粗末【そまつ】|crude; rough; plain; humble; shabby
+2494|N3|adv|精々【せいぜい】|at the most; at best; to the utmost; as much as possible; as much as one can
+2495|N3|n|精神【せいしん】|mind; spirit; soul; heart; ethos; attitude; mentality; will; intention; spirit (of a matter); essence…
+2496|N3|adv|約【やく】|approximately; about; promise; appointment; engagement; shortening; reduction; simplification…
+2497|N3|n|納得【なっとく】|consent; agreement; acceptance; understanding; satisfaction (e.g. with an explanation); being convinced
+2498|N3|n|紐【ひも】|string; cord; leash; man who is financially dependent on a woman; gigolo; pimp; restrictions; conditions…
+2499|N3|n|級【きゅう】|(school) grade; year; class; class; grade; rank; level; kyu (junior rank in martial arts, go, shogi, etc.)
+2500|N3|v|終える【おえる】|to finish; to complete; to bring to an end; to conclude; to wrap up
+2501|N3|n|組【くみ】|class (of students); group (of people); party; team; crew; lot; bunch; set; crime family…
+2502|N3|v|組む【くむ】|to cross (arms, legs); to link (arms); to put together; to construct; to assemble; to braid; to form (a team)…
+2503|N3|n|組合【くみあい】|association; union; guild
+2504|N3|n|組織【そしき】|organization; organisation; formation; structure; construction; setup; constitution…
+2505|N3|v|経つ【たつ】|to pass (of time); to elapse
+2506|N3|n|経営【けいえい】|management; administration; operation; running (a business); conducting
+2507|N3|n|経由【けいゆ】|going through; going via; going by way of
+2508|N3|v|結ぶ【むすぶ】|to tie; to bind; to link; to bear (fruit); to close (e.g. deal); to confirm; to conclude…
+2509|N3|adv|結局【けっきょく】|after all; in the end; ultimately; eventually; conclusion; end; end of a game of go, shogi, etc.
+2510|N3|n|結果【けっか】|result; consequence; outcome; effect; as a result of ...; as a consequence of ...; after ...; following ...…
+2511|N3|n|結論【けつろん】|conclusion (of an argument, discussion, study, etc.); conclusion
+2512|N3|n|給料【きゅうりょう】|salary; wages; pay
+2513|N3|n|絵画【かいが】|painting; picture
+2514|N3|adv|絶対【ぜったい】|absolutely; definitely; unconditionally; absolute; unconditional; unmistakable; absoluteness
+2515|N3|n|絶滅【ぜつめつ】|extinction; extermination; eradication; stamping out; wiping out
+2516|N3|n|続き【つづき】|continuation; rest (of the story, work, etc.); next installment; sequel; flow (e.g. of a piece of writing)…
+2517|N3|n|維持【いじ】|maintenance; preservation; improvement
+2518|N3|n|綿【めん】|cotton
+2519|N3|n|緊張【きんちょう】|tension; strain; nervousness; stress; tensions (between countries, groups, etc.); tonus; muscle tone
+2520|N3|n|縁【ゆかり】|connection (to a person, place, etc.); relation; affinity
+2521|N3|n|縄【なわ】|rope; cord; policeman's rope
+2522|N3|n|縦【たて】|the vertical; height; front-to-back; length; north-to-south; vertical (relationship); hierarchy…
+2523|N3|v|繋ぐ【つなぐ】|to connect; to link together; to tie; to fasten; to restrain; to maintain; to preserve; to keep…
+2524|N3|v|繰り返す【くりかえす】|to repeat; to do over again
+2525|N3|n|缶【かん】|can; tin; canned food
+2526|N3|n|罪【つみ】|crime; sin; wrongdoing; indiscretion; penalty; sentence; punishment; fault; responsibility; culpability…
+2527|N3|v|罰する【ばっする】|to punish; to penalize; to penalise
+2528|N3|n|署名【しょめい】|signature
+2529|N3|v|罹る【かかる】|to contract (a disease); to suffer from
+2530|N3|n|美人【びじん】|beautiful woman; (a) beauty
+2531|N3|n|義務【ぎむ】|duty; obligation; responsibility
+2532|N3|n|羽【はね】|feather; plume; down; wing; blade (of a fan, propeller, etc.); shuttlecock (in badminton)…
+2533|N3|n|翼【つばさ】|wing; Chinese "Wings" constellation (one of the 28 mansions); counter for birds or bird wings
+2534|N3|n|老い【おい】|old age; old person; the old; the aged
+2535|N3|n|老人【ろうじん】|old person; senior citizen; the aged; the elderly
+2536|N3|n|考え【かんがえ】|thinking; thought; view; opinion; concept; idea; notion; imagination; intention; plan; design; consideration…
+2537|N3|n|考慮【こうりょ】|consideration; taking into account
+2538|N3|n|者【もの】|person
+2539|N3|n|職【しょく】|job; work; employment; occupation; position; duties; trade; skill
+2540|N3|n|職業【しょくぎょう】|occupation; profession; job; vocation; trade
+2541|N3|n|肌【はだ】|skin; body (in the context of intimate bodily contact); surface; grain (e.g. of wood); texture; disposition…
+2542|N3|n|肩【かた】|shoulder
+2543|N3|v|育つ【そだつ】|to grow (up); to be brought up; to be raised; to develop…
+2544|N3|n|胃【い】|stomach; Chinese "stomach" constellation (one of the 28 mansions)
+2545|N3|n|胸【むね】|chest; breast; breasts; bosom; bust; heart; lungs; stomach; heart; mind; feelings
+2546|N3|n|能【のう】|talent; gift; function; noh (theatre)
+2547|N3|n|能力【のうりょく】|ability; faculty
+2548|N3|n|脇【わき】|armpit or underarm; side or nearby location; secondary role in theater (e.g., assisting the main actor)
+2549|N3|v|腐る【くさる】|to rot; to go bad; to decay; to spoil; to fester; to corrode; to weather; to crumble; to become useless…
+2550|N3|n|腰【こし】|lower back; waist; hips; lumbar region; body (of hair, noodle, paper, etc.); resilience; spring
+2551|N3|n|腹【はら】|abdomen; belly; stomach; womb; one's mind; one's real intentions; one's true motive; courage; nerve…
+2552|N3|n|膝【ひざ】|knee; lap; knee and thigh (while sitting)
+2553|N3|adj|自動【じどう】|automatic; intransitive verb
+2554|N3|n|自慢【じまん】|pride; boast
+2555|N3|n|自殺【じさつ】|suicide
+2556|N3|n|自然【しぜん】|nature; natural; spontaneous; automatic; naturally; spontaneously; automatically
+2557|N3|n|自身【じしん】|(one's) self; oneself; yourself; himself; herself
+2558|N3|adj|臭い【くさい】|stinking; smelly; suspicious; fishy; hammy (acting); over-the-top; cheesy; clumsy; unskilled; (overly) gamey…
+2559|N3|v|至る【いたる】|to arrive at (e.g. a decision); to reach (a stage); to attain; to lead to (a place); to get to…
+2560|N3|n|舌【した】|tongue; tongue-like object; clapper (of a bell); talon (of a lock); reed (of a musical instrument)
+2561|N3|n|舞台【ぶたい】|stage (of a theatre, concert hall, etc.); (stage) performance; setting (of a story); scene…
+2562|N3|n|航空【こうくう】|aviation; flying
+2563|N3|n|芝居【しばい】|play; drama
+2564|N3|n|芝生【しばふ】|lawn; grass
+2565|N3|n|芸術【げいじゅつ】|art; the arts
+2566|N3|n|芽【め】|sprout; shoot; bud; germinal disk (in an egg)
+2567|N3|adj|苦しい【くるしい】|painful; difficult; tough; hard; distressing; (psychologically) difficult; stressful; awkward (e.g. position)…
+2568|N3|v|苦しむ【くるしむ】|to suffer; to be in pain; to be afflicted; to be troubled; to be distressed; to be tormented…
+2569|N3|n|苦労【くろう】|trouble; hardship; difficulty; labour; labor; anxiety; worry; concern; cares
+2570|N3|adj|苦手【にがて】|poor (at); weak (in); not very good (at); not one's cup of tea; not one's favorite
+2571|N3|n|苦痛【くつう】|pain; agony; suffering; distress; torment
+2572|N3|n|茶【ちゃ】|tea (the plant, Camellia sinensis); tea (the beverage); tea ceremony; the way of tea; brown (color)
+2573|N3|adj|莫大【ばくだい】|vast; huge; immense; enormous; colossal; malva nut (Scaphium affine)
+2574|N3|n|菓子【かし】|confectionery; sweets; candy; cake
+2575|N3|n|著者【ちょしゃ】|author (usu. of a particular book); writer
+2576|N3|n|虎【とら】|tiger (Panthera tigris); drunkard; drunk; sot
+2577|N3|n|虫歯【むしば】|tooth decay; decayed tooth; dental cavity; dental caries
+2578|N3|n|行き【いき】|the way there; outbound leg; outbound trip; departing leg; bound for ...; outbound ticket
+2579|N3|n|行儀【ぎょうぎ】|manners; behavior; behaviour
+2580|N3|n|行動【こうどう】|action; conduct; behaviour; behavior; mobilization
+2581|N3|n|街【がい】|street; quarter; district; area
+2582|N3|n|衛星【えいせい】|(natural) satellite; moon; (artificial) satellite
+2583|N3|n|衝突【しょうとつ】|collision; crash; impact; running into; clash; skirmish; conflict; discord; quarrel
+2584|N3|n|衣服【いふく】|clothes
+2585|N3|n|表情【ひょうじょう】|facial expression; countenance; look; appearance; expression (vocal, etc.)
+2586|N3|n|表現【ひょうげん】|expression; representation; description; representation (of a group)
+2587|N3|n|表面【ひょうめん】|surface; face; outside; exterior; appearances; superficiality
+2588|N3|n|袋【ふくろ】|bag; sack; pouch; skin of an orange (and other like fruits); dead end; plot of land surrounded by water
+2589|N3|n|袖【そで】|sleeve; wing (of a stage, desk, gate, etc.); flap (of a dust jacket)
+2590|N3|v|被る【かぶる】|to put on (one's head); to wear; to have on; to pull over (one's head); to crown (oneself)…
+2591|N3|n|被害【ひがい】|(suffering) damage; injury; harm
+2592|N3|n|裁判【さいばん】|trial; judgement; judgment
+2593|N3|n|装置【そうち】|equipment; device; installation; apparatus; stage setting
+2594|N3|v|裏切る【うらぎる】|to betray; to turn traitor (to); to double-cross; to go back on; to be unfaithful (to); to disappoint…
+2595|N3|n|裸【はだか】|nakedness; nudity; bareness; nakedness; baldness; being uncovered; being penniless; concealing nothing…
+2596|N3|n|製品【せいひん】|manufactured goods; finished goods; product
+2597|N3|n|製造【せいぞう】|manufacture; production
+2598|N3|x|要するに【ようするに】|in short; in a word; to sum up; to put it simply; to make a long story short
+2599|N3|n|要求【ようきゅう】|demand; firm request; requisition; requirement; desire
+2600|N3|n|要点【ようてん】|gist; main point
+2601|N3|n|要素【ようそ】|component; factor; item (e.g. in list); element (e.g. in array); member (e.g. data structure)
+2602|N3|v|覆う【おおう】|to cover; to hide; to conceal; to wrap; to disguise
+2603|N3|adj|見事【みごと】|splendid; magnificent; excellent; fine; superb; utter (esp. defeat); total; complete; something worth seeing…
+2604|N3|n|見当【けんとう】|estimate; guess; conjecture; aim; direction; bearings; registration mark (printing); approximately; about…
+2605|N3|n|見舞い【みまい】|visit (to someone affected by illness or misfortune); call; inquiry (about someone's health)…
+2606|N3|n|見解【けんかい】|opinion; point of view
+2607|N3|n|見送り【みおくり】|seeing (someone) off; send-off; deferment; postponement; shelving; letting a pitch go by…
+2608|N3|v|覚ます【さます】|To wake up from sleep or drowsiness.; To become alert or conscious.
+2609|N3|v|覚める【さめる】|to wake; to wake up; to become sober; to sober up; to regain consciousness (e.g. after anaesthesia)…
+2610|N3|n|覚悟【かくご】|readiness; (mental) preparedness; resolution; determination; resignation (to one's fate)
+2611|N3|adj|親しい【したしい】|close (e.g. friend); familiar; friendly; intimate; familiar (e.g. story); well-known (to one)…
+2612|N3|n|親友【しんゆう】|close friend; bosom friend; buddy; crony; chum
+2613|N3|n|親戚【しんせき】|relative; relation; kin
+2614|N3|n|観光【かんこう】|sightseeing; tourism
+2615|N3|n|観客【かんきゃく】|spectator; audience
+2616|N3|n|観察【かんさつ】|observation; survey; watching
+2617|N3|v|解く【とく】|to untie; to unfasten; to unwrap; to undo; to unbind; to unsew; to unstitch; to solve; to work out; to answer…
+2618|N3|v|解ける【とける】|to be solved; to be resolved; to loosen; to come untied; to come undone; to be removed (of restrictions)…
+2619|N3|n|解決【かいけつ】|settlement; solution; resolution
+2620|N3|n|解釈【かいしゃく】|interpretation; explanation; reading; construction
+2621|N3|v|触れる【ふれる】|to touch; to feel; to touch (with); to experience; to come in contact with; to perceive…
+2622|N3|adv|言わば【いわば】|so to speak; so to call it; as it were
+2623|N3|n|言語【げんご】|language
+2624|N3|n|計【けい】|plan; meter; measuring device; (in) total; total (of)
+2625|N3|v|計る【はかる】|to measure; to weigh; to survey; to time (sound, gauge, estimate); to conjecture; to infer; to surmise
+2626|N3|n|計算【けいさん】|calculation; computation; reckoning; counting; adding up; consideration; calculation; estimation; expectation
+2627|N3|n|訓【くん】|native Japanese reading of a Chinese character; precept; lesson; one's teachings
+2628|N3|n|訓練【くんれん】|training; drill; practice; discipline
+2629|N3|n|記事【きじ】|article; news story; report; account
+2630|N3|n|記入【きにゅう】|entry (in a form, register, diary, etc.); filling in; filling out
+2631|N3|n|記念【きねん】|commemoration; celebration; remembrance; memory; honoring the memory of; memento; souvenir; keepsake
+2632|N3|n|記憶【きおく】|memory; recollection; remembrance; memory; storage
+2633|N3|n|記者【ジャーナリスト】|journalist; reporter; member of the press; person who provides news articles or materials to media outlets
+2634|N3|n|記録【きろく】|record; document; minutes; recording; putting on record; record (e.g. in sports); setting (a record)…
+2635|N3|n|訪問【ほうもん】|call; visit
+2636|N3|n|設備【せつび】|equipment; facilities; installation; accommodations; conveniences
+2637|N3|n|設計【せっけい】|plan; design; layout
+2638|N3|v|許す【ゆるす】|to permit; to allow; to approve; to forgive; to pardon; to excuse; to tolerate; to let pass; to exempt from
+2639|N3|n|許可【きょか】|permission; approval; authorization; license
+2640|N3|v|訴える【うったえる】|to raise; to bring to (someone's attention); to appeal to (reason, emotions, etc.)…
+2641|N3|n|診察【しんさつ】|medical examination; checkup; consultation
+2642|N3|n|証明【しょうめい】|proof; testimony; demonstration; verification; certification
+2643|N3|n|評価【ひょうか】|valuation; appraisal; evaluation; assessment; estimation; appreciation; recognition; acknowledgement…
+2644|N3|n|評判【ひょうばん】|reputation; (public) estimation; popularity; rumour; rumor; talk (e.g. of the town); fame; notoriety
+2645|N3|n|試し【ためし】|trial; test
+2646|N3|v|試す【ためす】|to try; to test; to attempt; to put to the test; to examine (ability, quality, truth, etc.)
+2647|N3|n|詩人【しじん】|poet
+2648|N3|v|詰める【つめる】|to stuff into; to jam; to cram; to pack; to fill; to shorten; to move closer together; to reduce (spending)…
+2649|N3|v|話し合う【はなしあう】|to discuss; to talk together
+2650|N3|n|話題【わだい】|topic; subject; much talked about; topical; in the news; hot
+2651|N3|adj|詳しい【くわしい】|detailed; full; minute; knowing very well; knowledgeable (about); well-acquainted (with)…
+2652|N3|n|誇り【ほこり】|pride; boast; credit (to)
+2653|N3|v|認める【したためる】|to write (e.g. a letter); to draw up (a document); to take down (e.g. notes); to have (lunch, dinner, etc.)…
+2654|N3|n|誕生【たんじょう】|birth; creation; formation
+2655|N3|v|誘う【さそう】|to invite (someone to do something together); to ask (someone) to join; to tempt; to lure; to entice…
+2656|N3|n|語【ご】|word; term; language; speech
+2657|N3|v|語る【かたる】|to talk about; to speak of; to tell; to narrate; to recite; to chant; to indicate; to show
+2658|N3|n|語学【ごがく】|study of foreign languages; linguistics
+2659|N3|n|誤り【あやまり】|error; mistake; slip; bug
+2660|N3|n|誤解【ごかい】|misunderstanding
+2661|N3|n|説【せつ】|theory; doctrine; opinion; view; rumour; rumor; gossip; hearsay
+2662|N3|n|読み【よみ】|reading; reading (of a kanji, esp. kun reading); reading (e.g. of a situation); insight; judgment…
+2663|N3|n|読書【どくしょ】|reading (books)
+2664|N3|n|誰か【だれか】|someone; somebody
+2665|N3|n|課【か】|lesson; section (in an organization); division; department; counter for lessons and chapters (of a book)
+2666|N3|n|調子【ちょうし】|tune; tone; key; pitch; time; vein; mood; way; manner; style; condition; state of health; shape; impetus…
+2667|N3|n|調査【ちょうさ】|investigation; examination; inquiry; enquiry; survey
+2668|N3|n|請求【せいきゅう】|claim; demand; charge; application; request
+2669|N3|v|論じる【ろんじる】|to discuss; to talk about; to deal with (a topic); to argue; to dispute; to take into consideration…
+2670|N3|n|論争【ろんそう】|dispute; controversy; debate; argument; taking issue
+2671|N3|n|論文【ろんぶん】|thesis; essay; treatise; paper; article
+2672|N3|v|諦める【あきらめる】|to give up; to abandon (hope, plans); to resign oneself (to)
+2673|N3|n|諺【ことわざ】|proverb; saying; aphorism; maxim
+2674|N3|n|謎【なぞ】|riddle; puzzle; enigma; mystery; enigmatic; mysterious
+2675|N3|n|講演【こうえん】|lecture; address; speech
+2676|N3|n|警告【けいこく】|warning; caution; admonition; keikoku (penalty in judo)
+2677|N3|n|議会【ぎかい】|congress; parliament; diet; legislative assembly
+2678|N3|n|議員【ぎいん】|member of an assembly; member of the Diet; member of parliament; member of Congress
+2679|N3|n|議論【ぎろん】|argument; discussion; dispute; controversy
+2680|N3|n|議長【ぎちょう】|chair; chairman; chairperson; speaker (of an assembly); president (of a council, senate, etc.)
+2681|N3|v|譲る【ゆずる】|to hand over; to transfer; to turn over; to assign; to convey; to give up (e.g. one's seat); to give way…
+2682|N3|n|谷【たに】|valley; gorge; ravine; dale; glen; (Tani) Japanese surname
+2683|N3|n|豆【まめ】|legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea; soya bean (Glycine max)…
+2684|N3|adj|豊か【ゆたか】|abundant; plentiful; rich; ample; rich; wealthy; affluent; well-off; open (mind); relaxed; easy…
+2685|N3|adj|豊富【ほうふ】|abundant; plentiful; rich; ample
+2686|N3|n|象【しょう】|form; shape; figure; appearance; phenomenon
+2687|N3|adj|豪華【ごうか】|extravagant; lavish; opulent; luxurious; magnificent
+2688|N3|n|負け【まけ】|defeat; loss; losing (a game); failing to live up to (one's name, looks, etc.); discount; loss (on a sale)
+2689|N3|n|財産【ざいさん】|property; fortune; assets
+2690|N3|n|貢献【こうけん】|contribution (furthering a goal or cause); services (to a cause); paying tribute; tribute
+2691|N3|adj|貧しい【まずしい】|poor; needy; lacking (quantity and quality-wise); poor; scanty; skimpy; slight
+2692|N3|n|販売【はんばい】|sale; sales; selling; marketing
+2693|N3|v|責める【せめる】|to condemn; to blame; to criticize; to criticise; to reproach; to urge; to press; to pester; to torture…
+2694|N3|n|責任【せきにん】|duty; responsibility (incl. supervision of staff); liability; onus
+2695|N3|n|貯金【ちょきん】|putting money aside; savings; deposit (e.g. in a bank); accumulated surplus of wins; wins in the bank
+2696|N3|adj|貴重【きちょう】|precious; valuable
+2697|N3|n|貸し【かし】|loan; lending; hire; rental; lease; favor; favour; debt; obligation; creditor; method of lending; credit side
+2698|N3|n|費用【ひよう】|cost; expense
+2699|N3|n|資本【しほん】|funds; capital

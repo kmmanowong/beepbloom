@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512"><defs>
+<linearGradient id="pu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99bff"/><stop offset="1" stop-color="#6b55e6"/></linearGradient>
+<linearGradient id="pu2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a76f5"/><stop offset="1" stop-color="#4d3bb8"/></linearGradient>
+<linearGradient id="li" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3dcff"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8f0b0"/><stop offset="1" stop-color="#4fbf6a"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset="1" stop-color="#f0a92e"/></linearGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe3ff"/><stop offset="1" stop-color="#4a9be0"/></linearGradient>
+<linearGradient id="re" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb08a"/><stop offset="1" stop-color="#f0533f"/></linearGradient>
+<linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc2e0"/><stop offset="1" stop-color="#e46aa8"/></linearGradient></defs><path d="M14 40 L64 48 L114 40 L114 104 L64 112 L14 104Z" fill="url(#pu2)" stroke="#2a1e55" stroke-width="5" stroke-linejoin="round"/>
+<path d="M20 34 Q42 30 64 42 L64 104 Q42 94 20 98Z" fill="url(#li)" stroke="#2a1e55" stroke-width="5" stroke-linejoin="round"/>
+<path d="M108 34 Q86 30 64 42 L64 104 Q86 94 108 98Z" fill="url(#li)" stroke="#2a1e55" stroke-width="5" stroke-linejoin="round"/>
+<path d="M30 52 Q42 50 54 56 M30 64 Q42 62 54 68 M74 56 Q86 50 98 52 M74 68 Q86 62 98 64" stroke="#b9acf5" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="42" y="92" font-family="Fredoka, Arial Rounded MT Bold, sans-serif" font-weight="800" font-size="22" fill="#6b55e6" text-anchor="middle">A</text><text x="86" y="92" font-family="Fredoka, Arial Rounded MT Bold, sans-serif" font-weight="800" font-size="22" fill="#6b55e6" text-anchor="middle">Z</text><g transform="translate(64 40) scale(0.7)"><path d="M0 0 C-2 -8 -2 -12 0 -16" stroke="#2a1e55" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M0 -14 C-6 -26 -24 -26 -26 -16 C-24 -6 -8 -6 0 -14Z" fill="url(#gr)" stroke="#2a1e55" stroke-width="4" stroke-linejoin="round"/>
+<path d="M0 -14 C6 -28 26 -28 28 -17 C26 -6 8 -6 0 -14Z" fill="url(#gr)" stroke="#2a1e55" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-18 -18 C-14 -21 -10 -21 -7 -19" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/></g></svg>

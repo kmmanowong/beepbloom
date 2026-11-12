@@ -1,0 +1,3 @@
+31034	EXCLUDE			'hearted' is not used alone; only in compounds (kind-hearted), and the example uses a different word
+31436	EXCLUDE			'ness' (headland) is too obscure/archaic for a fair B1 quiz item
+31466	FIX	ความคิด; แนวคิด; ความเข้าใจ	She rejected the notion that girls are bad at math.	'I have no notion of what he means' is dated/unnatural

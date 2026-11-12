@@ -1,0 +1,1048 @@
+{
+ "bad_topics": [
+  {
+   "g": "NKT-089",
+   "field": "Fact_1",
+   "why": "'produced around the anime's 500-episode milestone' not supported; Power arc is Shippuden eps 290-295 (~510-515 overall), not documented as a milestone special"
+  },
+  {
+   "g": "NKT-089",
+   "field": "Fact_3",
+   "why": "too vague - 'darker standalone conflict separate from the war progression' fits most Shippuden filler arcs, creating ambiguous distractors"
+  },
+  {
+   "g": "NKT-097",
+   "field": "Fact_2",
+   "why": "misleading: Naruto already knew Minato was his father before this film; it is Minato who infers it, and his memories are erased"
+  },
+  {
+   "g": "NKT-061..NKT-075",
+   "field": "Signature",
+   "why": "placeholder 'Relationship Link' (not a fact); SIGNATURE questions degenerate to 'None of the above N'"
+  },
+  {
+   "g": "NKT-076..NKT-085",
+   "field": "Affiliation",
+   "why": "placeholder 'Shinobi World History'; AFFILIATION questions degenerate to 'None of the above N'"
+  },
+  {
+   "g": "NKT-033",
+   "field": "Fact_1",
+   "why": "non-distinctive: 'existed during the Warring States Period' is true of most clans (Senju, Uchiha, Hyuga, Akimichi, Sarutobi, Chinoike...), so clue/distractor use is ambiguous"
+  },
+  {
+   "g": "NKT-015",
+   "field": "Fact_3",
+   "why": "true but non-distinctive (nearly every adult shinobi fought in the Allied Forces); ambiguous when used as a distractor"
+  },
+  {
+   "g": "NKT-020",
+   "field": "Fact_3",
+   "why": "same as NKT-015 Fact_3 - generic war-participation fact"
+  },
+  {
+   "g": "NKT-030",
+   "field": "Fact_3",
+   "why": "generic ('closely tied to Konoha's leadership') - equally true of Senju/Uchiha"
+  }
+ ],
+ "drop": [
+  {
+   "id": "NRT-1032",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1080",
+   "why": "ambiguous: distractor 'fought in the Allied Shinobi Forces during the Fourth War' also true of Baki"
+  },
+  {
+   "id": "NRT-1092",
+   "why": "ambiguous: 'Sunagakure' and 'Sunagakure elder council' both correct for Ebizo"
+  },
+  {
+   "id": "NRT-1105",
+   "why": "ambiguous: distractor 'accompanied Mei Terumi as one of her guards at the Summit' is also true of Ao"
+  },
+  {
+   "id": "NRT-1132",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1140",
+   "why": "ambiguous: distractors 'fought in the Allied Shinobi Forces' are true of Samui (only pronoun differs)"
+  },
+  {
+   "id": "NRT-1142",
+   "why": "ambiguous: 'Kumogakure' and 'Kumogakure / Team Samui' both correct for Omoi"
+  },
+  {
+   "id": "NRT-1143",
+   "why": "ambiguous: distractor 'Omoi and Karui' (his teammate Karui) is defensible for Omoi"
+  },
+  {
+   "id": "NRT-1170",
+   "why": "ambiguous: distractor 'fought in the Allied Shinobi Forces' is true of Darui (division commander)"
+  },
+  {
+   "id": "NRT-1196",
+   "why": "ambiguous: distractor 'accompanied Onoki to the Five Kage Summit' is true of Akatsuchi (only pronoun differs)"
+  },
+  {
+   "id": "NRT-1203",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1210",
+   "why": "ambiguous: distractor 'traditionally teams with the Nara and Yamanaka clans' is semi-true for Nara (teams with Yamanaka)"
+  },
+  {
+   "id": "NRT-1213",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1216",
+   "why": "ambiguous: distractor 'works closely with the Yamanaka and Akimichi clans' is true for Yamanaka (works with Akimichi); correct option also names Yamanaka"
+  },
+  {
+   "id": "NRT-1223",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1233",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1235",
+   "why": "ambiguous: distractor 'existed during the Warring States Period' is also true of the Aburame"
+  },
+  {
+   "id": "NRT-1243",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1253",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1255",
+   "why": "ambiguous: distractor 'existed during the Warring States Period' is also true of the Hyuga"
+  },
+  {
+   "id": "NRT-1263",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1266",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1270",
+   "why": "ambiguous: distractor 'Prominent members are closely tied to Konoha's leadership and shinobi tradition' is defensible for Uchiha"
+  },
+  {
+   "id": "NRT-1279",
+   "why": "ambiguous: Uchiha (a distractor) was equally one of the dominant clans of the Warring States Period"
+  },
+  {
+   "id": "NRT-1283",
+   "why": "ambiguous: distractor 'Senju Clan' is defensible (Mito Uzumaki married Hashirama; Senju/Uzumaki are distant kin); also surname giveaway"
+  },
+  {
+   "id": "NRT-1290",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1291",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1294",
+   "why": "ambiguous: distractor 'broad ninjutsu versatility and exceptional leadership' fits the Sarutobi (Hiruzen 'the Professor')"
+  },
+  {
+   "id": "NRT-1295",
+   "why": "ambiguous: distractor 'existed during the Warring States Period' also true of Sarutobi; correct option repeats 'Sarutobi'"
+  },
+  {
+   "id": "NRT-1299",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1313",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1320",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1321",
+   "why": "ambiguous: clue 'existed during the Warring States Period' also fits Hyuga/Akimichi among choices"
+  },
+  {
+   "id": "NRT-1329",
+   "why": "ambiguous: clue 'existed during the Warring States Period' also fits Hyuga/Kaguya/Hozuki among choices"
+  },
+  {
+   "id": "NRT-1335",
+   "why": "ambiguous: distractor 'existed during the Warring States Period' is also true of the Chinoike"
+  },
+  {
+   "id": "NRT-1351",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1354",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1355",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1356",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1359",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1362",
+   "why": "ambiguous: 'Ninjutsu' distractor is also correct (secret techniques are ninjutsu)"
+  },
+  {
+   "id": "NRT-1382",
+   "why": "ambiguous: 'Taijutsu' and 'Taijutsu / Collaboration' both correct"
+  },
+  {
+   "id": "NRT-1390",
+   "why": "ambiguous: distractor 'extreme speed makes visual tracking difficult' is defensible for Fang Over Fang"
+  },
+  {
+   "id": "NRT-1391",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1392",
+   "why": "ambiguous: 'Ninjutsu' distractor is also correct for Parasitic Insect Technique"
+  },
+  {
+   "id": "NRT-1394",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1395",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1396",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1400",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1402",
+   "why": "ambiguous: 'Secret Technique' distractor is defensible - Gentle Fist is a Hyuga hiden"
+  },
+  {
+   "id": "NRT-1412",
+   "why": "ambiguous: 'Secret Technique' distractor is defensible - Hyuga hiden"
+  },
+  {
+   "id": "NRT-1420",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1422",
+   "why": "ambiguous: 'Secret Technique' distractor is defensible - Rotation is a Hyuga hiden"
+  },
+  {
+   "id": "NRT-1430",
+   "why": "ambiguous: distractor 'associated with the Hyuga clan's Eight Trigrams combat system' is also true of Rotation"
+  },
+  {
+   "id": "NRT-1453",
+   "why": "ambiguous: distractors 'Naruto and Konoha shinobi' and 'Tobirama / Minato' are both defensible for Rasengan"
+  },
+  {
+   "id": "NRT-1460",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1481",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1484",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1485",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1489",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1493",
+   "why": "ambiguous: distractor 'Tobirama / Minato' defensible (Tobirama created the technique)"
+  },
+  {
+   "id": "NRT-1501",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1504",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1505",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1506",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1509",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1511",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1513",
+   "why": "ambiguous: 'Kirigakure / Zabuza' and 'Zabuza and water-style users' both defensible"
+  },
+  {
+   "id": "NRT-1514",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1515",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1516",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1519",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1520",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1521",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1524",
+   "why": "ambiguous: 'Water Release' distractor also correct (Hiding in Mist is a Water Release technique)"
+  },
+  {
+   "id": "NRT-1525",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1526",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1529",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1530",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1531",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1534",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1535",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1536",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1539",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1540",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1541",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1543",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1544",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1545",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1546",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1549",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1550",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1552",
+   "why": "ambiguous: 'Ninjutsu' distractor also correct (medical ninjutsu is ninjutsu)"
+  },
+  {
+   "id": "NRT-1571",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1572",
+   "why": "ambiguous: 'Ninjutsu'/'Secret Technique' distractors defensible for Adamantine Sealing Chains"
+  },
+  {
+   "id": "NRT-1574",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1575",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1576",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1581",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1589",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1596",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1600",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1601",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1604",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1605",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1606",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1609",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1611",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1614",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1615",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1619",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1620",
+   "why": "ambiguous: distractor 'They fight side by side during major crises including the Fourth War' is true of Shikamaru & Choji"
+  },
+  {
+   "id": "NRT-1621",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1624",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1625",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1629",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1634",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1635",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1639",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1641",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1642",
+   "why": "ambiguous: 'Konohagakure' and 'Konohagakure / traveling medic duo' both correct"
+  },
+  {
+   "id": "NRT-1643",
+   "why": "ambiguous: distractor 'mentor-like bond / emotional support' also fits Tsunade & Shizune"
+  },
+  {
+   "id": "NRT-1644",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1645",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1646",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1649",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1650",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1654",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1656",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1660",
+   "why": "ambiguous: distractor 'They fight side by side during ... the Fourth War' is true of the Sand siblings"
+  },
+  {
+   "id": "NRT-1662",
+   "why": "ambiguous: 'Konohagakure' and 'Hyuga clan' both correct"
+  },
+  {
+   "id": "NRT-1664",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1666",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1670",
+   "why": "ambiguous: distractor 'trust becomes especially important in ... the Fourth War' defensible (Neji died shielding Hinata)"
+  },
+  {
+   "id": "NRT-1671",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1674",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1676",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1679",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1680",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1681",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1684",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1685",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1686",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1689",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1690",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1691",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1693",
+   "why": "ambiguous: distractor 'former master and student' also true (Chiyo taught Sasori puppetry)"
+  },
+  {
+   "id": "NRT-1694",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1695",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1699",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1704",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1706",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1710",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1714",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1721",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1724",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1725",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1729",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1730",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1731",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1734",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1735",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1736",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1739",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1740",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1741",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1744",
+   "why": "SIGNATURE for Relationship topic: answer 'Relationship Link' vs 'None of the above 1/2/3' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1745",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1746",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1749",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1750",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1752",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1762",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1772",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1773",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1782",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1783",
+   "why": "ambiguous: distractor 'Tobirama Senju' is defensible for Tobirama's Final Mission"
+  },
+  {
+   "id": "NRT-1785",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1792",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1796",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1801",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1802",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1805",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1809",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1811",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1812",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1814",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1815",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1819",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1821",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1822",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1824",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1825",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1829",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1831",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1832",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1835",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1839",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1842",
+   "why": "AFFILIATION for Timeline topic: answer 'Shinobi World History' vs 'None of the above' placeholders - broken question"
+  },
+  {
+   "id": "NRT-1846",
+   "why": "ambiguous: distractor 'meeting involved leaders of the five great shinobi countries' also true (alliance formed at the Kage Summit)"
+  },
+  {
+   "id": "NRT-1851",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1854",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1855",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1859",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1860",
+   "why": "ambiguous: distractor 'darker standalone conflict separate from the manga's war progression' fits this filler too (vague Power-arc fact)"
+  },
+  {
+   "id": "NRT-1861",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1862",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1864",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1865",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1869",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1870",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1871",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1874",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1875",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1879",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1880",
+   "why": "ambiguous: distractor 'darker standalone conflict separate from the manga's war progression' fits this filler too"
+  },
+  {
+   "id": "NRT-1881",
+   "why": "built on NKT-089 Fact_1: 'produced around the 500-episode milestone' is unverified/inaccurate (Power arc = Shippuden 290-295, ~510th overall; not a documented milestone special)"
+  },
+  {
+   "id": "NRT-1885",
+   "why": "built on NKT-089 Fact_1: 'produced around the 500-episode milestone' is unverified/inaccurate (Power arc = Shippuden 290-295, ~510th overall; not a documented milestone special)"
+  },
+  {
+   "id": "NRT-1889",
+   "why": "built on NKT-089 Fact_1: 'produced around the 500-episode milestone' is unverified/inaccurate (Power arc = Shippuden 290-295, ~510th overall; not a documented milestone special)"
+  },
+  {
+   "id": "NRT-1891",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1892",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1893",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1894",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1895",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1896",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1899",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1900",
+   "why": "ambiguous: distractor 'darker standalone conflict separate from the manga's war progression' fits this filler too"
+  },
+  {
+   "id": "NRT-1901",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1902",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1904",
+   "why": "ambiguous: 'royal escort mission' distractor also fits Land of Snow (escorting Princess Koyuki)"
+  },
+  {
+   "id": "NRT-1906",
+   "why": "ambiguous: distractor 'A coup turns the escort mission into a fight to restore legitimate rule' also fits Land of Snow"
+  },
+  {
+   "id": "NRT-1909",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1910",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1911",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1912",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1914",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1915",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1919",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1920",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1921",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1924",
+   "why": "ambiguous: 'actress escort and royal restoration' distractor partly fits (Crescent Moon is also a royal restoration)"
+  },
+  {
+   "id": "NRT-1925",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1929",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1966",
+   "why": "built on NKT-097 Fact_2: misleading - Naruto already knew Minato was his father (Pain arc); in-film it is Minato who works it out, memories then erased"
+  },
+  {
+   "id": "NRT-1971",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1974",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1975",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1976",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  },
+  {
+   "id": "NRT-1979",
+   "why": "giveaway: answer's distinctive name/term appears verbatim in the clue or only in the correct option"
+  }
+ ],
+ "notes": "Scope: 800 non-TIMELINE/PAIR questions reviewed. Master2 is largely accurate; hard factual errors are few (NKT-089 Fact_1, NKT-097 Fact_2); most problems are structural. Drop reasons are prefixed: 'built on' = bad source fact; 'SIGNATURE/AFFILIATION ... placeholders' = broken generated questions (25); 'ambiguous:' = a distractor is also correct; 'giveaway:' = verbatim key-term/name leak (systemic in jutsu, relationship, anime and movie topics - if you want to keep more volume, these can be rewritten rather than dropped, e.g. mask names in relationship clues). Unverified but kept (could not reach naruto.fandom.com; fetch was blocked): NKT-034 Affiliation 'formerly Land of Lightning' (Chinoike origin), NKT-033 Fact_2 (Hagoromo fought the Senju). Consider verifying before launch. Not dropped but worth a look: Thai hints leak the answer in NRT-1031 (hint 'ทีมเอบิสึ') and NRT-1131 ('ทีมซามุย'); several FACT distractors are excluded only by pronoun (He/She) - minor. Pronoun-mismatch and partial-overlap options (e.g. Kurotsuchi SIGN 'Earth Release and golem techniques', Anko AFF 'Konohagakure Ninja Academy' - she teaches at the Academy in Boruto) were judged acceptable."
+}

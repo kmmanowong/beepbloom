@@ -1,0 +1,67 @@
+/* ===== ไพ่สีป่วน (COLOR CHAOS) · ภาพไพ่ + เลขด้วย CSS (ขนาดตัวเลขตามความกว้างไพ่ด้วย cqw) ===== */
+.cc-k{--ink:#fff;--ol:#1b1f5c;position:relative;display:inline-grid;place-items:center;width:52px;aspect-ratio:5/7;border-radius:8%/5.7%;background:center/100% 100% no-repeat;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45));vertical-align:middle;font-family:var(--display);container-type:inline-size}
+.cc-k.k0{background-image:url(__PRART__frame-0.webp);--ink:#fff;--ol:#3d6b00}.cc-k.k1{background-image:url(__PRART__frame-1.webp);--ol:#0a4d9e}
+.cc-k.k2{background-image:url(__PRART__frame-2.webp);--ol:#45179e}.cc-k.k3{background-image:url(__PRART__frame-3.webp);--ol:#a3330c}
+.cc-k.kw{background-image:url(__PRART__wild.webp)}.cc-k.kw.x4{background-image:url(__PRART__wild4.webp)}.cc-k.back{background-image:url(__PRART__back.webp)}
+.cc-k b{font:800 50cqw/1 var(--display);letter-spacing:-.03em;color:var(--ink);-webkit-text-stroke:4.5cqw var(--ol);paint-order:stroke fill;text-shadow:0 1.6cqw 0 var(--ol);margin-top:-2cqw}
+.cc-k img{display:block;width:66cqw;height:auto;margin-top:-4cqw;filter:drop-shadow(0 1cqw 1.5cqw rgba(0,0,0,.35));pointer-events:none;user-select:none}
+.cc-k .bd{position:absolute;bottom:9cqw;left:50%;transform:translateX(-50%);font:800 17cqw/1 var(--display);font-style:normal;color:#fff;-webkit-text-stroke:3cqw var(--ol);paint-order:stroke fill}
+.cc-k.x4 b{position:absolute;bottom:12cqw;font-size:40cqw;color:#fff;--ol:#1b1f5c;text-shadow:0 0 6cqw rgba(212,255,46,.8),0 1.6cqw 0 #1b1f5c}
+/* สายรุ้งบนกอง: วงแสงเป็นสีที่เลือก */
+.cc-k.w0{filter:drop-shadow(0 0 4px #C6F432) drop-shadow(0 0 2px #C6F432)}.cc-k.w1{filter:drop-shadow(0 0 4px #2E9BFF) drop-shadow(0 0 2px #2E9BFF)}.cc-k.w2{filter:drop-shadow(0 0 4px #A77BFF) drop-shadow(0 0 2px #A77BFF)}.cc-k.w3{filter:drop-shadow(0 0 4px #FF7A4D) drop-shadow(0 0 2px #FF7A4D)}
+.cc-k.sm{width:34px}.cc-k.big{width:var(--cc-bw,96px)}
+/* โต๊ะกลาง */
+.cc-table{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 12px;border-radius:18px;background:radial-gradient(ellipse at center,#232a5c 0%,#121633 75%);border:2px solid #3a4280}
+.cc-pile{display:flex;align-items:center;justify-content:center;gap:16px;height:calc(var(--cc-bw,96px)*1.4 + 4px);flex:none}
+.cc-deck{display:flex;flex-direction:column;align-items:center;gap:2px}.cc-deck small{font:700 12px var(--display);color:#cfd3ff}
+.cc-top.new .cc-k{animation:ccpop .45s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes ccpop{0%{transform:translateY(-22px) rotate(-12deg) scale(.6);opacity:0}100%{transform:none;opacity:1}}
+.cc-st{display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:7.6em;flex:none;overflow:hidden}.cc-st small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.cc-deck{flex:none}.cc-st small{font:600 12px var(--display);color:#cfd3ff}
+.cc-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font:700 13px var(--display);background:#2A2E48;color:#fff;vertical-align:middle}
+.cc-chip i{font-style:normal}.cc-chip.k0{background:#C6F432;color:#13200A}.cc-chip.k1{background:#2E9BFF}.cc-chip.k2{background:#8B5CF6}.cc-chip.k3{background:#FF7A4D;color:#2A0E02}
+.cc-pend{font:800 20px var(--display);color:#FF7A4D;animation:ccpulse 1s ease-in-out infinite alternate}
+@keyframes ccpulse{to{transform:scale(1.15)}}
+.cc-note{margin:0;font:600 13px/1.5 var(--display);color:#fff;text-align:center;display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;height:3em;overflow:hidden;width:100%;flex:none}
+/* ที่นั่ง */
+.cc-seats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:6px}
+.cc-seats li{display:flex;flex-direction:column;gap:1px;padding:6px 8px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line);min-width:0}
+.cc-seats b{font:700 13px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cc-seats .ct{font:700 13px var(--display);color:var(--accent-gold)}
+.cc-seats em{font-style:normal;font:700 11px var(--display)}.cc-seats .tn{color:var(--accent-cyan)}.cc-seats .one{color:#FF7A4D}
+.cc-seats li.turn{border-color:var(--accent-cyan);box-shadow:0 0 0 2px var(--accent-cyan)}.cc-seats li.me{border-style:dashed}
+/* มือ */
+.cc-h{margin:4px 0 0;font:700 15px var(--display)}
+.cc-hand{display:flex;flex-wrap:wrap;justify-content:center;padding:16px 4px 4px 10px;row-gap:14px}
+.cc-c{all:unset;box-sizing:border-box;position:relative;margin-left:-10px;border-radius:8px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,filter .12s;touch-action:manipulation}
+.cc-c .cc-k{width:62px;display:grid}
+.cc-c:disabled{cursor:default;filter:brightness(.5) saturate(.6)}.cc-hand.off .cc-c:disabled{filter:brightness(.85)}
+.cc-c.pl{transform:translateY(-4px)}
+.cc-c[aria-pressed="true"]{transform:translateY(-16px);z-index:1}.cc-c[aria-pressed="true"] .cc-k{filter:drop-shadow(0 0 3px var(--accent-gold)) drop-shadow(0 0 3px var(--accent-gold))}
+.cc-c.nw::after{content:"NEW";position:absolute;top:-9px;left:50%;transform:translateX(-50%);padding:1px 5px;border-radius:6px;background:#D4FF2E;color:#07080F;font:800 9px var(--display)}
+.cc-c:focus-visible .cc-k{outline:2px solid var(--accent-cyan);outline-offset:2px}
+@media (min-width:420px){.cc-c .cc-k{width:70px}}
+.cc-cols b{width:100%;text-align:center;font:700 14px var(--display)}
+.cc-cb{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;font:700 14px var(--display);cursor:pointer;color:#fff;border:3px solid transparent}
+.cc-cb i{font-style:normal}.cc-cb.k0{background:#C6F432;color:#13200A}.cc-cb.k1{background:#2E9BFF}.cc-cb.k2{background:#8B5CF6}.cc-cb.k3{background:#FF7A4D;color:#2A0E02}
+.cc-cb[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 3px var(--accent-gold)}.cc-cb:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+/* แถบผู้เล่น + ขนาดกองกลางตามจอ (UX_PLAY) */
+.cc-seats.pr-strip{display:flex;grid-template-columns:none}.cc-seats.pr-strip>li{padding:2px 10px;gap:0}.cc-seats.pr-strip .ct{font:700 12px/1.2 var(--display)}.cc-seats.pr-strip .ct.one{color:#FF7A4D}
+@media (max-width:699px){body:not(.scr) .cc-table{--cc-bw:80px;padding:8px 10px;gap:4px}}
+@media (min-width:1400px) and (min-height:900px){body:not(.scr) .cc-table{--cc-bw:116px}body:not(.scr) .cc-c .cc-k{width:80px}}
+@media (min-width:700px) and (max-height:760px){body:not(.scr) .cc-table{--cc-bw:clamp(72px,12dvh,96px);padding:10px 12px}}
+/* ผลจบรอบ */
+.cc-res{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.cc-res li{display:grid;grid-template-columns:1fr auto;grid-template-areas:"nm p" "lf p";gap:0 10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.cc-res .nm{grid-area:nm;font:700 15px var(--display)}.cc-res .lf{grid-area:lf;font:600 12px var(--display);color:var(--text-muted)}
+.cc-res .sip{grid-area:lf;justify-self:end;font:700 12px var(--display);color:var(--accent-gold)}
+.cc-res .p{grid-area:p;font:700 20px var(--display);color:var(--accent-gold)}
+.cc-res li.w{border-color:var(--accent-gold)}.cc-res li.me{box-shadow:0 0 0 2px var(--accent-cyan)}
+.cc-mid{margin:0;text-align:center}
+.cc-ra{gap:6px;align-items:center}.cc-ra b{font:700 18px var(--display)}
+/* จอใหญ่ */
+.cc-scr{display:flex;flex-direction:column;gap:12px}
+body.scr .cc-table{min-height:36dvh;justify-content:center}body.scr .cc-table{--cc-bw:clamp(100px,20dvh,230px)}body.scr .cc-st{width:auto;min-width:9em}body.scr .cc-st small{overflow:visible;white-space:normal}
+body.scr .cc-chip,body.scr .cc-note,body.scr .cc-st small{font-size:clamp(14px,2.4dvh,30px)}body.scr .cc-pend{font-size:clamp(20px,4dvh,48px)}
+body.scr .cc-seats{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}body.scr .cc-seats b,body.scr .cc-seats .ct{font-size:clamp(14px,2.4dvh,28px)}body.scr .cc-seats em{font-size:clamp(12px,1.8dvh,22px)}
+body.scr .cc-res .nm,body.scr .cc-res .p{font-size:clamp(16px,2.6dvh,32px)}
+@media (prefers-reduced-motion:reduce){.cc-top.new .cc-k,.cc-pend{animation:none}.cc-c{transition:none}}

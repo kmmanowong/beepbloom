@@ -1,0 +1,243 @@
+{
+ "bad_events": [
+  {
+   "g": "NRE-005",
+   "why": "Actor wrong/unsupported: Iruka announced the team assignments at the Academy; nothing in canon shows Hiruzen 'assigning' Team 7, so the WHO answer (and the clue/scene questions built on it) is disputable. Key element 'Team 7' is also just the title."
+  },
+  {
+   "g": "NRE-010",
+   "why": "Key element wrong: Zabuza killed Gato with a kunai held in his mouth (his arms were useless); he did not use the Executioner's Blade (Kubikiribocho) on Gato."
+  },
+  {
+   "g": "NRE-056",
+   "why": "Key element 'Toad Flatness technique' is not a recognizable canon technique; Jiraiya slipped into Amegakure hidden inside a toad and then interrogated Rain ninja. Questions built on this (KEY/CLUE plus hints) are unreliable."
+  },
+  {
+   "g": "NRE-125",
+   "why": "Location wrong: Naruto and Sasuke released the Infinite Tsukuyomi with the Tiger/Reconciliation seal at the Valley of the End after their fight, not on a 'post-war battlefield'. The WHO question for this event also has 'Naruto Uzumaki' as a partially correct distractor."
+  }
+ ],
+ "drop": [
+  {
+   "id": "NRT-0005",
+   "why": "Distractor 'Kakashi became the jonin leader of Team 7' is also a result of passing the bell test"
+  },
+  {
+   "id": "NRT-0010",
+   "why": "Distractor 'Konoha outskirts' is essentially the same place as 'Forest outside Konoha'"
+  },
+  {
+   "id": "NRT-0018",
+   "why": "Distractor 'Konoha outskirts' is essentially the same place as 'Forest outside Konoha'"
+  },
+  {
+   "id": "NRT-0025",
+   "why": "Distractor 'Sakura Haruno' is also true (Sakura shared her lunch too)"
+  },
+  {
+   "id": "NRT-0031",
+   "why": "Distractor (Bell Test description) also correctly describes the same scene (NRE-001 and NRE-004 overlap)"
+  },
+  {
+   "id": "NRT-0062",
+   "why": "Thai hint location 'Road to the Land of Waves' gives away arc 'Land of Waves'"
+  },
+  {
+   "id": "NRT-0070",
+   "why": "Thai hint location 'Land of Waves roadside' gives away arc 'Land of Waves'"
+  },
+  {
+   "id": "NRT-0082",
+   "why": "Answer 'Forest of Death' is in the title; 'Konoha' (superset) also defensible"
+  },
+  {
+   "id": "NRT-0091",
+   "why": "Answer 'Ninja Info Cards' is in the title"
+  },
+  {
+   "id": "NRT-0147",
+   "why": "Answer 'Lion Combo' is in the title"
+  },
+  {
+   "id": "NRT-0162",
+   "why": "Distractor 'Konoha' contains the rooftop barrier"
+  },
+  {
+   "id": "NRT-0178",
+   "why": "Distractors 'Konoha outskirts'/'Konoha' are defensible for the Gamabunta vs Shukaku fight"
+  },
+  {
+   "id": "NRT-0202",
+   "why": "Answer 'Konoha' is in the title; 'Konoha outskirts'/'Forest outside Konoha' also overlap"
+  },
+  {
+   "id": "NRT-0211",
+   "why": "Answer 'Rasengan' is in the title; 'Chidori versus Rasengan' partially overlaps"
+  },
+  {
+   "id": "NRT-0219",
+   "why": "Distractor 'Akatsuki cloaks and Itachi's Mangekyo Sharingan' also applies: Itachi used Tsukuyomi on Sasuke here"
+  },
+  {
+   "id": "NRT-0226",
+   "why": "Answer 'after the battle with Orochimaru' is a time, not a place; the WHERE question is ill-posed"
+  },
+  {
+   "id": "NRT-0242",
+   "why": "Distractor 'Forest outside Konoha' is also defensible for Choji vs Jirobo"
+  },
+  {
+   "id": "NRT-0250",
+   "why": "Thai title contains the answer 'Valley of the End' (หุบผาสิ้นสุด)"
+  },
+  {
+   "id": "NRT-0274",
+   "why": "Distractor 'forest outside Konoha' is defensible; same area as 'Konoha outskirts'"
+  },
+  {
+   "id": "NRT-0386",
+   "why": "Distractor 'Land of Fire and surrounding regions' contains the Nara clan forest"
+  },
+  {
+   "id": "NRT-0400",
+   "why": "Thai hint (outcome 'Team 10 re-entered battle') gives away the title"
+  },
+  {
+   "id": "NRT-0416",
+   "why": "Thai hint (arc '...Formation of Hebi') gives away the title 'Hebi Is Formed'"
+  },
+  {
+   "id": "NRT-0434",
+   "why": "Answer 'Uchiha hideout' is in the title"
+  },
+  {
+   "id": "NRT-0451",
+   "why": "Distractor 'Sage Mode and giant toad summons' also fits (Jiraiya summoned giant toads in Sage Mode against Pain)"
+  },
+  {
+   "id": "NRT-0473",
+   "why": "Question (Six Paths of Pain) and hints give away 'Pain'"
+  },
+  {
+   "id": "NRT-0483",
+   "why": "Answer 'Kirin' is in the title"
+  },
+  {
+   "id": "NRT-0505",
+   "why": "Hint location 'Tobi's hideout' gives away answer 'Tobi'"
+  },
+  {
+   "id": "NRT-0522",
+   "why": "Answer 'Konoha' is in the title"
+  },
+  {
+   "id": "NRT-0538",
+   "why": "Distractor 'Konoha' is the same place as 'destroyed Konoha'"
+  },
+  {
+   "id": "NRT-0582",
+   "why": "Answer 'Five Kage Summit' is in the title"
+  },
+  {
+   "id": "NRT-0610",
+   "why": "Hint key element 'Waterfall of Truth' gives away the location answer"
+  },
+  {
+   "id": "NRT-0611",
+   "why": "Hint location 'Waterfall of Truth' gives away the key-element answer"
+  },
+  {
+   "id": "NRT-0635",
+   "why": "Answer 'Nine-Tails Chakra Mode' is in the title"
+  },
+  {
+   "id": "NRT-0643",
+   "why": "Thai hint arc name contains 'Impure World Reincarnation' (the answer)"
+  },
+  {
+   "id": "NRT-0650",
+   "why": "Distractor 'Land of Iron summit' is defensible: the alliance was agreed at the summit"
+  },
+  {
+   "id": "NRT-0651",
+   "why": "Answer 'Allied Shinobi Forces' is in the title"
+  },
+  {
+   "id": "NRT-0657",
+   "why": "Hint 'Gaara's battlefield speech' gives away 'Gaara'"
+  },
+  {
+   "id": "NRT-0681",
+   "why": "Distractor 'Naruto Uzumaki' is also true (he left Island Turtle with B)"
+  },
+  {
+   "id": "NRT-0683",
+   "why": "Distractor 'Nine-Tails Chakra Mode' is a subset of the answer, so it is also correct"
+  },
+  {
+   "id": "NRT-0733",
+   "why": "Distractor 'Kabuto became trapped long enough for Itachi to make him release the reanimation' is also a result of the brothers' fight"
+  },
+  {
+   "id": "NRT-0739",
+   "why": "Answer 'Izanami' is in the title"
+  },
+  {
+   "id": "NRT-0777",
+   "why": "Hint gives away 'the Five Kage'; distractor 'Tsunade' also fought Madara"
+  },
+  {
+   "id": "NRT-0786",
+   "why": "Distractor 'Fourth Division battlefield' is defensible for the Kage vs Madara fight"
+  },
+  {
+   "id": "NRT-0795",
+   "why": "Answer 'Perfect Susanoo' is in the title"
+  },
+  {
+   "id": "NRT-0826",
+   "why": "Distractor 'Fourth Shinobi World War battlefield' is the same place as 'Ten-Tails battlefield'"
+  },
+  {
+   "id": "NRT-0834",
+   "why": "Answer 'Kamui dimension' is in the title"
+  },
+  {
+   "id": "NRT-0836",
+   "why": "Distractor 'Kakashi realized the enemy's space-time technique was linked to his Kamui' is also a cause of the Kamui fight"
+  },
+  {
+   "id": "NRT-0851",
+   "why": "Answer 'three-way summoning' is in the title"
+  },
+  {
+   "id": "NRT-0858",
+   "why": "Distractor 'Ten-Tails battlefield' is the same place as 'war battlefield'"
+  },
+  {
+   "id": "NRT-0882",
+   "why": "Distractor 'Ten-Tails battlefield' is the same place as 'war battlefield'"
+  },
+  {
+   "id": "NRT-0890",
+   "why": "Distractor 'Fourth Shinobi World War battlefield' is the same as 'war battlefield'"
+  },
+  {
+   "id": "NRT-0898",
+   "why": "Distractor 'Fourth Shinobi World War battlefield' is the same as 'war battlefield'"
+  },
+  {
+   "id": "NRT-0962",
+   "why": "Distractor 'post-war battlefield' is the same as 'post-Kaguya battlefield'"
+  },
+  {
+   "id": "NRT-0964",
+   "why": "Distractor (NRE-122 cause: impose peace through solitary control) says the same thing as the answer"
+  },
+  {
+   "id": "NRT-0970",
+   "why": "Answer 'Valley of the End' is in the title"
+  }
+ ],
+ "notes": "Generator is template-based: 8 question types per event, with distractors taken from other events' fields. Main systemic risks: (1) WHERE distractors that are synonyms or supersets of the answer (war battlefield / Ten-Tails battlefield / Fourth Shinobi World War battlefield; Konoha / destroyed Konoha / Konoha outskirts / forest outside Konoha). The location vocabulary should be normalized so that two names never refer to the same place. (2) WHO distractors that are a subset or superset of a multi-person answer. (3) KEY/WHERE/ARC answers that appear verbatim in the event title, or in a hint (hints show location/key/arc, so they leak answers when those fields overlap). (4) Overlapping events (NRE-001/004, 091-095, 121/122) whose fields can be used as each other's distractors. A dedupe check between linked events is recommended. Minor event-level imprecisions not counted as errors: NRE-047 target 'Team Kakashi' (it was Kakashi with Team 10); NRE-003 says Naruto 'learned' Multi Shadow Clone (he learned Shadow Clone and used the multi version); NRE-065 location 'Akatsuki meeting place' is vague; NRE-029 location is a time ('after the battle with Orochimaru'). NRE-038 was checked and is correct: Kakashi did suppress Naruto with Jiraiya's tag (anime ep. 30 / manga). Thai names looked consistent on a spot check (e.g. Chidori = พันปักษา, Akatsuki = แสงอุษา)."
+}

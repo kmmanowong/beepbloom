@@ -1,0 +1,300 @@
+5100|N1|n|侮辱【ぶじょく】|insult; affront; slight; contempt (e.g. of court)
+5101|N1|v|侵す【おかす】|to invade; to raid; to violate (airspace, etc.); to intrude; to trespass; to infringe; to encroach; to harm…
+5102|N1|n|侵略【しんりゃく】|invasion (e.g. of a country); raid; aggression
+5103|N1|n|便宜【べんぎ】|convenience; accommodation; advantage; benefit; expediency
+5104|N1|v|促す【うながす】|to urge; to encourage; to press; to prompt; to draw (attention to); to stimulate (e.g. growth)…
+5105|N1|n|促進【そくしん】|promotion; acceleration; encouragement; facilitation; spurring on
+5106|N1|v|保つ【たもつ】|to keep, to maintain, to preserve; to hold, to possess, to have
+5107|N1|n|保守【ほしゅ】|maintenance; conservatism; conservativeness; conservation
+5108|N1|n|保母【ほぼ】|(female) childcare worker; nursery school teacher
+5109|N1|n|保温【ほおん】|retaining warmth; keeping heat in; heat insulation
+5110|N1|n|保管【ほかん】|charge; custody; safekeeping; deposit; storage
+5111|N1|n|保育【ほいく】|nurturing; rearing; childcare; day care
+5112|N1|n|保護【ほご】|protection; safeguard; guardianship; custody; patronage; preservation; conservation
+5113|N1|n|保険【ほけん】|insurance; guarantee; warranty
+5114|N1|n|保養【ほよう】|health preservation; recuperation; recreation
+5115|N1|n|信任【しんにん】|trust; confidence; credence
+5116|N1|n|信者【しんじゃ】|believer; adherent; devotee; follower; fanboy; fanatic; superfan
+5117|N1|n|修了【しゅうりょう】|completion (of a course)
+5118|N1|n|修士【しゅうし】|master's (degree)
+5119|N1|n|修学【しゅうがく】|learning
+5120|N1|n|修行【しゅぎょう】|training; practice; discipline; study; ascetic practices
+5121|N1|n|修飾【しゅうしょく】|ornamentation; embellishment; decoration; adornment; modification; qualification
+5122|N1|n|俺【おれ】|I; me (masculine, casual/informal first-person pronoun)…
+5123|N1|n|個【こ】|counter for (small) things or pieces; counter for military units; (an) individual; one person
+5124|N1|n|個々【ここ】|individual; one by one; separate; each
+5125|N1|adj|個別【こべつ】|individual; separate; personal; case-by-case
+5126|N1|n|個性【こせい】|individuality; personality; quirk; idiosyncrasy; character
+5127|N1|n|倍率【ばいりつ】|magnification; leverage; amplification; scaling factor; scale factor…
+5128|N1|n|倒産【とうさん】|(corporate) bankruptcy; insolvency; commercial failure; failed business
+5129|N1|n|借り【かり】|borrowing; debt; loan
+5130|N1|v|値する【あたいする】|to be worth; to be worthy of; to deserve; to merit
+5131|N1|n|値引き【ねびき】|price reduction; discount
+5132|N1|n|値打ち【ねうち】|value; worth; merit; estimation; evaluation; appraisal
+5133|N1|n|倹約【けんやく】|thrift; economy; frugality
+5134|N1|n|偏【へん】|left-hand radical of a character
+5135|N1|n|偏見【へんけん】|prejudice; bias; distorted view
+5136|N1|n|停滞【ていたい】|stagnation; tie-up; standstill; congestion; delay
+5137|N1|adj|健やか【すこやか】|vigorous; healthy; sound
+5138|N1|adj|健全【けんぜん】|healthy; sound; wholesome
+5139|N1|adj|健在【けんざい】|in good health; alive and well; going strong
+5140|N1|n|側面【そくめん】|side; flank; profile; sidelight; lateral; aspect; dimension
+5141|N1|n|偽造【ぎぞう】|forgery; counterfeiting; fabrication; falsification
+5142|N1|adj|傍ら【かたわら】|side; edge; beside; besides; nearby; while (doing); in addition to; at the same time
+5143|N1|n|傑【けつ】|the top (e.g. top ten); the best
+5144|N1|v|備え付ける【そなえつける】|to provide; to furnish; to equip; to install
+5145|N1|v|備わる【そなわる】|to be furnished with; to be provided with; to be equipped with; to be possessed of; to be endowed with…
+5146|N1|v|催す【もよおす】|to hold (an event); to give (a dinner, party, etc.); to feel (sensation, emotion, call of nature, etc.)…
+5147|N1|v|驕る【おごる】|to be proud; to be haughty; to be arrogant; to be conceited; to brag
+5148|N1|v|傷つく【きずつく】|to be wounded; to get injured; to be damaged; to be scratched (of an object's surface)…
+5149|N1|v|傾ける【かたむける】|to incline; to lean; to tip; to tilt; to slant; to devote oneself to; to concentrate on…
+5150|N1|n|傾斜【けいしゃ】|inclination; slant; slope; bevel; list
+5151|N1|n|像【ぞう】|image; figure; statue; picture; portrait; figure; form; shape; appearance; image
+5152|N1|n|僧【そう】|monk; priest; sangha (the Buddhist community)
+5153|N1|x|優【やさ】|gentle; affectionate
+5154|N1|n|優位【ゆうい】|predominance; superiority; ascendancy; advantage; supremacy
+5155|N1|n|優先【ゆうせん】|preference; priority; precedence; right of way
+5156|N1|n|優勢【ゆうせい】|superiority; superior power; predominance; preponderance
+5157|N1|adj|優美【ゆうび】|grace; refinement; elegance; daintiness
+5158|N1|n|優越【ゆうえつ】|supremacy; predominance; being superior to
+5159|N1|n|元年【がんねん】|first year (of an imperial era); year something (important) first happened or began
+5160|N1|adv|元来【がんらい】|originally; essentially; naturally; by nature; really; in the first place; to begin with
+5161|N1|n|元素【げんそ】|element; chemical element; (classical) element (e.g. earth, water, air, fire); origin; source
+5162|N1|n|元首【げんしゅ】|sovereign; ruler; head of state
+5163|N1|n|充実【じゅうじつ】|fullness; completeness; perfection; substantiality; enhancement; improvement; enrichment; upgrading…
+5164|N1|n|兆【ちょう】|10^12; 1,000,000,000,000; trillion; sign; omen; indication; portent
+5165|N1|n|兆し【きざし】|sign; indication; omen; symptom
+5166|N1|n|先だって【せんだって】|the other day; some time ago; recently
+5167|N1|adv|先に【さきに】|previously; before; earlier; formerly; recently; first; before (something or someone else); ahead (of)…
+5168|N1|n|先代【せんだい】|previous generation (of a family); previous head of the family; one's (late) father; predecessor…
+5169|N1|n|先々週【せんせんしゅう】|week before last
+5170|N1|adj|先天的【せんてんてき】|inborn; innate; inherent; congenital; hereditary; a priori
+5171|N1|n|先着【せんちゃく】|arriving first
+5172|N1|n|先行【せんこう】|going ahead; going first; preceding; coming before; being ahead (e.g. of the times); occurring first…
+5173|N1|n|光沢【こうたく】|brilliance; polish; lustre; luster; glossy finish
+5174|N1|n|光熱費【こうねつひ】|cost of fuel and lighting; cost of heat and electricity; energy bill; utility cost
+5175|N1|v|免れる【まぬがれる】|to escape (disaster, death, etc.); to be saved from; to be rescued from; to avoid (e.g. punishment)…
+5176|N1|n|免除【めんじょ】|exemption; exoneration; discharge
+5177|N1|adv|兎角【とかく】|(doing) various things; (doing) this and that; being apt to; being prone to; tending to; at any rate; anyhow…
+5178|N1|n|入手【にゅうしゅ】|acquisition; obtaining; procurement; getting (hold of)
+5179|N1|n|入浴【にゅうよく】|bathing; going in the bath
+5180|N1|n|入賞【にゅうしょう】|winning a prize; placing (high; in a contest)
+5181|N1|n|全快【ぜんかい】|complete recovery of health
+5182|N1|n|全滅【ぜんめつ】|total destruction; complete destruction; annihilation; being wiped out; total defeat; complete failure
+5183|N1|n|全盛【ぜんせい】|height of prosperity
+5184|N1|n|公募【こうぼ】|public appeal (e.g. for contributions); public advertisement (of a post); open recruitment…
+5185|N1|n|公団【こうだん】|public corporation; public housing
+5186|N1|n|公演【こうえん】|public performance; exhibition in a foreign country
+5187|N1|adj|公然【こうぜん】|open; public; official; overt
+5188|N1|n|公用【こうよう】|official business; government business; public business; company duties; public use; government use
+5189|N1|n|公立【こうりつ】|public (institution)
+5190|N1|n|公認【こうにん】|official recognition; official approval; certification; authorization; authorisation
+5191|N1|n|公開【こうかい】|opening to the public; making available to the public; exhibiting; unveiling…
+5192|N1|x|共【ども】|first-person plural (or singular)…
+5193|N1|n|共働き【ともばたらき】|(husband and wife) both working; dual income
+5194|N1|n|共和【きょうわ】|republicanism; cooperation; working together
+5195|N1|n|共存【きょうぞん】|coexistence
+5196|N1|n|共学【きょうがく】|coeducation
+5197|N1|n|共感【きょうかん】|sympathy; empathy; response; identification (with someone)
+5198|N1|n|共産【きょうさん】|communism; Communist Party
+5199|N1|n|共稼ぎ【ともかせぎ】|(husband and wife) earning a living together
+5200|N1|n|共鳴【きょうめい】|resonance; sympathy (with a view, idea, etc.)
+5201|N1|n|兵器【へいき】|arms; weapon; ordnance
+5202|N1|n|兵士【へいし】|soldier
+5203|N1|x|それ故【それゆえ】|therefore; for that reason; so; because of that
+5204|N1|n|其処等【そこら】|That area; the vicinity…
+5205|N1|adv|予て【かねて】|previously; already; for some time; for quite a while
+5206|N1|n|兼業【けんぎょう】|perusing as a side business; doing in addition to one's main work; running (businesses) simultaneously…
+5207|N1|n|兼用【けんよう】|multi-use; combined use; combination; serving two purposes
+5208|N1|n|内乱【ないらん】|civil war; insurrection; rebellion; domestic conflict
+5209|N1|n|内臓【ないぞう】|internal organs; viscera
+5210|N1|n|内訳【うちわけ】|itemization (of expenses); the items; breakdown; classification
+5211|N1|n|内部【ないぶ】|interior; inside; internal
+5212|N1|n|内閣【ないかく】|cabinet (of a government); ministry
+5213|N1|n|内陸【ないりく】|inland
+5214|N1|adj|円満【えんまん】|harmonious; peaceful; happy; amicable; smooth
+5215|N1|adj|円滑【えんかつ】|smooth; undisturbed; uninterrupted; harmonious
+5216|N1|n|冊【さつ】|counter for books; volume
+5217|N1|x|再【さい】|re-; again
+5218|N1|n|再会【さいかい】|meeting again; reunion
+5219|N1|n|再建【さいけん】|rebuilding; reconstruction; rehabilitation; protoform reconstruction
+5220|N1|n|再現【さいげん】|reappearance; reemergence; return; revival; reproduction; reenactment; recreation
+5221|N1|n|再生【さいせい】|restoration to life; coming to life again; resuscitation; regeneration; reformation; rehabilitation…
+5222|N1|n|再発【さいはつ】|return; relapse; recurrence
+5223|N1|n|冒頭【ぼうとう】|beginning; opening; start; outset
+5224|N1|n|写し【うつし】|copy; duplicate; facsimile; transcript
+5225|N1|n|冬眠【とうみん】|hibernation; winter sleep; torpor
+5226|N1|v|冴える【さえる】|to be clear (of a sight, sound, colour, etc.); to be bright; to be vivid; to be crisp; to be clear-headed…
+5227|N1|v|冷やかす【ひやかす】|to banter; to make fun of; to jeer at; to cool; to refrigerate; to window-shop; to look at without buying
+5228|N1|adj|冷淡【れいたん】|cool; indifferent; apathetic; half-hearted; cold; cold-hearted; heartless; unkind
+5229|N1|n|冷蔵【れいぞう】|cold storage; refrigeration
+5230|N1|adj|冷酷【れいこく】|cruelty; coldheartedness; relentless; ruthless
+5231|N1|v|凌ぐ【しのぐ】|to endure; to keep out (e.g. rain); to stave off (e.g. starvation); to pull through; to get over; to survive…
+5232|N1|v|凝らす【こごらす】|to freeze; to congeal; to concentrate one's attention on; to devote oneself to something; to ponder…
+5233|N1|v|凝る【こごる】|to congeal; to gelatinize; to jellify; to jell; to gell
+5234|N1|adj|几帳面【きちょうめん】|methodical; precise; meticulous; scrupulous; regular…
+5235|N1|n|処分【しょぶん】|disposal; throwing away; selling off; dealing with (a problem); measure; punishment; penalty…
+5236|N1|n|処置【しょち】|measure; step; dealing with; medical treatment
+5237|N1|n|処罰【しょばつ】|punishment; penalty
+5238|N1|n|凶作【きょうさく】|bad harvest; poor crop
+5239|N1|v|出くわす【でくわす】|to happen to meet; to come across; to run into; to bump into
+5240|N1|n|出世【しゅっせ】|success in life; getting ahead; successful career; promotion; climbing the corporate ladder
+5241|N1|v|出切る【できる】|to be out of; to have no more at hand
+5242|N1|n|出動【しゅつどう】|mobilization; going into action; being dispatched; being sent out; being called in
+5243|N1|n|出品【しゅっぴん】|exhibiting; showing; putting on display; putting up for sale; entering (a work into a competition)
+5244|N1|n|出来物【できもの】|tumour; tumor; growth; boil; ulcer
+5245|N1|n|出演【しゅつえん】|appearance (in a film, play, TV show, etc.); performance
+5246|N1|n|出生【しゅっしょう】|birth
+5247|N1|n|出産【しゅっさん】|childbirth; (giving) birth; delivery; parturition; production (of goods)
+5248|N1|n|出直し【でなおし】|starting from scratch; making a fresh start; redoing; calling again; visiting again
+5249|N1|n|出社【しゅっしゃ】|going to work (e.g. in the morning); coming to work
+5250|N1|n|出血【しゅっけつ】|bleeding; haemorrhage; hemorrhage; bleeding money; red ink; selling below cost
+5251|N1|n|出費【しゅっぴ】|expenses; disbursements
+5252|N1|n|出題【しゅつだい】|setting a question (for an exam, quiz, etc.); setting a theme (for composition of poetry)
+5253|N1|n|刃【は】|edge (of a knife or sword); blade; prong (of an electrical plug)
+5254|N1|n|分子【ぶんし】|molecule; numerator; element (of a group); member; particle
+5255|N1|n|分担【ぶんたん】|taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment; allotment…
+5256|N1|n|分散【ぶんさん】|dispersion; breakup; scattering; decentralization; decentralisation; variance; dispersion
+5257|N1|n|分業【ぶんぎょう】|division of labor; division of labour; specialization; specialisation; assembly-line production
+5258|N1|n|分母【ぶんぼ】|denominator
+5259|N1|n|分裂【ぶんれつ】|split; division; break up
+5260|N1|n|分配【ぶんぱい】|division; splitting; sharing; distribution; dissemination
+5261|N1|n|分離【ぶんり】|separation; partition; detachment; segregation; isolation
+5262|N1|adj|切ない【せつない】|painful; heartrending; trying; oppressive; suffocating; miserable
+5263|N1|n|切り【きり】|end; finish; place to stop; bound; limit; end; delivery date (of a futures contract); finale (of a noh song)…
+5264|N1|v|切り替える【きりかえる】|to change; to exchange; to convert; to renew; to throw a switch
+5265|N1|n|切れ目【きれめ】|gap; break; rift; pause; interval; interruption; cut; incision; notch; score; end
+5266|N1|adj|切実【せつじつ】|earnest; sincere; acute; keen; fervent; pressing; urgent; serious; severe; pertinent; appropriate
+5267|N1|n|切開【せっかい】|incision; operation; section
+5268|N1|n|刊行【かんこう】|publication; issue
+5269|N1|n|刑【けい】|penalty; sentence; punishment
+5270|N1|n|刑罰【けいばつ】|(criminal) punishment; penalty; sentence
+5271|N1|adj|初【はつ】|first; new
+5272|N1|n|初版【しょはん】|first edition
+5273|N1|n|初耳【はつみみ】|something heard for the first time; hearing something for the first time
+5274|N1|n|判【はん】|seal; stamp; monogram signature; judgment; judgement; size (of paper or books)
+5275|N1|n|判定【はんてい】|judgement; judgment; decision; ruling; finding
+5276|N1|n|判決【はんけつ】|judicial decision; judgement; judgment; sentence; decree
+5277|N1|n|利子【りし】|interest (on a deposit, loan, etc.)
+5278|N1|n|利息【りそく】|interest (on a loan, deposit etc.)
+5279|N1|adj|利根【りこん】|intelligence; cleverness; innate aptitude
+5280|N1|n|利潤【りじゅん】|profit; returns
+5281|N1|n|利点【りてん】|advantage; point in favor; point in favour
+5282|N1|adv|到底【とうてい】|(cannot) possibly; (not) by any means; (not) at all; utterly; absolutely
+5283|N1|n|到達【とうたつ】|reaching; attaining; arrival
+5284|N1|n|制【せい】|system; organization; organisation; imperial command; laws
+5285|N1|v|制する【せいする】|to hold back (e.g. emotions); to rein in (e.g. a horse, unruly people); to bridle; to get the better of…
+5286|N1|n|制定【せいてい】|enactment; establishment; creation
+5287|N1|n|制服【せいふく】|uniform
+5288|N1|n|制約【せいやく】|limitation; restriction; condition; constraints
+5289|N1|n|制裁【せいさい】|sanctions; punishment
+5290|N1|n|刷り【すり】|printing
+5291|N1|n|刺【し】|calling card
+5292|N1|n|刺繍【ししゅう】|embroidery
+5293|N1|n|削減【さくげん】|cut; reduction; curtailment
+5294|N1|adv|前もって【まえもって】|in advance; beforehand; previously; ahead of time
+5295|N1|n|前例【ぜんれい】|precedent
+5296|N1|n|前売り【まえうり】|advance sale; booking
+5297|N1|n|前提【ぜんてい】|condition; assumption; prerequisite; hypothesis; intention; intent; aim; goal; premise
+5298|N1|n|前置き【まえおき】|preface; introduction; preamble
+5299|N1|n|前途【ぜんと】|future; prospects; outlook; journey ahead; distance yet to cover
+5300|N1|v|剥ぐ【はぐ】|to tear off; to peel off; to rip off; to strip off; to skin; to strip of (clothes, rank, etc.); to deprive of…
+5301|N1|v|剥げる【はげる】|to peel off; to come off; to flake off; to be worn off; to fade; to discolor; to discolour
+5302|N1|n|副【ふく】|assistant; associate; vice-; sub-; deputy; duplicate; copy; adverb
+5303|N1|v|割【わら】|to divide, split, or separate; to break or crack
+5304|N1|n|割り当て【わりあて】|allotment; assignment; allocation; quota; rationing; allocation
+5305|N1|v|割り込む【わりこむ】|to cut in (line); to force one's way into; to push in; to squeeze in; to interrupt (a conversation)…
+5306|N1|n|創刊【そうかん】|foundation (of a newspaper, magazine, etc.); starting; launching; first publication
+5307|N1|n|創立【そうりつ】|establishment; founding; organization; organisation
+5308|N1|n|創造【そうぞう】|creation; Creation (by God)
+5309|N1|n|劇団【げきだん】|troupe; theatrical company
+5310|N1|n|加入【かにゅう】|joining (a club, organization, etc.); becoming a member; entry; admission; subscription
+5311|N1|n|加味【かみ】|seasoning; flavoring; flavouring; addition; inclusion; taking into account
+5312|N1|n|加工【かこう】|manufacturing; processing; treatment; machining
+5313|N1|x|助【じょ】|help; rescue; assistant
+5314|N1|n|助け【たすけ】|assistance; help; aid; support; reinforcement
+5315|N1|n|助動詞【じょどうし】|inflecting dependent word (in Japanese); bound auxiliary; auxiliary verb (in languages other than Japanese)
+5316|N1|n|助言【じょげん】|advice; counsel; suggestion; tip; hint
+5317|N1|n|助詞【じょし】|particle; postpositional word in Japanese grammar that functions as an auxiliary to a main word
+5318|N1|adv|努めて【つとめて】|as much as possible; as far as possible; to the best of one's ability; diligently
+5319|N1|v|励ます【はげます】|to encourage; to cheer on; to cheer (someone) up; to raise (one's voice)
+5320|N1|v|励む【はげむ】|to work hard; to try hard; to strive; to endeavour; to endeavor
+5321|N1|v|労る【いたわる】|to pity; to sympathize with; to sympathise with; to treat with sympathy; to console…
+5322|N1|n|労力【ろうりょく】|labour; labor; effort; toil; trouble
+5323|N1|n|効き目【ききめ】|effect; virtue; efficacy; impression; one's dominant eye
+5324|N1|n|効率【こうりつ】|efficiency
+5325|N1|adj|勇敢【ゆうかん】|brave; courageous; gallant; valiant; heroic
+5326|N1|n|動き【うごき】|movement; move; motion; trend; development; change; fluctuation
+5327|N1|n|動力【どうりょく】|power; motive power; three-phase electricity
+5328|N1|n|動向【どうこう】|trend; tendency; movement; attitude
+5329|N1|n|動員【どういん】|mobilization; mobilisation
+5330|N1|n|動揺【どうよう】|shaking; trembling; pitching; rolling; oscillation; disturbance; unrest; agitation; excitement; commotion
+5331|N1|n|動機【どうき】|motive; incentive; motif
+5332|N1|adj|動的【どうてき】|dynamic; kinetic
+5333|N1|n|勘弁【かんべん】|pardon; forgiveness; forbearance
+5334|N1|v|勝る【まさる】|to excel; to surpass; to exceed; to have an edge; to be superior; to outweigh; to preponderate
+5335|N1|n|勝利【しょうり】|victory; triumph; win; conquest; success
+5336|N1|v|募る【つのる】|to become stronger; to grow in intensity; to grow violent; to become worse; to invite contributions, etc.…
+5337|N1|n|募金【ぼきん】|fundraising; collection of contributions; donating; donation; contribution
+5338|N1|n|勢力【せいりょく】|influence; power; might; strength; potency
+5339|N1|v|務まる【つとまる】|to be fit (for a role); to be qualified (for); to be equal (to a task)…
+5340|N1|n|勤め先【つとめさき】|place of work
+5341|N1|n|勤労【きんろう】|labor; labour; exertion; diligent service
+5342|N1|adj|勤勉【きんべん】|diligent; hard-working; industrious
+5343|N1|n|勤務【きんむ】|service; duty; work
+5344|N1|n|勧め【すすめ】|recommendation; advice; suggestion; encouragement
+5345|N1|n|勧告【かんこく】|advice; counsel; remonstrance; recommendation
+5346|N1|n|勧誘【かんゆう】|invitation; solicitation; canvassing; canvasing; inducement
+5347|N1|v|化ける【ばける】|to take the form of (esp. in ref. to a spirit, fox, raccoon dog, etc.); to assume the shape of…
+5348|N1|v|化する【かする】|to change (into); to turn (into); to transform (into); to become; to influence
+5349|N1|n|化合【かごう】|chemical combination
+5350|N1|n|化石【かせき】|fossil; petrifaction; petrification; fossilization; fossilisation
+5351|N1|n|化繊【かせん】|synthetic fiber; synthetic fibre; chemical fiber; chemical fibre
+5352|N1|n|匹【ひき】|counter for small animals; counter for rolls of cloth (two han in size); counter for horses; roll of cloth
+5353|N1|n|匹敵【ひってき】|to be a match for; to rival; to equal; to compare with; to be equivalent to
+5354|N1|n|区【く】|ward; borough; city (in Tokyo); district (e.g. electoral); section; zone (e.g. postal)
+5355|N1|adj|区々【くく】|various; varied; diverse; divergent; divided; petty; trivial; insignificant; trifling
+5356|N1|n|区切り【くぎり】|pause (in speech, writing, etc.); punctuation; break; end; (place to) stop; pause…
+5357|N1|n|区画【くかく】|division; section; compartment; block; plot
+5358|N1|n|区間【くかん】|section (of track, etc.); segment; dimension; interval
+5359|N1|n|十字路【じゅうじろ】|crossroads; intersection
+5360|N1|n|半端【はんぱ】|remnant; fragment; incomplete set; incompleteness; fraction; odd sum; halfway; half-hearted; perfunctory…
+5361|N1|adj|卑しい【いやしい】|lowborn; humble; lowly; vulgar; coarse; crude; mean; base; shabby; poor-looking; greedy; gluttonous…
+5362|N1|n|協会【きょうかい】|association; society; organization; organisation
+5363|N1|n|協定【きょうてい】|arrangement; pact; agreement
+5364|N1|n|協調【きょうちょう】|cooperation; conciliation; harmony; coordination
+5365|N1|n|協議【きょうぎ】|conference; consultation; discussion; negotiation
+5366|N1|n|一重【ひとえ】|one layer; single layer; monopetalous; unlined kimono; single-edged eyelid; eyelid with an epicanthic fold…
+5367|N1|adj|単一【たんいつ】|single; simple; sole; individual; unitary
+5368|N1|adj|単独【たんどく】|sole; single; solo; independence; singleness; singularity
+5369|N1|adj|単調【たんちょう】|monotony; monotone; dullness; monotone; monotonic
+5370|N1|n|占領【せんりょう】|occupying; having (an area) all to oneself; military occupation; possession; capture; seizure
+5371|N1|n|卯【う】|the Rabbit (fourth sign of the Chinese zodiac); the Hare; hour of the Rabbit (around 6am, 5-7am, or 6-8am)…
+5372|N1|n|印鑑【いんかん】|stamp; seal
+5373|N1|v|危ぶむ【あやぶむ】|to fear; to doubt; to have misgivings about; to worry about; to be anxious about
+5374|N1|n|危害【きがい】|injury; harm; danger
+5375|N1|n|危機【きき】|crisis; critical situation; emergency; pinch
+5376|N1|v|即する【そくする】|to conform to; to agree with; to be adapted to; to be based on
+5377|N1|adv|即座に【そくざに】|immediately; right away; on the spot
+5378|N1|n|原っぱ【はらっぱ】|open field; empty lot; plain
+5379|N1|n|原作【げんさく】|original work
+5380|N1|n|原典【げんてん】|original (text)
+5381|N1|n|原則【げんそく】|principle; general rule; as a rule; in principle; in general
+5382|N1|n|原子【げんし】|atom
+5383|N1|n|原形【げんけい】|original form; base form
+5384|N1|n|原文【げんぶん】|original text
+5385|N1|n|原書【げんしょ】|original document (not a copy or adaptation); book in its original language (esp. a European language)
+5386|N1|n|原油【げんゆ】|crude oil
+5387|N1|n|原点【げんてん】|starting point; origin; beginning; origin (of coordinate axes); datum point
+5388|N1|n|原爆【げんばく】|atomic bomb; A-bomb
+5389|N1|adv|嫌々【いやいや】|unwillingly; reluctantly; grudgingly; shaking one's head in refusal (like a child)
+5390|N1|n|嫌らしい【いやらしい】|detestable;disagreeable
+5391|N1|adj|厳か【おごそか】|solemn (ceremony, atmosphere, etc.); austere; grave; majestic; dignified
+5392|N1|adj|厳密【げんみつ】|strict; close; precise; scrupulous
+5393|N1|n|参上【さんじょう】|calling on; visiting
+5394|N1|n|参照【さんしょう】|reference (e.g. to a dictionary, passage, footnotes); consultation; comparison; browsing (to a file or folder)
+5395|N1|n|参議院【さんぎいん】|House of Councillors (upper house of the National Diet of Japan)
+5396|N1|x|及び【および】|and; as well as
+5397|N1|v|及ぶ【およぶ】|to reach; to extend to; to amount to; to match; to equal; to compare with…
+5398|N1|v|反する【はんする】|to be contrary (to); to go against; to run counter (to); to contradict; to be opposite (to); to infringe…
+5399|N1|n|反り【そり】|warp; curvature; bend; arch; curve (of a sword)

@@ -1,0 +1,160 @@
+/* ===== BEEPBLOOM BINGO ===== */
+/* หน่วยความสูงจอ: 1vh เป็นค่าสำรอง · เบราว์เซอร์ที่รองรับใช้ 1dvh (ไม่รวมแถบที่อยู่ของมือถือ) */
+.bn-play,.bn-scr,.bn-bingo{--vh:1vh}
+@supports (height:1dvh){.bn-play,.bn-scr,.bn-bingo{--vh:1dvh}}
+.bn-play,.bn-scr,.bn-bingo{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);max-width:100%;min-width:0}
+
+/* ---------- ลูกบอล / เครื่องหมุน (รักษาสัดส่วนเสมอ) ---------- */
+.bn-ball{--s:64px;display:inline-block;width:var(--s);height:auto;aspect-ratio:1/1;flex:none;background:url(__PRART__balls.webp) no-repeat;background-size:1500% 500%;
+  background-position:calc(var(--x) * 100% / 14) calc(var(--y) * 100% / 4);filter:drop-shadow(0 6px 12px rgba(0,0,0,.35))}
+.bn-ball.big{--s:min(30vw,132px)}.bn-ball.sm{--s:40px}.bn-ball.xs{--s:28px;vertical-align:middle;filter:none}
+.bn-now{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px}
+.bn-call{font:700 26px var(--display);letter-spacing:.04em;color:#D4FF2E;text-shadow:0 0 18px rgba(212,255,46,.45);white-space:nowrap}
+.bn-drop{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;animation:bnOut .3s 1.35s forwards}
+.bn-spin{width:min(34vw,150px);height:auto;aspect-ratio:1/1;background:url(__PRART__spin.webp) no-repeat;background-size:600% 400%;animation:bnSx .25s steps(6) infinite,bnSy 1s steps(4) infinite}
+@keyframes bnSx{to{background-position-x:120%}}@keyframes bnSy{to{background-position-y:133.333%}}
+@keyframes bnOut{to{opacity:0;transform:scale(.6)}}
+.bn-ball.bn-pop,.bn-call.bn-pop{opacity:0;animation:bnPop .55s cubic-bezier(.2,1.6,.4,1) 1.45s forwards}
+@keyframes bnPop{0%{opacity:0;transform:translateY(-40px) scale(.3)}100%{opacity:1;transform:none}}
+.bn-last{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;min-height:40px;opacity:.9}
+.bn-res{text-align:center;font:600 14px var(--display);color:var(--text-muted);margin:0}.bn-res em{color:#ff8f8f;font-style:normal}
+.bn-tip{text-align:center;font:600 15px var(--display);margin:2px 0;color:var(--text-muted)}.bn-tip.go{color:#D4FF2E}.bn-tip.ok{color:#8fffb0}
+
+/* ---------- การ์ด 5×5 · ช่องจัตุรัสเสมอ (aspect-ratio) · ช่องเล็กสุด 44px (พื้นที่แตะ) ---------- */
+.bn-card{--c:min(16vw,76px);width:max-content;max-width:100%;margin:0 auto;padding:10px;border-radius:22px;background:linear-gradient(180deg,#151735,#0b0c1d);border:2px solid #B9A6FF;box-shadow:0 0 0 4px rgba(42,69,255,.35),0 18px 40px rgba(0,0,0,.4)}
+.bn-head,.bn-grid{display:grid;grid-template-columns:repeat(5,var(--c));gap:5px}
+.bn-grid{grid-template-rows:repeat(5,auto)}
+.bn-head b{text-align:center;font:700 calc(var(--c) * .42) var(--display);line-height:1.3}
+.bn-head b:nth-child(1),.bn-head b:nth-child(5){color:#D4FF2E}.bn-head b:nth-child(2){color:#4aa3ff}.bn-head b:nth-child(3){color:#B9A6FF}.bn-head b:nth-child(4){color:#fff}
+.bn-cell{position:relative;width:var(--c);height:auto;aspect-ratio:1/1;padding:0;border:0;border-radius:10px;background:url(__PRART__tiles.webp) no-repeat;background-size:1500% 500%;
+  background-position:calc(var(--x) * 100% / 14) calc(var(--y) * 100% / 4);cursor:default;transition:transform .15s}
+.bn-cell.free{display:grid;place-items:center}
+/* เหรียญประทับ: สไปรต์ chips.webp 3 สี (--chip 0 ไลม์ · 1 ฟ้า · 2 ม่วง) แบบโปร่งแสง ให้ยังเห็นเลขใต้เหรียญ */
+.bn-cell.on i{position:absolute;inset:4%;border-radius:50%;background:url(__PRART__chips.webp) no-repeat;background-size:300% 100%;background-position:calc(var(--chip,0) * 50%) 0;opacity:.6;animation:bnStamp .3s ease-out}
+/* ช่องฟรีกลางการ์ด: ดาวมุกวิ้งค์กับวงโคจร (ไม่ใช้เหรียญ) */
+.bn-cell.free{background:radial-gradient(circle at 50% 45%,#2b2f6e,#141632 70%);box-shadow:inset 0 0 0 2px rgba(212,255,46,.55)}
+.bn-cell.free i,.bn-cell.free.on i{position:absolute;inset:4%;border-radius:0;background:url(__PRART__free-star.webp) center/contain no-repeat;opacity:1;animation:none}
+/* ตัวเลือกสีเหรียญ (ปุ่มแตะได้ 44px) */
+.bn-chips{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.bn-chips small{flex-basis:100%;text-align:center;font:600 12px var(--display);color:var(--text-muted)}
+.bn-chips{flex-wrap:wrap;max-width:220px;margin:0 auto;row-gap:2px}
+.bn-chipb{width:44px;height:44px;padding:4px;border-radius:50%;border:2px solid transparent;background:transparent;cursor:pointer}
+.bn-chipb i{display:block;width:100%;height:100%;border-radius:50%;background:url(__PRART__chips.webp) no-repeat;background-size:300% 100%;background-position:calc(var(--chip) * 50%) 0}
+.bn-chipb[aria-checked="true"]{border-color:#fff;box-shadow:0 0 0 3px rgba(212,255,46,.45)}
+.bn-chipb:focus-visible{outline:3px solid #D4FF2E;outline-offset:2px}
+@keyframes bnStamp{from{transform:scale(1.6);opacity:0}}
+.bn-cell.hot{cursor:pointer;outline:3px solid #D4FF2E;outline-offset:2px;animation:bnHot .8s ease-in-out infinite;z-index:1}
+@keyframes bnHot{50%{transform:scale(1.08);box-shadow:0 0 24px rgba(212,255,46,.85)}}
+.bn-cell.win{outline:3px solid #ff8fb8;outline-offset:1px}
+.bn-cell.nope{animation:bnNo .3s}@keyframes bnNo{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.bn-card.bn-mini{--c:min(9vw,44px);padding:6px;border-radius:14px}.bn-card.bn-mini .bn-head,.bn-card.bn-mini .bn-grid{gap:3px}.bn-card.bn-mini .bn-cell{border-radius:6px}
+.bn-me{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.bn-me span{display:flex;flex-direction:column;align-items:center;padding:6px 14px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line)}
+.bn-me small{font:600 11px var(--display);color:var(--text-muted)}.bn-me b{font:700 22px var(--display);color:#D4FF2E}.bn-me .hot b{font-size:15px;color:#ffb36b}
+.bn-reach{text-align:center;font:600 14px var(--display);color:#ffb36b}.bn-reach span{margin:0 4px;color:var(--text)}.bn-reach .me,.bn-who .me{color:#D4FF2E}
+
+/* ---------- หน้าผู้เล่น · แนวตั้ง (ค่าเริ่มต้น): รอบ/ลูกบอลบน · การ์ดกลาง · ปุ่มหลักล่าง (แถบ sticky ของเปลือกเกม) ---------- */
+.bn-play{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bn-play .bn-now{flex-direction:row;justify-content:center;gap:14px}
+.bn-play .bn-ball.big{--s:clamp(64px,min(22vw,calc(var(--vh) * 12)),112px)}
+.bn-play .bn-spin{width:clamp(76px,min(26vw,calc(var(--vh) * 14)),128px)}
+.bn-play .bn-call{font-size:clamp(26px,min(8vw,calc(var(--vh) * 4.6)),44px)}
+/* ช่อง = เล็กสุดของ (ความกว้างที่เหลือ ÷ 5) กับ (ความสูงที่เหลือหลังหัวเว็บ/แถบปุ่ม ÷ 5.55) · ไม่ต่ำกว่า 44px (เลื่อนจอแทนการตัด) */
+.bn-play .bn-card{--c:clamp(44px,min(calc((100vw - 80px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)) / 5),calc((var(--vh) * 100 - 470px) / 5.55),143px),104px)}
+
+/* ---------- หน้าผู้เล่น · แนวนอน: ลูกบอล/ข้อมูลรอบซ้าย · การ์ดขวา ---------- */
+@media (orientation:landscape){
+  .bn-play{display:grid;grid-template-columns:minmax(0,auto) auto;justify-content:center;align-items:center;column-gap:clamp(16px,3vw,40px);row-gap:6px}
+  .bn-play>*{grid-column:1;justify-self:center}
+  .bn-play>.bn-cards{grid-column:2;grid-row:1 / span 7;align-self:start}.bn-play>.bn-cards .bn-card{--c:clamp(44px,min(calc((var(--vh) * 100 - 330px) / 5.55),94px),94px)}
+  .bn-play .bn-now{flex-direction:column;gap:4px}
+  .bn-play .bn-ball.big{--s:clamp(60px,calc(var(--vh) * 16),132px)}.bn-play .bn-spin{width:clamp(72px,calc(var(--vh) * 19),156px)}
+  .bn-play .bn-tip,.bn-play .bn-res,.bn-play .bn-daub{max-width:260px}
+}
+
+/* ---------- BINGO! ---------- */
+.bn-bingo{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.bn-shout{margin:0;font:700 clamp(48px,min(14vw,calc(var(--vh) * 16)),160px) var(--display);letter-spacing:.04em;background:linear-gradient(90deg,#D4FF2E,#4aa3ff,#B9A6FF,#fff,#D4FF2E);-webkit-background-clip:text;background-clip:text;color:transparent;animation:bnShout .7s cubic-bezier(.2,1.6,.4,1)}
+@keyframes bnShout{0%{transform:scale(.2) rotate(-8deg);opacity:0}100%{transform:none;opacity:1}}
+.bn-who{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;font:700 20px var(--display)}.bn-who b{color:#D4FF2E}
+.bn-wins{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.bn-wins figure{margin:0}.bn-wins figcaption{font:600 13px var(--display);margin-top:4px}
+.bn-next{color:var(--text-muted);font-size:14px}
+.bn-msg{display:flex;flex-direction:column;align-items:center;gap:6px;padding:24px;text-align:center}.bn-msg b{font:700 22px var(--display)}
+
+/* ---------- กระดานเลข 1–75 ---------- */
+.bn-board{display:grid;gap:4px;padding:10px;border-radius:18px;background:rgba(7,8,15,.72);border:1px solid rgba(185,166,255,.35);overflow-x:auto;max-width:100%}
+.bn-brow{display:grid;grid-template-columns:30px repeat(15,minmax(22px,1fr));gap:3px;align-items:center}
+.bn-brow b{font:700 20px var(--display);text-align:center}.bn-brow:nth-child(1) b,.bn-brow:nth-child(5) b{color:#D4FF2E}.bn-brow:nth-child(2) b{color:#4aa3ff}.bn-brow:nth-child(3) b{color:#B9A6FF}
+.bn-brow span{display:grid;place-items:center;aspect-ratio:1/1;line-height:1;min-width:0;overflow:hidden;border-radius:50%;font:600 12px var(--display);color:rgba(255,255,255,.28);background:rgba(255,255,255,.04)}
+.bn-brow span.on{color:#07080F;background:#B9A6FF}.bn-brow span.cur{color:#07080F;background:#D4FF2E;box-shadow:0 0 14px rgba(212,255,46,.8)}
+
+/* ---------- จอใหญ่ (?screen=1): แนวนอน เครื่องหมุนซ้าย กระดานขวา · แนวตั้ง เรียงบนลงล่าง · ขยายตามจอแต่มีเพดาน ไม่ล้น ---------- */
+.bn-scr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2vw,48px);align-items:center;margin:0 auto;width:100%;max-width:3400px}
+.bn-scr-l,.bn-scr-r{min-width:0;display:flex;flex-direction:column;align-items:center;gap:clamp(6px,1vh,16px)}
+.bn-scr .bn-ball.big{--s:clamp(88px,min(12vw,calc(var(--vh) * 24)),400px)}.bn-scr .bn-spin{width:clamp(100px,min(14vw,calc(var(--vh) * 28)),470px)}
+.bn-scr .bn-call{font-size:clamp(30px,min(3.2vw,calc(var(--vh) * 5.5)),110px)}
+.bn-scr .bn-ball.sm{--s:clamp(36px,min(3vw,calc(var(--vh) * 5)),110px)}.bn-scr .bn-res,.bn-scr .bn-reach{font-size:clamp(14px,min(1.2vw,calc(var(--vh) * 2)),40px)}
+/* กระดานกว้างไม่เกินที่ทำให้ 5 แถวพอดีความสูงจอ (แถว ≈ กว้าง/16) */
+.bn-scr .bn-board{width:100%;max-width:calc((var(--vh) * 100 - 240px) / 5 * 16 + 60px);min-width:min(100%,420px);gap:clamp(4px,.5vw,12px);padding:clamp(10px,1vw,24px)}
+.bn-scr .bn-brow{grid-template-columns:clamp(28px,3vw,96px) repeat(15,minmax(0,1fr));gap:clamp(3px,.35vw,10px)}
+.bn-scr .bn-board{container-type:inline-size}
+/* เลขบนกระดาน = ราว 45% ของช่อง (ช่อง ≈ กว้างกระดาน/17) → ช่องจัตุรัสเสมอ ไม่ว่าจอเล็ก/ทีวี (cqi = 1% ของความกว้างกระดาน) */
+.bn-scr .bn-brow b{font-size:clamp(16px,4.2cqi,88px);line-height:1}
+.bn-scr .bn-brow span{font-size:clamp(10px,2.6cqi,56px)}
+@media (orientation:portrait){.bn-scr{grid-template-columns:minmax(0,1fr)}.bn-scr .bn-board{max-width:100%}}
+/* จอใหญ่ที่แคบหรือแนวตั้ง: ย้ายตารางคะแนน (แผงข้างของเปลือกเกม) ลงไปใต้กระดาน ให้กระดานได้ความกว้างเต็ม */
+@media (max-width:1100px),(orientation:portrait){body.scr #v-room.scr-room,body.scr .scr-body,body.scr .scr-main,body.scr .scr-body>.dd-stage{height:auto;max-height:none}
+  body.scr{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}body.scr .wrap{overflow:visible}body.scr .scr-body>*{flex-shrink:0}
+  body.scr .scr-main{overflow:visible}body.scr .scr-body.has-side{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}body.scr .scr-body.has-side>.scr-side{max-width:none}}
+
+/* ---------- ฉากหลัง: เลเยอร์แยก (body::before fixed · ไม่รับการแตะ · อยู่ใต้ทุกอย่าง) ----------
+   จอกว้าง ≥ สูง → ภาพแนวนอน · จอสูงกว่ากว้าง → ภาพแนวตั้ง (สลับทันทีเมื่อหมุนจอ · เบราว์เซอร์โหลดเฉพาะภาพที่ตรงกับ media query)
+   cover + center: เต็มจอ ไม่บีบ/ยืด ยอมครอปขอบ · สีพื้น #0B1028 ระหว่างโหลด/โหลดไม่สำเร็จ · ไม่กระทบเลย์เอาต์ (ไม่มี layout shift) */
+body{background-color:#0B1028}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-color:#0B1028;
+  background-image:linear-gradient(180deg,rgba(7,8,15,.35),rgba(7,8,15,.06) 30%,rgba(7,8,15,.25)),url(__PRART__bingo-bg-portrait.webp);
+  background-size:cover;background-position:center;background-repeat:no-repeat}
+@media (min-aspect-ratio:1/1){body::before{background-image:linear-gradient(180deg,rgba(7,8,15,.4),rgba(7,8,15,.08) 30%,rgba(7,8,15,.25)),url(__PRART__bingo-bg-landscape.webp)}}
+
+.bn-rart{display:flex;align-items:center;justify-content:center;gap:16px;margin:8px 0}
+@media (prefers-reduced-motion:reduce){.bn-spin,.bn-cell.hot,.bn-shout{animation:none}.bn-ball.bn-pop,.bn-call.bn-pop{animation-duration:.01s;animation-delay:0s}.bn-drop{display:none}}
+
+/* ---------- การ์ดหลายใบ · ปุ่มวางเหรียญ ---------- */
+.bn-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:100%}
+.bn-tag{display:block;text-align:center;font:600 12px var(--display);color:var(--text-muted);margin:-2px 0 4px}
+.bn-play.multi .bn-card{--c:clamp(44px,min(calc((100vw - 80px) / 5),64px),64px)}
+@media (orientation:landscape){.bn-play.multi>.bn-cards .bn-card{--c:clamp(44px,min(calc((var(--vh) * 100 - 330px) / 5.55),64px),64px)}}
+.bn-daub{min-height:52px;font-size:18px;margin:4px auto 0;width:min(100%,420px)}
+/* แถวสถานะสูงคงที่ (UX_PLAY): ผล/ปุ่ม/คำแนะนำ อยู่ช่องเดียวกัน บัตรไม่เลื่อน */
+.bn-stat{height:78px;width:min(100%,420px);flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;overflow:hidden}
+.bn-stat>.bn-none{margin:0;padding:6px 14px;font-size:clamp(15px,4vw,20px)}.bn-stat .bn-daub{margin:0}.bn-stat .bn-tip{margin:0;font-size:14px}
+body.scr .bn-stat{height:auto}
+.bn-play .bn-call{white-space:nowrap}
+@media (orientation:portrait){.bn-play .bn-call{min-width:3.3em;text-align:left}}
+@media (orientation:landscape){body:not(.scr) .bn-play .bn-stat{width:260px}}
+/* ---------- เลือกจำนวนการ์ด ---------- */
+.bn-seg{display:inline-flex;gap:6px;flex-wrap:wrap}
+.bn-seg button{min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font:600 14px var(--display);cursor:pointer}
+.bn-seg button[aria-checked="true"]{background:#D4FF2E;color:#07080F;border-color:#D4FF2E}
+.bn-pick{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:12px 0}
+.bn-pick h3{margin:0;font:700 24px var(--display)}
+.bn-pickb{display:grid;grid-template-columns:repeat(5,minmax(52px,72px));gap:10px;justify-content:center;max-width:100%}
+.bn-pickb .btn{min-height:72px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 28px var(--display);padding:6px 0}
+.bn-pickb .btn small{font:600 12px var(--display);opacity:.8}
+.bn-sub{margin:0;font:700 clamp(24px,min(6vw,calc(var(--vh) * 6)),64px) var(--display);color:#D4FF2E}
+.bn-nclist{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px;width:100%;max-width:1200px}
+.bn-nclist li{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);font:600 15px var(--display)}
+.bn-nclist li.me{border-color:#D4FF2E}.bn-nclist b{color:#D4FF2E}
+.bn-endnc{margin:12px 0;padding:14px}.bn-endnc h3{margin:0 0 8px}
+/* ---------- เครื่องหมุนบิงโก (จอใหญ่) ---------- */
+.bn-mach{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,1.5vw,40px)}
+.bn-mach .bn-spin{width:clamp(150px,min(20vw,calc(var(--vh) * 38)),620px);animation-play-state:paused}
+.bn-mach.spin .bn-spin{animation-play-state:running}
+.bn-out{display:flex;flex-direction:column;align-items:center;gap:4px;padding-bottom:clamp(4px,1vh,20px)}
+.bn-scr .bn-out .bn-ball.big{--s:clamp(80px,min(10vw,calc(var(--vh) * 19)),320px)}
+.bn-pickscr{grid-template-columns:auto minmax(0,1fr)}.bn-pickscr .bn-msg b{font-size:clamp(22px,min(3vw,calc(var(--vh) * 5)),72px)}.bn-pickscr .bn-msg small{font-size:clamp(14px,min(1.6vw,calc(var(--vh) * 2.6)),36px)}
+@media (orientation:portrait){.bn-pickscr{grid-template-columns:minmax(0,1fr)}}/* ลูกที่ไม่มีใครมีเลข: ขึ้นหลังลูกบอลเด้งออก ให้อ่านทันก่อนหมุนลูกต่อไป */
+.bn-none{display:flex;flex-direction:column;align-items:center;gap:2px;margin:6px auto 0;padding:10px 18px;border-radius:16px;background:rgba(7,8,15,.7);border:1px solid rgba(185,166,255,.45);text-align:center;font:700 clamp(18px,min(4.5vw,calc(var(--vh) * 4)),56px) var(--display);color:#fff;opacity:0;animation:bnNone .4s ease-out 1.9s forwards}
+.bn-none small{font:600 clamp(12px,min(3vw,calc(var(--vh) * 2.2)),30px) var(--display);color:var(--text-muted)}
+@keyframes bnNone{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bn-none{animation:none;opacity:1}}

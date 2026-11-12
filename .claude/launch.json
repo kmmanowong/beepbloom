@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "beepbloom-art",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["tools/serve_art.js"],
+      "port": 8790
+    },
+    {
+      "name": "who-lied-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["wl/tools/wl_dev.js"],
+      "port": 8791
+    },
+    {
+      "name": "werewolf-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["ww/tools/ww_dev.js"],
+      "port": 8792
+    },
+    {
+      "name": "admin-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["tools/admin_dev.js"],
+      "port": 8793
+    }
+  ]
+}

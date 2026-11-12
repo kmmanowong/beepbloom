@@ -1,0 +1,300 @@
+6300|N1|v|染まる【そまる】|to be dyed; to be tainted; to be infected; to be stained; to be steeped
+6301|N1|v|染みる【しみる】|to pierce; to penetrate; to soak in; to permeate; to sting (wound or sensitive area, etc.); to smart…
+6302|N1|v|染める【そめる】|to dye; to colour; to color
+6303|N1|adj|柔軟【じゅうなん】|flexible; lithe; soft; pliable; calisthenics
+6304|N1|n|柱【はしら】|pillar; post; support; prop; mainstay; counter for buddhas, gods, nobles, etc.
+6305|N1|n|柵【さく】|fence; paling; railing; fortress
+6306|N1|v|栄える【さかえる】|to prosper; to flourish
+6307|N1|x|校【こう】|school; proofreading; proof
+6308|N1|n|株式【かぶしき】|share (in a company); stock
+6309|N1|n|核【かく】|stone (of a fruit); pit; pip; core (of an organization, team, etc.); nucleus; heart; nuclear weapons…
+6310|N1|n|根回し【ねまわし】|laying the groundwork; behind-the-scenes maneuvering; consensus-building process…
+6311|N1|n|根底【こんてい】|root; basis; foundation
+6312|N1|n|根拠【こんきょ】|basis; grounds; foundation; reason; authority; base (of operations)
+6313|N1|n|根本【ねほん】|kabuki script; illustrated kabuki script
+6314|N1|n|根気【こんき】|patience; perseverance; persistence; tenacity; energy
+6315|N1|n|格【かく】|status; position; rank; method; way; style; rule; regulation; law; case; figure (form of a syllogism)
+6316|N1|n|格差【かくさ】|qualitative difference; disparity; gap
+6317|N1|n|栽培【さいばい】|cultivation
+6318|N1|v|案じる【あんじる】|to be anxious (about); to be concerned (about); to worry (about); to fear; to think out (e.g. a plan)…
+6319|N1|adv|案の定【あんのじょう】|as expected; just as one thought; as feared; sure enough
+6320|N1|n|桐【きり】|paulownia (Paulownia tomentosa); empress tree; foxglove tree
+6321|N1|n|桟橋【さんばし】|wharf; bridge; jetty; pier
+6322|N1|n|梅干し【うめぼし】|umeboshi; pickled dried ume; pickled dried plum
+6323|N1|n|梢【こずえ】|treetop; tip of a branch
+6324|N1|n|棄権【きけん】|abstention (from voting); renunciation (of a right); withdrawal (from a contest)
+6325|N1|n|棟【とう】|large building; building with a long roof; counter for buildings, apartments, etc.
+6326|N1|v|植わる【うわる】|to be planted
+6327|N1|n|植民地【しょくみんち】|colony; (Japanese) settlement (in Brazil)
+6328|N1|n|検事【けんじ】|public prosecutor
+6329|N1|n|業【ごう】|karma; result of one's karma; fate; destiny; uncontrollable temper
+6330|N1|n|業務【ぎょうむ】|business; work; operations; service; duties
+6331|N1|n|業績【ぎょうせき】|achievement; performance; results; work; contribution
+6332|N1|n|業者【ぎょうしゃ】|trader; dealer; businessperson; company; vendor; fellow trader; people in the same trade
+6333|N1|adv|極めて【きわめて】|exceedingly; extremely; decisively
+6334|N1|n|極楽【ごくらく】|Sukhavati (Amitabha's Pure Land); paradise; heaven on earth
+6335|N1|n|極端【きょくたん】|extreme; extremity
+6336|N1|n|楽観【らっかん】|optimism; taking an optimistic view
+6337|N1|n|楽譜【がくふ】|score; sheet music
+6338|N1|n|概念【がいねん】|general idea; concept; notion
+6339|N1|n|概略【がいりゃく】|outline; summary; gist; in brief
+6340|N1|n|概説【がいせつ】|overview; outline; rough summary
+6341|N1|n|構え【かまえ】|structure; construction; appearance; posture (e.g. in martial arts); pose; stance; readiness; determination…
+6342|N1|v|構える【かまえる】|to set up (a house, store, etc.); to build; to establish; to run; to maintain…
+6343|N1|n|構想【こうそう】|plan; plot; idea; conception; vision
+6344|N1|n|様式【ようしき】|style; form; pattern
+6345|N1|n|様相【ようそう】|aspect; phase; condition; modality
+6346|N1|n|標語【ひょうご】|motto; slogan; catchword
+6347|N1|n|模倣【もほう】|imitation; copying
+6348|N1|n|模型【もけい】|model; dummy; maquette
+6349|N1|n|模範【もはん】|exemplar; model; example; pattern
+6350|N1|n|模索【もさく】|groping (for); fumbling around (for); searching (for an answer, solution, etc.); trying to find
+6351|N1|n|権【けん】|right (to do something); authority; power
+6352|N1|n|権力【けんりょく】|(political) power; authority; influence
+6353|N1|n|権威【けんい】|authority; power; influence; prestige; (an) authority (on); expert
+6354|N1|n|権限【けんげん】|power; authority; jurisdiction
+6355|N1|n|横綱【よこづな】|yokozuna (highest rank in sumo); grand champion; best in its field; crème de la crème; cream of the crop
+6356|N1|n|樹木【じゅもく】|tree; trees and shrubs
+6357|N1|n|樹立【じゅりつ】|establishment; founding; setting (a record)
+6358|N1|n|橋渡し【はしわたし】|mediation; good offices; go-between; intermediary; mediator; building a bridge
+6359|N1|n|機【はた】|loom
+6360|N1|n|機構【きこう】|mechanism; machinery; system; structure; organization; framework
+6361|N1|n|檻【おり】|cage; pen; (jail) cell
+6362|N1|v|欠く【かく】|to chip; to nick; to break; to crack; to lack
+6363|N1|n|欠乏【けつぼう】|deficiency; insufficiency; shortage; lack; want
+6364|N1|n|欲望【よくぼう】|desire; appetite; lust
+6365|N1|adj|欲深い【よくぶかい】|greedy
+6366|N1|v|欺く【あざむく】|to deceive; to trick; to cheat; to be mistaken for; to rival (in beauty, etc.); to make light of…
+6367|N1|n|嘆【たん】|sigh; grief; lamentation
+6368|N1|n|歓声【かんせい】|cheer; shout of joy
+6369|N1|adv|正しく【まさしく】|certainly; surely; undoubtedly; evidently; really; just; precisely; exactly
+6370|N1|adj|正常【せいじょう】|normal; regular
+6371|N1|adj|正当【せいとう】|just; justifiable; right; due; proper
+6372|N1|n|正義【せいぎ】|justice; right; righteousness; correct meaning; correct explanation
+6373|N1|adj|正規【せいき】|regular; normal; formal; legal; established
+6374|N1|n|正解【せいかい】|correct answer; right solution; correct interpretation; right decision; right choice; appropriate judgement
+6375|N1|n|武力【ぶりょく】|armed might; military power; the sword; force
+6376|N1|n|武装【ぶそう】|arms; armament; taking up arms; arming oneself
+6377|N1|n|歩【ふ】|pawn
+6378|N1|n|歩み【あゆみ】|walking; pace; step; course (of history, one's life, etc.); history; progress; advance; development…
+6379|N1|v|歩む【あゆむ】|to walk; to go on foot; to tread (a figurative path); to follow; to lead (a life); to experience…
+6380|N1|v|歪む【ゆがむ】|to warp; to bend; to contort; to be perverted; to be warped (of a view, mind, etc.); to be distorted…
+6381|N1|n|歯科【しか】|dentistry
+6382|N1|n|歳【さい】|... years old; age (of) ...
+6383|N1|n|死【し】|death; (an) out; death penalty (by strangulation or decapitation…
+6384|N1|n|死刑【しけい】|death penalty; capital punishment
+6385|N1|adv|殊に【ことに】|especially; particularly; unusually; above all; additionally
+6386|N1|adj|残酷【ざんこく】|cruel; brutal; ruthless; merciless; inhuman
+6387|N1|n|残金【ざんきん】|remaining money
+6388|N1|n|残高【ざんだか】|(bank) balance; remainder
+6389|N1|n|刻々【ギザギザ】|notches; serration; indentation; jaggies (stair-step artifacts in computer images); notched; serrated; jagged…
+6390|N1|n|殺人【さつじん】|murder; homicide; manslaughter
+6391|N1|n|殿【しんがり】|rear; rear unit guard; anchor (man)
+6392|N1|n|殿様【とのさま】|nobleman; dignitary; lord; feudal lord (of the Edo period); daimyo; man brought up away from the world…
+6393|N1|n|母校【ぼこう】|alma mater
+6394|N1|n|毎【ごと】|each; every
+6395|N1|n|比例【ひれい】|proportion; proportional representation section (of an election)
+6396|N1|n|比率【ひりつ】|ratio; proportion; percentage
+6397|N1|n|比重【ひじゅう】|specific gravity; relative density; relative importance; weight
+6398|N1|v|毟る【むしる】|to pluck; to pick; to tear
+6399|N1|n|民主【みんしゅ】|democracy; popular sovereignty; Democratic Party of Japan (1998-2016)
+6400|N1|n|民俗【みんぞく】|folk customs; folkways; ethnic customs
+6401|N1|n|民宿【みんしゅく】|guest house; private home providing lodging for travelers; bed and breakfast; pension
+6402|N1|n|民族【みんぞく】|people; race; nation; ethnic group; ethnos
+6403|N1|n|気まぐれ【きまぐれ】|whim; caprice; fancy; capricious; fickle; whimsical; impulsive; changeable
+6404|N1|n|気兼ね【きがね】|constraint; reserve; feeling hesitant; being afraid of troubling someone
+6405|N1|n|気品【きひん】|elegance; refinement; grace; dignity; aroma
+6406|N1|adj|気楽【きらく】|carefree; comfortable; at ease; easygoing; happy-go-lucky
+6407|N1|n|気流【きりゅう】|atmospheric current; air current; airflow
+6408|N1|n|気立て【きだて】|disposition; nature
+6409|N1|v|気触れる【かぶれる】|to develop a rash or inflammation (e.g. in response to a skin irritant); to react to (something)…
+6410|N1|n|気象【きしょう】|weather (conditions); disposition; temperament
+6411|N1|n|気質【きしつ】|disposition; temperament; nature; mentality; spirit
+6412|N1|adj|気軽【きがる】|carefree; buoyant; lighthearted; sprightly; ease
+6413|N1|adj|気障【きざ】|affected; smug; pompous; conceited; snobby
+6414|N1|n|気風【きふう】|character; traits; ethos
+6415|N1|n|水気【みずけ】|water content; moisture; juiciness; dampness; water vapor (vapour); steam; dropsy; edema; oedema
+6416|N1|n|水洗【すいせん】|washing with water; rinsing; flushing
+6417|N1|n|水源【すいげん】|source of river; fountainhead
+6418|N1|n|水田【すいでん】|(water-filled) paddy field
+6419|N1|n|氾濫【はんらん】|overflowing; flood; inundation; deluge; oversupply; plethora; abundance (esp. of something undesirable)
+6420|N1|adj|汚らわしい【けがらわしい】|filthy; unfair; dirty; untouchable; disgusting
+6421|N1|n|汚れ【けがれ】|uncleanness; impurity; defilement; disgrace; shame; stain; blot; corruption…
+6422|N1|adj|きまり悪い【きまりわるい】|embarrassed; ashamed
+6423|N1|n|決勝【けっしょう】|decision of a contest; finals (in sports)
+6424|N1|n|決意【けつい】|decision; determination; resolution
+6425|N1|n|決断【けつだん】|decision; determination
+6426|N1|n|決算【けっさん】|settlement of accounts; closing accounts; financial results; reporting (of accounts)
+6427|N1|n|決行【けっこう】|doing (with resolve); carrying out (e.g. a plan)
+6428|N1|n|決議【けつぎ】|resolution; vote; decision
+6429|N1|n|汽船【きせん】|steamship; steamboat; steamer
+6430|N1|v|沈める【しずめる】|to sink (e.g. a ship); to submerge; to lower (e.g. one's body into a chair); to floor (an opponent)
+6431|N1|n|沈殿【ちんでん】|precipitation; deposition; settlement (e.g. of sediment)
+6432|N1|n|沈没【ちんぼつ】|sinking; foundering; going down; submersion; getting dead drunk…
+6433|N1|n|沈黙【ちんもく】|silence; being silent; quiet; hush; reticence; inaction
+6434|N1|n|没収【ぼっしゅう】|seizure; confiscation; impounding; sequestration; forfeiture
+6435|N1|n|没落【ぼつらく】|ruin; fall; collapse; downfall; bankruptcy
+6436|N1|n|河川【かせん】|rivers
+6437|N1|n|沸騰【ふっとう】|boiling; seething; becoming heated (e.g. of a debate); excitement; agitation; fermentation…
+6438|N1|n|油絵【あぶらえ】|oil painting
+6439|N1|v|治まる【おさまる】|to die down (storm, anger, conflict, etc.); to calm down; to cool off; to abate; to be settled…
+6440|N1|n|治安【ちあん】|public order; public peace; public security; law and order
+6441|N1|n|治療【ちりょう】|(medical) treatment; care; therapy; cure; remedy
+6442|N1|n|沼【ぬま】|marsh; swamp; wetland; bog; pond; obsession; addiction; being hooked on; getting sucked into; ugly man…
+6443|N1|x|沿い【ぞい】|along (a river, coast, railway, etc.); on (e.g. a street)
+6444|N1|v|沿う【そう】|to run along; to run beside; to stick to (a line); to follow (a policy, plan, etc.)…
+6445|N1|n|沿岸【えんがん】|coast; shore; coastal waters; inshore waters; coastal area
+6446|N1|n|沿線【えんせん】|places alongside a railway line, bus route, major thoroughfare, etc.
+6447|N1|x|況して【まして】|still more; to say nothing of; not to mention; still less
+6448|N1|n|泊【はく】|counter for nights of a stay; overnight stay; lodging
+6449|N1|n|法学【ほうがく】|law; jurisprudence
+6450|N1|n|法廷【ほうてい】|court (of law); courtroom
+6451|N1|n|法案【ほうあん】|bill (law); measure
+6452|N1|n|洋風【ようふう】|Western style
+6453|N1|v|洒落る【しゃれる】|to dress stylishly; to joke; to play on words
+6454|N1|n|津波【つなみ】|tsunami; tidal wave
+6455|N1|n|洪水【こうずい】|flood; flooding
+6456|N1|v|生ける【いける】|to arrange (flowers); to plant; living; live
+6457|N1|adj|活発【かっぱつ】|lively; active; vigorous; animated; brisk
+6458|N1|n|派【は】|group; faction; clique; coterie; (political) faction; wing; camp; school (of thought, painting, etc.); sect…
+6459|N1|n|派遣【はけん】|dispatch; despatch; deployment; temporary employee (esp. from an agency); temporary worker; agency temp
+6460|N1|x|流【りゅう】|way; manner; style; fashion; mode; school (e.g. of flower arrangement); class; rate; rank; flow; current…
+6461|N1|n|流し【ながし】|sink (e.g. in a kitchen); cruising (e.g. taxi); strolling (entertainer, musician, etc.)…
+6462|N1|n|流通【りゅうつう】|circulation (of money, goods, etc.); distribution; circulation (of air, water, etc.); ventilation; flow
+6463|N1|adj|浅ましい【あさましい】|wretched; miserable; shameful; mean; despicable
+6464|N1|n|浜【はま】|beach; seashore; captured pieces; captured stones; Yokohama; riverbank; riverside
+6465|N1|n|浜辺【はまべ】|beach; foreshore
+6466|N1|n|浪費【ろうひ】|waste; extravagance
+6467|N1|n|浮力【ふりょく】|buoyancy; floating power
+6468|N1|n|浮気【うわき】|extramarital sex; affair; fooling around; infidelity; wantonness; unfaithfulness; inconstancy; fickleness
+6469|N1|n|浴室【よくしつ】|bathroom
+6470|N1|n|海峡【かいきょう】|channel (e.g. between two land masses); strait
+6471|N1|n|海抜【かいばつ】|height above sea level
+6472|N1|n|海流【かいりゅう】|ocean current
+6473|N1|n|海路【かいろ】|sea route
+6474|N1|n|海運【かいうん】|maritime transport; shipping
+6475|N1|v|浸す【ひたす】|to soak; to dip; to steep; to immerse; to moisten; to wet
+6476|N1|n|消去【しょうきょ】|erasure; deletion; elimination; clearing; elimination (of variables); extinction
+6477|N1|n|消息【しょうそく】|news (from someone); letter; contact; (someone's) whereabouts; (someone's) movements
+6478|N1|n|液【えき】|liquid; fluid
+6479|N1|v|涸れる【かれる】|to dry up (spring, pond, etc.); to run out
+6480|N1|v|深める【ふかめる】|to deepen; to heighten; to intensify
+6481|N1|n|混同【こんどう】|confusion; mixing; merger
+6482|N1|n|混血【こんけつ】|mixed race; mixed parentage
+6483|N1|v|添う【そう】|to meet (wishes, expectations, etc.); to satisfy; to comply with; to live up to; to accompany; to go with…
+6484|N1|v|添える【そえる】|to garnish; to accompany (as a card does a gift); to add to as support; to prop up…
+6485|N1|adj|清々しい【すがすがしい】|refreshing (e.g. feeling, scene, wind, morning air); brisk; bracing; fresh; refreshed
+6486|N1|adj|清らか【きよらか】|clean; clear; pure; honest; clean; innocent; platonic
+6487|N1|n|清濁【せいだく】|good and evil; purity and impurity; voiced and unvoiced consonants
+6488|N1|n|清算【せいさん】|(financial) settlement; squaring accounts; clearing debts; liquidation; ending (a relationship)…
+6489|N1|adj|清純【せいじゅん】|purity; innocence
+6490|N1|v|済ます【すます】|to finish; to get it over with; to conclude; to settle; to pay back; to get along (without something)…
+6491|N1|adj|渋い【しぶい】|astringent; bitter; puckery; rough; harsh; austere; elegant (and unobtrusive); refined; quiet (and simple)…
+6492|N1|n|減少【げんしょう】|decrease; reduction; decline
+6493|N1|n|減点【げんてん】|subtracting points; deducting points; points deducted
+6494|N1|n|渡り鳥【わたりどり】|migratory bird; bird of passage
+6495|N1|n|渦【うず】|whirlpool; swirl; eddy; vortex; maelstrom
+6496|N1|adj|温和【おんわ】|mild (climate); temperate; clement; pleasant; agreeable; gentle (nature, personality, etc.); mild; quiet…
+6497|N1|v|湿気る【しける】|to get damp; to get moist; to get soggy; to become humid
+6498|N1|v|満たす【みたす】|to satisfy (conditions, one's appetite, etc.); to meet (e.g. demands); to fulfill; to gratify…
+6499|N1|n|満場【まんじょう】|whole house; whole audience
+6500|N1|n|満月【まんげつ】|full moon
+6501|N1|n|源【みなもと】|source (of a river); fountainhead; source; origin; root
+6502|N1|v|準じる【じゅんじる】|to follow (a rule, precedent, etc.); to conform to (the law, standards, etc.); to be based on…
+6503|N1|v|準ずる【じゅんずる】|to follow (a rule, precedent, etc.); to conform to (the law, standards, etc.); to be based on…
+6504|N1|n|準急【じゅんきゅう】|semi-express train; local express train; sub-express train
+6505|N1|n|溜まり【たまり】|pile; pool; collection; gathering spot; waiting place for a wrestler beside the ring…
+6506|N1|n|溝【こう】|10^32; hundred nonillion
+6507|N1|v|溢れる【あぶれる】|to fail (in getting a job); to miss out (at fishing, hunting, etc.); to be left out; to be crowded out
+6508|N1|n|溶液【ようえき】|solution (liquid)
+6509|N1|v|滅びる【ほろびる】|to go to ruin; to go under; to fall; to be destroyed; to die out
+6510|N1|v|滅ぼす【ほろぼす】|to destroy; to overthrow; to wreck; to ruin
+6511|N1|n|滅亡【めつぼう】|downfall; ruin; collapse; destruction
+6512|N1|adj|滑らか【なめらか】|smooth (of a surface); glassy; velvety; soft; smooth (of an action, proceedings, etc.); fluent (speech)…
+6513|N1|adj|滑稽【こっけい】|funny; comical; humorous; laughable; ridiculous; silly; absurd
+6514|N1|v|滞る【とどこおる】|to stagnate; to be delayed; to be left undone; to be overdue (of a payment); to fall into arrears…
+6515|N1|n|滞納【たいのう】|falling behind (with a payment); being in arrears; non-payment; default; delinquency
+6516|N1|v|滲む【にじむ】|to run (of liquid); to spread; to bleed; to blot; to blur; to blot; to be blurred; to ooze…
+6517|N1|n|漁村【ぎょそん】|fishing village
+6518|N1|n|漁船【ぎょせん】|fishing boat
+6519|N1|v|漂う【ただよう】|to drift; to float; to waft (e.g. a scent); to hang in the air; to be in the air (e.g. a feeling or mood)…
+6520|N1|v|漏らす【もらす】|to leak (liquid/gas/secret); to reveal (information); to wet oneself (bedwetting)
+6521|N1|v|漏る【もる】|to leak; to run out
+6522|N1|v|漏れる【もれる】|to leak out; to escape; to come through; to shine through; to filter out; to find expression; to give vent…
+6523|N1|v|演じる【えんじる】|to act (a part); to play (a role); to perform (a play, etc.); to put on (a production)…
+6524|N1|v|演ずる【えんずる】|to act (a part); to play (a role); to perform (a play, etc.); to put on (a production); to commit (a blunder)…
+6525|N1|n|演出【えんしゅつ】|direction (of a play, film, etc.); production; organization (of an event); arrangement; staging (for effect)…
+6526|N1|n|演習【えんしゅう】|practice; exercise; drill; military exercise; manoeuvres; maneuvers; drill; seminar
+6527|N1|v|漕ぐ【こぐ】|to row; to paddle; to scull; to pull (the oars); to pedal (a bicycle, etc.); to swing (on a swing)…
+6528|N1|adj|漠然【ばくぜん】|vague; obscure; indistinct; hazy; ambiguous
+6529|N1|n|漢語【かんご】|Japanese word of Chinese origin; Sino-Japanese word; language of the Han people; Chinese
+6530|N1|n|潜入【せんにゅう】|infiltration; sneaking in; going undercover
+6531|N1|n|潜水【せんすい】|diving; submerging; going underwater
+6532|N1|v|潤う【うるおう】|to become moist; to be moistened; to become damp; to get wet; to profit (from); to benefit…
+6533|N1|n|潮【しお】|tide; current; sea water; opportunity; chance; thin soup of fish or shellfish boiled in seawater
+6534|N1|v|澄ます【すます】|to clear; to make clear; to be unruffled; to look unconcerned; to feign indifference; to look demure…
+6535|N1|n|激励【げきれい】|encouragement; spurring (on); cheering (on)
+6536|N1|n|乱用【らんよう】|abuse; misuse; misappropriation; using to excess
+6537|N1|v|濯ぐ【すすぐ】|to rinse; to wash out; to have one's revenge; to wipe out a disgrace
+6538|N1|n|火星【かせい】|Mars (planet)
+6539|N1|n|炬燵【こたつ】|kotatsu…
+6540|N1|n|火花【ひばな】|spark
+6541|N1|n|災害【さいがい】|calamity; disaster; misfortune
+6542|N1|v|炒める【いためる】|to fry; to saute; to stir-fry
+6543|N1|n|炭素【たんそ】|carbon (C)
+6544|N1|n|点検【てんけん】|detailed inspection; thorough examination; checking
+6545|N1|n|点火【てんか】|ignition; lighting; firing; setting off
+6546|N1|n|点線【てんせん】|dotted line; perforated line
+6547|N1|n|仕来り【しきたり】|custom; convention; tradition; mores; conventional practice
+6548|N1|n|焚き火【たきび】|open-air fire (e.g. for garden refuse); bonfire; open fire (e.g. in a kitchen)
+6549|N1|adj|無効【むこう】|invalid; void; ineffective; unavailable
+6550|N1|adj|無口【むくち】|taciturn; reticent; quiet; silent; untalkative
+6551|N1|n|無念【むねん】|regret; chagrin; mortification; freedom from obstructive thoughts
+6552|N1|adj|無意味【むいみ】|nonsense; no meaning; meaningless
+6553|N1|n|無断【むだん】|absence of permission; lack of permission; absence of (advance) notice; lack of notice
+6554|N1|adj|無用【むよう】|useless; futile; unnecessary; needless; not on business; unrelated; unauthorised; unauthorized; prohibited…
+6555|N1|n|無知【むち】|ignorance; innocence; stupidity
+6556|N1|n|無礼【ぶれい】|rudeness; impoliteness; discourtesy; insolence
+6557|N1|n|無線【むせん】|radio (communication); wireless; not using wires
+6558|N1|n|無能【むのう】|incompetence; inefficiency; inability; incapacity; incompetent person
+6559|N1|adj|無茶【むちゃ】|absurd; unreasonable; ridiculous; rash; reckless; excessive; immoderate; extreme; very; extremely; excessively
+6560|N1|adj|無茶苦茶【むちゃくちゃ】|nonsensical; unreasonable; absurd; unrealistic; awfully; extremely; to excess; senseless; reckless; disorder…
+6561|N1|n|無言【むごん】|silence (not speaking); muteness
+6562|N1|adv|無論【むろん】|of course; certainly; naturally
+6563|N1|adj|無邪気【むじゃき】|innocent; simple-minded
+6564|N1|adv|無闇に【むやみに】|thoughtlessly; recklessly; rashly; indiscriminately; indiscreetly; excessively; unreasonably; immoderately…
+6565|N1|adj|無難【ぶなん】|safe (e.g. choice); secure; innocuous; inoffensive; acceptable; passable; satisfactory; adequate; faultless
+6566|N1|n|無駄遣い【むだづかい】|waste (of money, time, etc.); squandering; frittering away
+6567|N1|n|こげ茶【こげちゃ】|dark brown; olive brown
+6568|N1|v|焦る【あせる】|to be in a hurry; to be impatient; to be anxious (to do); to fret; to get a fright; to panic…
+6569|N1|adv|然しながら【しかしながら】|however; nevertheless
+6570|N1|adv|然も【さも】|really (seem, appear, etc.); truly; evidently; in that way
+6571|N1|n|煌々と【こうこうと】|brilliantly;brightly
+6572|N1|adj|煌びやか【きらびやか】|gorgeous; gaudy; dazzling; gay; resplendent
+6573|N1|adj|煙たい【けむたい】|smoky; awkward; uncomfortable; ill at ease
+6574|N1|v|煙る【けむる】|to smoke (e.g. fire); to billow smoke; to smoulder; to smolder; to be hazy; to look dim
+6575|N1|v|照り返す【てりかえす】|to reflect; to throw back light
+6576|N1|n|照合【しょうごう】|check (against); collation (with); comparison; verification
+6577|N1|n|照明【しょうめい】|illumination; lighting
+6578|N1|adj|煩わしい【わずらわしい】|troublesome; annoying; complicated
+6579|N1|v|煽てる【おだてる】|to flatter; to soft-soap; to sweet talk; to cajole; to instigate
+6580|N1|n|熱意【ねつい】|zeal; enthusiasm; ardor; ardour
+6581|N1|n|熱湯【ねっとう】|boiling water
+6582|N1|n|熱量【ねつりょう】|quantity of heat (e.g. in calories, BTU, etc.); heat value; calorific value; (degree of) enthusiasm; zeal…
+6583|N1|n|燃料【ねんりょう】|fuel
+6584|N1|n|燃焼【ねんしょう】|burning; combustion; exerting all strength; making an effort
+6585|N1|n|爆弾【ばくだん】|bomb; alcohol with liquor added (esp. wine-based shōchū highball, also beer with whiskey)
+6586|N1|n|爆破【ばくは】|destructive blast; blowing up; explosion
+6587|N1|n|片付け【かたづけ】|tidying up; finishing
+6588|N1|n|片思い【かたおもい】|unrequited love; one-sided love
+6589|N1|n|片言【かたこと】|prattle; broken language; halting language; baby talk; imperfect speech
+6590|N1|n|版【はん】|edition; version; printing; impression; implementation (of software); plate; block; cast…
+6591|N1|n|版画【はんが】|woodcut; woodblock print; art print
+6592|N1|n|牧師【ぼくし】|pastor; minister; clergyman; reverend
+6593|N1|n|物体【ぶったい】|object; body; solid
+6594|N1|n|物好き【ものずき】|(idle) curiosity; fancifulness; whimsy; (having) strange tastes
+6595|N1|n|物議【ぶつぎ】|public discussion; public criticism; controversy
+6596|N1|n|物資【ぶっし】|goods; materials; commodities; resources; supplies
+6597|N1|adj|物足りない【ものたりない】|unsatisfied; unsatisfactory; insufficient in some way; lacking something
+6598|N1|n|特技【とくぎ】|special skill
+6599|N1|adj|特有【とくゆう】|characteristic (of); peculiar (to)

@@ -1,0 +1,300 @@
+6900|N1|n|織り【おり】|weave; weaving; woven item
+6901|N1|v|織る【おる】|to weave
+6902|N1|n|織物【おりもの】|textile; fabric
+6903|N1|v|繕う【つくろう】|to mend; to patch up; to repair; to fix; to darn; to fix (hair, clothes, appearance, etc.); to adjust…
+6904|N1|n|纏まり【まとまり】|unity; coherence; consistency; coordination; order; settlement; conclusion; closure; completion
+6905|N1|n|纏め【まとめ】|summary; recapitulation; aggregation
+6906|N1|n|罰【ばち】|(divine) punishment; curse; retribution
+6907|N1|v|罵る【ののしる】|to abuse (verbally); to curse at; to shout abuse at; to speak ill of
+6908|N1|n|美【び】|beauty
+6909|N1|n|美術【びじゅつ】|art; fine arts
+6910|N1|n|群【ぐん】|group; bunch; crowd; throng; swarm; group
+6911|N1|v|群がる【むらがる】|to swarm; to gather
+6912|N1|n|群集【ぐんしゅう】|crowd; community; group; herd; gathering
+6913|N1|n|義理【ぎり】|duty; sense of duty; honor; honour; decency; in-law; relation by marriage
+6914|N1|v|老いる【おいる】|to age; to grow old
+6915|N1|v|老ける【ふける】|to age; to grow old (esp. in appearance); to show marks of age
+6916|N1|n|老衰【ろうすい】|senility; senile decay; infirmity (through age)
+6917|N1|n|考古学【こうこがく】|archaeology; archeology
+6918|N1|n|耕作【こうさく】|cultivation; farming
+6919|N1|n|耳鼻科【じびか】|otolaryngology; ear, nose, and throat department
+6920|N1|n|聖書【せいしょ】|Bible; the Scriptures; Holy Writ
+6921|N1|n|聞き取り【ききとり】|listening comprehension; understanding by hearing; listening (test)…
+6922|N1|v|聳える【そびえる】|to rise (of a building, mountain, etc.); to tower; to soar
+6923|N1|n|聴覚【ちょうかく】|(sense of) hearing; auditory perception
+6924|N1|n|聴診器【ちょうしんき】|stethoscope
+6925|N1|n|聴講【ちょうこう】|lecture attendance; auditing
+6926|N1|n|職務【しょくむ】|professional duties
+6927|N1|n|職員【しょくいん】|staff member; employee; worker; personnel
+6928|N1|n|肉体【にくたい】|the body; the flesh; the outer man; one's physique
+6929|N1|n|肉親【にくしん】|blood relationship; blood relative
+6930|N1|adj|肝心【かんじん】|essential; important; crucial; vital; main
+6931|N1|n|肥料【ひりょう】|manure; fertilizer; fertiliser; compost
+6932|N1|n|育ち【そだち】|growth; breeding; growing up (in, as); upbringing
+6933|N1|n|育成【いくせい】|rearing; training; nurture; cultivation; promotion
+6934|N1|n|肺【はい】|lung
+6935|N1|v|背く【そむく】|to run counter to; to go against; to disobey; to infringe
+6936|N1|n|背後【はいご】|back; rear; background; behind the scenes
+6937|N1|n|背景【はいけい】|background; scenery; backdrop; setting; background (of an incident, situation, etc.); circumstances; context…
+6938|N1|n|胴【どう】|trunk; torso; body; abdomen; waist; plastron (in kendo); touching the plastron (kimari-te in kendo)…
+6939|N1|n|脂肪【しぼう】|fat; grease; blubber; lard; suet
+6940|N1|v|脅す【おどす】|to threaten; to menace; to frighten (into doing)
+6941|N1|n|脅迫【きょうはく】|threat; menace; coercion; blackmail
+6942|N1|adj|脆い【もろい】|brittle; fragile; weak; frail; tender-hearted; sentimental; easily moved
+6943|N1|n|脈【みゃく】|pulse; vein; chain (of mountains, etc.); hope; thread (of an argument)
+6944|N1|n|脚本【きゃくほん】|script; screenplay; scenario
+6945|N1|n|脚色【きゃくしょく】|dramatization (e.g. of a novel); dramatisation; adaptation (for the stage or screen)…
+6946|N1|v|脱する【だっする】|to escape from; to get out
+6947|N1|n|脱出【だっしゅつ】|escape; getting away (from); getting out (of); prolapse; proptosis
+6948|N1|n|脱退【だったい】|withdrawal (e.g. from an organization); secession; leaving; pulling out
+6949|N1|n|脳【のう】|brain; brains; mind
+6950|N1|n|腐敗【ふはい】|decomposition; putrefaction; putrescence; spoilage; corruption; degeneracy; decay; depravity
+6951|N1|n|腕前【うでまえ】|ability; skill; facility
+6952|N1|v|腫れる【はれる】|to swell (from inflammation); to become swollen
+6953|N1|n|腸【ちょう】|intestine; bowel
+6954|N1|n|腹立ち【はらだち】|anger
+6955|N1|n|腿【もも】|thigh
+6956|N1|n|膜【まく】|membrane; film
+6957|N1|v|膨れる【ふくれる】|to swell (out); to expand; to be inflated; to distend; to bulge; to get cross; to get sulky; to pout
+6958|N1|n|膨張【ぼうちょう】|expansion; swelling; increase; growth
+6959|N1|n|膳【ぜん】|small dining table (usu. for a single person); serving tray (with legs); meal; food; serving…
+6960|N1|adj|臆病【おくびょう】|cowardly; timid; easily frightened
+6961|N1|v|臨む【のぞむ】|to look out on; to overlook; to front onto; to face (a situation, crisis, etc.); to meet (e.g. death)…
+6962|N1|adv|自ずから【おのずから】|naturally; in due course; by itself; of its own accord
+6963|N1|n|自主【じしゅ】|independence; autonomy; self-reliance
+6964|N1|n|自信【じしん】|self-confidence; confidence (in oneself)
+6965|N1|n|自動詞【じどうし】|intransitive verb
+6966|N1|n|自在【じざい】|being able to do as one pleases; doing at will; pothook
+6967|N1|n|自尊心【じそんしん】|self-esteem; self-respect; self-importance; conceit; pride
+6968|N1|n|自己【じこ】|self; oneself
+6969|N1|n|自惚れ【うぬぼれ】|conceit; vanity; pride; self-importance; egotism
+6970|N1|n|自我【じが】|ego; self; ego
+6971|N1|n|自立【じりつ】|independence; self-reliance
+6972|N1|n|自覚【じかく】|self-consciousness; self-awareness
+6973|N1|n|自転【じてん】|rotation (on an axis); rotation (under its own power)
+6974|N1|n|自首【じしゅ】|surrender (to the authorities); giving oneself up; turning oneself in
+6975|N1|adv|至って【いたって】|very much; exceedingly; extremely
+6976|N1|v|興じる【きょうじる】|to amuse oneself; to make merry
+6977|N1|n|興奮【こうふん】|excitement; stimulation; agitation; arousal
+6978|N1|n|興業【こうぎょう】|promotion of industry; inauguration of a new industrial enterprise
+6979|N1|n|舗装【ほそう】|paving (a road); surfacing (with asphalt, concrete, etc.); pavement
+6980|N1|v|舞う【まう】|to dance (orig. a whirling dance); to whirl (in the wind); to flutter (about); to swirl; to fly; to circle
+6981|N1|n|航海【こうかい】|(sea) voyage; navigation; sailing; passage; cruise
+6982|N1|n|船舶【せんぱく】|vessel; ship; shipping; seacraft
+6983|N1|adj|良好【りょうこう】|good; fine; excellent; favorable; favourable
+6984|N1|n|良心【りょうしん】|conscience
+6985|N1|n|良識【りょうしき】|good sense
+6986|N1|adj|良質【りょうしつ】|good quality; fine quality; superior quality; high quality
+6987|N1|n|色彩【しきさい】|colour; color; hue; tints
+6988|N1|n|芝【しば】|lawn; sod; turf
+6989|N1|n|花びら【はなびら】|petal
+6990|N1|n|花壇【かだん】|flower bed
+6991|N1|n|花粉【かふん】|pollen
+6992|N1|n|苗【なえ】|seedling; young plant; rice seedling
+6993|N1|adv|若しかして【もしかして】|perhaps; possibly; maybe; by any chance; if I'm not mistaken; if; in case; in the event that
+6994|N1|x|若しくは【もしくは】|or; otherwise
+6995|N1|adj|若干【じゃっかん】|some; few; a number of; a little (bit); somewhat; to a certain extent; many; a lot
+6996|N1|v|苦しめる【くるしめる】|to torment; to pain; to inflict (physical) pain; to hurt; to harass; to cause (emotional) pain; to afflict…
+6997|N1|n|英字【えいじ】|English letter; alphabetic character
+6998|N1|n|英雄【えいゆう】|hero; heroine; great person; Eroica Symphony (Beethoven, 1804); Heroic Polonaise (Chopin)
+6999|N1|n|茎【くき】|stalk; stem
+7000|N1|n|茶の湯【ちゃのゆ】|tea ceremony; chanoyu
+7001|N1|n|茶の間【ちゃのま】|(Japanese-style) living room
+7002|N1|adj|荒っぽい【あらっぽい】|wild; violent; rough-mannered; rude; rough (e.g. work); crude; coarse; careless
+7003|N1|v|荒らす【あらす】|to lay waste; to devastate; to damage; to invade; to break into; to troll (e.g. web forums); to spam
+7004|N1|n|荒廃【こうはい】|ruin; destruction; devastation; waste; decay
+7005|N1|n|荷【に】|load; baggage; cargo; freight; goods; burden; responsibility
+7006|N1|n|荷造り【にづくり】|packing; baling; crating
+7007|N1|adj|華々しい【はなばなしい】|brilliant; splendid; glorious; magnificent; spectacular
+7008|N1|adj|華やか【はなやか】|bright and beautiful; gorgeous; showy; brilliant; splendid; prosperous; flourishing; thriving
+7009|N1|adj|華奢【きゃしゃ】|dainty; delicate; slender; slim and elegant; fragile (e.g. furniture); delicate; frail
+7010|N1|n|華美【かび】|splendor; splendour; gorgeousness; pomp; magnificence; showiness; gaudiness; extravagance; luxury
+7011|N1|v|萎びる【しなびる】|to shrivel (e.g. cut vegetables, skin); to wilt; to fade; to wither; to be wizened
+7012|N1|n|落ち着き【おちつき】|calmness; composure; presence of mind; stability; steadiness
+7013|N1|n|落ち葉【おちば】|fallen leaves; leaf litter; falling leaves; leaf fall; dropping leaves; defoliation; deciduous
+7014|N1|v|落ち込む【おちこむ】|to feel depressed; to feel down; to be in low spirits; to fall into (a hole, water, etc.); to drop into…
+7015|N1|n|落下【らっか】|fall; drop; descent; coming down
+7016|N1|n|著【ちょ】|(written) work; book; (written) by; clearness; obviousness; conspicuousness
+7017|N1|adj|著しい【いちじるしい】|striking; remarkable; considerable
+7018|N1|adj|著名【ちょめい】|famous; noted; eminent; prominent; distinguished
+7019|N1|n|著書【ちょしょ】|(written) work; book; writings
+7020|N1|n|葦【あし】|common reed (Phragmites australis)
+7021|N1|v|葬る【ほうむる】|to bury; to inter; to entomb; to cover up; to hush up; to shelve
+7022|N1|n|蒸留【じょうりゅう】|distillation
+7023|N1|n|蓄積【ちくせき】|accumulation; accumulate; store
+7024|N1|n|蓮【はす】|sacred lotus (Nelumbo nucifera); Indian lotus; lotus; rose of Sharon (Hibiscus syriacus)
+7025|N1|n|蔵【くら】|warehouse; storehouse; cellar; magazine; granary
+7026|N1|n|蔵相【ぞうしょう】|Minister of Finance
+7027|N1|v|蕩ける【とろける】|to melt (and become soft or liquid); to be enchanted (by); to be charmed; to be bewitched
+7028|N1|n|蕾【つぼみ】|(flower) bud; promising young person; budding beauty
+7029|N1|n|薄弱【はくじゃく】|feebleness; weakness
+7030|N1|n|藁【わら】|straw
+7031|N1|v|藻掻く【もがく】|to struggle; to writhe; to wriggle; to squirm; to act frantically; to make desperate efforts
+7032|N1|n|タンパク質【たんぱくしつ】|protein
+7033|N1|n|蜂蜜【はちみつ】|honey
+7034|N1|n|蜜【みつ】|nectar; honey; honeydew; treacle; molasses; sorbitol (when visible as dark patches inside an apple)
+7035|N1|n|蝶【ちょう】|butterfly
+7036|N1|n|融資【ゆうし】|financing; loan
+7037|N1|n|融通【ゆうずう】|lending (money, commodities, etc.); finance; loan; adaptability; versatility; flexibility; accommodation
+7038|N1|n|血管【けっかん】|blood vessel; vein
+7039|N1|n|衆【しゅう】|great numbers (of people); numerical superiority; masses; people; folk; clique; bunch
+7040|N1|n|衆議院【しゅうぎいん】|House of Representatives (lower house of the National Diet of Japan)
+7041|N1|n|行【ぎょう】|line (of text); row; verse; carya (austerities); samskara (formations)…
+7042|N1|n|行い【おこない】|deed; act; action; conduct; behavior; behaviour; asceticism
+7043|N1|n|行き違い【いきちがい】|crossing without meeting (e.g. letters in the post, people on the road); going astray; difference of opinion…
+7044|N1|n|行員【こういん】|bank clerk
+7045|N1|n|行政【ぎょうせい】|executive; government; administration; governance; the authorities; authority
+7046|N1|n|行為【こうい】|act; deed; conduct
+7047|N1|n|行進【こうしん】|march; parade
+7048|N1|n|街道【かいどう】|highway (esp. one existing from the Edo period); main road; highway (e.g. to success); path (to becoming ...)…
+7049|N1|n|街頭【がいとう】|(on the) street
+7050|N1|n|衛生【えいせい】|hygiene; sanitation; health
+7051|N1|n|衝撃【しょうげき】|impact; shock; impulse; (psychological) shock
+7052|N1|n|衣料【いりょう】|clothing
+7053|N1|n|衣装【いしょう】|clothing; costume; outfit; garment; dress
+7054|N1|n|衣類【いるい】|clothes; clothing; garments
+7055|N1|v|衰える【おとろえる】|to become weak; to decline; to wear; to abate; to decay
+7056|N1|v|裁く【さばく】|to judge; to try; to sit in judgement (on); to decide (on)
+7057|N1|v|裂ける【さける】|to split; to tear; to burst; to be separated; to be divided
+7058|N1|n|装備【そうび】|equipment
+7059|N1|n|装飾【そうしょく】|ornament; decoration
+7060|N1|n|裏返し【うらがえし】|inside out; upside down; flip side; opposite; contrary; reverse
+7061|N1|n|補償【ほしょう】|compensation; reparation
+7062|N1|n|補充【ほじゅう】|replenishment; supplementation; supplement; replacement; refilling
+7063|N1|n|補助【ほじょ】|assistance; support; help; aid; subsidy; supplement; subvention; grant-in-aid; spotting (in weight training)
+7064|N1|n|補強【ほきょう】|reinforcement; strengthening
+7065|N1|n|補給【ほきゅう】|supply; supplying; replenishment
+7066|N1|n|補足【ほそく】|supplement; complement
+7067|N1|n|裸足【はだし】|barefoot; superior to (e.g. a professional); outdoing; outshining
+7068|N1|n|製【せい】|make; manufacture; -made; made of ...; made in ...
+7069|N1|n|製法【せいほう】|manufacturing method; recipe; formula
+7070|N1|n|製鉄【せいてつ】|iron manufacture
+7071|N1|n|裾【すそ】|hem; (trouser) cuff; shirttail; bottom (of a kimono); train (of a dress); bottom part; bottom edge…
+7072|N1|n|複合【ふくごう】|composite; combined; complex
+7073|N1|n|褒美【ほうび】|reward; prize
+7074|N1|n|襟【えり】|collar; lapel; neckband; neck; nape of the neck; scruff of the neck
+7075|N1|v|襲う【おそう】|to attack; to assault; to strike (suddenly); to hit; to strike (of a natural disaster, illness, etc.)…
+7076|N1|n|襲撃【しゅうげき】|(surprise) attack; assault; raid; charge
+7077|N1|n|西日【にしび】|westering sun; setting sun; afternoon sun
+7078|N1|v|要する【ようする】|to need; to demand; to take; to require
+7079|N1|n|要因【よういん】|main cause; primary factor
+7080|N1|n|要望【ようぼう】|demand for; request
+7081|N1|n|要請【ようせい】|appeal; call for something; request; claim; demand; axiom
+7082|N1|v|覆す【くつがえす】|to overturn; to capsize; to upset; to overthrow (government etc.); to reverse (decision etc.)…
+7083|N1|n|覆面【ふくめん】|mask; veil; disguise; anonymous; unmarked; incognito
+7084|N1|adj|見すぼらしい【みすぼらしい】|shabby; unsightly; unkempt
+7085|N1|v|見せびらかす【みせびらかす】|to show off; to flaunt
+7086|N1|n|見世物【みせもの】|misemono…
+7087|N1|n|見合い【みあい】|(formal) meeting with a view to marriage; interview with a prospective spouse; correspondence; balance…
+7088|N1|v|見合わせる【みあわせる】|to exchange glances; to look at each other; to postpone; to put off; to withhold; to abandon; to contrast…
+7089|N1|n|見地【けんち】|point of view; viewpoint; standpoint
+7090|N1|v|見かける【みかける】|to (happen to) see; to notice; to catch sight of
+7091|N1|n|見方【みかた】|viewpoint; point of view; way of looking (at something); view; angle; way of appreciating (e.g. opera)…
+7092|N1|n|見晴らし【みはらし】|(scenic) view; prospect; outlook; viewing platform; overlook
+7093|N1|v|見渡す【みわたす】|to look out over; to survey (scene); to take an extensive view of
+7094|N1|n|見積もり【みつもり】|estimate; estimation; valuation; quotation
+7095|N1|adj|見苦しい【みぐるしい】|unsightly; ugly; unseemly; indecent; deplorable
+7096|N1|v|見落とす【みおとす】|to overlook; to fail to notice; to miss (seeing)
+7097|N1|n|見込み【みこみ】|hope; promise; possibility; chance; probability; expectation; anticipation; forecast; estimate…
+7098|N1|v|見逃す【みのがす】|to miss; to overlook; to fail to notice; to let pass (a matter); to overlook (e.g. a wrongdoing)…
+7099|N1|n|見通し【みとおし】|unobstructed view; perspective; visibility; vista; forecast; outlook; prospect; prediction; insight; foresight
+7100|N1|n|規制【きせい】|regulation; (traffic) policing; control; restriction
+7101|N1|n|規定【きてい】|stipulation; prescription; provision; regulation; rule; normal (unit of normality)…
+7102|N1|n|規格【きかく】|standard; norm
+7103|N1|n|規模【きぼ】|scale; scope; plan; structure
+7104|N1|n|規範【きはん】|model; standard; pattern; norm; criterion
+7105|N1|n|規約【きやく】|agreement; rules; code; protocol; convention
+7106|N1|n|視察【しさつ】|inspection; observation
+7107|N1|n|視点【してん】|point of view; viewpoint; angle; perspective…
+7108|N1|n|視覚【しかく】|(sense of) sight; eyesight; vision
+7109|N1|n|視野【しや】|field of vision; view; one's outlook (e.g. on life); one's horizons
+7110|N1|n|覚え【おぼえ】|memory; sense; experience
+7111|N1|v|親しむ【したしむ】|to be intimate with; to befriend
+7112|N1|n|親善【しんぜん】|friendship; goodwill; friendly relations; amity
+7113|N1|n|観【かん】|look; appearance; spectacle; sight; observation meditation; outlook on ...; view of ...
+7114|N1|n|観点【かんてん】|point of view; viewpoint; standpoint; perspective; angle
+7115|N1|n|観衆【かんしゅう】|spectators; onlookers; members of the audience
+7116|N1|n|観覧【かんらん】|viewing
+7117|N1|n|解剖【かいぼう】|dissection; autopsy; postmortem examination; analysis; postmortem
+7118|N1|n|解除【かいじょ】|termination (of a contract); cancellation; rescinding; rescission; lifting (of a ban, sanctions, etc.)…
+7119|N1|n|言い訳【いいわけ】|excuse; explanation
+7120|N1|n|言伝【ことづて】|(oral) message; declaration; hearsay; rumour; rumor
+7121|N1|n|言論【げんろん】|(one's) speech; expression of views; discussion
+7122|N1|n|訂正【ていせい】|correction; revision; amendment
+7123|N1|n|計器【けいき】|meter; gauge
+7124|N1|n|討論【とうろん】|debate; discussion
+7125|N1|n|討議【とうぎ】|debate; discussion
+7126|N1|v|記す【しるす】|to write down; to record; to note; to scribe; to remember; to bear in mind; to engrave on one's heart
+7127|N1|n|記名【きめい】|signature; signing one's name; writing one's name (on); registration (of a bond)
+7128|N1|n|記載【きさい】|mention (in a document); record; entry; statement; listing
+7129|N1|n|記述【きじゅつ】|description; account
+7130|N1|v|訪れる【おとずれる】|to visit; to call on; to arrive (of a season, situation, etc.); to come; to appear
+7131|N1|v|設ける【もうける】|to prepare; to provide; to set up; to establish; to organize; to lay down (rules); to make (an excuse)
+7132|N1|n|設定【せってい】|establishment; creation; posing (a problem); setting (movie, novel, etc.); scene; options setting…
+7133|N1|n|設立【せつりつ】|establishment; founding; incorporation (of a business)
+7134|N1|n|設置【せっち】|establishment; institution; installation (of a machine or equipment)
+7135|N1|n|許容【きょよう】|permission; allowance; acceptance; tolerance; pardon
+7136|N1|n|訴え【うったえ】|lawsuit; complaint
+7137|N1|n|訴訟【そしょう】|lawsuit; suit; (legal) action; litigation
+7138|N1|n|診療【しんりょう】|diagnosis and treatment; medical care
+7139|N1|n|印【しるし】|mark; sign; symbol; emblem; badge; crest; flag; evidence; proof; token (of gratitude, affection, etc.)
+7140|N1|n|証人【しょうにん】|witness
+7141|N1|n|証拠【しょうこ】|evidence; proof
+7142|N1|n|証言【しょうげん】|testimony; (verbal) evidence
+7143|N1|n|詐欺【さぎ】|fraud; swindle; graft; cheating; trick; saying you're going to do something but in the end not doing it…
+7144|N1|n|試み【こころみ】|attempt; trial; experiment; endeavour (endeavor); effort; venture; initiative
+7145|N1|v|試みる【こころみる】|to try; to attempt; to have a go (at)
+7146|N1|n|詫び【わび】|apology
+7147|N1|adj|詰らない【つまらない】|dull; uninteresting; boring; tedious; insignificant; unimportant; trifling; trivial; worthless; absurd…
+7148|N1|n|該当【がいとう】|corresponding to; being applicable to; being relevant to; coming under; falling under
+7149|N1|n|詳細【しょうさい】|details; particulars; specifics; detailed; specific; minute; close-up view (of a digitally displayed map)…
+7150|N1|v|誂える【あつらえる】|to give an order; to place an order; to have made to order
+7151|N1|v|誇る【ほこる】|to boast of; to be proud of; to take pride in
+7152|N1|n|誇張【こちょう】|exaggeration
+7153|N1|n|認識【にんしき】|recognition; awareness; perception; understanding; knowledge
+7154|N1|n|誘導【ゆうどう】|guidance; leading; induction; introduction; incitement
+7155|N1|n|誘惑【ゆうわく】|temptation; allurement; lure; enticement; seduction
+7156|N1|n|語句【ごく】|words and phrases; words
+7157|N1|n|語彙【ごい】|vocabulary; lexicon; lexis; terminology
+7158|N1|n|語源【ごげん】|origin of a word; derivation of a word; etymology
+7159|N1|adj|誠実【せいじつ】|sincere; honest; faithful
+7160|N1|v|誤る【あやまる】|to make a mistake (in); to commit an error; to do incorrectly; to err; to be wrong; to be incorrect…
+7161|N1|n|誤差【ごさ】|measurement error; calculation error
+7162|N1|v|誤魔化す【ごまかす】|to deceive; to cheat; to swindle; to falsify; to misrepresent; to lie about; to tamper with; to fiddle…
+7163|N1|v|説く【とく】|to explain; to preach; to advocate; to persuade; to prevail upon; to reason with; to urge (someone to do)
+7164|N1|n|説得【せっとく】|persuasion
+7165|N1|v|読み上げる【よみあげる】|to read out; to read aloud; to call out; to finish reading; to read through
+7166|N1|n|読者【どくしゃ】|reader
+7167|N1|n|課外【かがい】|extracurricular
+7168|N1|n|課題【かだい】|subject; theme; issue; matter; homework; assignment; task; challenge; problem; question
+7169|N1|n|調べ【しらべ】|investigation; inspection; examination; tune; note; melody
+7170|N1|n|調停【ちょうてい】|arbitration; conciliation; mediation
+7171|N1|n|調印【ちょういん】|signature; signing; sealing
+7172|N1|n|調和【ちょうわ】|harmony; accord; reconciliation; agreement
+7173|N1|n|調理【ちょうり】|cooking; food preparation
+7174|N1|n|論理【ろんり】|logic
+7175|N1|n|論議【ろんぎ】|discussion; argument; debate
+7176|N1|n|諦め【あきらめ】|resignation; acceptance; consolation
+7177|N1|v|諮る【はかる】|to consult with; to discuss; to confer; to deliberate
+7178|N1|x|諸【しょ】|various; many; several
+7179|N1|n|諸君【しょくん】|you (people); gentlemen; ladies and gentlemen; my friends; everyone
+7180|N1|v|謙る【へりくだる】|to deprecate oneself and praise the listener; to abase oneself
+7181|N1|n|講習【こうしゅう】|short course; training
+7182|N1|n|講読【こうどく】|reading; translation
+7183|N1|n|謝絶【しゃぜつ】|refusal; declining
+7184|N1|n|警戒【けいかい】|vigilance; caution; alertness; precaution; being on guard
+7185|N1|n|警部【けいぶ】|police inspector
+7186|N1|n|議事堂【ぎじどう】|assembly hall; parliament house; diet building; capitol; houses of parliament
+7187|N1|n|議案【ぎあん】|legislative bill; measure; agenda item
+7188|N1|n|議決【ぎけつ】|resolution; decision; vote
+7189|N1|n|議題【ぎだい】|topic of discussion; agenda
+7190|N1|n|譲歩【じょうほ】|concession; conciliation; compromise
+7191|N1|n|護衛【ごえい】|guard; convoy; escort
+7192|N1|n|豊作【ほうさく】|abundant harvest; bumper crop
+7193|N1|n|象徴【しょうちょう】|symbol (of something abstract); emblem; (symbolic) representation
+7194|N1|n|貝殻【かいがら】|seashell; shell
+7195|N1|v|負う【おう】|to carry on one's back; to bear; to shoulder; to take (responsibility); to assume; to accept…
+7196|N1|v|負かす【まかす】|to defeat
+7197|N1|n|負債【ふさい】|debt; liabilities
+7198|N1|n|負傷【ふしょう】|injury; wound
+7199|N1|n|負担【ふたん】|burden; load; responsibility; bearing (a cost, responsibility, etc.); shouldering

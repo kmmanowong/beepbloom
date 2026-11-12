@@ -1,0 +1,209 @@
+/* =====================================================================
+   JLPT Japanese Quiz · ต่อยอดจาก design system ของ Devil Fruit Lab (df_css.css)
+   สีประจำระดับตามปก: N5 ฟ้าอมเขียว · N4 ฟ้า · N3 คราม · N2 ม่วง · N1 ชมพูม่วง
+   ===================================================================== */
+:root{--n0:#e58a4e;--n5:#45b6c4;--n4:#5b8de0;--n3:#7d6ef0;--n2:#a66bdc;--n1:#c95fae;--sprout:#7ed98b;
+  --jp:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic UI","Yu Gothic","Meiryo",system-ui,sans-serif;
+  --accent-purple:#8f7bff;--grad:linear-gradient(120deg,#5fd3c4 0%,#8f7bff 50%,#d77bd0 100%)}
+body{background-image:radial-gradient(760px 520px at 12% -10%,rgba(125,110,240,.26),transparent 70%),radial-gradient(620px 460px at 100% 0%,rgba(201,95,174,.14),transparent 70%),radial-gradient(700px 520px at 50% 110%,rgba(69,182,196,.10),transparent 70%)}
+[lang="ja"],.jword,.qword,.qread,.qsent,.kana{font-family:var(--jp)}
+.n0{--lc:var(--n0)}.n5{--lc:var(--n5)}.n4{--lc:var(--n4)}.n3{--lc:var(--n3)}.n2{--lc:var(--n2)}.n1{--lc:var(--n1)}
+/* ป้ายระดับ */
+.lvb{display:inline-grid;place-items:center;min-width:44px;white-space:nowrap;flex-shrink:0;height:30px;padding:0 10px;border-radius:10px;background:var(--lc);color:#fff;font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.02em;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+.lvb.sm{min-width:36px;height:24px;font-size:12.5px;border-radius:8px;padding:0 7px}
+/* เลือกระดับ */
+.lvcard{display:flex;flex-direction:column;gap:12px}
+.lvcard h2{font-size:clamp(19px,5vw,22px)}
+.lvseg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+.lvseg button b{white-space:nowrap}
+.lvseg button{all:unset;box-sizing:border-box;cursor:pointer;min-height:56px;padding:6px 2px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:var(--surface-2);border:1.5px solid var(--line);color:var(--text-muted);transition:transform .12s,background .2s,border-color .2s}
+.lvseg button b{font-family:var(--display);font-size:17px;line-height:1.1;color:var(--fg)}
+.lvseg button small{font-size:11px;line-height:1.2;text-align:center}
+.lvseg button:hover{border-color:var(--lc)}
+.lvseg button:active{transform:scale(.97)}
+.lvseg button[aria-checked="true"]{background:var(--lc);border-color:transparent;color:rgba(255,255,255,.9);box-shadow:0 10px 24px -12px var(--lc)}
+.lvseg button[aria-checked="true"] b{color:#fff}
+.lvseg button:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+#v-path .lvseg,#v-book .lvseg,#v-board .lvseg{margin-bottom:2px}
+.lvnow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--surface);border-left:4px solid var(--lc)}
+.lvnow>div:first-child{display:flex;flex-direction:column;min-width:0}
+.lvnow b{font-family:var(--display);font-size:16px}
+.lvnow small{color:var(--text-muted);font-size:13px;line-height:1.35}
+.lvst{text-align:right;flex:none}
+.lvst b{font-size:20px;color:var(--fg)}
+.lvst b small{font-size:13px}
+.lvcard .bar i,.chead .bar i{background:linear-gradient(90deg,var(--sprout),var(--accent-cyan))}
+/* หน้าแรก */
+.jhero .gcover{max-width:none}
+.daily .dfr.kana{gap:6px;margin-right:0}
+.daily .dfr.kana span{width:46px;height:56px;border-radius:12px;display:grid;place-items:center;background:#f3efff;color:#2a2156;font-size:24px;font-weight:700;box-shadow:0 8px 18px -10px rgba(0,0,0,.8);transform:rotate(-6deg)}
+.daily .dfr.kana span:nth-child(2){transform:translateY(-6px) rotate(3deg)}
+.daily .dfr.kana span:nth-child(3){transform:rotate(8deg)}
+.jic{width:56px;height:56px;border-radius:16px;font-size:28px;background:color-mix(in srgb,var(--lc,#8f7bff) 22%,var(--surface-2));border:1px solid color-mix(in srgb,var(--lc,#8f7bff) 55%,transparent)}
+.jic.book{--lc:var(--sprout)}
+.jmodes .mode .mi{font-size:26px;line-height:1}
+@media (max-width:399px){.lvseg button small{display:none}.lvseg button{min-height:46px}}
+@media (max-width:359px){.daily .dfr.kana{display:none}}
+/* เส้นทางบทเรียน */
+.chead.n0,.chead.n5,.chead.n4,.chead.n3,.chead.n2,.chead.n1{--cc:var(--lc)}
+.chead .ic.jic{width:64px;height:64px;display:grid;place-items:center}
+.units{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.unit{all:unset;box-sizing:border-box;cursor:pointer;width:100%;min-height:82px;padding:8px 4px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--surface);border:1.5px solid var(--line);transition:transform .12s,border-color .2s}
+.unit .n{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.1}
+.unit .st{color:var(--accent-gold);font-size:13px;letter-spacing:1px;line-height:1}
+.unit small{color:var(--text-dim);font-size:11.5px}
+.unit:hover{border-color:var(--accent-purple)}
+.unit:active{transform:scale(.97)}
+.unit:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.unit.done{background:color-mix(in srgb,var(--sprout) 10%,var(--surface))}
+.unit.next{border-color:var(--accent-gold);box-shadow:0 0 0 3px rgba(255,210,63,.18)}
+.unit.locked{opacity:.5}
+.unit.locked .st{color:var(--text-dim)}
+.stars{color:var(--accent-gold);font-size:.8em;letter-spacing:1px}
+/* สมุดศัพท์ */
+.bsearch input{width:100%;box-sizing:border-box;min-height:48px;padding:0 16px;border-radius:14px;background:var(--surface-2);border:1.5px solid var(--line);color:var(--fg);font:inherit;font-size:16px}
+.bsearch input:focus{outline:none;border-color:var(--accent-cyan)}
+#bk-f{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:2px;scrollbar-width:none}
+#bk-f::-webkit-scrollbar{display:none}
+.fchip .ct{color:var(--text-dim);font-size:12px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;background:var(--text-dim)}
+.dot.s0{background:transparent;border:1.5px solid var(--text-dim)}
+.dot.s1{background:var(--accent-gold)}
+.dot.s2{background:var(--sprout)}
+.wlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.wli{position:relative}
+.wrow{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:12px minmax(0,1.05fr) minmax(0,1.4fr);align-items:center;gap:10px;min-height:56px;padding:8px 52px 8px 12px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.wrow:hover{border-color:var(--accent-purple)}
+.wrow:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.wli>.say{position:absolute;right:6px;top:50%;transform:translateY(-50%)}
+.jw{display:flex;flex-direction:column;min-width:0}
+.jw b{font-size:18px;line-height:1.25;font-weight:700;overflow-wrap:anywhere}
+.jw small{color:var(--text-muted);font-size:12.5px;line-height:1.3}
+.wm{display:flex;flex-direction:column;min-width:0;font-size:14.5px;line-height:1.35}
+.wm small{color:var(--text-dim);font-size:12px;line-height:1.3;overflow-wrap:anywhere}
+.wlist.compact .wrow{min-height:50px}
+.say{all:unset;box-sizing:border-box;cursor:pointer;width:44px;height:44px;flex:none;border-radius:12px;display:inline-grid;place-items:center;font-size:18px;background:var(--surface-2);border:1px solid var(--line)}
+.say:hover{border-color:var(--accent-cyan)}
+.say:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.say{transition:scale .12s ease,background-color .2s,border-color .2s,box-shadow .2s}
+.say:active{scale:.96}   /* ใช้ scale แยก ไม่ทับ transform ที่จัดตำแหน่งปุ่มไว้ (เดิมทำให้ปุ่มกระโดด) */
+.say.on{background:color-mix(in srgb,var(--accent-cyan) 18%,var(--surface-2));border-color:var(--accent-cyan);box-shadow:0 0 0 3px rgba(134,227,255,.18)}
+@media (prefers-reduced-motion:reduce){.say{transition:none}.say:active{scale:1}}
+.wsheet{display:flex;flex-direction:column;gap:10px}
+.wbig{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.wbig b{font-family:var(--jp);font-size:clamp(34px,10vw,48px);line-height:1.15}
+.wr{font-size:20px;color:var(--text-muted);margin-top:-6px}
+.exs{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:14px;background:var(--surface);border-left:3px solid var(--accent-cyan)}
+.exs p{font-size:16px;line-height:1.6;display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.exs p .say{width:36px;height:36px;font-size:15px}
+.exs small{color:var(--text-muted);font-size:13px;line-height:1.4}
+/* โจทย์ */
+.subhud .chip.qt{font-family:var(--display)}
+.qcard.jq{gap:10px}
+.qtop{gap:8px}
+.qask{font-size:16px;line-height:1.3;font-weight:600;color:var(--text-muted)}
+.qtop .say{width:40px;height:40px}
+.qbody{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:120px;padding:6px 0 4px}
+.qword{font-size:clamp(40px,13vw,64px);line-height:1.15;font-weight:700;letter-spacing:.02em;overflow-wrap:anywhere}
+.qread{font-size:clamp(17px,4.6vw,20px);color:var(--accent-cyan);margin-top:4px}
+.qmean{font-family:"Mitr",var(--display);font-size:clamp(22px,6.4vw,30px);line-height:1.3;font-weight:500}
+.qmean2{color:var(--text-dim);font-size:14px;margin-top:4px}
+.qsent{font-size:clamp(19px,5.4vw,24px);line-height:1.7;text-align:left;align-self:stretch}
+.qsent .blank{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--accent-gold);color:transparent;margin:0 .15em}
+.jch .ch .nm{font-size:17px}
+.jch .ch .jword{font-size:20px;font-weight:700}
+.jch .ch .kana{font-size:20px;font-weight:600}
+.jch.long .ch .nm{font-size:16px}
+ruby{ruby-position:over}
+rt{font-size:.5em;color:var(--accent-cyan);font-weight:500;letter-spacing:0}
+.ch.cut{opacity:.28;text-decoration:line-through}
+.ch.cut .L{background:var(--surface-3)!important}
+@media (min-width:600px){.jch{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.hintrow{display:flex;justify-content:center;margin-top:10px}
+.hintrow .btn{min-height:44px}
+.tbar.gl .trk i{background:linear-gradient(90deg,var(--accent-gold),#ff9f43)}
+/* บัตรคำหลังตอบ */
+.wcard{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:16px;background:var(--surface-2);border-left:4px solid var(--lc)}
+.wtop{display:flex;align-items:center;gap:10px}
+.wtop .jw{flex:1}
+.wtop .jw b{font-size:24px}
+.wtop .jw small{font-size:14px}
+.wcard .wm b{font-family:"Mitr",var(--display);font-weight:500;font-size:16.5px}
+/* ผลลัพธ์ */
+.mchips{display:flex;flex-wrap:wrap;gap:8px}
+.mchip{display:flex;flex-direction:column;padding:8px 12px;border-radius:14px;background:color-mix(in srgb,var(--sprout) 14%,transparent);border:1px solid color-mix(in srgb,var(--sprout) 55%,transparent);font-size:18px;font-weight:700;line-height:1.2}
+.mchip small{font-family:var(--body);font-weight:400;font-size:12px;color:var(--bbr-mut,var(--text-muted))}
+.ach.off{opacity:.45;border-color:var(--line)}
+/* อื่น ๆ */
+.tlist{margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.lvopt .optbtn{width:100%}
+.lvopt .optbtn>span:last-child{display:flex;flex-direction:column;min-width:0}
+.lvopt .optbtn small{color:var(--text-muted);font-size:12.5px}
+.onbimg{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin-bottom:8px}
+.lb li .lvb{justify-self:start}
+#v-room .lvseg{margin-top:4px}
+/* ---------- จัดวางหน้าจอ: มือถือเรียงแถวเดียว · เดสก์ท็อปแบ่งคอลัมน์ ปุ่มไม่ยืดเต็มจอ ---------- */
+.dock{grid-template-columns:repeat(4,1fr)}
+.hcol{display:flex;flex-direction:column;gap:16px;min-width:0}
+.hcol>*,.card.topc>*{flex-shrink:0}
+.top{background:rgba(9,8,22,.94)}
+.chead{flex-direction:row!important;align-items:center!important;text-align:left;justify-content:flex-start!important}
+.chead .tt{align-items:stretch;text-align:left}
+.btnrow{display:flex;flex-direction:column;gap:10px}
+.dk-only{display:none!important}
+@media (min-width:1024px){
+  html:root{--container:var(--bb-site,1100px)}   /* กรอบเดียวกับหน้าแรก (build.py LAYOUT_BASE) */
+  body[data-view="play"] .wrap,body[data-view="settings"] .wrap,body[data-view="room"] .wrap{max-width:calc(760px + 2*var(--gutter))}
+  body[data-view="result"] .wrap{max-width:calc(880px + 2*var(--gutter))}
+  .top{padding-left:max(var(--gx-l),calc((100% - var(--container))/2));padding-right:max(var(--gx-r),calc((100% - var(--container))/2))}
+  /* หน้าแรก: ซ้าย = ปก ระดับ สถานะ · ขวา = ภารกิจวันนี้ */
+  #v-home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+  #v-home>.disc{grid-column:1/-1}
+  #v-home .hcol>.dhero:first-child{padding-top:0}   /* ปกเกมเริ่มระดับเดียวกับการ์ด Daily */
+  #v-home .daily .cta2{grid-template-columns:auto auto;justify-content:start}
+  #v-home .daily .cta2 .btn{width:auto;padding-left:28px;padding-right:28px}
+  /* เส้นทาง: ปุ่มเริ่มอยู่ในหัวการ์ด แทนแถบยาวด้านล่าง */
+  .dk-only{display:inline-flex!important}
+  .mb-only{display:none!important}
+  .chead .btn.dk-only{flex:none;align-self:center;padding:0 22px}
+  .units{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}
+  /* สมุดศัพท์: 2 คอลัมน์ */
+  #v-book .wlist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  #v-book #bk-more{width:auto;align-self:center;padding:0 28px}
+  .bsearch{max-width:560px}
+  /* ตั้งค่า: ปุ่มเรียงเป็นแถว ขนาดตามข้อความ */
+  .btnrow{flex-direction:row;flex-wrap:wrap}
+  .btnrow .btn{width:auto;flex:0 1 auto}
+  /* เล่น: ปุ่มถัดไปชิดขวา ไม่ยืดเต็มความกว้าง */
+  #p-nx.actdock{display:flex;justify-content:flex-end;position:static}
+  #p-nx .btn.xl.block{width:auto;min-width:240px;padding:0 40px}
+  .jq .qbody{min-height:150px}
+  /* เมนูหลักย้ายขึ้นไปอยู่กลางแถบบน (ไม่ลอยทับเนื้อหาด้านล่าง) */
+  /* แถบบนใช้ความกว้างเต็มจอ · เมนูเกมวางต่อจากโลโก้ (ไม่ลอยกลางจอ จะได้ไม่ทับป้ายชื่อ/บัญชีทางขวา) */
+  .top{padding-left:var(--gx-l)!important;padding-right:var(--gx-r)!important}
+  .dock{top:calc(var(--bb-wh,0px) + (var(--bar-h) - 48px)/2);bottom:auto;left:calc(var(--bb-fl,var(--gx-l)) + 168px)!important;transform:none!important;width:auto!important;padding:4px;gap:4px;border-radius:999px;box-shadow:none;background:rgba(13,16,32,.6)}
+  .dock button{flex-direction:row;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;font-size:14px}
+  .dock .di{font-size:17px}
+  .dock button{white-space:nowrap}
+  body.dockon .wrap{padding-bottom:40px}
+  #v-board .lb,#v-board .seg{max-width:760px}
+  #v-room .card,#v-room .actdock{max-width:760px}
+}
+/* แถบบนแคบ (ชื่อผู้เล่น + ปุ่มขวาเต็ม): เมนูเกมเหลือแต่ไอคอน ไม่ทับป้ายชื่อ · ชื่อเมนูยังอยู่ให้โปรแกรมอ่านหน้าจอ */
+@media (min-width:1024px) and (max-width:1279px){.dock button{padding:0 14px;min-width:48px;justify-content:center}.dock button>span:not(.di){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+.lvst b small{margin-right:4px}
+.lb.mini{display:flex;height:auto;overflow:visible;background:none;border-radius:0}
+/* ---- แบบทดสอบวัดระดับ ---- */
+.ptcta{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:4px 0 12px;padding:12px 14px;border-radius:16px;border:2px dashed rgba(255,210,63,.55);background:rgba(255,210,63,.08);color:inherit;font:inherit;cursor:pointer}
+.ptcta:hover{background:rgba(255,210,63,.14)}.ptcta:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+.ptcta>span:first-child{font-size:26px;line-height:1}.ptcta b{display:block}.ptcta small{display:block;color:var(--muted,#b9b3d9);font-size:12px;margin-top:2px}
+.ptlink{margin:10px 0 0;font-size:14px}
+.ptbox h2{margin:0 0 6px}.ptlv{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.pthead{display:flex;align-items:center;gap:10px;margin-bottom:8px}.pthead b{flex:1}
+.ptbar{display:flex;gap:4px;margin-bottom:12px}.ptbar i{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.1)}.ptbar i.on{background:#7ee081}.ptbar i.cur{background:#ffd23f}
+.ptbox .qcard{margin-bottom:12px}.ptbox .qword{font-size:clamp(30px,7vw,44px)}
+.ptbox .ch.ok{border-color:#7ee081;background:rgba(126,224,129,.16)}.ptbox .ch.bad{border-color:#ff6b8a;background:rgba(255,107,138,.14)}
+.ptdk{display:flex;justify-content:center;margin-top:10px}
+.ptrec{display:flex;align-items:center;gap:12px;padding:14px;border-radius:16px;background:rgba(255,210,63,.1);border:1px solid rgba(255,210,63,.4);margin:10px 0}.ptrec b{display:block;font-size:18px}.ptrec small{color:var(--muted,#b9b3d9)}
+.ptlist{list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:6px}.ptlist li{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:6px 10px;border-radius:12px;background:rgba(255,255,255,.04)}
+.ptlist li.fail{background:rgba(255,107,138,.08)}.ptlist li.none{opacity:.55}

@@ -1,0 +1,848 @@
+<title>Beepbloom</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Beepbloom เกมสั้น ๆ แข่งกับเพื่อนทุกวัน เล่น Daily Bloom ทายเพลงจากอีโมจิ ท้าเพื่อนด้วยโค้ดห้อง เล่นได้เลย ไม่ต้องสมัคร">
+<meta name="theme-color" content="#0D0F17">
+__HEAD__
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Mitr:wght@500;600&family=Anuphan:wght@400;500;600&family=Noto+Color+Emoji&display=swap">
+<style>
+/* Beepbloom · หน้าแรกโทนเข้ม (ชุด UI 2026-11) — ปาร์ตี้ บอร์ดเกม ฝึกภาษา · mobile-first */
+:root{
+  --bg:#0D0F17;--surface:#1B1D2B;--surface-hover:#292C40;--lime:#D6FF28;--blue:#2448FF;--lavender:#B993FF;--text:#F8F7FF;--muted:#BCBED0;--border:#696B86;--radius:24px;
+  --line:#2C2F45;--dim:#9EA1BA;--on-lime:#10120A;
+  /* ชื่อเดิมที่ส่วน "เกี่ยวกับ" / sheet / footer ใช้ */
+  --bg-primary:var(--bg);--bg-secondary:#121420;--surface-2:#22253A;--surface-3:#2A2D44;--text-primary:var(--text);--text-muted:var(--muted);--text-dim:var(--dim);
+  --accent-lime:var(--lime);--accent-cyan:var(--lime);--accent-purple:var(--lavender);--accent-yellow:#ffd23f;--fg:var(--text);--ink:var(--bg);--shelf:var(--surface);--shelf2:var(--surface-2);
+  --radius-lg:24px;--shadow-soft:0 12px 32px -16px rgba(0,0,0,.8);--dur:220ms;--ease-out:cubic-bezier(.22,1,.36,1);
+  --display:"Fredoka","Mitr","Leelawadee UI","Thonburi",system-ui,sans-serif;
+  --body:"Anuphan","Sarabun","Leelawadee UI","Thonburi",system-ui,sans-serif;
+  --emoji:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:16px}
+@media (min-width:900px){html{scroll-padding-top:84px}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.55;min-height:100vh;overflow-x:hidden;
+  background-image:radial-gradient(720px 520px at 100% 0%,rgba(185,147,255,.12),transparent 70%),radial-gradient(640px 480px at 0% 30%,rgba(36,72,255,.08),transparent 70%);background-repeat:no-repeat}
+a{color:inherit}
+button,input{font:inherit}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999px;top:8px;z-index:30;background:var(--lime);color:var(--on-lime);padding:10px 16px;border-radius:10px;font-weight:600}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--lavender);outline-offset:3px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ic{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sec{margin-top:48px}
+
+/* ---------- ปุ่ม ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid transparent;cursor:pointer;text-decoration:none;
+  font:600 17px/1.2 var(--display);color:var(--on-lime);background:var(--lime);transition:filter .15s,transform .1s}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn.ghost{background:var(--surface);color:var(--text);border-color:var(--border)}
+.btn.sm{min-height:48px;padding:0 20px;font-size:16px}
+.btn.block{display:flex;width:100%}
+.btn .e{font-family:var(--emoji);font-size:20px;line-height:1}
+.btn .play{width:18px;height:18px;fill:currentColor;stroke:none}
+.link{color:var(--lavender);font:600 15px var(--display);background:none;border:0;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 4px;white-space:nowrap;text-decoration:none;border-radius:8px}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- header ---------- */
+.top{position:relative;z-index:20;padding-top:env(safe-area-inset-top,0px);background:rgba(13,15,23,.9);border-bottom:1px solid transparent;transition:border-color var(--dur)}
+.top .wrap.top-in{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:56px}
+.brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;border-radius:12px;min-height:44px;margin-right:auto}
+.brand img{width:32px;height:32px;display:block}
+.brand b{font:700 20px/1 var(--display);color:var(--text);letter-spacing:-.01em}
+.brand b span{color:var(--lime)}
+.tools{display:flex;align-items:center;gap:8px}
+/* ปุ่มบนแถบบนตัวเล็กตามแบบ (34–36px) · พื้นที่แตะจริงขยายด้วย ::after ให้ถึง ~44px */
+.hit{position:relative}
+.hit::after{content:"";position:absolute;inset:-4px}
+.topnav{order:3;width:100%;display:flex;gap:4px;padding:4px 0 10px}
+.topnav a{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:0 13px;border-radius:999px;color:var(--text);font:500 14.5px var(--display);text-decoration:none;white-space:nowrap;transition:background var(--dur)}
+.topnav a:hover{background:var(--surface)}
+.topnav a[aria-current="page"]{background:var(--lime);color:var(--on-lime);font-weight:600}
+.topnav .ic{width:19px;height:19px}
+.iconbtn{display:grid;place-items:center;width:36px;height:36px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--text);cursor:pointer;padding:0}
+.iconbtn .ic{width:19px;height:19px}
+#snd[aria-pressed="true"] .ic-off,#snd[aria-pressed="false"] .ic-on{display:none}
+.tstreak{display:none;align-items:center;gap:5px;min-height:34px;padding:0 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font:600 14px var(--display);white-space:nowrap}
+.tstreak .e{font-family:var(--emoji);font-size:15px}
+.lang{display:flex;gap:2px;padding:2px;border-radius:999px;background:var(--surface);border:1px solid var(--border)}
+.lang button{position:relative;font:600 13px var(--display);color:var(--muted);background:none;border:0;border-radius:999px;min-height:30px;min-width:38px;padding:0 9px;cursor:pointer}
+.lang button::after{content:"";position:absolute;inset:-6px 0}
+.lang button[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+/* ปุ่มบันทึก/บัญชี (bb_auth.js) ให้ขนาดเท่าปุ่มอื่นบนแถบ */
+#acct .bbx-chip{position:relative;height:36px;padding:0 11px 0 4px;gap:5px;font-size:13px}
+#acct .bbx-chip .av{width:28px;height:28px;font-size:15px}
+#acct .bbx-chip::after{content:"";position:absolute;inset:-4px}
+@media (max-width:430px){#acct .bbx-chip{width:36px;max-width:36px;padding:0;justify-content:center}}
+@media (max-width:399px){.topnav{gap:2px}.topnav a{padding:0 11px;font-size:14px}.topnav .ic{display:none}}
+@media (max-width:380px){.top .wrap.top-in{gap:4px 6px}.brand{gap:6px}.brand b{font-size:18px}.tools{gap:6px}}
+@media (min-width:900px){
+  .top{position:sticky;top:0;background:rgba(13,15,23,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .top.scrolled{border-bottom-color:var(--line)}
+  .top .wrap.top-in{flex-wrap:nowrap;gap:10px;min-height:64px}
+  .brand{margin-right:0}
+  .topnav{order:0;width:auto;padding:0;margin:0 auto 0 20px;overflow:visible}
+  .tools{padding-left:14px;border-left:1px solid var(--line);margin-left:6px}
+  .tstreak:not([hidden]){display:inline-flex}
+}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-areas:"tx" "art" "act";gap:6px 32px;padding-top:12px}
+.hero-tx{grid-area:tx;min-width:0}
+.hero-art{grid-area:art;min-width:0}
+.hero-act{grid-area:act;min-width:0}
+.hero h1{margin:0;font:600 clamp(36px,9.6vw,46px)/1.14 var(--display);letter-spacing:-.01em}
+.hero h1 .l1,.hero h1 .l2{display:block}
+.hero h1 .l1{width:max-content;max-width:100%;position:relative}
+.rays{position:absolute;left:100%;top:-.08em;width:.82em;height:.66em;margin-left:.12em}
+.hero-sub{margin:12px 0 0;font:500 clamp(16px,4.2vw,20px)/1.5 var(--body);color:var(--text)}
+.hero-art img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+.hero-cta .solo{color:var(--text);font:600 16px var(--display);text-decoration:underline;text-decoration-color:var(--lavender);text-decoration-thickness:2px;text-underline-offset:6px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px;padding:0 2px}
+.hero-cta .solo:hover{color:var(--lavender)}
+.joinbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:18px}
+.joinbar label{font:600 16px var(--display)}
+.joinbar input{flex:1 1 140px;min-width:0;max-width:240px;min-height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:600 16px var(--body);letter-spacing:.08em;text-transform:uppercase}
+.joinbar input::placeholder{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:500}
+.joinbar input:focus{border-color:var(--lavender)}
+.joinbar .joinmsg{flex-basis:100%;margin:0}
+.joinmsg{font-size:14.5px;color:#FFB4C6;margin:0}
+.joinmsg:empty{display:none}
+.joinmsg.wait{color:var(--muted)}
+@media (min-width:720px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"tx art" "act art";align-items:center;padding-top:28px;row-gap:22px}
+  .hero-tx{align-self:end}.hero-act{align-self:start}
+  .hero h1{font-size:clamp(36px,4.6vw,60px)}
+  .hero-sub{font-size:clamp(17px,1.6vw,21px)}
+  .hero-art img{max-width:none}
+}
+@media (min-width:1100px){.hero{grid-template-columns:minmax(0,1fr) 600px}}
+@media (prefers-reduced-motion:no-preference){.hero-art img{animation:rise .5s var(--ease-out) both}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+
+/* ---------- เล่นต่อ (เฉพาะคนที่เคยเล่น) ---------- */
+.cont-sec{margin-top:28px}
+.cont-sec h2{margin:0 0 10px;font:600 18px var(--display);color:var(--muted)}
+.conts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.cont{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;padding:8px 14px 8px 8px;border-radius:18px;background:var(--surface);border:1px solid var(--line);text-decoration:none;min-height:64px;transition:border-color .2s}
+.cont:hover{border-color:var(--lavender)}
+.cont .art{width:96px;aspect-ratio:16/9;border-radius:10px;background:#171727;overflow:hidden}
+.cont .art img{width:100%;height:100%;object-fit:contain;display:block}
+.cont b{display:block;font:600 15px/1.25 var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cont small{display:block;color:var(--muted);font-size:13px}
+.bar{height:5px;border-radius:999px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--lime)}
+
+/* ---------- เล่นพร้อมกัน / ส่งคำท้า ---------- */
+.together{display:grid;gap:18px;margin-top:32px}
+.tg-col{min-width:0}
+.bigbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:58px;padding:0 20px;border-radius:999px;border:1px solid transparent;cursor:pointer;text-decoration:none;font:600 clamp(17px,4.4vw,20px)/1.2 var(--display);transition:filter .15s,transform .1s}
+.bigbtn:hover{filter:brightness(1.08)}
+.bigbtn:active{transform:translateY(1px)}
+.bigbtn .ic{width:28px;height:28px}
+.bigbtn.lime{background:var(--lime);color:var(--on-lime)}
+.bigbtn.dark{background:#2B2D40;color:var(--text);border-color:#43465F}
+.tg-col p{margin:8px 0 0;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.5}
+.tg-sep{display:none}
+@media (min-width:640px){.together{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px 28px;align-items:start}.tg-sep{display:block;width:1px;height:44px;margin-top:7px;background:var(--border)}}
+
+/* ---------- ค้นหา + หมวด ---------- */
+.finder{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.search{position:relative;flex:1 1 300px;min-width:0}
+.search .ic{position:absolute;left:18px;top:50%;margin-top:-11px;width:22px;height:22px;pointer-events:none}
+.search input{width:100%;min-height:52px;padding:0 18px 0 52px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:500 16px var(--body);-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{border-color:var(--lavender)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--text);font:500 15px var(--display);cursor:pointer;white-space:nowrap}
+.chips button:hover{background:var(--surface)}
+.chips button[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--on-lime);font-weight:600}
+@media (max-width:420px){.chips{gap:6px}.chips button{padding:0 11px;font-size:14px}}
+
+/* ---------- ชั้นเกม ---------- */
+.shelves{display:grid;gap:40px;margin-top:32px}
+.shelf-w{min-width:0;scroll-margin-top:16px}
+.shelf-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.shelf-h h3{display:flex;align-items:center;gap:10px;margin:0;min-width:0;font:600 clamp(20px,5vw,28px)/1.25 var(--display)}
+.shelf-h h3:focus{outline:0}
+.sh-deco{width:44px;height:44px;object-fit:contain;flex:none}
+.shelf-h .link{flex:none}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+@media (min-width:560px){.cgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 16px}}
+@media (min-width:1024px){.cgrid{gap:26px 22px}}
+.gcard{display:flex;flex-direction:column;gap:10px;min-width:0;color:var(--text);text-decoration:none;border-radius:18px}
+.gcard .cv{display:block;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#171727;border:1px solid #2E3047;transition:border-color .2s,box-shadow .25s,transform .2s}
+.gcard .cov{display:block;width:100%;height:100%;object-fit:contain}
+.gcard .cov.em{display:grid;place-items:center;font:44px/1 var(--emoji)}
+.gcard:hover .cv{border-color:var(--lavender);box-shadow:0 12px 30px -14px rgba(185,147,255,.7);transform:translateY(-2px)}
+.gcard h4{margin:0;font:600 15px/1.3 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.gcard p{margin:3px 0 0;color:var(--muted);font-size:13.5px;line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+@media (min-width:720px){.gcard h4{font-size:17px}.gcard p{font-size:14.5px}}
+.langrow{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin:18px 0 0}
+.langrow b{font:600 15px var(--display);margin-right:4px}
+.langrow a{color:var(--lavender);font-size:15px;text-decoration:underline;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center;padding:0 2px;border-radius:6px}
+.langrow a:hover{color:var(--text)}
+.langrow i{font-style:normal;color:var(--border)}
+.empty{margin:0;padding:22px;border-radius:18px;background:var(--surface);color:var(--muted);text-align:center}
+
+/* ---------- ชาเลนจ์ประจำวัน ---------- */
+.daily{position:relative;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px 16px;padding:18px;border-radius:var(--radius);background:linear-gradient(110deg,#30264F,#49376E);border:1px solid rgba(185,147,255,.28)}
+.daily>*{position:relative;z-index:1}
+.daily .d-deco{width:72px;height:72px;object-fit:contain}
+.daily h2{margin:0;font:600 clamp(20px,5vw,30px)/1.25 var(--display)}
+.daily p{margin:4px 0 0;color:#ECE6FA;font-size:clamp(15px,3.8vw,19px)}
+.daily .btn{grid-column:1/-1;justify-self:start}
+.daily .rib{position:absolute;z-index:0;right:-30px;bottom:-26px;width:300px;max-width:80%;height:auto;opacity:.5;pointer-events:none}
+@media (min-width:720px){.daily{grid-template-columns:auto minmax(0,1fr) auto;gap:16px 26px;padding:20px 34px}.daily .btn{grid-column:auto}.daily .d-deco{width:96px;height:96px}}
+
+/* ---------- วิธีเล่น ---------- */
+.h2i{display:flex;align-items:center;gap:12px;margin:0;font:600 clamp(22px,5.4vw,30px)/1.25 var(--display)}
+.h2i .ic{width:34px;height:34px}
+.how>p{margin:6px 0 0;color:var(--muted)}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:40px}
+.steps li{position:relative;display:grid;justify-items:center;text-align:center;gap:6px;padding:22px 18px 20px;border-radius:20px;background:var(--surface);border:1px solid #34374F}
+.steps .n{position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lavender);color:#140B2A;font:700 15px var(--display)}
+.steps .ic{width:40px;height:40px}
+.steps b{font:600 18px/1.3 var(--display)}
+.steps small{color:var(--muted);font-size:14.5px;line-height:1.5;max-width:30ch}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-34px;width:28px;height:28px;margin-left:-14px;transform:rotate(90deg);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F8F7FF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12h18m-7-7 7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat}
+@media (min-width:720px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}.steps li:not(:last-child)::after{left:auto;right:-38px;bottom:auto;top:50%;margin:-14px 0 0;transform:none}}
+
+/* ---------- FAQ ---------- */
+.faq #faqlist{margin-top:14px;border-top:1px solid var(--border)}
+.faq details{border-bottom:1px solid var(--border)}
+.faq summary{cursor:pointer;list-style:none;font:500 17px/1.4 var(--display);padding:15px 50px 15px 14px;position:relative;min-height:44px;border-radius:8px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:14px;top:50%;width:22px;height:22px;margin-top:-11px;transition:transform var(--dur);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B993FF' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 4v16M4 12h16'/%3E%3C/svg%3E") center/contain no-repeat}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 14px 16px;color:var(--muted)}
+.more{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;min-height:44px;margin-top:12px;border-radius:14px;border:1px dashed var(--border);background:none;color:var(--muted);font:600 14.5px var(--display);cursor:pointer}
+.more:hover{color:var(--text);border-color:var(--lavender)}
+.more[hidden]{display:none}
+
+/* ---------- ส่วนท้าย ---------- */
+.sitefoot{margin-top:56px;border-top:1px solid var(--line);background:#0A0B12;color:var(--muted);font-size:14.5px;line-height:1.6}
+.hf{display:grid;gap:22px;padding-top:30px;padding-bottom:24px}
+.hf-brand p{margin:8px 0 0}
+.hf-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hf-cols h2{margin:0 0 2px;font:600 16px var(--display);color:var(--text)}
+.hf-cols ul{list-style:none;margin:0;padding:0}
+.hf-cols a{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none;border-radius:6px;line-height:1.3}
+.hf-cols a:hover{color:var(--text);text-decoration:underline}
+.hf-bot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px}
+@media (min-width:760px){.hf{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);column-gap:40px}.hf-cols{padding-left:40px;border-left:1px solid var(--line)}}
+
+/* ---------- sheet ดวลกับเพื่อน (คำท้า) ---------- */
+.ovl{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;background:rgba(4,5,12,.72);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.ovl[hidden]{display:none}
+.sheet{width:min(100%,520px);max-height:calc(100dvh - 16px);overflow:auto;overscroll-behavior:contain;padding:10px 18px calc(18px + env(safe-area-inset-bottom,0px));border-radius:28px 28px 0 0;
+  background:linear-gradient(180deg,#22253A,var(--surface));border:1px solid var(--line);border-bottom:0;box-shadow:0 -20px 60px -20px rgba(0,0,0,.95);display:grid;gap:14px}
+@media (min-width:700px){.ovl{align-items:center}.sheet{border-radius:28px;border-bottom:1px solid var(--line)}}
+@media (prefers-reduced-motion:no-preference){.ovl:not([hidden]) .sheet{animation:up .25s var(--ease-out)}@keyframes up{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}}
+.grab{width:44px;height:5px;border-radius:9px;background:rgba(255,255,255,.25);justify-self:center}
+.sh-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sh-h h2{font:600 21px var(--display);margin:0}
+.x{width:44px;height:44px;border-radius:999px;border:0;background:var(--surface-3);color:var(--text);font-size:20px;cursor:pointer}
+.sh-lbl{font:600 13px var(--display);letter-spacing:.04em;color:var(--dim);margin:0 0 -4px}
+.fsheet{width:min(100%,920px);max-height:min(88dvh,calc(100dvh - 16px));overflow:hidden;display:flex;flex-direction:column;gap:0;padding:0}
+.fs-top{padding:10px 18px 8px;display:grid;gap:8px;border-bottom:1px solid var(--line)}
+.fs-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:12px 18px 16px;display:grid;gap:10px;align-content:start}
+.fs-body .hint{font-size:13.5px;color:var(--muted)}
+.fs-body .sh-lbl{margin:6px 0 0}
+.fs-foot{padding:12px 18px calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--surface);display:grid;gap:10px}
+.fs-foot form{display:grid;gap:6px}
+.fs-foot .sh-lbl{margin:0}
+.fs-foot .joinrow input{min-height:46px;font-size:18px}
+.fs-foot .joinrow .btn{min-height:46px}
+.fs-inv{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.fs-inv .btn{min-height:44px;font-size:15px;padding:0 18px}
+.fs-inv .hint:empty{display:none}
+@media (min-width:760px){.fs-foot{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;column-gap:20px}.fs-inv{justify-content:flex-end}}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:8px}
+@media (min-width:700px){.tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}}
+.tile{display:grid;gap:5px;align-content:start;height:100%;padding:5px 5px 7px;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--text);transition:border-color .2s}
+.tile:hover{border-color:var(--lavender)}
+.tile .th{display:grid;place-items:center;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#171727;font:24px/1 var(--emoji)}
+.tile .th img{width:100%;height:100%;object-fit:contain;display:block}
+.tile b{font:600 12.5px/1.25 var(--display);padding:0 3px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+@media (min-width:700px){.tile b{font-size:13.5px}}
+.joinrow{display:flex;gap:8px}
+.joinrow input{flex:1 1 0;width:100%;min-width:0;min-height:52px;font:600 20px var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--text);background:var(--bg-secondary);border:1.5px solid var(--border);border-radius:16px;padding:10px 14px;outline:0}
+.joinrow input:focus{border-color:var(--lavender);box-shadow:0 0 0 3px rgba(185,147,255,.3)}
+.joinrow input::placeholder{color:var(--dim);letter-spacing:.1em}
+.joinrow .btn{min-height:52px;padding:0 20px;font-size:16px;flex:none}
+.hint{font-size:13px;color:var(--dim);margin:0}
+#joinmsg{margin-top:6px}
+
+/* ---------- เลือกชาเลนจ์วันนี้ (dialog) ---------- */
+.dsheet{width:min(100%,680px)}
+.dl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:640px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dl a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:center;padding:8px 12px 8px 8px;border-radius:16px;background:var(--surface);border:1px solid var(--line);text-decoration:none;min-height:66px;height:100%;transition:border-color .2s}
+.dl a:hover{border-color:var(--lavender)}
+.dl a.rec{border-color:rgba(214,255,40,.65)}
+.dl .th{width:88px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#171727;display:grid;place-items:center;font:26px/1 var(--emoji)}
+.dl .th img{width:100%;height:100%;object-fit:contain;display:block}
+.dl b{display:block;font:600 15px/1.25 var(--display)}
+.dl small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.dst{display:inline-block;margin-top:5px;font:600 12px/1.4 var(--display);padding:1px 9px;border-radius:999px;background:#2E2A12;color:#E9F79A}
+.dst.done{background:#173a2f;color:#7ff0bd}
+.dst.rec{background:var(--lime);color:var(--on-lime)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+
+<a class="skip" href="#main" data-i="skip"></a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="__LINK_HOME__" aria-label="Beepbloom"><img src="__MARK96__" alt="" width="36" height="36"><b>Beep<span>bloom</span></b></a>
+    <nav class="topnav" data-t-aria="navAria">
+      <a class="hit" href="#top" aria-current="page"><span data-i="navHome"></span></a>
+      <a class="hit" href="#games"><span data-i="navGames"></span></a>
+      <a class="hit" href="#together"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 6h10c3 0 5 11 4 12s-4-2-5-3H8c-1 1-4 4-5 3S4 6 7 6Z M8 9v5m-2.5-2.5h5"/><circle cx="16" cy="10" r=".6"/><circle cx="18" cy="13" r=".6"/></svg><span data-i="navFriends"></span></a>
+      <a class="hit" href="/profile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="3.5"/><path d="M4 21v-3a8 6 0 0 1 16 0v3Z"/></svg><span data-i="navMe"></span></a>
+    </nav>
+    <div class="tools">
+      <span class="tstreak" id="top-st" hidden><span class="e" aria-hidden="true">🔥</span><span id="top-st-n"></span></span>
+      <span id="acct"></span>
+      <button type="button" class="iconbtn hit" id="snd" aria-pressed="true"><svg class="ic ic-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9h4l5-5v16l-5-5H3Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><svg class="ic ic-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9h4l5-5v16l-5-5H3Zm13 0 5 6m0-6-5 6"/></svg></button>
+      <div class="lang" role="group" aria-label="Language / ภาษา">
+        <button type="button" id="lg-th" data-lg="th" lang="th" aria-pressed="true">TH</button>
+        <button type="button" id="lg-en" data-lg="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1) hero: หัวเรื่อง + ปุ่มสร้างห้อง/เล่นคนเดียว + กรอกรหัสห้อง -->
+  <section class="hero wrap" aria-labelledby="h1">
+    <div class="hero-tx">
+      <h1 id="h1"><span class="l1"><span data-i="h1a"></span><svg class="rays" viewBox="0 0 100 80" aria-hidden="true" focusable="false"><g fill="none" stroke="#D6FF28" stroke-width="10" stroke-linecap="round"><path d="m20 40 10-30m12 40 27-23m-17 40 35-2"/></g></svg></span> <span class="l2" data-i="h1b"></span></h1>
+      <p class="hero-sub" data-i="heroSub"></p>
+    </div>
+    <div class="hero-art"><img src="__HOME_hero-1200__" srcset="__HOME_hero-720__ 720w, __HOME_hero-1200__ 1200w" sizes="(min-width:1100px) 600px, (min-width:720px) 48vw, min(440px, 100vw)" width="1200" height="800" alt="" data-t-alt="heroAlt" fetchpriority="high" decoding="async"></div>
+    <div class="hero-act">
+      <div class="hero-cta">
+        <a class="btn" href="#sh-party"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i="ctaRoom"></span></a>
+        <a class="solo" href="#sh-learn" data-i="ctaSolo"></a>
+      </div>
+      <form class="joinbar" id="hjoin" autocomplete="off" novalidate>
+        <label for="hcode" data-i="codeLbl"></label>
+        <input id="hcode" type="text" maxlength="7" inputmode="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="รหัสห้อง 6 ตัว" data-t-ph="codePh" aria-describedby="hmsg">
+        <button class="btn sm" type="submit" data-i="joinBtn"></button>
+        <p class="joinmsg" id="hmsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- เล่นต่อจากครั้งก่อน (แสดงเฉพาะคนที่มีความคืบหน้า) -->
+  <section class="wrap cont-sec" id="cont-sec" aria-labelledby="cont-h" hidden>
+    <h2 id="cont-h" data-i="contH"></h2>
+    <div class="conts" id="conts"></div>
+  </section>
+
+  <!-- 2) เล่นพร้อมกัน (ห้องเรียลไทม์) / ส่งคำท้า (ดวลควิซ เล่นเมื่อว่าง) -->
+  <section class="wrap together" id="together" aria-labelledby="tg-h">
+    <h2 class="sr-only" id="tg-h" data-i="tgH"></h2>
+    <div class="tg-col">
+      <a class="bigbtn lime" href="#sh-party"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 6h10c3 0 5 11 4 12s-4-2-5-3H8c-1 1-4 4-5 3S4 6 7 6Z M8 9v5m-2.5-2.5h5"/><circle cx="16" cy="10" r=".6"/><circle cx="18" cy="13" r=".6"/></svg><span data-i="tgLive"></span></a>
+      <p data-i="tgLiveP"></p>
+    </div>
+    <span class="tg-sep" aria-hidden="true"></span>
+    <div class="tg-col">
+      <button class="bigbtn dark" type="button" id="fr-open" aria-haspopup="dialog" aria-controls="fsheet"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span data-i="tgAsync"></span></button>
+      <p data-i="tgAsyncP"></p>
+    </div>
+  </section>
+
+  <!-- 3) ค้นหา + หมวด + ชั้นเกม -->
+  <section class="sec wrap" id="games" aria-labelledby="games-h">
+    <h2 class="sr-only" id="games-h" data-i="gamesH"></h2>
+    <div class="finder">
+      <div class="search" role="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="q" data-i="searchLbl"></label><input id="q" type="search" placeholder="อยากเล่นเกมอะไร?" data-t-ph="searchPh" autocomplete="off" enterkeyhint="search"></div>
+      <div class="chips" id="filters" role="group" data-t-aria="catAria"></div>
+    </div>
+    <p class="sr-only" id="q-live" aria-live="polite"></p>
+    <div class="shelves" id="shelves"></div>
+  </section>
+
+  <!-- 4) ชาเลนจ์ประจำวัน -->
+  <section class="sec wrap" aria-labelledby="daily-h">
+    <div class="daily">
+      <img class="rib" src="__HOME_deco-ribbon__" alt="" width="240" height="84" loading="lazy" decoding="async">
+      <img class="d-deco" src="__HOME_deco-calendar__" alt="" width="96" height="98" loading="lazy" decoding="async">
+      <div><h2 id="daily-h" data-i="dailyH"></h2><p data-i="dailyP"></p></div>
+      <a class="btn" id="daily-a" aria-haspopup="dialog" aria-controls="dsheet" href="__LINK_EN__#/daily"><svg class="play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i="dailyCta"></span></a>
+    </div>
+  </section>
+
+  <!-- 5) วิธีเล่น (ห้องเรียลไทม์) -->
+  <section class="sec wrap how" id="how" aria-labelledby="how-h">
+    <h2 class="h2i" id="how-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 6h10c3 0 5 11 4 12s-4-2-5-3H8c-1 1-4 4-5 3S4 6 7 6Z M8 9v5m-2.5-2.5h5"/><circle cx="16" cy="10" r=".6"/><circle cx="18" cy="13" r=".6"/></svg><span data-i="howH"></span></h2>
+    <p data-i="howP"></p>
+    <ol class="steps">
+      <li><span class="n" aria-hidden="true">1</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 6h10c3 0 5 11 4 12s-4-2-5-3H8c-1 1-4 4-5 3S4 6 7 6Z M8 9v5m-2.5-2.5h5"/><circle cx="16" cy="10" r=".6"/><circle cx="18" cy="13" r=".6"/></svg><b data-i="st1"></b><small data-i="st1p"></small></li>
+      <li><span class="n" aria-hidden="true">2</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="19" cy="19" r="3"/><path d="m8 11 8-5m-8 7 8 5"/></svg><b data-i="st2"></b><small data-i="st2p"></small></li>
+      <li><span class="n" aria-hidden="true">3</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="7" r="3"/><path d="M2 21v-3a7 6 0 0 1 14 0v3ZM17 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5"/></svg><b data-i="st3"></b><small data-i="st3p"></small></li>
+    </ol>
+  </section>
+
+  <!-- 6) ก่อนเริ่มเล่น (FAQ) -->
+  <section class="sec wrap faq" id="faq" aria-labelledby="faq-h">
+    <h2 class="h2i" id="faq-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9 8a3 3 0 1 1 4 3c-1 .5-1 1-1 2m0 4v.1"/></svg><span data-i="faqH"></span></h2>
+    <div id="faqlist"></div>
+    <button class="more faq-tg" type="button" id="faq-tg" aria-expanded="false" aria-controls="faq-more"></button>
+  </section>
+</main>
+
+<div class="ovl" id="fsheet" hidden role="dialog" aria-modal="true" aria-labelledby="fs-h" aria-describedby="fs-p">
+  <div class="sheet fsheet" role="document">
+    <div class="fs-top">
+      <span class="grab" aria-hidden="true"></span>
+      <div class="sh-h"><h2 id="fs-h" data-i="frH"></h2><button class="x" type="button" id="fs-x" data-t-aria="close">✕</button></div>
+    </div>
+    <div class="fs-body">
+      <p class="hint" id="fs-p" data-i="frS"></p>
+      <h3 class="sh-lbl" id="fs-q" data-i="mkLbl"></h3>
+      <ul class="tiles" id="qopts" aria-labelledby="fs-q"></ul>
+      <h3 class="sh-lbl" id="fs-l" data-i="mkLbl2"></h3>
+      <ul class="tiles" id="popts" aria-labelledby="fs-l"></ul>
+    </div>
+    <div class="fs-foot">
+      <form id="joinform" autocomplete="off" novalidate>
+        <label class="sh-lbl" for="joincode" data-i="joinH"></label>
+        <div class="joinrow"><input id="joincode" type="text" maxlength="7" inputmode="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="BEE-582" aria-describedby="joinhint joinmsg"><button class="btn" type="submit" data-i="joinBtn"></button></div>
+        <p class="hint sr-only" id="joinhint" data-i="joinP"></p>
+        <p class="joinmsg" id="joinmsg" role="status" aria-live="polite"></p>
+      </form>
+      <div class="fs-inv"><button class="btn ghost" type="button" id="invite"><span class="e" aria-hidden="true">🔗</span><span data-i="invBtn"></span></button><p class="hint" id="invmsg" role="status"></p></div>
+    </div>
+  </div>
+</div>
+
+<div class="ovl" id="dsheet" hidden role="dialog" aria-modal="true" aria-labelledby="ds-h" aria-describedby="ds-p">
+  <div class="sheet dsheet" role="document">
+    <span class="grab" aria-hidden="true"></span>
+    <div class="sh-h"><h2 id="ds-h" data-i="dsH"></h2><button class="x" type="button" id="ds-x" data-t-aria="close">✕</button></div>
+    <p class="hint" id="ds-p" data-i="dsP"></p>
+    <ul class="dl" id="dl"></ul>
+  </div>
+</div>
+
+<footer class="sitefoot">  <div class="wrap hf">
+    <div class="hf-brand">
+      <a class="brand" href="__LINK_HOME__" aria-label="Beepbloom"><img src="__MARK96__" alt="" width="36" height="36" loading="lazy"><b>Beep<span>bloom</span></b></a>
+      <p data-i="footTag"></p>
+    </div>
+    <nav class="hf-cols" data-t-aria="footAria">
+      <div><h2 data-i="fGames"></h2><ul><li><a href="#sh-party" data-i="catParty"></a></li><li><a href="#sh-board" data-i="catBoard"></a></li><li><a href="#sh-learn" data-i="catLearn"></a></li></ul></div>
+      <div><h2 data-i="fHelp"></h2><ul><li><a href="#how" data-i="fHow"></a></li><li><a href="#faq" data-i="fFaq"></a></li></ul></div>
+      <div><h2 data-i="fInfo"></h2><ul><li><a href="__LINK_PRIVACY__" data-i="fPriv"></a></li><li><a href="/terms" data-i="fTerms"></a></li><li><a href="__LINK_PRIVACY__#delete-data" data-i="fDel"></a></li></ul></div>
+    </nav>
+    <div class="hf-bot">
+      <span>© <span id="yr">2026</span> Beepbloom</span>
+      <div class="lang" role="group" aria-label="Language / ภาษา">
+        <button type="button" data-lg="th" lang="th" aria-pressed="true">TH</button>
+        <button type="button" data-lg="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+__BBLEVEL__
+(()=>{"use strict";
+const FIGAME="__LINK_FI__",FRGAME="__LINK_FR__",WLGAME="__LINK_WL__",WWGAME="__LINK_WW__",PDGAME="__LINK_PD__",PSGAME="__LINK_PS__",SVGAME="__LINK_SV__",CCGAME="__LINK_CC__",KEGAME="__LINK_KE__",PKGAME="__LINK_PK__",TWGAME="__LINK_TW__",KGGAME="__LINK_KG__",BNGAME="__LINK_BN__",CKGAME="__LINK_CK__",FPGAME="__LINK_FP__",WHGAME="__LINK_WH__",MMGAME="__LINK_MM__",SITE_MODE="__SITE_MODE__",TYGAME="__LINK_TY__",PCGAME="__LINK_PC__",YUEGAME="__LINK_YUE__",TQGAME="__LINK_TQ__",DDGAME="__LINK_DD__",GAME="__LINK_GAME__",GLGAME="__LINK_GL__",DFGAME="__LINK_DF__",JPGAME="__LINK_JP__",NJGAME="__LINK_NJ__",TKGAME="__LINK_TK__",TKN=__TK_N__,HSKGAME="__LINK_HSK__",HSKN=__HSK_NW__,ENGAME="__LINK_EN__",ENN=__EN_NW__,ARGAME="__LINK_AR__",ARN=__AR_NW__,NJN=__NJ_N__,JPN=__JP_NW__,DFN=__DF_NF__,COV=__COVERS__,MARK="__MARK96__",SITE="__SITE__";
+const GL=__GLSUM__,UNITN=__UNITN__;   // สรุปเกาะ/ด่านของ Grand Line (สร้างตอน build · ไม่โหลดฐานคำถาม)
+const GAMES=[
+ {id:"grandline",href:GLGAME,status:"live",cats:["trending","anime","trivia","fast"],em:"❓",cls:"a-gl",mins:3,
+  th:{t:"WHO AM I? Grand Line",d:"อ่านคำใบ้ทีละขั้น แล้วเดาให้ไวว่าเป็นใคร ยิ่งใช้คำใบ้น้อย ค่าหัวยิ่งพุ่ง! (เกมแฟนเมด)"},en:{t:"WHO AM I? Grand Line",d:"Read the clues, call the character. Fewer hints, bigger Bounty! (Fan-made)"}},
+ {id:"devilfruit",href:DFGAME,status:"live",cats:["trending","anime","trivia","fast"],em:"🍇🧪❓",cls:"a-df",mins:3,
+  th:{t:"DEVIL FRUIT LAB",d:`ส่องคำใบ้ ไขปริศนาผลปีศาจ แล้วเก็บให้ครบ ${DFN} ผลใน Fruit Dex (เกมแฟนเมด)`},en:{t:"DEVIL FRUIT LAB",d:`Crack Devil Fruit mysteries clue by clue and complete a ${DFN}-fruit Dex. (Fan-made)`}},
+ {id:"jlpt",href:JPGAME,status:"live",cats:["trending","learn","fast"],em:"🌱あ語",cls:"a-df",mins:2,
+  th:{t:"JLPT JAPANESE QUIZ",d:`ฝึกศัพท์ญี่ปุ่น N5 ถึง N1 กว่า ${JPN} คำ มีคำแปลไทย เสียงอ่าน และศัพท์ประจำวัน เล่นเพลินจนจำได้เอง`},en:{t:"JLPT JAPANESE QUIZ",d:`Learn ${JPN}+ Japanese words from N5 to N1 with Thai meanings, audio and a daily set. Play until they stick.`}},
+ {id:"english",href:ENGAME,status:"live",cats:["trending","learn","fast"],em:"🇬🇧Aa",cls:"a-df",mins:3,
+  th:{t:"ENGLISH QUIZ",d:`ฝึกอังกฤษตั้งแต่ A1 ถึง C2 ทั้งศัพท์กว่า ${ENN} คำ ไวยากรณ์ และบทสนทนา มีคำแปลไทย เสียงอ่าน และเฉลยอธิบายทุกข้อ`},en:{t:"ENGLISH QUIZ",d:`Practise English from A1 to C2: ${ENN}+ words, grammar and dialogues with Thai meanings, audio and an explanation for every question.`}},
+ {id:"arabic",href:ARGAME,status:"live",cats:["trending","learn","fast"],em:"🌙أب",cls:"a-df",mins:3,
+  th:{t:"ARABIC QUIZ",d:`ฝึกภาษาอาหรับตั้งแต่ศูนย์ อักษร 28 ตัว สระ และการอ่าน ต่อด้วยศัพท์กว่า ${ARN} คำ มีคำอ่านไทย คำแปล และเสียงอ่าน`},en:{t:"ARABIC QUIZ",d:`Learn Arabic from zero: the 28 letters, vowel marks and reading, then ${ARN}+ words with transliteration, meanings and audio.`}},
+ {id:"hsk",href:HSKGAME,status:"live",cats:["trending","learn","fast"],em:"🀄汉字",cls:"a-df",mins:2,
+  th:{t:"NEW HSK VOCAB QUIZ",d:`ท่องศัพท์จีน HSK 1 ถึง 9 กว่า ${HSKN} คำ มีคำแปลไทย พินอิน เสียงอ่าน และข้อฟังเสียง วันละนิดจำได้จริง`},en:{t:"NEW HSK VOCAB QUIZ",d:`Learn ${HSKN}+ Chinese words from HSK 1 to 9 with Thai meanings, pinyin, audio and listening questions. A little a day and it sticks.`}},
+ {id:"ninja",href:NJGAME,status:"live",cats:["trending","anime","trivia","fast"],em:"🌀📜❓",cls:"a-df",mins:3,
+  th:{t:"NINJA QUIZ",d:`ควิซโลกนินจาจากนารูโตะ ${NJN}+ ข้อ ไล่ภารกิจ D ถึง A เส้นทางนินจา 25 ด่าน กันสปอยล์ได้ (เกมแฟนเมด)`},en:{t:"NINJA QUIZ",d:`${NJN}+ ninja-world questions from Naruto. Clear D to A missions and a 25-stage story path, spoiler-safe. (Fan-made)`}},
+ {id:"thaiknow",href:TKGAME,status:"live",cats:["trending","learn","trivia"],em:"🛕🧠❓",cls:"a-df",mins:4,
+  th:{t:"คนไทยแท้ต้องตอบได้",d:`ควิซความรู้รอบตัวไทยสุดหิน${TKN?` ${TKN}+ ข้อ`:""} ภาษา อาหาร ประเพณี ภูมิศาสตร์ ประวัติศาสตร์ วรรณคดี ตำนานพื้นบ้าน ทุกข้อมีเฉลยและที่มา คุณไทยแท้กี่เปอร์เซ็นต์?`},en:{t:"THAI KNOW-IT-ALL",d:`Hard, funny Thai trivia${TKN?` (${TKN}+ questions)`:""} on language, food, customs, geography, history, literature and folklore, with sources for every answer. Questions are in Thai.`}},
+ {id:"song",href:GAME+"?mode=classic",status:"live",cats:["trending","music","emoji"],em:"🎤🎶❓",cls:"a-song",mins:2,
+  th:{t:"ทายเพลงจากอีโมจิ",d:"อีโมจิไม่กี่ตัว ทายออกไหมว่าเพลงอะไร? มีทั้งไทยและสากล เลือกยุคได้ตามใจ"},en:{t:"Emoji Song",d:"A few emoji, one hit song. Can you name it? Thai and global tracks from any era."}},
+ {id:"speed",href:GAME+"?mode=speed",status:"live",cats:["trending","music","fast"],em:"⚡⏱️",cls:"a-speed",mins:1,
+  th:{t:"Speed Bloom",d:"60 วินาที ตอบรัว ๆ ยิ่งถูกติดกัน คะแนนยิ่งคูณ!"},en:{t:"Speed Bloom",d:"60 seconds of rapid-fire guessing. Keep the streak, multiply the points!"}},
+ {id:"movie",status:"soon",cats:["trending","movies","emoji"],em:"🎬🍿🤔",cls:"a-movie",mins:2,
+  th:{t:"ทายหนังจากอีโมจิ",d:"หนังไทย ฮอลลีวูด ซีรีส์ดัง เล่าด้วยอีโมจิ ดูออกไหมว่าเรื่องอะไร?"},en:{t:"Movie Emoji",d:"Blockbusters, Thai films and binge-worthy series, all told in emoji."}},
+ {id:"trivia",status:"soon",cats:["trending","trivia","fast"],em:"🧠⚡",cls:"a-trivia",mins:2,
+  th:{t:"Fast Trivia",d:"คำถามรอบตัวสั้น ๆ ยิ่งตอบไว คะแนนยิ่งเยอะ"},en:{t:"Fast Trivia",d:"Quick-fire trivia. The faster you answer, the more you score."}},
+ {id:"spot",status:"soon",cats:["fast"],em:"👀🔍",cls:"a-spot",mins:1,
+  th:{t:"Spot It",d:"ตาไวแค่ไหน? หาจุดต่างให้เจอก่อนเพื่อน"},en:{t:"Spot It",d:"Sharp eyes? Find the odd one out before your friends do."}},
+ {id:"province",status:"soon",cats:["trivia"],em:"🗺️🐘🏯",cls:"a-prov",mins:3,
+  th:{t:"ทายจังหวัดไทย",d:"ดูของกิน ของดี และแลนด์มาร์ก แล้วทายว่าจังหวัดไหน"},en:{t:"Guess the Province",d:"Food, landmarks, local gems. Which Thai province is it?"}},
+ {id:"typing",href:TYGAME,status:"live",cats:["trending","learn","fast"],em:"⌨️🌱",cls:"a-type",mins:2,
+  th:{t:"TYPING SPROUT",d:"ฝึกพิมพ์ดีดไทยและอังกฤษทีละปุ่ม มีแป้นพิมพ์บอกนิ้ว แล้วลุยเกมงอกไว พิมพ์คำที่ร่วงลงมาให้ทันก่อนตกดิน"},en:{t:"TYPING SPROUT",d:"Learn Thai and English touch typing key by key with a finger guide, then race falling words in Sprout Rush."}},
+ {id:"cantonese",href:YUEGAME,status:"live",cats:["trending","learn","fast"],em:"🏮粵",cls:"a-df",mins:3,
+  th:{t:"CANTONESE QUIZ",d:"ฝึกภาษาจีนกวางตุ้งแบบฮ่องกง เริ่มจาก Jyutping และวรรณยุกต์ 6 เสียง แล้วต่อด้วยคำศัพท์ใช้จริง พร้อมคำอ่านไทยและเสียงอ่าน"},en:{t:"CANTONESE QUIZ",d:"Learn Hong Kong Cantonese: start with Jyutping and the six tones, then everyday words with Thai readings and audio."}},
+ {id:"thai",href:TQGAME,status:"live",cats:["trending","learn","fast"],em:"🐘ก",cls:"a-df",mins:3,
+  th:{t:"THAI QUIZ",d:"เกมฝึกภาษาไทยสำหรับชาวต่างชาติ เริ่มจากพยัญชนะ 44 ตัว สระ และวรรณยุกต์ แล้วต่อด้วยคำศัพท์ใช้จริง พร้อมคำอ่าน เสียงอ่าน และความหมาย 4 ภาษา"},en:{t:"THAI QUIZ",d:"Learn Thai: the 44 consonants, vowels and tone rules, then everyday words with romanization, audio and meanings in English, Chinese, Japanese and Korean."}},
+ {id:"deskduel",href:DDGAME,status:"live",cats:["party"],em:"🏢⚔️",cls:"a-party",mins:12,
+  th:{t:"DESK DUEL",d:"เกมปาร์ตี้ออฟฟิศ ทุกคนเข้าห้องด้วยมือถือ เปิดจอใหญ่โชว์คำถามและอันดับ มีให้เลือก 10 เกม: จำโต๊ะ จับผิดโต๊ะ คิดต่าง เลขไม่ซ้ำ เสียงส่วนใหญ่ กะจำนวน นาฬิกาในใจ ประมูลลับ ตกปลาเสี่ยงดวง และเป่ายิ้งฉุบเอาตัวรอด"},en:{t:"DESK DUEL",d:"The office party game: everyone joins on their phone while the big screen shows questions and rankings. Pick from 10 games: spot the missing item, what changed, think different, lowest unique number, majority rules, closest guess, inner clock, secret bid, lucky catch and rock-paper-scissors survival."}},
+ {id:"luckycatch",href:FIGAME,status:"live",cats:["party","fast"],em:"🎣🌊",cls:"a-party",mins:5,
+  th:{t:"ตกปลาเสี่ยงดวง",d:"ทุกคนลงเรือลำเดียวกัน จะตกปลาต่อหรือรีบกลับฝั่งก่อนเรือล่ม? เกมปาร์ตี้วัดดวง เล่นพร้อมกันบนมือถือ 2–40 คน"},en:{t:"Lucky Catch",d:"Everyone's in one boat. Keep fishing or head home before it sinks? A push-your-luck party game for 2–40 players on their phones."}},
+ {id:"wholied",href:WLGAME,status:"live",cats:["board"],em:"🕵️🔦",cls:"a-party",mins:25,
+   th:{t:"WHO LIED? ใครโกหก?",d:"เกมสืบสวนคดีฆาตกรรมและบลัฟ มีคนร้ายแฝงอยู่ในวง ทุกคนได้หลักฐานไม่เหมือนกัน คุยกันจับคำโกหก แล้วชี้ตัวพร้อมหลักฐาน 2 ชิ้น เล่นบนมือถือ 4–12 คน"},en:{t:"WHO LIED?",d:"A murder-mystery bluffing game: a culprit hides among you and everyone holds different evidence. Talk, catch the lie, and name the culprit with two linked clues. 4–12 players."}},
+ {id:"werewolf",href:WWGAME,status:"live",cats:["board"],em:"🐺🌕",cls:"a-party",mins:30,
+   th:{t:"ใครคือหมาป่า",d:"เกมหมาป่าบนมือถือ แอปเป็นผู้ดำเนินเกมให้ กลางคืนหมาป่าแอบเลือกเหยื่อ กลางวันเสนอชื่อ แก้ตัว แล้วโหวตลับ มีผู้หยั่งรู้ แม่มด นายพราน คิวปิด เล่นพร้อมกัน 5–20 คน"},en:{t:"WHO'S THE WOLF?",d:"A werewolf party game where the app is the moderator: wolves pick a victim at night, the village nominates, defends and votes in secret by day. Seer, Witch, Hunter, Cupid and more. 5–20 players."}},
+ {id:"poker",href:PKGAME,status:"live",cats:["board"],em:"♠️🃏",cls:"a-party",mins:20,
+   th:{t:"โป๊กเกอร์",d:"เท็กซัสโฮลเด็มวงเพื่อน ไพ่ในมือ 2 ใบเห็นคนเดียวบนมือถือ จอใหญ่โชว์ไพ่กองกลางกับกองชิป ชิปเป็นแต้ม ไม่ใช้เงินจริง 2–9 คน"},en:{t:"Texas Hold'em Poker",d:"No-Limit Hold'em with friends: your two hole cards stay on your own phone, the big screen shows the board and pots. Chips are points only, no money. 2–9 players."}},
+ {id:"pokdeng",href:PDGAME,status:"live",cats:["board"],em:"🃏🎴",cls:"a-party",mins:10,
+   th:{t:"ป๊อกเด้ง",d:"ป๊อกเด้งวงเพื่อน ทุกคนดูไพ่ในมือบนมือถือตัวเอง ผลัดกันเป็นเจ้ามือ จอใหญ่เปิดไพ่ให้ลุ้นพร้อมกัน นับแต้ม ไม่ใช้เงิน 2–9 คน"},en:{t:"Pok Deng",d:"Thai Pok Deng with friends: each hand stays on your own phone, the dealer rotates, the big screen shows the reveal. Points only, no money. 2–9 players."}},
+ {id:"pasomsip",href:PSGAME,status:"live",cats:["board"],em:"🔟🃏",cls:"a-party",mins:10,
+   th:{t:"ผสมสิบ",d:"จั่วทิ้งจับคู่ไพ่ให้ผสมได้สิบครบ 3 คู่ ใครครบก่อนชนะ ไพ่ในมือเห็นคนเดียวบนมือถือตัวเอง นับแต้ม ไม่ใช้เงิน 2–6 คน"},en:{t:"Pasom Sip (Make Ten)",d:"Draw and discard to make three pairs that add to ten. Hands stay on your own phone. Points only, no money. 2–6 players."}},
+ {id:"colorchaos",href:CCGAME,status:"live",cats:["board"],em:"🌈🃏",cls:"a-party",mins:15,
+   th:{t:"ไพ่สีป่วน",d:"เกมไพ่สีของ Beepbloom ลงให้สีหรือเลขตรงกัน ป่วนเพื่อนด้วยไพ่ข้าม กลับทิศ +2 และไพ่สายรุ้ง ทิ้งหมดมือก่อนชนะ ไพ่ในมือเห็นคนเดียว 2–10 คน"},en:{t:"COLOR CHAOS",d:"Our own color card game: match the color or number, hit friends with Skip, Reverse, +2 and Rainbow cards, and empty your hand first. Hands stay on your phone. 2–10 players."}},
+ {id:"slavecards",href:SVGAME,status:"live",cats:["board"],em:"👑🃏",cls:"a-party",mins:15,
+   th:{t:"สลาฟ",d:"ไพ่สลาฟวงเพื่อน ลงไพ่ให้หมดมือก่อนได้เป็นคิง หมดทีหลังเป็นสลาฟ รอบต่อไปแลกไพ่ ไพ่ในมือเห็นคนเดียว จอใหญ่โชว์กองกลาง 3–8 คน"},en:{t:"President",d:"Thai สลาฟ: shed your hand first to become President; last out is the Scum and must trade cards next round. Hands stay on your own phone. 3–8 players."}},
+ {id:"kaengcards",href:KEGAME,status:"live",cats:["board"],em:"🎴🃏",cls:"a-party",mins:10,
+   th:{t:"ไพ่แคง",d:"จั่ว ทิ้ง ไหล ให้แต้มในมือน้อยที่สุด แล้วกล้าแคงท้าทั้งวง ถ้าพลาดเรือล่ม ไพ่ในมือเห็นคนเดียวบนมือถือ นับแต้ม ไม่ใช้เงิน 2–5 คน"},en:{t:"Kaeng (Thai Rummy)",d:"Draw, discard and flow to get the lowest hand, then dare to call Kaeng. Hands stay on your own phone. Points only, no money. 2–5 players."}},
+ {id:"fridgethief",href:FRGAME,status:"live",cats:["party"],em:"🕵️🧊",cls:"a-party",mins:15,
+  th:{t:"ใครแอบกินขนมในตู้เย็น",d:"เกมปาร์ตี้จับผิด มีคนแอบกินขนมในตู้เย็น! ทุกคนให้คำใบ้ 1 คำ แล้วโหวตหาตัวคนกิน เล่นบนมือถือ 4–15 คน"},en:{t:"Fridge Thief",d:"A party deduction game: someone ate the snack in the fridge! Everyone gives a one-word clue, then vote out the thief. 4–15 players."}},
+ {id:"towerrace",href:TWGAME,status:"live",cats:["board"],em:"🏗️🌋",cls:"a-party",mins:4,
+  th:{t:"ตึกสูงแข่งกัน",d:"เกมปาร์ตี้แข่งสร้างตึก แอบเลือกกองวัสดุพร้อมกัน ชนกันต้องแบ่ง ระวังแผ่นดินไหว เล่นบนมือถือ 2–20 คน"},en:{t:"Tower Race",d:"A party building race: secretly pick a pile of materials at once, split when you clash, survive the earthquakes. 2–20 players."}},
+ {id:"bingo",href:BNGAME,status:"live",cats:["board","fast"],em:"🎱✨",cls:"a-party",mins:5,
+  th:{t:"บิงโกปาร์ตี้",d:"BEEPBLOOM BINGO จอใหญ่หมุนลูกบอล ทุกคนมีการ์ดบิงโกของตัวเองบนมือถือ ใครมีเลขรีบแตะ ครบแถวก่อนได้ BINGO! เล่นพร้อมกัน 2–40 คน"},en:{t:"Bingo Party",d:"BEEPBLOOM BINGO: the big screen spins the cage and everyone plays their own card on their phone. Tap your number in time and finish a line first for BINGO! 2–40 players."}},
+ {id:"firecracker",href:FPGAME,status:"live",cats:["board"],em:"🧨💦",cls:"a-party",mins:15,
+  th:{t:"ประทัดป่วน",d:"เกมการ์ดจั่วหนีประทัดธีมสงกรานต์ จั่วเจอประทัดแล้วไม่มีถังน้ำ ตูม! ออก หลบ โยนตาให้เพื่อน ขโมยการ์ด กด ไม่! ยกเลิก คนรอดคนสุดท้ายชนะ 2–10 คน"},en:{t:"FIRECRACKER PANIC",d:"A Songkran draw-and-dodge card game: draw a firecracker without a Water Bucket and BANG, you're out. Dodge, pass turns, steal and shout No Way! Last one standing wins. 2–10 players."}},
+ {id:"court",href:CKGAME,status:"live",cats:["board"],em:"📜🎭",cls:"a-party",mins:15,
+  th:{t:"ชิงตำแหน่ง",d:"เกมบลัฟราชสำนักโบราณ อ้างตำแหน่งลับ ชิงเบี้ย แฉคู่แข่ง กราบทูลคัดค้านจับคนโกหก ขุนนางคนสุดท้ายที่เหลือชนะ เล่นพร้อมกัน 3–8 คน"},en:{t:"Court of Whispers",d:"A royal-court bluffing game: claim secret offices, grab cowries, expose rivals and object to catch the liars. The last noble standing wins. 3–8 players."}},
+ {id:"spinwheel",href:WHGAME,status:"live",cats:["party","fast"],em:"🎡✨",cls:"a-party",mins:1,
+  th:{t:"วงล้อสุ่ม",d:"SPIN THE WHEEL กรอกชื่อคนหรือกติกาเอง หรือเลือกหมวด เช่น คำท้า วงเหล้า กินอะไรดี แล้วหมุนลุ้นกันทั้งวง เล่นบนมือถือหรือจอใหญ่ก็ได้"},en:{t:"Spin the Wheel",d:"Type names or your own rules, or pick a category like dares, drinking or what to eat, then spin it together on a phone or a big screen."}},
+ {id:"memory",href:MMGAME,status:"live",cats:["fast"],em:"🧠🃏",cls:"a-party",mins:2,
+  th:{t:"จำให้แม่น",d:"เกมฝึกความจำเล่นคนเดียว จับคู่การ์ดภาพเหมือน 3×4 ถึง 6×6 หรือจำลำดับไฟและเสียง 4 สี มีชาเลนจ์รายวันและท้าเพื่อน เด็กเล่นได้"},en:{t:"Memory",d:"A solo memory game: match picture pairs from 3×4 up to 6×6, or repeat a growing light-and-sound sequence. Daily challenge and friend challenges, great for kids."}},
+ {id:"curryshop",href:KGGAME,status:"live",cats:["board"],em:"🍛🍳",cls:"a-party",mins:10,
+  th:{t:"ร้านข้าวแกงเปิดใหม่",d:"เกมการ์ดปาร์ตี้ เลือกเก็บเมนูทีละใบแล้วส่งต่อ จัดร้านให้ตรงออเดอร์ลูกค้า เล่นบนมือถือ 2–8 คน"},en:{t:"Curry Shop",d:"A pick-and-pass party card game: keep one dish at a time and fill customer orders. 2–8 players on their phones."}},
+ {id:"party",href:PCGAME,status:"live",cats:["party","fast"],em:"🃏🎉",cls:"a-party",mins:10,
+  th:{t:"ROUND PAW PARTY",d:"เกมวงเพื่อนบนมือถือเครื่องเดียว 10 โหมด: จริงหรือกล้า ไพ่เคยไม่เคย ไพ่สั่งทำ ไพ่ท้าทาย ไพ่มือกลม เกม King และอีกเพียบ มีหมวดฮาบ้าบอ เพื่อน โรงเรียน แฟน และ 18+"},en:{t:"ROUND PAW PARTY",d:"A one-phone party game with 10 modes: Truth or Dare, Never Have I Ever, Action Cards, Challenge Cards, Round Paw cards, King's Game and more, with Silly, Friends, School, Couple and 18+ categories."}}
+];
+const I18N={
+ th:{skip:"ข้ามไปเนื้อหา",close:"ปิด",
+  mkJp:"ดวลศัพท์ญี่ปุ่น เลือกระดับ N5–N1 แล้วส่งลิงก์",mkNj:"ดวลควิซโลกนินจา เลือกหมวดแล้วส่งลิงก์",mkTk:"ดวลควิซความรู้รอบตัวไทย เลือกหมวดแล้วส่งลิงก์",tkName:"คนไทยแท้ต้องตอบได้",mkHsk:"ดวลศัพท์จีน เลือกระดับ HSK 1–9 แล้วส่งลิงก์",mkEn:"ดวลภาษาอังกฤษ เลือกระดับ A1–C2 แล้วส่งลิงก์",
+  mkDf:"ดวลไขปริศนาผลปีศาจ ส่งรหัสหรือลิงก์ให้เพื่อน",
+  contH:"เล่นต่อจากที่ค้างไว้",contU:(d,N)=>`ผ่านแล้ว ${d}/${N} บท`,contS:(s,S,p)=>`ด่าน ${s}/${S} · สำรวจแล้ว ${p}%`,
+  frH:"ดวลกับเพื่อน",frS:"มี 2 แบบ: ดวลควิซโจทย์ชุดเดียวกัน ใครว่างตอนไหนก็เล่นได้ภายใน 7 วัน หรือเปิดห้องปาร์ตี้ให้ทุกคนเข้าด้วยมือถือแล้วเล่นพร้อมกันสด ๆ ส่งรหัส ลิงก์ หรือ QR ให้เพื่อนได้เลย ไม่ต้องสมัคร",
+  mkLbl:"⚔️ ดวลควิซ · โจทย์ชุดเดียวกัน ว่างเมื่อไหร่ก็เล่น (ห้องเปิด 7 วัน)",mkLbl2:"🎉 ปาร์ตี้สด · ทุกคนเข้าด้วยมือถือ เล่นพร้อมกัน เปิดทีวีเป็นจอใหญ่ได้",mkAr:"ดวลภาษาอาหรับ เลือกระดับแล้วส่งลิงก์",mkYue:"ดวลศัพท์กวางตุ้ง ส่งรหัสหรือลิงก์ให้เพื่อน",mkTq:"ดวลภาษาไทยกับเพื่อนต่างชาติ",mkTy:"แข่งพิมพ์ข้อความเดียวกัน ใครจบไวกว่าชนะ",mkP:{deskduel:"10 เกมย่อยสำหรับออฟฟิศ สูงสุด 80 คน",wholied:"สืบหาคนร้ายที่โกหก 4–12 คน",werewolf:"หาหมาป่าในหมู่บ้าน แอปคุมเกมให้ 5–20 คน",pokdeng:"ป๊อกเด้งวงเพื่อน นับแต้ม 2–9 คน",pasomsip:"จั่วทิ้งผสมไพ่ให้ได้สิบ 2–6 คน",slavecards:"ลงไพ่ให้หมดก่อนเป็นคิง 3–8 คน",kaengcards:"แต้มน้อยสุดแล้วกล้าแคง 2–5 คน",poker:"เท็กซัสโฮลเด็ม ชิปเป็นแต้ม 2–9 คน",bingo:"การ์ดบิงโกบนมือถือทุกคน 2–40 คน",court:"อ้างตำแหน่งลับ จับคนโกหก 3–8 คน",firecracker:"จั่วหนีประทัด รอดคนสุดท้ายชนะ 2–10 คน",luckycatch:"ตกต่อหรือกลับฝั่ง 2–40 คน",fridgethief:"ให้คำใบ้แล้วโหวตหาคนกิน 4–15 คน",towerrace:"แอบเลือกวัสดุแข่งสร้างตึก 2–20 คน",curryshop:"เลือกเมนูแล้วส่งต่อ 2–8 คน"},mkGl:"ดวลทายตัวละคร ส่งรหัส ลิงก์ หรือ QR",songName:"ทายเพลงจากอีโมจิ",mkSong:"ดวลทายเพลงชุดเดียวกัน ส่งรหัสหรือลิงก์ให้เพื่อน",
+  joinH:"ได้รหัสห้องจากเพื่อนแล้ว?",joinP:"ใส่รหัส 6 ตัวที่เพื่อนส่งมา ใช้ได้ทั้งห้องดวลควิซและห้องปาร์ตี้ทุกเกม",joinBtn:"เข้าห้อง",joinBad:"รหัสห้องมี 6 ตัว (ตัวอักษร A–Z และตัวเลข) ลองเช็กอีกทีนะ",
+  invLbl:"ชวนแก๊งมาเล่น",invBtn:"ชวนเพื่อนมาเล่น",invText:"ว่างไหม? มาดวลเกมสั้นกันที่ Beepbloom ใครแพ้เลี้ยงชานมนะ 🥤🌸",copied:"คัดลอกลิงก์แล้ว ส่งไปท้าเพื่อนได้เลย!",
+  gamesH:"เกมทั้งหมด",catAria:"หมวดเกม",playA:t=>`เล่น ${t}`,
+  faqH:"ก่อนเริ่มเล่น",faqAll:n=>`ดูคำถามทั้งหมด (${n})`,faqLess:"ย่อ",
+  seeAll:"ดูทั้งหมด",seeAllA:t=>`ดูเกมทั้งหมดในหมวด${t}`,
+  faq:[["เล่นฟรีจริงเหรอ?","ฟรีจริงทุกเกม ไม่มีค่าใช้จ่ายแอบแฝง เล่นฟรี ไม่ต้องสมัคร (อยากเก็บความคืบหน้าข้ามเครื่อง ค่อยเข้าสู่ระบบด้วย Google หรือสมัครด้วยชื่อผู้ใช้กับรหัสผ่านก็ได้)"],
+       ["Beepbloom มีเกมอะไรบ้าง?","ตอนนี้มีกว่า 30 เกม ฝึกภาษา: ENGLISH QUIZ, JLPT JAPANESE QUIZ, NEW HSK VOCAB QUIZ, CANTONESE QUIZ, ARABIC QUIZ, THAI QUIZ (สำหรับชาวต่างชาติ) และ TYPING SPROUT · ควิซอนิเมะแฟนเมด: WHO AM I? Grand Line, DEVIL FRUIT LAB และ NINJA QUIZ · ความรู้รอบตัว: คนไทยแท้ต้องตอบได้ · ดนตรี: ทายเพลงจากอีโมจิ · บอร์ดเกมและเกมไพ่ 13 เกม: WHO LIED? ใครโกหก?, ใครคือหมาป่า, ชิงตำแหน่ง, ประทัดป่วน, ไพ่สีป่วน, ป๊อกเด้ง, ผสมสิบ, สลาฟ, ไพ่แคง, โป๊กเกอร์, บิงโกปาร์ตี้, ตึกสูงแข่งกัน และร้านข้าวแกงเปิดใหม่ · ปาร์ตี้ 5 เกม: DESK DUEL, ใครแอบกินขนมในตู้เย็น, ตกปลาเสี่ยงดวง, ROUND PAW PARTY และวงล้อสุ่ม SPIN THE WHEEL · ฝึกสมอง: จำให้แม่น"],
+       ["ชาเลนจ์วันนี้คืออะไร?","Beepbloom มี 9 ชาเลนจ์ทุกวัน: Daily Bounty (ทายตัวละคร), Daily Fruit (ไขปริศนาผลปีศาจ), Daily Kotoba (ทายศัพท์ญี่ปุ่นตามระดับ JLPT ที่เลือก), Daily Hanzi (ทายศัพท์จีนตามระดับ HSK ที่เลือก), Daily English (คำศัพท์และไวยากรณ์อังกฤษตามระดับ CEFR), Daily Mission (ควิซโลกนินจา 10 ข้อ ไล่ระดับ D ถึง A), Daily Thai (ควิซคนไทยแท้ 10 ข้อ คละ 5 หมวด), Daily Rush (พิมพ์คำไทยหรืออังกฤษที่ร่วงลงมาให้ทันใน 60 วินาที) และ Daily Bloom (ทายเพลงจากอีโมจิ) ทุกคนได้โจทย์ชุดเดียวกัน รอบแรกนับคะแนนจริง รอบต่อไปเป็นรอบซ้อม ชุดใหม่มาทุกเที่ยงคืนเวลาไทย ส่วน ARABIC QUIZ, CANTONESE QUIZ และ THAI QUIZ มีชุดประจำวันในหน้าเกมของตัวเอง"],
+       ["NINJA QUIZ มีสปอยล์ไหม?","กันสปอยล์ได้! บอกเกมว่าดูนารูโตะถึงตอนไหนแล้ว เกมจะไม่ถามเกินจุดนั้น ทั้งโหมดฝึก ชูริเคนรัช และศึกเอาตัวรอด เส้นทางนินจา 25 ด่านก็ซ่อนชื่อด่านที่ยังไม่ถึง ส่วนภารกิจประจำวันใช้คำถามจากทั้งเรื่อง ตอนฟิลเลอร์และมูฟวี่เลือกเปิดเองได้"],
+       ["ดวลกับเพื่อนได้ไหม?","ได้ 2 แบบ กด \"ส่งคำท้า เล่นเมื่อว่าง\" ในหน้าแรกแล้วเลือก 1) ดวลควิซ: เปิดห้องในเกมควิซ (ภาษา อนิเมะ คนไทยแท้ ทายเพลง หรือแข่งพิมพ์) ทุกคนได้โจทย์ชุดเดียวกัน ต่างคนต่างเล่นตอนไหนก็ได้ภายใน 7 วัน อันดับในห้องอัปเดตทันที 2) ปาร์ตี้สด: เปิดห้องในเกมปาร์ตี้ เพื่อนสแกน QR หรือใส่โค้ด แล้วทุกคนเล่นพร้อมกันบนมือถือตัวเอง เปิดทีวีหรือโปรเจกเตอร์เป็นจอใหญ่ได้ ห้องปาร์ตี้อยู่ได้ 12 ชั่วโมง ได้โค้ดจากเพื่อนมา ใส่ในช่อง \"รหัสห้อง\" บนหน้าแรกได้ทุกเกม ไม่ต้องสมัคร"],
+       ["ความคืบหน้าเก็บไว้ที่ไหน?","เก็บไว้ในเบราว์เซอร์ของคุณ ถ้าเข้าสู่ระบบ (Google หรือชื่อผู้ใช้) จะบันทึกไว้ในบัญชีด้วย เปลี่ยนเครื่องก็เล่นต่อได้ทันที อ่านรายละเอียดได้ที่นโยบายความเป็นส่วนตัว"],
+       ["ย้ายเซฟไปเครื่องใหม่โดยไม่สมัครได้ไหม?","ได้! กดปุ่ม 💾 บันทึก หรือไปที่หน้าโปรไฟล์ แล้วเลือก \"สร้างรหัสย้ายเซฟ\" นำรหัสไปกรอกบนเครื่องใหม่ ความคืบหน้าทุกเกมจะตามไปครบ รหัสใช้ได้ครั้งเดียวภายใน 7 วัน และเราเก็บสำเนาไว้แค่จนกว่าจะรับเซฟหรือรหัสหมดอายุ"],
+       ["ระดับและเป้าหมายใน \"ผลงานของฉัน\" คืออะไร?","เป็นระดับรวมจากทุกเกมที่คุณเล่น มี 10 ระดับ ตั้งแต่ดาวดวงใหม่จนถึงจักรวาล Beepbloom ได้แต้มจากการเล่นชาเลนจ์ประจำวัน ลองเกมใหม่ ผ่านด่านหรือบทเรียน และจำคำศัพท์ได้ สตรีคนับวันที่เล่นชาเลนจ์ประจำวันเกมใดก็ได้ติดกัน ส่วนเป้าหมายถัดไปบอกว่าเหลืออีกเท่าไหร่ถึงเป้า ทุกอย่างคำนวณในเครื่องของคุณ"],
+       ["ฝึกภาษาญี่ปุ่นได้จริงไหม?","ได้! JLPT JAPANESE QUIZ เริ่มได้ตั้งแต่ด่านคานะ ฝึกอ่านฮิรางานะและคาตาคานะ แล้วต่อด้วยศัพท์กว่า 7,400 คำแยกระดับ N5 ถึง N1 พร้อมคำแปลไทย เสียงอ่าน และประโยคตัวอย่าง คำที่ตอบผิดจะวนกลับมาให้ทวนจนจำได้ ดูคำทั้งหมดได้ในสมุดศัพท์"],
+       ["มีเกมฝึกภาษาอังกฤษไหม?","มี! ENGLISH QUIZ ฝึกได้ตั้งแต่ A1 ถึง C2 คำศัพท์เกือบ 10,000 คำพร้อมคำแปลไทยและประโยคตัวอย่าง ข้อไวยากรณ์ เลือกประโยคที่ถูก และบทสนทนาอีกกว่า 2,500 ข้อ ทุกข้อมีคำอธิบายภาษาไทย เลือกระดับให้ตรงกับตัวเองได้"],
+       ["มีเกมฝึกภาษาจีน HSK ไหม?","มี! NEW HSK VOCAB QUIZ รวมศัพท์จีนกว่า 11,000 คำตามมาตรฐาน NEW HSK ระดับ 1 ถึง 9 พร้อมคำแปลไทย พินอิน และเสียงอ่าน มีทั้งข้อทายความหมาย เลือกคำจีน เลือกพินอิน และฟังเสียง คำที่พลาดจะวนกลับมาให้ทวน"],
+       ["มีเกมฝึกภาษาจีนกวางตุ้งไหม?","มี! CANTONESE QUIZ ฝึกภาษากวางตุ้งแบบฮ่องกง เขียนด้วยอักษรจีนตัวเต็มและ Jyutping เริ่มจากด่านเสียงฝึกแยกวรรณยุกต์ 6 เสียง แล้วต่อด้วยศัพท์ระดับ 1–2 กว่า 1,100 คำ ทุกคำมีคำอ่านไทยช่วยออกเสียง ความหมายไทยและอังกฤษ และเสียงอ่าน"],
+       ["มีเกมฝึกภาษาอาหรับไหม?","มี! ARABIC QUIZ เริ่มได้ตั้งแต่ศูนย์ ด่านตัวอักษรสอนอักษร 28 ตัว รูปต้น กลาง ท้ายคำ สระ และการอ่าน แล้วต่อด้วยศัพท์กว่า 1,400 คำและไวยากรณ์ระดับ A1–A2 พร้อมคำอ่านไทย (ซ่อนได้) คำแปล และเสียงอ่าน"],
+       ["มีเกมฝึกภาษาไทยสำหรับชาวต่างชาติไหม?","มี! THAI QUIZ ทำมาให้ชาวต่างชาติที่อยากเรียนภาษาไทย หน้าเกมและความหมายเป็นภาษาอังกฤษ จีน ญี่ปุ่น หรือเกาหลี เริ่มจากพยัญชนะ 44 ตัว สระ และกฎวรรณยุกต์ แล้วต่อด้วยคำศัพท์กว่า 1,150 คำ มีคำอ่านแบบโรมันกำกับวรรณยุกต์และเสียงอ่าน ส่งลิงก์ให้เพื่อนต่างชาติได้เลย"],
+       ["มีควิซความรู้รอบตัวไทยไหม?","มี! คนไทยแท้ต้องตอบได้ ควิซคนไทยสุดหินเกือบ 900 ข้อ 5 หมวด ภาษา อาหารและขนม ประเพณีและความเชื่อ ภูมิศาสตร์และประวัติศาสตร์ วรรณคดีและตำนานพื้นบ้าน ทุกข้อมีเฉลย คำอธิบาย และที่มาให้กดอ่าน มีเส้นทาง 113 ด่านจากคนไทยฝึกหัดถึงปราชญ์ไทย ชาเลนจ์ประจำวัน สปีดรัน และดวลกับเพื่อน จบรอบแล้วรู้เลยว่าคุณเป็นคนไทยแท้กี่เปอร์เซ็นต์"],
+       ["มีเกมฝึกพิมพ์ดีดไหม?","มี! TYPING SPROUT สอนพิมพ์สัมผัสทั้งภาษาไทย (แป้นเกษมณี) และอังกฤษ (QWERTY) ทีละปุ่ม มีแป้นพิมพ์บนจอบอกว่าต้องใช้นิ้วไหน บทเรียนเก็บดาว และเกมงอกไวให้พิมพ์คำที่ร่วงลงมาแข่งอันดับทุกวัน บนคอมไม่ต้องสลับภาษาแป้นพิมพ์ด้วย"],
+       ["มีเกมปาร์ตี้เล่นกับเพื่อนไหม?","มี 18 เกม เล่นพร้อมกันบนมือถือของแต่ละคนและเปิดจอใหญ่ได้: DESK DUEL (รวม 10 เกมย่อยสำหรับออฟฟิศ) WHO LIED? ใครโกหก? (สืบหาคนร้าย 4–12 คน) ใครคือหมาป่า (5–20 คน แอปเป็นผู้ดำเนินเกม) ชิงตำแหน่ง (เกมบลัฟ 3–8 คน) ประทัดป่วน (จั่วหนีประทัด 2–10 คน) เกมไพ่ ไพ่สีป่วน ป๊อกเด้ง ผสมสิบ สลาฟ ไพ่แคง และโป๊กเกอร์ (ไพ่ในมือเห็นคนเดียว จอใหญ่โชว์กองกลาง · ประทัดป่วน ไพ่สีป่วน สลาฟ และป๊อกเด้ง เล่นคนเดียวกับบอทได้ด้วย) บิงโกปาร์ตี้ (2–40 คน) ตกปลาเสี่ยงดวง (2–40 คน) ใครแอบกินขนมในตู้เย็น (4–15 คน) ตึกสูงแข่งกัน (2–20 คน) และร้านข้าวแกงเปิดใหม่ (2–8 คน) เล่นบนมือถือเครื่องเดียวได้ 2 เกม: วงล้อสุ่ม SPIN THE WHEEL ใส่ชื่อหรือเลือกหมวดสำเร็จรูปแล้วหมุน และ ROUND PAW PARTY วางมือถือกลางวงแล้วผลัดกันแตะ มี 10 โหมด: ไพ่สั่งทำ จริงหรือกล้า ไพ่ท้าทาย ไพ่เคยไม่เคย ไพ่มือกลม (2–12 คน) เกม King (3–12 คน) สูงหรือต่ำ เลขระเบิด ลูกเต๋าวงเหล้า และระเบิดเวลาส่งต่อ เลือกบทลงโทษเป็นจิบ ภารกิจ หรือแต้มโทษได้"],
+       ["เกมไพ่ใช้เงินจริงไหม?","ไม่ใช้เลย ชิปและแต้มในป๊อกเด้ง ผสมสิบ สลาฟ ไพ่แคง โป๊กเกอร์ และบิงโกเป็นแต้มสมมติ ไม่มีมูลค่าเป็นเงิน ซื้อหรือแลกไม่ได้ Beepbloom ไม่ใช่เว็บพนัน และขอให้ไม่ใช้เกมเหล่านี้เดิมพันด้วยเงินจริง"],
+       ["หมวด 18+ คืออะไร?","ROUND PAW PARTY และวงล้อสุ่มมีหมวด 18+ (คำถาม คำท้า และภารกิจแตะตัวแบบเขิน ๆ) ที่ปิดไว้ก่อน ต้องกดยืนยันว่าทุกคนในวงอายุ 18 ปีขึ้นไปจึงจะเลือกได้ เนื้อหาไม่โจ่งแจ้ง ทุกข้อทำเมื่อทุกคนยินยอมและข้ามได้เสมอ หมวดปาร์ตี้กินเหล้าให้ดื่มอย่างรับผิดชอบ ใช้น้ำเปล่าแทนได้ทุกข้อ"],
+       ["DESK DUEL เล่นที่ออฟฟิศยังไง?","คนจัดกดสร้างห้อง เลือกเกมย่อยและจำนวนรอบ ทุกคนสแกน QR หรือใส่รหัส 6 ตัวเข้าห้องด้วยมือถือ มี 10 เกม: จำโต๊ะให้ได้ จับผิดโต๊ะ คิดต่างได้แต้ม เลขน้อยสุดที่ไม่ซ้ำ เสียงส่วนใหญ่ ใกล้สุดชนะ นาฬิกาในใจ ประมูลลับ ตกปลาเสี่ยงดวง และเป่ายิ้งฉุบ ก่อนแต่ละเกมมีหน้าอธิบายกติกา คะแนนรวมสูงสุดชนะ เผลอปิดหน้าก็เปิดลิงก์ห้องเดิมกลับมาเล่นต่อได้"],
+       ["DESK DUEL เล่นได้กี่คน ต้องมีแอปหรือจอใหญ่ไหม?","ห้องหนึ่งเล่นได้สูงสุด 80 คน สนุกที่สุดเมื่อมี 4 คนขึ้นไป ไม่ต้องโหลดแอปและไม่ต้องสมัคร ใช้แค่เบราว์เซอร์บนมือถือ จอใหญ่ไม่บังคับ แต่ถ้าเปิดบนทีวีหรือโปรเจกเตอร์ ทุกคนจะเห็นคำถามและอันดับพร้อมกัน"],
+       ["ต้องโหลดแอปไหม?","ไม่ต้องเลย เปิดเบราว์เซอร์แล้วเล่นได้ทันที ทั้งมือถือและคอมพิวเตอร์"]],
+  navAria:"เมนูหลัก",navHome:"หน้าแรก",navGames:"เกมทั้งหมด",navMe:"ฉัน",
+  navFriends:"เล่นกับเพื่อน",h1a:"รวมแก๊งมา",h1b:"แล้วเล่นกันเลย!",heroSub:"เกมปาร์ตี้ บอร์ดเกม เกมไพ่ และเกมฝึกภาษา เล่นฟรี ไม่ต้องสมัคร",heroAlt:"มาสคอตดาว Beepbloom ถือจอยเกม รายล้อมด้วยไพ่ ลูกเต๋า ตัวอักษร ABC และหนังสือ",
+  ctaRoom:"เลือกเกม สร้างห้อง",ctaSolo:"เล่นคนเดียว",codeLbl:"รหัสห้อง",codePh:"รหัสห้อง 6 ตัว",joinWait:"กำลังหาห้อง…",joinNone:"ไม่เจอห้องนี้ หรือห้องหมดอายุแล้ว ลองเช็กรหัสกับเพื่อนอีกทีนะ",joinOff:"ตอนนี้ออฟไลน์อยู่ ต่ออินเทอร์เน็ตแล้วลองใหม่นะ",joinErr:"ยังเข้าห้องไม่ได้ ลองอีกทีนะ",
+  tgH:"เล่นกับเพื่อน 2 แบบ",tgLive:"เล่นพร้อมกัน",tgLiveP:"ชวนเพื่อนเข้าห้อง แล้วเล่นเกมเดียวกันพร้อมกันสด ๆ",tgAsync:"ส่งคำท้า เล่นเมื่อว่าง",tgAsyncP:"ทิ้งคำท้าไว้ให้เพื่อน ว่างเมื่อไหร่ค่อยมาเล่นแข่งกัน",
+  searchLbl:"ค้นหาเกม",searchPh:"อยากเล่นเกมอะไร?",catN:{all:"ทั้งหมด",party:"ปาร์ตี้",board:"บอร์ดเกม",learn:"ฝึกภาษา"},shelf2:{party:"ปาร์ตี้พร้อม แก๊งพร้อม!",board:"ตั้งวงบอร์ดเกม เกมไพ่",learn:"เล่นเพลิน เก่งภาษาไปด้วย",quiz:"ควิซสนุก ทายกันมันส์"},
+  seeLess:"ย่อ",results:n=>`พบ ${n} เกม`,noHit:"ไม่เจอเกมที่ค้นหา ลองคำอื่นดูนะ",langPick:"ภาษาอื่น ๆ:",langAria:"เกมฝึกภาษาอื่น ๆ",langN:{en:"อังกฤษ",jp:"ญี่ปุ่น",zh:"จีนกลาง",ar:"อาหรับ",yue:"กวางตุ้ง",th:"ไทย"},
+  dailyH:"วันละนิด สนุกได้ทุกวัน",dailyP:"โจทย์ใหม่มาทุกวัน ทุกคนได้ชุดเดียวกัน มาวัดกันหน่อย",dailyCta:"เล่นชาเลนจ์วันนี้",
+  howH:"วิธีเล่นง่าย ๆ",howP:"เกมที่เล่นพร้อมกันในห้อง ง่ายแค่ 3 ขั้น",st1:"เลือกเกม",st1p:"ปาร์ตี้ บอร์ดเกม หรือควิซ เลือกได้ตามใจ",st2:"ส่งรหัสให้เพื่อน",st2p:"สร้างห้อง แล้วส่งรหัส 6 ตัวให้เพื่อนเข้ามา",st3:"เล่นด้วยกัน",st3p:"เพื่อนเข้าครบเมื่อไหร่ ก็เริ่มได้เลย",
+  footTag:"เกมสั้น ๆ ที่ทำให้วันธรรมดาสนุกขึ้น",footAria:"ลิงก์ท้ายเว็บ",fGames:"เกม",fHelp:"ช่วยเหลือ",fInfo:"ข้อมูล",catParty:"ปาร์ตี้",catBoard:"บอร์ดเกม",catLearn:"ฝึกภาษา",fHow:"วิธีเล่น",fFaq:"คำถามที่พบบ่อย",fPriv:"ความเป็นส่วนตัว",fTerms:"ข้อกำหนดการใช้งาน",fDel:"ลบข้อมูลของฉัน",
+  sndOff:"ปิดเสียง",sndOnA:"เปิดเสียง",dsH:"เลือกชาเลนจ์วันนี้",dsP:"โจทย์ใหม่ทุกเที่ยงคืน ทุกคนได้ชุดเดียวกัน รอบแรกนับคะแนนจริง",dsDone:"✓ เล่นแล้ววันนี้",dsTodo:"ยังไม่ได้เล่น",dsRec:"แนะนำวันนี้",
+  locale:"th-TH"},
+ en:{skip:"Skip to content",close:"Close",
+  mkJp:"Japanese vocab duel. Pick N5–N1 and share the link",mkNj:"Ninja quiz duel. Pick a category and share the link",mkTk:"Thai trivia duel. Pick a category and share the link",tkName:"THAI KNOW-IT-ALL",mkHsk:"Chinese vocab duel. Pick HSK 1–9 and share the link",mkEn:"English duel. Pick A1–C2 and share the link",
+  mkDf:"Devil Fruit duel. Share a code or link",
+  contH:"Pick up where you left off",contU:(d,N)=>`${d}/${N} units cleared`,contS:(s,S,p)=>`Stage ${s}/${S} · ${p}% explored`,
+  frH:"Battle your friends",frS:"Two ways to play: a quiz duel where everyone gets the same questions and plays whenever they're free within 7 days, or a live party room where everyone joins on their phone and plays together. Share a code, link or QR. No sign-up needed.",
+  mkLbl:"⚔️ Quiz duels · same questions, play any time (rooms stay open 7 days)",mkLbl2:"🎉 Live party rooms · everyone joins on their phone, a TV can be the big screen",mkAr:"Arabic duel. Pick a level and share the link",mkYue:"Cantonese duel. Share a code or link",mkTq:"Thai duel with friends learning Thai",mkTy:"Type the same text, fastest finish wins",mkP:{deskduel:"10 office mini-games, up to 80 players",wholied:"Find the liar behind the crime, 4–12",werewolf:"Find the wolves, the app runs the game, 5–20",pokdeng:"Pok Deng with friends, points only, 2–9",pasomsip:"Draw and pair cards to make ten, 2–6",slavecards:"Empty your hand to be King, 3–8",kaengcards:"Lowest hand, then dare to call Kaeng, 2–5",poker:"Texas Hold'em with point chips, 2–9",bingo:"Everyone gets a bingo card, 2–40",court:"Claim secret offices, catch the liars, 3–8",firecracker:"Dodge the firecrackers, last one standing wins, 2–10",luckycatch:"Keep fishing or head home, 2–40",fridgethief:"Give a clue, vote out the snack thief, 4–15",towerrace:"Secretly pick materials to build up, 2–20",curryshop:"Pick a dish and pass the rest, 2–8"},mkGl:"Character showdown. Share a code, link or QR",songName:"Emoji Song",mkSong:"Song duel with the same set. Share a code or link",
+  joinH:"Got a code from a friend?",joinP:"Enter the 6-character code from your friend. Works for every quiz duel and party room.",joinBtn:"Join",joinBad:"Room codes have 6 characters (letters A–Z and numbers)",
+  invLbl:"Bring your crew",invBtn:"Invite friends",invText:"Got 3 minutes? Come battle me at Beepbloom. Loser buys the bubble tea 🥤🌸",copied:"Link copied. Go challenge your friends!",
+  gamesH:"All games",catAria:"Game categories",playA:t=>`Play ${t}`,
+  faqH:"Before you play",faqAll:n=>`Show all questions (${n})`,faqLess:"Show less",
+  seeAll:"See all",seeAllA:t=>`See all ${t} games`,
+  faq:[["Is it really free?","Totally. Every game is free, with no hidden costs and no sign-up needed. Signing in with Google or a username and password is optional and just keeps your progress across devices."],
+       ["What games are on Beepbloom?","More than 30 right now. Languages: ENGLISH QUIZ, JLPT JAPANESE QUIZ, NEW HSK VOCAB QUIZ, CANTONESE QUIZ, ARABIC QUIZ, THAI QUIZ (for learners of Thai) and TYPING SPROUT · Fan-made anime quizzes: WHO AM I? Grand Line, DEVIL FRUIT LAB and NINJA QUIZ · Trivia: THAI KNOW-IT-ALL (in Thai) · Music: Emoji Song Quiz · 13 board and card games: WHO LIED?, WHO'S THE WOLF?, Court of Whispers, FIRECRACKER PANIC, COLOR CHAOS, Pok Deng, Pasom Sip, President, Kaeng, Poker, Bingo Party, Tower Race and Curry Shop · 5 party games: DESK DUEL, Fridge Thief, Lucky Catch, ROUND PAW PARTY and SPIN THE WHEEL · Brain game: Memory."],
+       ["What is Today's Challenge?","Beepbloom has nine dailies every day: Daily Bounty (guess the character), Daily Fruit (crack the Devil Fruit), Daily Kotoba (Japanese words at your JLPT level), Daily Hanzi (Chinese words at your HSK level), Daily English (English words and grammar at your CEFR level), Daily Mission (10 ninja-world questions, ranked D to A), Daily Thai (10 real-Thai trivia questions across 5 categories), Daily Rush (type falling Thai or English words in 60 seconds) and Daily Bloom (name the song from emoji). Everyone gets the same set. Your first round counts and replays are practice. A fresh set drops at midnight Thai time. ARABIC QUIZ, CANTONESE QUIZ and THAI QUIZ have their own daily sets inside each game."],
+       ["Does NINJA QUIZ spoil the story?","Not if you don't want it to. Tell the game how far you've watched Naruto and Training, Shuriken Rush and Survival never ask past that point. The 25-stage Ninja Path hides the names of stages you haven't reached. Only the Daily Mission covers the whole story. Filler and movie questions are opt-in."],
+       ["Can I battle my friends?","Two ways. Tap \"Send a challenge\" on the home page and pick 1) a quiz duel: open a room in a quiz game (languages, anime, Thai trivia, songs or a typing race). Everyone gets the same questions and plays whenever they like within 7 days, with a live room leaderboard. 2) a live party: open a room in a party game, friends scan the QR or type the code, and everyone plays together on their own phone, with an optional TV or projector as the shared screen. Party rooms last 12 hours. Got a code from a friend? Type it into \"Room code\" on the home page. It works for every game, no sign-up needed."],
+       ["Where is my progress saved?","In your browser. Sign in (Google or a username) and it is also saved to your account, so you can pick up on any device. The privacy policy has the details."],
+       ["Can I move my save to a new device without signing up?","Yes! Tap the 💾 Save button or go to your profile and choose \"Create transfer code\". Enter the code on the new device and every game's progress comes along. Codes work once within 7 days, and we only keep the copy until it's picked up or the code expires."],
+       ["What are the level and goals in \"My progress\"?","Your level is earned across every game you play, from New Star up to Beepbloom Universe over 10 levels. You get points for daily challenges, trying new games, clearing stages or lessons and learning words. Your streak counts days in a row with any daily challenge, and Next goals shows how far you are from each target. It's all worked out on your device."],
+       ["Can I really learn Japanese here?","Yes! JLPT JAPANESE QUIZ starts with a Kana stage for reading hiragana and katakana, then has 7,400+ words from N5 to N1 with Thai meanings, audio and example sentences. Missed words come back for review until they stick, and every word is in the Word Book."],
+       ["Can I practise English here?","Yes! ENGLISH QUIZ covers CEFR A1 to C2: nearly 10,000 words with Thai meanings and example sentences, plus 2,500+ grammar, correct-sentence and dialogue questions, each explained in Thai. Pick the level that fits you."],
+       ["Is there a Chinese HSK game?","Yes! NEW HSK VOCAB QUIZ covers 11,000+ Chinese words from the NEW HSK standard, levels 1 to 9, with Thai meanings, pinyin and audio. Guess the meaning, pick the characters, choose the right pinyin or play by ear. Missed words come back for review."],
+       ["Is there a Cantonese game?","Yes! CANTONESE QUIZ teaches Hong Kong Cantonese in traditional characters with Jyutping. Start with the sounds stage to tell the six tones apart, then learn 1,100+ Level 1–2 words, each with a Thai reading aid, Thai and English meanings and audio."],
+       ["Can I learn Arabic here?","Yes! ARABIC QUIZ starts from zero: the alphabet stage covers the 28 letters and their joined forms, vowel marks and reading. Then come 1,400+ words and A1–A2 grammar, with a reading guide you can hide, meanings and audio."],
+       ["Is there a game for learning Thai?","Yes! THAI QUIZ is made for people learning Thai, with the game and meanings in English, Chinese, Japanese or Korean. Start with the 44 consonants, vowels and tone rules, then learn 1,150+ words with tone-marked romanization and audio. Share it with friends learning Thai."],
+       ["Is there a Thai trivia quiz?","Yes! THAI KNOW-IT-ALL is a hard, funny quiz for native Thai speakers with nearly 900 questions on language, food and desserts, customs and beliefs, geography and history, and literature and folklore. Every answer has an explanation and sources. Play the 113-stage path from Thai Trainee to Thai Sage, the daily challenge, a speed run or duels with friends, and find out how Thai you really are. Questions are in Thai."],
+       ["Is there a typing game?","Yes! TYPING SPROUT teaches touch typing for Thai (Kedmanee) and English (QWERTY) key by key, with an on-screen keyboard that shows which finger to use, star-graded lessons, and Sprout Rush, where you type falling words for a daily leaderboard. On a computer you don't even need to switch keyboard language."],
+       ["Is there a party game to play with friends?","Eighteen. Everyone plays on their own phone with an optional big screen in DESK DUEL (10 office mini-games), WHO LIED? (find the culprit, 4–12), WHO'S THE WOLF? (5–20, the app runs the game), Court of Whispers (bluffing, 3–8), FIRECRACKER PANIC (draw and dodge, 2–10), the card games COLOR CHAOS, Pok Deng, Pasom Sip, President, Kaeng and Poker (your hand stays private, the shared screen shows the table; FIRECRACKER PANIC, COLOR CHAOS, President and Pok Deng can also be played solo against bots), Bingo Party (2–40), Lucky Catch (2–40), Fridge Thief (4–15), Tower Race (2–20) and Curry Shop (2–8). Two play on a single phone: SPIN THE WHEEL (type names or pick a ready-made category and spin) and ROUND PAW PARTY (put the phone in the middle and take turns tapping), which has 10 modes: Action Cards, Truth or Dare, Challenge Cards, Never Have I Ever, Round Paw cards (2–12 players), King's Game (3–12 players), High or Low, Number Bomb, Party Dice and Hot Bomb, with sips, dares or penalty points as forfeits."],
+       ["Do the card games use real money?","Never. Chips and points in Pok Deng, Pasom Sip, President, Kaeng, Poker and Bingo are pretend points with no money value. They can't be bought or traded. Beepbloom is not a gambling site, so please don't use these games to bet real money."],
+       ["What are the 18+ categories?","ROUND PAW PARTY and SPIN THE WHEEL have 18+ categories (flirty questions, dares and light-touch missions) that stay off until you confirm everyone playing is 18 or older. Nothing is explicit, everything is done only with everyone's consent, and skipping is always fine. The drinking-party categories ask you to drink responsibly, and water works for every item."],
+       ["How do we play DESK DUEL at the office?","The host creates a room and picks the mini-games and rounds. Everyone scans the QR code or types the 6-character code on their phone. There are 10 games: Spot the Missing, What Changed?, Think Different, Lowest Unique, Majority Rules, Closest Guess, Inner Clock, Secret Bid, Lucky Catch and Rock-Paper-Scissors. A rules screen comes before each game and the highest total wins. Closed the page? Open the room link again to carry on."],
+       ["How many can play DESK DUEL? Do we need an app or a big screen?","Up to 80 players per room, and it's most fun with 4 or more. No app or sign-up, just a phone browser. A big screen is optional: open it on a TV or projector so everyone sees the questions and rankings together."],
+       ["Do I need an app?","Nope. Open any browser on your phone or computer and start playing."]],
+  navAria:"Main menu",navHome:"Home",navGames:"Games",navMe:"Me",
+  navFriends:"Play with friends",h1a:"Grab your crew",h1b:"and let's play!",heroSub:"Party games, board and card games, and language games. Free to play, no sign-up.",heroAlt:"The Beepbloom star mascot holding a game controller, surrounded by cards, a die, ABC blocks and a book",
+  ctaRoom:"Pick a game, open a room",ctaSolo:"Play solo",codeLbl:"Room code",codePh:"6-character code",joinWait:"Finding the room…",joinNone:"We couldn't find that room, or it has expired. Double-check the code with your friend.",joinOff:"You're offline. Connect to the internet and try again.",joinErr:"Couldn't join the room. Give it another try.",
+  tgH:"Two ways to play with friends",tgLive:"Play together",tgLiveP:"Invite friends into a room and play the same game together, live",tgAsync:"Send a challenge",tgAsyncP:"Leave a challenge and your friends play it whenever they're free",
+  searchLbl:"Search games",searchPh:"What do you want to play?",catN:{all:"All",party:"Party",board:"Board games",learn:"Languages"},shelf2:{party:"Party's on, crew's ready!",board:"Board and card game night",learn:"Play your way to a new language",quiz:"Quizzes to battle over"},
+  seeLess:"Show less",results:n=>`${n} game${n===1?"":"s"} found`,noHit:"No games match that. Try another word.",langPick:"More languages:",langAria:"More language games",langN:{en:"English",jp:"Japanese",zh:"Mandarin",ar:"Arabic",yue:"Cantonese",th:"Thai"},
+  dailyH:"A little fun, every day",dailyP:"A new set every day, the same for everyone. How will you do?",dailyCta:"Play today's challenge",
+  howH:"How to play",howP:"Room games you play together live, in 3 easy steps",st1:"Pick a game",st1p:"Party, board game or quiz. Your call.",st2:"Share the code",st2p:"Open a room and send your friends the 6-character code",st3:"Play together",st3p:"Once everyone's in, you're good to go",
+  footTag:"Tiny games for brighter days",footAria:"Footer links",fGames:"Games",fHelp:"Help",fInfo:"Info",catParty:"Party",catBoard:"Board games",catLearn:"Languages",fHow:"How to play",fFaq:"FAQ",fPriv:"Privacy",fTerms:"Terms of use",fDel:"Delete my data",
+  sndOff:"Mute sound",sndOnA:"Turn sound on",dsH:"Pick today's challenge",dsP:"A fresh set every midnight (Thai time). Everyone gets the same one and your first round counts.",dsDone:"✓ Played today",dsTodo:"Not played yet",dsRec:"Today's pick",
+  locale:"en-US"}
+};
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nl=(navigator.languages&&navigator.languages[0])||navigator.language||"th";
+let UI=store.get("esqLang",null)||(/^th/i.test(nl)?"th":"en");if(!I18N[UI])UI="th";
+const L=k=>I18N[UI][k];
+const IS_WEB=/^https?:$/.test(location.protocol)&&!/claude|anthropic/.test(location.hostname);
+const fmt=n=>Number(n).toLocaleString(L("locale"));
+const dayKeyTH=(ms=Date.now())=>new Date(ms+7*36e5).toISOString().slice(0,10);
+const dayIndex=d=>Math.floor(Date.parse(d+"T00:00:00Z")/864e5);
+const pid=(()=>{const p=store.get("esqPid","");return /^[a-f0-9]{24}$/.test(p)?p:""})();
+const segs=s=>(typeof Intl!=="undefined"&&Intl.Segmenter?[...new Intl.Segmenter(undefined,{granularity:"grapheme"}).segment(s)].map(x=>x.segment):[s]).filter(x=>x.trim());
+const name=String(store.get("esqName","")||"").replace(/[\u0000-\u001f<>]/g,"").trim().slice(0,20);
+
+// ---- เสียง (ค่าเดียวกับหน้าเกม) ----
+let sndOn=store.get("esqSound",true)!==false,actx=null;
+function click(){if(!sndOn)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const t=actx.currentTime,o=actx.createOscillator(),g=actx.createGain();o.type="triangle";o.frequency.value=660;g.gain.setValueAtTime(.04,t);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g).connect(actx.destination);o.start(t);o.stop(t+.08)}catch(e){}}
+function sndUI(){$("snd").setAttribute("aria-pressed",String(sndOn));$("snd").setAttribute("aria-label",L(sndOn?"sndOff":"sndOnA"))}
+$("snd").onclick=()=>{sndOn=!sndOn;store.set("esqSound",sndOn);sndUI();click()};
+document.addEventListener("click",e=>{if(e.target.closest(".btn,.bigbtn,.chips button,.more,.gcard,.tile,.cont"))click()},true);
+
+// ---- ความคืบหน้าจากเครื่อง (อ่านอย่างเดียว) ----
+function glState(){const P=store.get("glProg",null)||{},jr=P.jr||{},day=dayKeyTH(),v=P.voyage||{};
+  const stars=(i,k)=>((jr[i]||{})[k])||0,S=i=>GL.isl[i].st,boss=i=>stars(i,S(i))>0;
+  const spv=P.set&&P.set.sp!=null?GL.spv[P.set.sp]:GL.ni-2;
+  let cur=0;for(let i=0;i<GL.film;i++){if(i<=spv&&(i===0||boss(i-1)))cur=i}
+  let nx=S(cur);for(let k=1;k<=S(cur);k++)if(!stars(cur,k)){nx=k;break}
+  let tot=0,done=0;for(let i=0;i<GL.film;i++){tot+=S(i);for(let k=1;k<=S(i);k++)if(stars(i,k))done++}
+  const curDone=[...Array(S(cur)).keys()].filter(k=>stars(cur,k+1)).length;
+  const today=dayIndex(day),voy=v.last?(today-dayIndex(v.last)<=1?(v.count||0):0):0;
+  return {has:Object.keys(jr).length>0||(+P.life||0)>0,life:+P.life||0,coll:Object.keys(P.coll||{}).length,voy,cur,nx,S:S(cur),curPct:Math.round(100*curDone/S(cur)),jrPct:tot?Math.round(100*done/tot):0,
+    daily:(P.daily||{})[day]||null,dIsl:today%(GL.ni-1),journeyStarted:Object.keys(jr).length>0}}
+function jpState(){const P=store.get("jpProg",null)||{},day=dayKeyTH(),lv=P.set&&P.set.lv!=null?P.set.lv:5,dd=P.daily||{};let d=dd[day+":"+lv]||null;if(!d)for(const l of [0,5,4,3,2,1])if(dd[day+":"+l]){d=dd[day+":"+l];break}return {daily:d,lv}}
+function hskState(){const P=store.get("hskProg",null)||{},day=dayKeyTH(),lv=(P.set&&P.set.lv)||1,dd=P.daily||{};let d=dd[day+":"+lv]||null;if(!d)for(const l of [1,2,3,4,5,6,7])if(dd[day+":"+l]){d=dd[day+":"+l];break}return {daily:d,lv}}
+function tyState(){const P=store.get("tyProg",null)||{},day=dayKeyTH(),lang=(P.set&&P.set.lang)||(UI==="en"?"en":"th"),dd=P.daily||{};return {daily:dd[day+":"+lang]||dd[day+":th"]||dd[day+":en"]||null,lang}}
+function enState(){const P=store.get("enProg",null)||{},day=dayKeyTH(),lv=(P.set&&P.set.lv)||1,dd=P.daily||{};let d=dd[day+":"+lv]||null;if(!d)for(const l of [1,2,3,4,5,6])if(dd[day+":"+l]){d=dd[day+":"+l];break}return {daily:d,lv}}
+function njState(){const P=store.get("njProg",null)||{},day=dayKeyTH();return {daily:(P.daily||{})[day]||null}}
+function tkState(){const P=store.get("tkProg",null)||{},day=dayKeyTH(),u=P.units&&typeof P.units==="object"?P.units:{};let done=0;for(const k in u)if(+u[k]>0)done++;return {daily:(P.daily||{})[day]||null,done}}
+function dfState(){const P=store.get("dfProg",null)||{},day=dayKeyTH(),d=(P.daily||{})[day]||null,s=P.streak||{};const today=dayIndex(day);
+  return {daily:d,streak:s.last&&today-dayIndex(s.last)<=1?(s.count||0):0}}
+function songState(){const day=dayKeyTH(),done=store.get("esqDaily",{})||{},sk=store.get("esqStreak",{})||{};
+  const best=Object.values(store.get("esq2best",{})||{}).map(Number).filter(n=>isFinite(n)).reduce((a,b)=>Math.max(a,b),0);
+  return {played:done[day]!=null||sk.last===day,score:done[day],best}}
+
+// ---- ชาเลนจ์ประจำวัน: สถานะจากเครื่อง (ใช้หาเกมของแบนเนอร์ "วันละนิด" + สตรีค) ----
+const DK=["gl","df","jp","en","hsk","nj","tk","ty","song"],ROT=["en","gl","jp","tk","ty","df","song","hsk","nj"];
+const DG={gl:"grandline",df:"devilfruit",jp:"jlpt",en:"english",ar:"arabic",hsk:"hsk",nj:"ninja",tk:"thaiknow",ty:"typing",song:"song"};
+const ENL=["","A1","A2","B1","B2","C1","C2"],PROGK={gl:"glProg",df:"dfProg",jp:"jpProg",en:"enProg",ar:"arProg",yue:"yueProg",tq:"tqProg",hsk:"hskProg",nj:"njProg",tk:"tkProg",ty:"tyProg",song:"esq2best"};
+const has=k=>{try{return localStorage.getItem(k)!=null}catch(e){return false}};
+// ปักหมุด: ค่าที่ผู้เล่นเลือกเอง (bbPins) ถ้ายังไม่เคยเลือก → เกมที่เคยเล่นก่อน แล้วเติมตามลำดับแนะนำ
+function getPins(){const p=store.get("bbPins",null);if(Array.isArray(p)){const v=[...new Set(p)].filter(k=>DK.includes(k)).slice(0,3);if(v.length)return v}
+  const played=ROT.filter(k=>has(PROGK[k])||(k==="song"&&has("esqDaily")));return [...new Set([...played,...ROT])].slice(0,3)}
+let DI={};
+function dailyInfo(){const g=glState(),s=songState(),f=dfState(),j=jpState(),nj=njState(),tkk=tkState(),hk=hskState(),eq=enState(),ty=tyState();
+  return {g,s,I:{gl:{done:!!g.daily,href:GLGAME+"#/daily"},df:{done:!!f.daily,href:DFGAME+"#/daily"},jp:{done:!!j.daily,href:JPGAME+"?lv="+j.lv+"#/daily"},ty:{done:!!ty.daily,href:TYGAME+"#/daily/"+ty.lang},
+   en:{done:!!eq.daily,href:ENGAME+"?lv="+eq.lv+"#/daily"},hsk:{done:!!hk.daily,href:HSKGAME+"?lv="+hk.lv+"#/daily"},nj:{done:!!nj.daily,href:NJGAME+"#/daily"},tk:{done:!!tkk.daily,href:TKGAME+"#/daily"},song:{done:s.played,href:GAME+"?mode=daily"},
+   ar:{done:lgDone("arProg"),href:ARGAME+"#/daily"},yue:{done:lgDone("yueProg"),href:YUEGAME+"#/daily"},tq:{done:lgDone("tqProg"),href:TQGAME+"#/daily"}}}}
+// อาหรับ/กวางตุ้ง/THAI QUIZ: ชุดประจำวันเก็บเป็น daily["<วัน>:<ระดับ>"] → เล่นระดับไหนก็นับว่าเล่นแล้ว
+function lgDone(k){const P=store.get(k,null),d=P&&P.daily,day=dayKeyTH()+":";return !!d&&typeof d==="object"&&Object.keys(d).some(x=>x.startsWith(day))}
+const RM=matchMedia("(prefers-reduced-motion: reduce)");
+const onMQ=(mq,f)=>{if(mq.addEventListener)mq.addEventListener("change",f);else if(mq.addListener)mq.addListener(f)};
+// แบนเนอร์ "วันละนิด": ไปชาเลนจ์เด่นประจำวัน → ถ้าเล่นแล้ว ไปเกมที่ปักหมุดที่ยังไม่เล่น → เกมอื่นที่ยังไม่เล่น · สตรีคบนแถบบน
+function renderToday(){const day=dayKeyTH(),{g,s,I}=dailyInfo();DI=I;
+  const pins=getPins(),feat=ROT[dayIndex(day)%ROT.length],sk=!I[feat].done?feat:(pins.find(k=>!I[k].done)||ROT.find(k=>!I[k].done)||feat);
+  const da=$("daily-a");if(da)da.href=I[sk].href;DREC=sk;
+  const stk=LVS().streak,st=$("top-st");if(st){st.hidden=!stk;$("top-st-n").textContent=UI==="th"?`${stk} วัน`:`${stk}-day streak`}
+  return {g,s}}
+// ---- เล่นต่อจากครั้งก่อน: Journey ของ Grand Line + บทเรียนภาษาที่ทำค้างไว้ ----
+function renderCont(g){const T=I18N[UI],out=[],gt=id=>(GAMES.find(x=>x.id===id)||{})[UI].t;
+  if(g.journeyStarted){const I=GL.isl[g.cur];out.push({href:GLGAME+"#/island/"+g.cur,gid:"grandline",t:gt("grandline"),s:I[UI]+" · "+T.contS(g.nx,g.S,g.curPct),p:g.curPct})}
+  for(const [k,gid,href,lab] of [["en","english",ENGAME,l=>ENL[l]],["ar","arabic",ARGAME,l=>["أبت","A1","A2","B1","B2","C1","C2"][l]],["jp","jlpt",JPGAME,l=>+l?"N"+l:"かな"],["yue","cantonese",YUEGAME,l=>+l?"L"+l:"粵拼"],["tq","thai",TQGAME,l=>+l?"L"+l:"กขค"],["hsk","hsk",HSKGAME,l=>"HSK "+(+l===7?"7–9":l)]]){
+    const P=store.get(PROGK[k],null);if(!P||!P.units||typeof P.units!=="object")continue;
+    const lv=P.set&&P.set.lv!=null?P.set.lv:+Object.keys(P.units)[0]||0,u=P.units[lv]||{},done=Object.values(u).filter(v=>v>0).length,N=(UNITN[k]||{})[lv]||0;if(!done)continue;
+    out.push({href:href+"?lv="+lv+"#/path",gid,t:gt(gid),s:lab(lv)+" · "+T.contU(done,N||done),p:N?Math.min(100,Math.round(100*done/N)):0})}
+  {const tkk=tkState();if(tkk.done)out.push({href:TKGAME+"#/path",gid:"thaiknow",t:gt("thaiknow"),s:T.contU(tkk.done,16),p:Math.min(100,Math.round(100*tkk.done/16))})}
+  const sec=$("cont-sec");if(!sec)return;sec.hidden=!out.length;
+  $("conts").innerHTML=out.slice(0,3).map(o=>{const c=COV[o.gid];return `<a class="cont" href="${esc(o.href)}"><span class="art" aria-hidden="true">${c?`<img src="${c.s}" alt="" width="96" height="54" loading="lazy" decoding="async">`:""}</span><span style="min-width:0"><b>${esc(o.t)}</b><small>${esc(o.s)}</small><span class="bar" aria-hidden="true"><i style="width:${o.p}%"></i></span></span></a>`}).join("")}
+const LVS=()=>window.BBLevel?BBLevel.summary():{has:false,streak:0};
+// ---- เกม: ค้นหา + หมวด + ชั้นเกม (ชั้นละ 3 เกมแรก มือถือ 4 · "ดูทั้งหมด" กางเกมที่เหลือในชั้น) ----
+let cat="all",qv="";const shOpen={};
+const SHELVES=[{id:"party",d:"party",ids:["deskduel","party","spinwheel","fridgethief","luckycatch"]},
+  {id:"board",d:"dice",ids:["wholied","werewolf","poker","pokdeng","slavecards","colorchaos","pasomsip","kaengcards","bingo","court","firecracker","towerrace","curryshop"]},
+  {id:"learn",d:"book",ids:["english","jlpt","arabic","hsk","cantonese","thai","thaiknow","typing"]},
+  {id:"quiz",d:"mascot",ids:["grandline","devilfruit","ninja","song","memory","speed"]}];
+const DECO={party:"__HOME_deco-party__",dice:"__HOME_deco-dice__",book:"__HOME_deco-book__",mascot:"__HOME_deco-mascot__"};
+const FCATS=["all","party","board","learn"],SMQ=matchMedia("(max-width:559px)");
+const LANGS=[["en",ENGAME],["jp",JPGAME],["zh",HSKGAME],["ar",ARGAME],["yue",YUEGAME],["th",TQGAME]];
+// ภาพปกเกม (16:9 · contain ไม่ตัดชื่อเกม) · ไม่มีปกค่อยใช้อีโมจิ
+const covImg=g=>{const c=COV[g.id];return c?`<img class="cov" src="${c.s}"${c.ss?` srcset="${c.ss}" sizes="(min-width:1200px) 370px, (min-width:560px) 31vw, 46vw"`:""} alt="" width="800" height="450" loading="lazy" decoding="async">`:`<span class="cov em ${g.cls}">${segs(g.em).join("")}</span>`};
+const card=g=>{const t=g[UI];return `<a class="gcard" href="${esc(g.href)}" aria-label="${esc(L("playA")(t.t))}"><span class="cv" aria-hidden="true">${covImg(g)}</span><span><h4>${esc(t.t)}</h4><p>${esc(t.d)}</p></span></a>`};
+// เกมที่แอดมินซ่อนจากหน้าแรก (/api/config โหลดโดย bb_config.js · ลิงก์ตรงยังเข้าได้)
+const HIDDEN=new Set();window.BBHub={hide(ids){if(!Array.isArray(ids))return;ids.forEach(i=>HIDDEN.add(String(i)));try{renderGames()}catch(e){}},
+  home(h){if(!h||typeof h!=="object")return;const k=JSON.stringify(h);if(k===HOME_K)return;store.set("bbHome",h);applyHome(h);try{renderGames();renderPopts()}catch(e){}}};
+// ลำดับเกม / สุ่ม / หมวดที่ปิด จากแอดมิน (/api/config → home) · จำค่าล่าสุดไว้ในเครื่อง ใช้ก่อนวาดครั้งแรก (ไม่กระพริบ) · ค่าใหม่ต่างจากเดิมค่อยวาดใหม่
+// order = เลขลำดับ (น้อยขึ้นก่อน) · rand all = สุ่มทั้งหน้า (รวมลำดับชั้น) · cats = สุ่มเฉพาะชั้นใน randCats · off = ชั้น/หมวดที่ปิด (เกมที่อยู่แต่ในหมวดที่ปิดจะไม่แสดงบนหน้าแรก)
+let HOFF=new Set(),HOME_K="";
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const H0=(()=>{const m=new Map();SHELVES.forEach(s=>s.ids.forEach(id=>{if(!m.has(id))m.set(id,m.size)}));GAMES.forEach(g=>{if(!m.has(g.id))m.set(g.id,m.size)});return {m,sh:SHELVES.map(s=>[s.id,[...s.ids]])}})();
+function applyHome(h){HOME_K=JSON.stringify(h);const O=h.order&&typeof h.order==="object"?h.order:{},rc=Array.isArray(h.randCats)?h.randCats:[];
+  const rk=id=>Number.isInteger(O[id])?O[id]:1e4+(H0.m.get(id)||0),by=(a,b)=>rk(a)-rk(b);
+  SHELVES.sort((a,b)=>H0.sh.findIndex(x=>x[0]===a.id)-H0.sh.findIndex(x=>x[0]===b.id));
+  for(const s of SHELVES){s.ids=[...H0.sh.find(x=>x[0]===s.id)[1]].sort(by);if(h.rand==="all"||(h.rand==="cats"&&rc.includes(s.id)))shuf(s.ids)}
+  GAMES.sort((a,b)=>by(a.id,b.id));POPTS.sort(by);
+  if(h.rand==="all"){shuf(SHELVES);shuf(GAMES);shuf(POPTS)}
+  HOFF=new Set(Array.isArray(h.off)?h.off:[]);if(HOFF.has(cat))cat="all"}
+const catOn=id=>!HOFF.size||SHELVES.some(s=>!HOFF.has(s.id)&&s.ids.includes(id));
+const liveGames=()=>GAMES.filter(g=>g.status==="live"&&g.href&&!HIDDEN.has(g.id)&&catOn(g.id));
+function renderGames(){const S=L("shelf2"),CN=L("catN"),LV=liveGames(),q=qv.trim().toLowerCase();
+  // ชิปหมวดมีจำนวนเกมในวงเล็บ · จอแคบจนชิปขึ้น 2 แถว → เหลือจำนวนเฉพาะ "ทั้งหมด"
+  const cnt=k=>k==="all"?LV.length:SHELVES.find(s=>s.id===k).ids.filter(id=>LV.some(g=>g.id===id)).length,fl=$("filters");
+  const chips=all=>{fl.innerHTML=FCATS.filter(k=>!HOFF.has(k)).map(k=>`<button type="button" data-cat="${k}" aria-pressed="${k===cat}">${esc(CN[k])}${all||k==="all"?` (${cnt(k)})`:""}</button>`).join("")};
+  chips(true);{const b=[...fl.children];if(b.length&&b[b.length-1].offsetTop>b[0].offsetTop+4)chips(false)}
+  // ค้นหา: ผลรวมทุกหมวด (กรองตามชิปที่เลือก) · ค้นได้ทั้งชื่อ/คำอธิบายไทยและอังกฤษ
+  if(q){const hit=LV.filter(g=>(cat==="all"||g.cats.includes(cat))&&[g.id,g.th.t,g.th.d,g.en.t,g.en.d].join(" ").toLowerCase().includes(q));
+    $("shelves").innerHTML=`<div class="shelf-w"><div class="shelf-h"><h3>${esc(L("results")(hit.length))}</h3></div>${hit.length?`<div class="cgrid">${hit.map(card).join("")}</div>`:`<p class="empty">${esc(L("noHit"))}</p>`}</div>`;
+    $("q-live").textContent=L("results")(hit.length);return}
+  $("q-live").textContent="";const n=SMQ.matches?4:3;
+  $("shelves").innerHTML=SHELVES.filter(s=>!HOFF.has(s.id)&&(cat==="all"||s.id===cat)).map(s=>{const gs=s.ids.map(id=>LV.find(g=>g.id===id)).filter(Boolean);if(!gs.length)return "";
+    const full=cat!=="all"||shOpen[s.id],more=cat==="all"&&gs.length>n;
+    return `<div class="shelf-w" id="sh-${s.id}"><div class="shelf-h"><h3 id="sh-${s.id}-h"><img class="sh-deco" src="${DECO[s.d]}" alt="" width="44" height="44" loading="lazy" decoding="async">${esc(S[s.id])}</h3>${more?`<button class="link sh-all" type="button" data-sh="${s.id}" aria-expanded="${!!shOpen[s.id]}" aria-controls="sh-${s.id}-g" aria-label="${esc(shOpen[s.id]?L("seeLess"):L("seeAllA")(S[s.id]))}">${esc(shOpen[s.id]?L("seeLess"):L("seeAll")+` (${gs.length})`)} <span aria-hidden="true">${shOpen[s.id]?"↑":"→"}</span></button>`:""}</div>
+      <div class="cgrid" id="sh-${s.id}-g">${(full?gs:gs.slice(0,n)).map(card).join("")}</div>${s.id==="learn"?`<nav class="langrow" aria-label="${esc(L("langAria"))}"><b>${esc(L("langPick"))}</b>${LANGS.map(([k,h])=>`<a href="${esc(h)}">${esc(L("langN")[k])}</a>`).join('<i aria-hidden="true">|</i>')}</nav>`:""}</div>`}).join("")}
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.cat;renderGames();const nb=$("filters").querySelector(`[data-cat="${cat}"]`);if(nb)nb.focus()});
+{let qt=0;$("q").addEventListener("input",e=>{clearTimeout(qt);qt=setTimeout(()=>{qv=e.target.value;renderGames()},120)})}
+$("shelves").addEventListener("click",e=>{const b=e.target.closest(".sh-all");if(!b)return;const k=b.dataset.sh;shOpen[k]=!shOpen[k];renderGames();
+  const nb=$("shelves").querySelector(`[data-sh="${k}"]`);if(nb)nb.focus();if(!shOpen[k]){const w=$("sh-"+k);if(w)w.scrollIntoView({block:"nearest",behavior:RM.matches?"auto":"smooth"})}});
+onMQ(SMQ,()=>renderGames());
+// ลิงก์ #sh-<หมวด> (ปุ่ม hero / ส่วนท้าย): ชั้นนั้นถูกกรองออกอยู่ → ล้างคำค้นและชิปก่อน แล้วเลื่อนไปหา
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#sh-"]');if(!a)return;const id=a.getAttribute("href").slice(1);e.preventDefault();
+  if(!$(id)){cat="all";qv="";$("q").value="";renderGames()}
+  const el=$(id);if(!el)return;el.scrollIntoView({block:"start",behavior:RM.matches?"auto":"smooth"});const h=el.querySelector("h3");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}});
+
+// ---- ส่งคำท้า: bottom sheet (ดวลควิซ = ลิงก์คงที่ใน HTML · ปาร์ตี้สด = วาดจาก GAMES) ----
+const POPTS=["deskduel","wholied","werewolf","pokdeng","pasomsip","slavecards","colorchaos","kaengcards","poker","bingo","court","firecracker","luckycatch","fridgethief","towerrace","curryshop"];
+// ดวลควิซ: ห้องโจทย์ชุดเดียวกัน (#/room ของแต่ละเกม) · [รหัสเกม, ลิงก์, คำอธิบาย mk*]
+const QOPTS=[["grandline",GLGAME+"#/room","mkGl"],["devilfruit",DFGAME+"#/room","mkDf"],["jlpt",JPGAME+"#/room","mkJp"],["ninja",NJGAME+"#/room","mkNj"],["thaiknow",TKGAME+"#/room","mkTk"],["hsk",HSKGAME+"#/room","mkHsk"],["english",ENGAME+"#/room","mkEn"],["arabic",ARGAME+"#/room","mkAr"],["cantonese",YUEGAME+"#/room","mkYue"],["thai",TQGAME+"#/room","mkTq"],["typing",TYGAME+"#/room","mkTy"],["song",GAME+"#friends","mkSong"]];
+// การ์ดเล็ก: ปก + ชื่อสั้น · คำอธิบายอยู่ใน aria-label/title (หน้าต่างไม่ยาวเกินจอ)
+const tile=(g,href,d)=>{const c=COV[g.id],t=g[UI].t;return `<li><a class="tile" href="${esc(href)}" title="${esc(d)}" aria-label="${esc(t+(d?" · "+d:""))}"><span class="th" aria-hidden="true">${c?`<img src="${c.s}"${c.ss?` srcset="${c.ss}" sizes="160px"`:""} alt="" width="160" height="90" decoding="async">`:segs(g.em)[0]||"🎉"}</span><b>${esc(t)}</b></a></li>`};
+function renderPopts(){const P=L("mkP"),G=id=>GAMES.find(g=>g.id===id&&g.status==="live"&&!HIDDEN.has(id)&&catOn(id));
+  $("qopts").innerHTML=QOPTS.map(([id,h,k])=>{const g=G(id);return g?tile(g,h,L(k)):""}).join("");
+  $("popts").innerHTML=POPTS.map(G).filter(Boolean).map(g=>tile(g,g.href,P[g.id]||"")).join("")}
+let sheet=null,lastFocus=null;
+function openSheet(sh,f){lastFocus=document.activeElement;sheet=sh;sh.hidden=false;document.documentElement.style.overflow="hidden";f.focus()}
+function closeSheet(){if(!sheet)return;sheet.hidden=true;sheet=null;document.documentElement.style.overflow="";if(lastFocus)lastFocus.focus()}
+$("fr-open").onclick=()=>{renderPopts();openSheet($("fsheet"),$("fs-x"))};$("fs-x").onclick=closeSheet;
+["fsheet","dsheet"].forEach(id=>$(id).addEventListener("click",e=>{if(e.target===e.currentTarget)closeSheet()}));
+// ---- เลือกชาเลนจ์วันนี้: dialog รวมทุก Daily (ปก + ชื่อ + คำอธิบายสั้น + เล่นแล้ว/ยังไม่เล่น) · เกมแนะนำขึ้นก่อน ----
+let DREC="en";
+const DL=[["en","english","Daily English","ศัพท์และไวยากรณ์อังกฤษ 10 ข้อ ตามระดับของคุณ","10 English vocab and grammar questions at your level","🇬🇧"],
+  ["jp","jlpt","Daily Kotoba","ศัพท์ญี่ปุ่น 10 คำ ตามระดับ JLPT","10 Japanese words at your JLPT level","🌱"],
+  ["hsk","hsk","Daily Hanzi","ศัพท์จีน 10 คำ มีพินอินและเสียงอ่าน","10 Chinese words with pinyin and audio","🀄"],
+  ["ar","arabic","Daily Arabic","ภาษาอาหรับชุดประจำวัน ตามระดับของคุณ","Today's Arabic set at your level","🌙"],
+  ["yue","cantonese","Daily Cantonese","ภาษากวางตุ้งชุดประจำวัน","Today's Cantonese set","🏮"],
+  ["tq","thai","Daily Thai Quiz","ภาษาไทยสำหรับชาวต่างชาติ ชุดประจำวัน","Today's Thai set for learners","🐘"],
+  ["tk","thaiknow","Daily Thai","คนไทยแท้ต้องตอบได้ 10 ข้อ คละ 5 หมวด","10 real-Thai trivia questions, 5 categories","🛕"],
+  ["ty","typing","Daily Rush","พิมพ์คำที่ร่วงลงมาให้ทันใน 60 วินาที","Type the falling words in 60 seconds","⌨️"],
+  ["gl","grandline","Daily Bounty","ทายตัวละคร 10 ตัว ล่าค่าหัวให้สูงสุด","Guess 10 characters, chase the Bounty","❓"],
+  ["df","devilfruit","Daily Fruit","ไขปริศนาผลปีศาจ 8 ข้อจากคำใบ้","Crack 8 Devil Fruit mysteries from clues","🍇"],
+  ["nj","ninja","Daily Mission","ควิซโลกนินจา 10 ข้อ ระดับ D ถึง A","10 ninja-world questions, D to A","🌀"],
+  ["song","song","Daily Bloom","ดูอีโมจิแล้วทายเพลง 10 ข้อ","Name 10 songs from emoji","🎤"]];
+function renderDaily(){const {I}=dailyInfo(),L2=DL.filter(d=>I[d[0]]&&!HIDDEN.has(d[1])),rec=L2.find(d=>d[0]===DREC);
+  $("dl").innerHTML=(rec?[rec,...L2.filter(d=>d!==rec)]:L2).map(([k,gid,nm,th,en,em])=>{const x=I[k],c=COV[gid],r=k===DREC;
+    return `<li><a class="${r?"rec":""}" href="${esc(x.href)}"><span class="th" aria-hidden="true">${c?`<img src="${c.s}" alt="" width="88" height="50" loading="lazy" decoding="async">`:em}</span><span style="min-width:0"><b>${esc(nm)}</b><small>${esc(UI==="th"?th:en)}</small><span class="dst${x.done?" done":r?" rec":""}">${esc(L(x.done?"dsDone":r?"dsRec":"dsTodo"))}</span></span></a></li>`}).join("")}
+$("daily-a").addEventListener("click",e=>{e.preventDefault();renderDaily();openSheet($("dsheet"),$("ds-x"))});$("ds-x").onclick=closeSheet;
+document.addEventListener("keydown",e=>{if(!sheet)return;if(e.key==="Escape"){closeSheet();return}
+  if(e.key==="Tab"){const f=[...sheet.querySelectorAll("a[href],button:not([disabled]),input:not([disabled])")].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+// ---- รหัสห้อง (hero + sheet): ถาม /api/room ว่าห้องอยู่เกมไหน แล้วพาไป · ไม่เจอ/ออฟไลน์ → บอกเป็นข้อความ ----
+const norm=s=>String(s||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,6);
+const fmtCode=inp=>{const c=norm(inp.value);inp.value=c.length>3?c.slice(0,3)+"-"+c.slice(3):c};
+async function joinRoom(inp,msg,btn){const c=norm(inp.value),say=(k,w)=>{msg.textContent=L(k);msg.classList.toggle("wait",!!w)};
+  if(c.length!==6){say("joinBad");inp.focus();return}
+  if(!IS_WEB){location.href=GAME+"?room="+c;return}
+  if(navigator.onLine===false){say("joinOff");return}
+  say("joinWait",1);btn.disabled=true;
+  try{const r=await fetch("/api/room?code="+c,{cache:"no-store"}),j=await r.json().catch(()=>null);
+    if(r.ok&&j&&typeof j.path==="string"&&/^\/games\/[a-z0-9-]+\?room=[A-Z0-9]{6}$/.test(j.path)){location.href=j.path+(UI==="en"?"&lang=en":"");return}
+    say(r.status===404||r.status===400?"joinNone":"joinErr")}
+  catch(e){say(navigator.onLine===false?"joinOff":"joinErr")}
+  finally{btn.disabled=false}}
+for(const [f,i,m] of [["hjoin","hcode","hmsg"],["joinform","joincode","joinmsg"]]){const inp=$(i),msg=$(m);
+  inp.addEventListener("input",()=>{fmtCode(inp);msg.textContent=""});
+  $(f).addEventListener("submit",e=>{e.preventDefault();joinRoom(inp,msg,$(f).querySelector("button[type=submit]"))})}
+$("invite").onclick=async()=>{const url=(IS_WEB?location.origin+"/":SITE+"/")+(UI==="en"?"?lang=en":""),text=L("invText");
+  if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e&&e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(text+" "+url);$("invmsg").textContent=L("copied")}catch(e){$("invmsg").textContent=url}};
+
+function render(){document.documentElement.lang=UI;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=L(el.dataset.i);if(typeof v!=="string")return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v});
+  document.querySelectorAll("[data-t-aria]").forEach(el=>el.setAttribute("aria-label",L(el.dataset.tAria)));
+  document.querySelectorAll("[data-t-ph]").forEach(el=>el.setAttribute("placeholder",L(el.dataset.tPh)));
+  document.querySelectorAll("[data-t-alt]").forEach(el=>el.setAttribute("alt",L(el.dataset.tAlt)));
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lg===UI)));
+  const {g}=renderToday();
+  renderCont(g);renderGames();renderPopts();sndUI();if(!$("dsheet").hidden)renderDaily();
+  renderFaq();$("yr").textContent=new Date().getFullYear()}
+// FAQ: แสดง 5 ข้อแรก ที่เหลืออยู่ใน DOM ครบ (hidden="until-found" → ค้นในหน้า/เครื่องมือค้นหายังเห็น) · ปุ่มดูทั้งหมด/ย่อ
+const FAQ_N=5;let faqOpen=false;
+function renderFaq(){const F=L("faq"),D=([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`;
+  $("faqlist").innerHTML=F.slice(0,FAQ_N).map(D).join("")+(F.length>FAQ_N?`<div class="faq-more" id="faq-more"${faqOpen?"":` hidden="until-found"`}>${F.slice(FAQ_N).map(D).join("")}</div>`:"");
+  const m=$("faq-more");$("faq-tg").hidden=!m;if(!m)return;faqSet(faqOpen);
+  m.addEventListener("beforematch",()=>faqSet(true))}
+function faqSet(o){const m=$("faq-more"),b=$("faq-tg");faqOpen=o;if(!m)return;if(o)m.removeAttribute("hidden");else m.setAttribute("hidden","until-found");
+  b.textContent=o?L("faqLess"):L("faqAll")(L("faq").length);b.setAttribute("aria-expanded",String(o))}
+$("faq-tg").onclick=()=>{faqSet(!faqOpen);if(!faqOpen)$("faq-tg").scrollIntoView({block:"nearest",behavior:RM.matches?"auto":"smooth"})};
+// "เกี่ยวกับ Beepbloom" ท้ายหน้าแรก (build.py ใส่มา): ย่อเหลือหัวข้อ + ย่อหน้าแรก · อ่านต่อ/ย่อ
+document.querySelectorAll(".bb-about .ab-tg").forEach(b=>{const m=document.getElementById(b.getAttribute("aria-controls"));if(!m)return;
+  const set=o=>{if(o)m.removeAttribute("hidden");else m.setAttribute("hidden","until-found");b.setAttribute("aria-expanded",String(o));b.textContent=o?b.dataset.less:b.dataset.more};
+  b.onclick=()=>set(m.hasAttribute("hidden"));m.addEventListener("beforematch",()=>set(true))});
+// สลับภาษา: ปุ่ม TH/EN ทั้งบนแถบบนและส่วนท้าย
+document.querySelectorAll(".lang").forEach(g=>g.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.lg===UI)return;UI=b.dataset.lg;store.set("esqLang",UI);render()}));
+const top=$("top");addEventListener("scroll",()=>top.classList.toggle("scrolled",scrollY>8),{passive:true});
+window.addEventListener("beepbloom:synced",render);
+{const h=store.get("bbHome",null);if(h&&typeof h==="object"&&!Array.isArray(h))try{applyHome(h)}catch(e){}}
+{let tries=0;const w=()=>{if(window.BBAuth){BBAuth.subscribe(()=>render());render()}else if(tries++<60)setTimeout(w,100)};w()}
+render();
+// ลิงก์เดิมจากหน้าสรุปผลของเกม (/#board-gl ฯลฯ): หน้าแรกไม่มีกระดานอันดับแล้ว → ส่งไปหน้าอันดับในเกมนั้น
+{const bh=location.hash.match(/^#board-(gl|df|jp|nj|tk|hsk|en|ty|song)$/);if(bh){const B={gl:GLGAME+"#/board",df:DFGAME+"#/board",jp:JPGAME+"#/board/"+jpState().lv,nj:NJGAME+"#/board",tk:TKGAME+"#/board",hsk:HSKGAME+"#/board/"+hskState().lv,en:ENGAME+"#/board/"+enState().lv,ty:TYGAME+"#/board/"+tyState().lang,song:GAME+"?mode=daily"};location.replace(B[bh[1]])}}
+setInterval(()=>{if(!document.hidden)renderToday()},60000);
+})();
+</script>

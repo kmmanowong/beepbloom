@@ -1,0 +1,34 @@
+/* ===== ตกปลาเสี่ยงดวง ===== */
+.fi-top{display:flex;align-items:center;justify-content:center;gap:28px}
+.fi-top .dd-rvn b{color:#6fd3ff;text-shadow:0 8px 30px rgba(111,211,255,.35)}
+.fi-bank{display:flex;flex-direction:column;align-items:center;padding:10px 16px;border-radius:16px;background:var(--surface-2);border:1px solid var(--line)}
+.fi-bank b{font:700 30px var(--display);color:var(--accent-gold)}.fi-bank small{font:600 12px var(--display);color:var(--text-muted)}
+.fi-sea{padding:14px 10px;border-radius:20px;background:linear-gradient(180deg,#0f3b5c,#0a2740);border:1px solid rgba(111,211,255,.25);overflow-x:auto}
+.fi-sea.sink{background:linear-gradient(180deg,#5c0f2a,#2a0a18);border-color:rgba(255,94,138,.5);animation:fishake .5s 2}
+@keyframes fishake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fi-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.fi-card{display:flex;flex-direction:column;align-items:center;min-width:52px;padding:8px 6px;border-radius:12px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.12)}
+.fi-card i{font-style:normal;font-family:var(--emoji);font-size:30px;line-height:1}.fi-card b{font:700 14px var(--display);color:var(--dd-ok)}
+.fi-card.hz{border-color:rgba(255,184,77,.7);background:rgba(255,184,77,.14)}.fi-card.hz b{color:#ffb84d}
+.fi-card.new{animation:fipop .6s cubic-bezier(.2,1.6,.4,1) both;box-shadow:0 0 22px 3px rgba(255,255,255,.35)}
+@keyframes fipop{0%{transform:translateY(30px) scale(.4);opacity:0}100%{transform:none;opacity:1}}
+.fi-sea.sink .fi-card.new{border-color:var(--dd-no);background:rgba(255,94,138,.3)}
+.fi-hz{display:flex;justify-content:center;gap:10px}
+.fi-hz span{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:78px;padding:8px;border-radius:14px;background:var(--surface-2);border:2px solid var(--line);font-family:var(--emoji);font-size:26px}
+.fi-hz small{font:600 12px var(--display);color:var(--text-muted)}
+.fi-hz .seen{border-color:#ffb84d;background:rgba(255,184,77,.14);animation:ddpulse 1.4s ease-in-out infinite}.fi-hz .seen small{color:#ffb84d}
+.fi-act{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fi-act .btn{min-height:76px;font-size:19px}
+.fi-stay{background:linear-gradient(135deg,#4dc3ff,#3a7bff)!important;color:#04122a!important}
+.fi-pick{text-align:center;font:700 20px var(--display);color:var(--accent-gold);margin:0}
+.fi-msg{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.fi-msg b{font:700 28px var(--display)}.fi-msg small{color:var(--text-muted);font:600 14px var(--display)}
+.fi-msg.ok b{color:var(--dd-ok)}.fi-msg.warn b{color:#ffb84d}.fi-msg.bad b{color:var(--dd-no)}
+.fi-home{text-align:center;margin:0;line-height:2}.fi-home span{display:inline-block;margin:0 3px;padding:2px 10px;border-radius:99px;background:var(--surface-2);font:600 14px var(--display)}.fi-home span.me{color:var(--accent-gold);border:1px solid var(--accent-gold)}
+.fi-home em{font-style:normal;color:var(--accent-gold);font:700 13px var(--display)}.fi-home b{color:var(--dd-ok)}
+.fi-on{text-align:center;color:var(--text-muted);margin:0}
+body.scr .fi-card{min-width:min(110px,11dvh);padding:min(14px,1.6dvh)}body.scr .fi-card i{font-size:clamp(34px,6dvh,72px)}body.scr .fi-card b{font-size:clamp(16px,2.4dvh,30px)}
+body.scr .fi-hz span{font-size:clamp(28px,5dvh,60px);min-width:min(150px,16dvh)}body.scr .fi-hz small{font-size:clamp(13px,1.8dvh,22px)}
+body.scr .fi-msg b{font-size:clamp(30px,5dvh,64px)}body.scr .fi-msg small,body.scr .fi-on,body.scr .fi-home span{font-size:clamp(16px,2.4dvh,30px)}
+body.scr .fi-top .dd-rvn b{font-size:min(110px,12dvh)}
+@media (prefers-reduced-motion:reduce){.fi-card.new,.fi-sea.sink,.fi-hz .seen{animation:none!important}}

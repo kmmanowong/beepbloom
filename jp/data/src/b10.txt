@@ -1,0 +1,300 @@
+3000|N2|adv|兎も角【ともかく】|anyhow; anyway; somehow or other; generally speaking; in any case; apart from ...; setting ... aside
+3001|N2|adv|どうせ|anyhow; in any case; at any rate; after all; at all; at best; at most
+3002|N2|x|どうぞ宜しく【どうぞよろしく】|pleased to meet you; how do you do; my regards (to someone); my greetings; best wishes; remember me to
+3003|N2|v|どき【どきどき】|to experience a racing heartbeat, often due to excitement, fear, or nervousness…
+3004|N2|adv|どっと|bursting out (laughter); breaking out (applause); roaring; whooping; in a rush; in a surge; flooding in…
+3005|N2|v|怒鳴る【どなる】|to shout; to yell; to cry out; to scold loudly; to bellow at
+3006|N2|v|殴る【なぐる】|to hit, to strike, to punch; to beat (someone) with fists or a hard object…
+3007|N2|adv|何しろ【なにしろ】|in any case; at any rate; anyhow; anyway; as you know; because; since; for; after all
+3008|N2|adv|何となく【なんとなく】|somehow or other; for some reason or another; without knowing why
+3009|N2|adv|何とも【なんとも】|really; very; extremely; terribly; awfully; (not) anything; (not) at all; (not) a bit
+3010|N2|n|螺子【ネジ】|screw; key (of a clock, watch, etc.); spring
+3011|N2|n|鋸【のこぎり】|saw; musical saw
+3012|N2|adv|のろのろ|slowly; sluggishly
+3013|N2|adv|はきはき|briskly; smartly; promptly; clearly; lucidly
+3014|N2|x|初めまして【はじめまして】|nice to meet you; I'm glad to make your acquaintance; how do you do?
+3015|N2|v|嵌める【はめる】|to fit (e.g. a pane into a frame); to insert (e.g. a cork); to fasten (a button)…
+3016|N2|adj|馬鹿らしい【ばからしい】|absurd; foolish; stupid; silly; nonsense
+3017|N2|n|発条【ばね】|spring (device); spring (in one's legs); bounce; springboard; impetus
+3018|N2|adv|一先ず【ひとまず】|for now; for the time being; for the present; though not quite satisfactorily; after a fashion
+3019|N2|adv|独りでに【ひとりでに】|by itself; automatically; naturally
+3020|N2|n|百科事典【ひゃっかじてん】|encyclopedia; encyclopaedia
+3021|N2|adv|ピカピカ|with a glitter; with a sparkle; brand new; shiny and new; cleaned (of a plate, etc.); finished
+3022|N2|v|巫山戯る【ふざける】|to joke; to jest; to kid; to josh; to make fun of; to laugh at; to play a prank; to romp; to gambol…
+3023|N2|adv|ふわふわ|lightly (floating, drifting, etc.); buoyantly; soft; fluffy; spongy; unsteadily; flightily; fickly…
+3024|N2|v|ぶつかる|to bump into; to run into; to collide with; to hit; to strike; to encounter; to meet with; to come upon…
+3025|N2|v|打付ける【ぶつける】|to hit (e.g. one's head); to strike; to knock; to run (into); to crash (into); to throw (at); to fling (at)…
+3026|N2|n|ぶつぶつ|grunt; grumble; complaint; mutter; pimples; spots; eruption; rash; cutting into small pieces; simmering
+3027|N2|v|ぶら下げる【ぶらさげる】|to hang; to suspend; to dangle; to swing; to carry
+3028|N2|n|臍【へそ】|navel; belly button; protrusion or depression in the middle of an object; center; centre; most important part…
+3029|N2|v|経【へる】|To pass through a place or go by; For time or events to elapse; To go through a process or experience
+3030|N2|n|ぺん|pen; writing instrument with a pointed tip for writing with ink…
+3031|N2|v|解く【ほどく】|to undo; to untie; to unfasten; to unlace; to unravel
+3032|N2|n|襤褸【ぼろ】|rag; old cloth; tattered clothes; ragged clothes; rags; fault (one is trying to hide); defect; weakness…
+3033|N2|adj|まあまあ|so-so; passable; not (so) bad; reasonable; now, now; there, there; there now; my, my; oh my!; dear me!
+3034|N2|adv|まごまご|confused; flustered; at a loss
+3035|N2|v|跨ぐ【またぐ】|to step over; to step across; to stride over; to stride across; to cross; to stretch over; to span; to bridge…
+3036|N2|adj|眩しい【まぶしい】|dazzling; radiant
+3037|N2|n|瞼【まぶた】|eyelid
+3038|N2|adj|惨め【みじめ】|miserable; wretched; unhappy; sad; pitiable
+3039|N2|adj|見っともない【みっともない】|shameful; disgraceful; unsightly; indecent; unseemly
+3040|N2|adj|滅茶苦茶【めちゃくちゃ】|absurd; unreasonable; nonsensical; preposterous; incoherent; extreme; senseless; reckless; wanton; disorderly…
+3041|N2|adv|めっきり|remarkably; noticeably; considerably; appreciably
+3042|N2|adj|目出度い【めでたい】|happy; auspicious; propitious; joyous; naive
+3043|N2|n|眩暈【めまい】|dizziness; giddiness; vertigo
+3044|N2|x|若しかしたら【もしかしたら】|perhaps; maybe; perchance; by some chance; by any chance
+3045|N2|adv|若しかすると【もしかすると】|perhaps; possibly; maybe; by some chance
+3046|N2|v|凭れる【もたれる】|to lean against; to lean on; to recline on; to lie heavy (on the stomach); to be uneasily digested
+3047|N2|adj|勿体ない【もったいない】|wasteful; a waste; too good; more than one deserves; unworthy of; impious; profane; sacrilegious
+3048|N2|adj|喧しい【やかましい】|noisy; loud; clamorous; boisterous; much talked of; much-discussed; vexed; strict; severe; stern; particular…
+3049|N2|n|やたらに|randomly; recklessly; blindly
+3050|N2|v|遣っ付ける【やっつける】|to beat; to attack (an enemy); to do away with; to finish off
+3051|N2|adv|矢っ張り【やっぱり】|as expected; sure enough; just as one thought; after all (is said and done); in the end; as one would expect…
+3052|N2|x|やむを得ない【やむをえない】|cannot be helped; unavoidable
+3053|N2|v|茹でる【ゆでる】|to boil (something in hot water); to treat with medicinal steam (a swelling, etc.)
+3054|N2|v|寄越す【よこす】|to send (something to the speaker); to forward; to hand over; to give (to the speaker)…
+3055|N2|adv|割合に【わりあいに】|comparatively
+3056|N2|n|アイデア|idea
+3057|N2|n|アクセント|accent (on a syllable, word); stress; pitch accent; intonation; inflection; cadence…
+3058|N2|n|アンテナ|antenna; thing or method used to collect information or opinions
+3059|N2|adj|イコール|equal; equivalent; equals sign; equality sign; equals (as in "A equals B")
+3060|N2|n|インキ|ink
+3061|N2|n|インタビュー|interview (on television, in a newspaper, etc.)
+3062|N2|n|ウェイトレス|waitress
+3063|N2|n|ウーマン|woman
+3064|N2|n|ウール|wool
+3065|N2|n|エチケット|politeness; good manners; courtesy; etiquette; (wine) label
+3066|N2|n|エプロン|apron; apron (airport); apron (stage)
+3067|N2|n|オイル|oil; petroleum; oil; lubricant; grease; (cooking) oil; (massage) oil; ointment; kerosene; engine oil
+3068|N2|n|オルガン|organ (musical instrument)
+3069|N2|n|オーケストラ|orchestra
+3070|N2|n|オートメーション|automation
+3071|N2|n|カセット|cassette (tape); game cartridge
+3072|N2|n|カバー|cover; covering; something that covers or protects; to compensate for…
+3073|N2|n|カラー|color; colour; color; character; characteristics; atmosphere; coloring (one's hair); dyeing
+3074|N2|n|カロリー|calorie
+3075|N2|n|カーブ|curve; turn; bend; curveball; curve ball
+3076|N2|n|ガム|chewing gum; gum; rubber
+3077|N2|n|キャンパス|campus
+3078|N2|n|ギャング|gang; gangster
+3079|N2|n|クリーニング|cleaning; dry cleaning; laundry service
+3080|N2|n|クーラー|air conditioner; cooler
+3081|N2|n|コック|cook; chef
+3082|N2|n|コレクション|collection (of art, stamps, etc.); collecting; collection (i.e. a range of new clothes); fashion show
+3083|N2|n|混凝土【コンクリート】|concrete
+3084|N2|n|コンクール|competition; contest
+3085|N2|n|コンセント|(electrical) outlet; (wall) socket; power point
+3086|N2|n|コース|course; route; path; way; lane (in swimming, racing); track; course (in golf, etc.); course (of study)…
+3087|N2|n|コーラス|chorus
+3088|N2|n|護謨【ゴム】|gum; rubber; eraser; condom
+3089|N2|n|サイレン|siren
+3090|N2|n|サラリーマン|office worker; company employee; company man; salaryman
+3091|N2|n|サンプル|sample; example; specimen; display model (e.g. plastic food models used by restaurants)
+3092|N2|n|サークル|group with a common interest (e.g. students); club (e.g. company sports club); circle; circle (shape)
+3093|N2|n|シャッター|(camera) shutter; shutter (for a door, window, etc.)
+3094|N2|n|ショップ|shop
+3095|N2|n|シリーズ|series
+3096|N2|n|シーズン|season (period in which regulated games are played); season (division of the year)…
+3097|N2|n|シーツ|sheet; bed sheet
+3098|N2|n|スカーフ|scarf (esp. a lightweight summer scarf worn by women)
+3099|N2|n|スクール|school
+3100|N2|n|スケジュール|schedule; program; calendar
+3101|N2|n|スタート|start; beginning; starting (e.g. a race); departing; starting point; starting line
+3102|N2|n|スチュワーデス|stewardess; (female) flight attendant
+3103|N2|n|ステージ|stage (platform); performance; show; stage (phase); part; stage; level
+3104|N2|n|ストッキング|stockings
+3105|N2|n|ストップ|stop
+3106|N2|n|スピーカー|speaker
+3107|N2|adj|スマート|smart (clothing, etc.); stylish; slim; slender; skilful; slick; clever; adroit
+3108|N2|n|スライド|slide (for projection); transparency; (microscope) slide; to slide; to slip…
+3109|N2|n|セメント|cement
+3110|N2|n|センチ|centimeter; centimetre; centi-; 10^-2; sentimental
+3111|N2|n|ゼミ|seminar
+3112|N2|n|タイヤ|tire; tyre
+3113|N2|n|ダイアグラム|diagram
+3114|N2|n|ダイヤモンド|diamond; diamond; infield; diamonds (suit)
+3115|N2|n|ダイヤル|dial (e.g. telephone, radio, clock, gauge)
+3116|N2|n|ダブル|double; double bed; hotel room with a double bed; double-breasted; double-cuffed; double width (of cloth…
+3117|N2|n|ダム|dam
+3118|N2|n|チップ|tip; gratuity; foul tip; tip (of a ballpoint pen)
+3119|N2|n|チョーク|chalk
+3120|N2|n|テニスコート|tennis court
+3121|N2|n|テンポ|tempo
+3122|N2|n|テーマ|theme; topic; subject matter; motif; project
+3123|N2|n|トレーニング|training; practice; workout; exercise (especially for building physical strength)
+3124|N2|n|ナイロン|nylon
+3125|N2|n|ナンバー|number; numeral; figure; issue number (of a magazine, etc.); tune; song; musical number
+3126|N2|n|ネックレス|necklace
+3127|N2|n|ハンドル|handle; steering wheel; handlebar; handlebars; handle; screen name; username
+3128|N2|n|馬穴【バケツ】|bucket; pail
+3129|N2|n|バック|back; rear; background; backdrop; backing; support; backer; supporter; going backwards; reversing; backing up…
+3130|N2|n|バランス|balance; equilibrium; proportion; harmony
+3131|N2|n|バンド|band (group of musicians); band (material); strap; (watch) bracelet; belt (clothing); (frequency) band
+3132|N2|n|パターン|pattern; behavioural pattern; behavioral pattern; predictability; force of habit
+3133|N2|n|パンツ|underpants; pants; briefs; panties; shorts; trousers (esp. women's); jodhpurs; breeches; pants…
+3134|N2|n|ビタミン|vitamin
+3135|N2|n|ビニール|vinyl; plastic; vinyl record
+3136|N2|n|ビルディング|multi-floor building; multi-storey building; tall building
+3137|N2|n|ピストル|pistol
+3138|N2|n|ピンク|pink; erotic; blue; pornographic
+3139|N2|n|ファスナー|zip fastener; zipper; zip
+3140|N2|n|フライパン|fry pan; frying pan
+3141|N2|adj|フリー|free (of restraint, controls, etc.); free (of charge); freelance; independent; freelancer; one-size-fits-all…
+3142|N2|n|ブラウス|blouse
+3143|N2|n|ブラシ|A tool consisting of bristles (animal hair, synthetic fibers, etc.) attached to a handle or back, used for cle…
+3144|N2|n|ブローチ|brooch
+3145|N2|n|プラスチック|plastic
+3146|N2|n|プラットホーム|platform
+3147|N2|n|プリント|A handout, worksheet, or printed sheet distributed for educational or informational purposes (very common in J…
+3148|N2|n|プログラム|program (of events, music, etc.); programme; program (booklet); brochure; pamphlet; (computer) program…
+3149|N2|n|ヘリコプター|helicopter
+3150|N2|n|ベテラン|veteran (in a particular field); person with a lot of experience; old hand
+3151|N2|n|ペンチ|cutting pliers; lineman's pliers; combination pliers
+3152|N2|n|ボーナス|bonus
+3153|N2|n|ポスター|poster
+3154|N2|n|マイナス|minus; subtraction; taking away; negative (number); deficit; loss; disadvantage; drawback; handicap…
+3155|N2|n|マスク|(face) mask; (facial) features; looks; mask (e.g. for circuit etching)
+3156|N2|n|マフラー|(thick) scarf; muffler; muffler (for a vehicle exhaust); silencer
+3157|N2|n|マラソン|marathon; long-distance race
+3158|N2|n|マンション|condominium (usu. mid or high-rise); apartment building; apartment house; block of flats; apartment
+3159|N2|n|ミシン|sewing machine
+3160|N2|x|ミリ|milli- (prefix denoting one-thousandth, 10⁻³); millimeter (abbreviation)
+3161|N2|n|メニュー|menu; schedule; program; programme; course; services; menu
+3162|N2|n|メーター|meter; gauge; metre (unit of length); meter
+3163|N2|adj|モダン|modern; lug arm tips (on glasses); temple tips
+3164|N2|n|モデル|model; dummy; mock-up; model (profession); fashion model; model (of a vehicle, machine, etc.); version…
+3165|N2|n|モノレール|monorail
+3166|N2|n|モーター|motor
+3167|N2|n|ラッシュアワー|rush hour
+3168|N2|n|ランチ|lunch; (Western-style) single-plate lunch set; plate lunch; lunch set
+3169|N2|n|ランニング|running; tank top (worn as an undergarment or sportswear); vest; singlet
+3170|N2|n|リズム|rhythm
+3171|N2|n|リットル|litre; liter
+3172|N2|n|リボン|ribbon
+3173|N2|n|レインコート|raincoat; mackintosh; macintosh; trench coat
+3174|N2|n|レクリエーション|recreation; re-creation
+3175|N2|n|レジャー|leisure
+3176|N2|n|レベル|level; standard; grade; class; rank; level (amount or quantity); level (plane); level (instrument)…
+3177|N2|n|レンズ|lens
+3178|N2|n|ロッカー|locker
+3179|N2|n|ロビー|lobby; lounge
+3180|N2|n|ローマ字【ローマじ】|Latin alphabet; Roman alphabet; romaji; romanized Japanese…
+3181|N2|n|ワンピース|dress; one-piece (e.g. swimsuit)
+3182|N2|n|一休み【ひとやすみ】|(short) rest; breather; break
+3183|N2|n|一定【いってい】|to fix; to settle; to standardize; to regularize; constant; definite; uniform; defined; certain
+3184|N2|n|一応【いちおう】|more or less; though not quite satisfactorily; after a fashion; pretty much; roughly; tentatively…
+3185|N2|adv|一斉【いっせい】|simultaneous; all at once
+3186|N2|adv|一旦【いったん】|once; for a short time; briefly; temporarily; one morning
+3187|N2|n|一段と【いちだんと】|greater; more; further; still more
+3188|N2|adj|一流【いちりゅう】|first-class; first-rate; top-flight; top-ranking; leading; characteristic (of); peculiar (to); unique (to)…
+3189|N2|n|一通り【ひととおり】|generally; in the main; briefly (look over, explain, etc.); roughly; more or less; (more or less) everything…
+3190|N2|x|万歳【ばんざい】|banzai; hurrah; hooray (shouted while raising both hands); something worth celebrating; cause for joy…
+3191|N2|n|三日月【みかづき】|crescent moon; young moon
+3192|N2|n|三角【さんかく】|triangle; triangular shape
+3193|N2|n|上り【のぼり】|ascent; climbing; ascending (path); climb; up-train; train heading toward the starting point of its route…
+3194|N2|n|上下【うえした】|top and bottom; up and down; high and low; above and below; upper and lower ends; upside-down
+3195|N2|n|上旬【じょうじゅん】|first third of a month; first ten days of a month
+3196|N2|n|上級【じょうきゅう】|upper level; upper grade; high rank; advanced level; senior level
+3197|N2|adj|下品【げひん】|vulgar; indecent; coarse; crude
+3198|N2|n|下旬【げじゅん】|last third of a month; 21st to the last day of a month
+3199|N2|n|下書き【したがき】|draft; rough copy
+3200|N2|n|下水【げすい】|drainage; ditch; gutter; sewerage; sewage; black water
+3201|N2|n|下町【したまち】|low-lying part of a city (usu. containing shops, factories, etc.)…
+3202|N2|n|下線【かせん】|underline; underscore
+3203|N2|n|下車【げしゃ】|alighting (from a train, bus, etc.); getting off; getting out (of a car)
+3204|N2|n|下降【かこう】|descent; fall; drop; decline; downturn
+3205|N2|n|下駄【げた】|geta; traditional Japanese wooden sandal; turn (in set-type proofing); upside-down character; net; geta
+3206|N2|adj|不潔【ふけつ】|unclean; dirty; unsanitary; filthy; indecent; dirty (story, money, etc.); obscene; immoral
+3207|N2|adj|不規則【ふきそく】|irregular; unsystematic; unsteady; disorderly
+3208|N2|n|不通【ふつう】|suspension; interruption; stoppage; tie-up; cessation
+3209|N2|n|不運【ふうん】|misfortune; bad luck; ill luck; ill fortune
+3210|N2|n|両側【りょうがわ】|both sides
+3211|N2|n|並木【なみき】|roadside trees; row of trees
+3212|N2|n|並行【へいこう】|going side-by-side; going abreast; running concurrently; occurring at the same time; keeping pace with
+3213|N2|n|中世【ちゅうせい】|Middle Ages (in Japan esp. the Kamakura and Muromachi periods); medieval times; mediaeval times
+3214|N2|n|中身【なかみ】|contents; interior; filling; substance; content; (sword) blade
+3215|N2|n|中年【ちゅうねん】|middle-age; middle age; midlife; one's middle years
+3216|N2|n|中性【ちゅうせい】|neutrality (incl. chemical, electrical, etc.); indifference; sexlessness; androgyny; androgyne; neuter…
+3217|N2|n|中指【なかゆび】|middle finger; long finger; second finger; tall finger; middle toe; third toe
+3218|N2|n|中旬【ちゅうじゅん】|middle ten days of a month; 11th to 20th day of a month
+3219|N2|n|当て身【あてみ】|blow to a vital point of a person's body; striking techniques (judo)
+3220|N2|n|中途【ちゅうと】|halfway; midway; partway; mid-course
+3221|N2|n|中間【ちゅうかん】|middle; midway; halfway; centre; center; middle position; moderate position; neutral position…
+3222|N2|n|主役【しゅやく】|leading part; leading actor; leading actress
+3223|N2|n|主語【しゅご】|subject
+3224|N2|n|丼【どんぶり】|porcelain bowl; donburi; bowl of meat, fish, etc. served over rice
+3225|N2|n|乗り換え【のりかえ】|transfer (trains, buses, etc.); change; connection; switch (to another ideology, party, system, method, etc.)…
+3226|N2|n|乗車【じょうしゃ】|boarding (a train, bus, etc.); getting into (e.g. a taxi)
+3227|N2|n|乱暴【らんぼう】|violence; assault; rowdiness; wildness; running riot; rough (handling, language, etc.); reckless; careless…
+3228|N2|v|乾かす【かわかす】|to dry (clothes, etc.); to desiccate
+3229|N2|x|乾杯【かんぱい】|cheers; bottoms-up; prosit; toast; drink (in honor or celebration of someone or something)…
+3230|N2|n|乾燥【かんそう】|dryness; aridity; drying (e.g. clothes); dehydration; desiccation; insipidity
+3231|N2|n|乾電池【かんでんち】|dry cell battery
+3232|N2|n|予備【よび】|reserve; spare; preparation; preliminaries
+3233|N2|v|争う【あらそう】|to compete; to contest; to contend; to quarrel; to argue; to dispute; to be at variance; to oppose…
+3234|N2|n|五十音【ごじゅうおん】|the Japanese syllabary
+3235|N2|n|井戸【いど】|water well
+3236|N2|v|亡くす【なくす】|to lose (through death; e.g. a wife, child)
+3237|N2|v|混ざる【まざる】|to be mixed; to be blended with; to associate with; to mingle with; to join
+3238|N2|v|混じる【まじる】|to be mixed; to be blended with; to be combined; to associate with; to mingle with; to interest; to join
+3239|N2|v|混ぜる【まぜる】|to mix; to stir; to blend
+3240|N2|n|交差【こうさ】|crossing; intersection; (genetic) crossing over
+3241|N2|n|交代【こうたい】|change; alternation; rotation; replacement; substitution
+3242|N2|n|交流【こうりゅう】|exchange (e.g. cultural); interchange; interaction; mingling; mixing; alternating current; AC
+3243|N2|n|交通機関【こうつうきかん】|(means of) transportation; transport; transportation facilities; transportation system; transit system
+3244|N2|n|人命【じんめい】|(human) life
+3245|N2|n|人差し指【ひとさしゆび】|index finger; forefinger; first (occ. second) finger; second toe
+3246|N2|n|人文科学【じんぶんかがく】|humanities; arts
+3247|N2|n|人通り【ひとどおり】|pedestrian traffic
+3248|N2|n|人造【じんぞう】|artificial; man-made; imitation; synthetic
+3249|N2|v|仕上がる【しあがる】|to be finished; to be completed; to be done
+3250|N2|v|付き合う【つきあう】|to associate with; to keep company with; to go out with; to go steady with; to get on with; to go along with…
+3251|N2|n|付近【ふきん】|neighborhood; neighbourhood; vicinity; environs; surrounding area
+3252|N2|v|替わる【かわる】|to succeed; to relieve; to replace; to take the place of; to substitute for; to take over for; to represent…
+3253|N2|n|代名詞【だいめいし】|pronoun; synonym; classic example; pattern; byword; representative
+3254|N2|n|以後【いご】|after this; from now on; hereafter; thereafter; since (then); after
+3255|N2|n|以降【いこう】|on and after; from ... onward; since
+3256|N2|n|仮名【かめい】|alias; pseudonym; pen name; nom de plume
+3257|N2|n|仮名遣い【かなづかい】|kana orthography; syllabary spelling
+3258|N2|n|仮定【かてい】|assumption; supposition; hypothesis; supposition
+3259|N2|n|仲直り【なかなおり】|reconciliation; making up (with); making peace (with); being friends again; patching up a quarrel
+3260|N2|n|仲良し【なかよし】|close friendship; close friend; good friend; bosom buddy; chum; intimate relations; sexual intercourse; sex
+3261|N2|n|休息【きゅうそく】|rest; relief; relaxation
+3262|N2|n|休業【きゅうぎょう】|suspension of business; temporary closure (of a store, school, etc.); shutdown; holiday
+3263|N2|n|休講【きゅうこう】|cancellation (of a lecture, class, etc.)
+3264|N2|n|休養【きゅうよう】|rest; relaxation; recreation; recuperation; convalescence
+3265|N2|n|会館【かいかん】|meeting hall; assembly hall
+3266|N2|v|伝わる【つたわる】|to spread (of a rumour, news, etc.); to travel; to circulate; to go around; to be passed around…
+3267|N2|n|伝染【でんせん】|contagion; infection
+3268|N2|n|伝記【でんき】|biography; life story
+3269|N2|n|伯父さん【おじさん】|uncle; old man; mister; manybar goatfish (Parupeneus multifasciatus)
+3270|N2|x|但し【ただし】|but; however; provided that
+3271|N2|n|低下【ていか】|fall; decline; lowering; deterioration; degradation
+3272|N2|n|住まい【すまい】|dwelling; house; residence; address; living; life
+3273|N2|n|体制【たいせい】|order; system; structure; set-up; organization
+3274|N2|n|体操【たいそう】|gymnastics; physical exercises; artistic gymnastics; gymnastics competition; physical education (class); PE
+3275|N2|n|体積【たいせき】|capacity; volume
+3276|N2|n|体系【たいけい】|system; organization; organisation; architecture
+3277|N2|n|何々【なになに】|what; so-and-so; such and such; something (or other); what?; wait; hang on; well, well; let's see; no…
+3278|N2|n|何分【なにぶん】|some; any; (a) little; of some kind; of some sort; please; anyway; anyhow; at any rate; after all
+3279|N2|v|余る【あまる】|to remain; to be left over; to be in excess; to be too many
+3280|N2|adj|余計【よけい】|extra; more; too much; too many; excessive; unnecessary; needless; uncalled-for; unwanted; uninvited…
+3281|N2|n|佚【いつ】|being comfortable; relaxing
+3282|N2|n|作成【さくせい】|making (a report, plan, contract, etc.); drawing up; writing out; preparing…
+3283|N2|n|作者【さくしゃ】|creator (of a work); author; writer; artist; composer
+3284|N2|n|作製【さくせい】|manufacture; production
+3285|N2|v|例える【たとえる】|to compare (something) to; to liken; to speak figuratively; to use a simile; to use a metaphor
+3286|N2|n|例外【れいがい】|exception
+3287|N2|n|侵入【しんにゅう】|invasion; incursion; raid; aggression; intrusion
+3288|N2|n|便所【べんじょ】|toilet; lavatory; water closet; restroom; bathroom
+3289|N2|n|便箋【びんせん】|writing paper; stationery; notepaper
+3290|N2|v|関わる【かかわる】|To be concerned with; to have to do with; to be involved in; To affect…
+3291|N2|adj|俄【にわか】|sudden; abrupt; unexpected; immediate; hasty; impromptu skit; bandwagon fan; fair-weather fan
+3292|N2|n|保健【ほけん】|preservation of health; hygiene; sanitation; health education (school subject)
+3293|N2|v|信ずる【しんずる】|to believe; to believe in; to place trust in; to confide in; to have faith in
+3294|N2|n|修繕【しゅうぜん】|repair; mending
+3295|N2|n|俳句【はいく】|haiku; 17-mora poem, usu. in 3 lines of 5, 7 and 5 morae
+3296|N2|n|倉庫【そうこ】|storehouse; warehouse; godown
+3297|N2|n|個体【こたい】|individual; specimen
+3298|N2|n|箇所【かしょ】|place; point; part; spot; area; counter for places, parts, passages, etc.
+3299|N2|v|倣う【ならう】|to imitate; to follow; to copy; to emulate

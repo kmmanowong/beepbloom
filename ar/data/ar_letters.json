@@ -1,0 +1,118 @@
+{
+  "letters": [
+    { "k": "alif", "ch": "ا", "name": "أَلِف", "th": "อ", "sound": "ไม่มีเสียงในตัวเอง: เป็นฐานของฮัมซะฮ์ หรือทำให้สระ อะ ยาวเป็น อา", "ex": ["أَسَد", "สิงโต", "lion" ], "soundEn": "No sound of its own: carries a hamza or lengthens a into ā"
+    },
+    { "k": "baa", "ch": "ب", "name": "بَاء", "th": "บ", "sound": "บ เหมือนภาษาไทย (จุด 1 จุดข้างล่าง)", "ex": ["بَاب", "ประตู", "door" ], "soundEn": "b as in 'bed' (one dot below)"
+    },
+    { "k": "taa", "ch": "ت", "name": "تَاء", "th": "ต", "sound": "ต เหมือนภาษาไทย (จุด 2 จุดข้างบน)", "ex": ["تُفَّاح", "แอปเปิล", "apples" ], "soundEn": "t as in 'ten' (two dots above)"
+    },
+    { "k": "thaa", "ch": "ث", "name": "ثَاء", "th": "ษ", "sound": "ปลายลิ้นแตะฟันบนแล้วเป่าลม (th ใน think) · จุด 3 จุดข้างบน", "ex": ["ثَعْلَب", "สุนัขจิ้งจอก", "fox" ], "soundEn": "th as in 'think' (three dots above)"
+    },
+    { "k": "jiim", "ch": "ج", "name": "جِيم", "th": "จ", "sound": "จ เสียงก้อง (j ใน jam) · จุดข้างใน", "ex": ["جَمَل", "อูฐ", "camel" ], "soundEn": "j as in 'jam' (dot inside)"
+    },
+    { "k": "haa_h", "ch": "ح", "name": "حَاء", "th": "ฮ", "sound": "ห ลมแรงจากกลางลำคอ (ไม่มีจุด)", "ex": ["حِصَان", "ม้า", "horse" ], "soundEn": "a strong breathy h from deep in the throat (no dot)"
+    },
+    { "k": "khaa", "ch": "خ", "name": "خَاء", "th": "ข", "sound": "ข ขูดคอ (ch ใน Bach) · จุดข้างบน", "ex": ["خُبْز", "ขนมปัง", "bread" ], "heavy": true, "soundEn": "kh like 'ch' in Scottish 'loch' (dot above)"
+    },
+    { "k": "daal", "ch": "د", "name": "دَال", "th": "ด", "sound": "ด เหมือนภาษาไทย · ไม่ต่อกับตัวถัดไป", "ex": ["دُبّ", "หมี", "bear" ], "soundEn": "d as in 'dog'; doesn't join to the next letter"
+    },
+    { "k": "dhaal", "ch": "ذ", "name": "ذَال", "th": "ฑ", "sound": "ปลายลิ้นแตะฟันบน เสียงก้อง (th ใน this) · ไม่ต่อกับตัวถัดไป", "ex": ["ذَهَب", "ทองคำ", "gold" ], "soundEn": "th as in 'this'; doesn't join to the next letter"
+    },
+    { "k": "raa", "ch": "ر", "name": "رَاء", "th": "ร", "sound": "ร รัวลิ้น · ไม่ต่อกับตัวถัดไป", "ex": ["رُمَّان", "ทับทิม", "pomegranate" ], "soundEn": "rolled r; doesn't join to the next letter"
+    },
+    { "k": "zaay", "ch": "ز", "name": "زَاي", "th": "ซ", "sound": "ซ เสียงก้อง (z ใน zoo) · ไม่ต่อกับตัวถัดไป", "ex": ["زَهْرَة", "ดอกไม้", "flower" ], "soundEn": "z as in 'zoo'; doesn't join to the next letter"
+    },
+    { "k": "siin", "ch": "س", "name": "سِين", "th": "ซ", "sound": "ซ เหมือนภาษาไทย (ฟัน 3 ซี่ ไม่มีจุด)", "ex": ["سَمَك", "ปลา", "fish" ], "soundEn": "s as in 'sun' (three teeth, no dots)"
+    },
+    { "k": "shiin", "ch": "ش", "name": "شِين", "th": "ช", "sound": "ช แบบ sh ใน she (จุด 3 จุดข้างบน)", "ex": ["شَمْس", "ดวงอาทิตย์", "sun" ], "soundEn": "sh as in 'she' (three dots above)"
+    },
+    { "k": "saad", "ch": "ص", "name": "صَاد", "th": "ศ", "sound": "ซ หนัก: ยกโคนลิ้น เสียงทุ้ม สระ อะ ฟังคล้าย เอาะ", "ex": ["صَقْر", "เหยี่ยว", "falcon" ], "heavy": true, "soundEn": "heavy s: tongue raised at the back, deeper sound"
+    },
+    { "k": "daad", "ch": "ض", "name": "ضَاد", "th": "ฎ", "sound": "ด หนัก: ยกโคนลิ้น เสียงทุ้ม (จุดข้างบน)", "ex": ["ضِفْدَع", "กบ", "frog" ], "heavy": true, "soundEn": "heavy d: tongue raised at the back (dot above)"
+    },
+    { "k": "taa_h", "ch": "ط", "name": "طَاء", "th": "ฏ", "sound": "ต หนัก: ยกโคนลิ้น เสียงทุ้ม", "ex": ["طَائِرَة", "เครื่องบิน", "aeroplane" ], "heavy": true, "soundEn": "heavy t: tongue raised at the back"
+    },
+    { "k": "dhaa_h", "ch": "ظ", "name": "ظَاء", "th": "ฒ", "sound": "ฑ หนัก: ปลายลิ้นแตะฟันบน ยกโคนลิ้น (จุดข้างบน)", "ex": ["ظَرْف", "ซองจดหมาย", "envelope" ], "heavy": true, "soundEn": "heavy dh (as in 'this'), tongue raised at the back (dot above)"
+    },
+    { "k": "ayn", "ch": "ع", "name": "عَيْن", "th": "อ", "sound": "อ บีบจากกลางลำคอ: ไม่มีในภาษาไทย ฟังเสียงแล้วเลียนแบบ", "ex": ["عَيْن", "ดวงตา", "eye" ], "soundEn": "a squeezed sound from the middle of the throat; no English equivalent, listen and copy"
+    },
+    { "k": "ghayn", "ch": "غ", "name": "غَيْن", "th": "ฆ", "sound": "ร ขูดคอแบบกลั้วคอ (r ในภาษาฝรั่งเศส) · จุดข้างบน", "ex": ["غُرَاب", "อีกา", "crow" ], "heavy": true, "soundEn": "gargled r like the French 'r' (dot above)"
+    },
+    { "k": "faa", "ch": "ف", "name": "فَاء", "th": "ฟ", "sound": "ฟ เหมือนภาษาไทย (จุด 1 จุดข้างบน)", "ex": ["فِيل", "ช้าง", "elephant" ], "soundEn": "f as in 'fun' (one dot above)"
+    },
+    { "k": "qaaf", "ch": "ق", "name": "قَاف", "th": "ก", "sound": "ก ลึกในคอ (โคนลิ้นแตะลิ้นไก่) · จุด 2 จุดข้างบน", "ex": ["قَمَر", "ดวงจันทร์", "moon" ], "heavy": true, "soundEn": "deep k from the back of the throat (two dots above)"
+    },
+    { "k": "kaaf", "ch": "ك", "name": "كَاف", "th": "ค", "sound": "ค เหมือนภาษาไทย", "ex": ["كَلْب", "สุนัข", "dog" ], "soundEn": "k as in 'kite'"
+    },
+    { "k": "laam", "ch": "ل", "name": "لَام", "th": "ล", "sound": "ล เหมือนภาษาไทย", "ex": ["لَيْمُون", "มะนาว", "lemon" ], "soundEn": "l as in 'lamp'"
+    },
+    { "k": "miim", "ch": "م", "name": "مِيم", "th": "ม", "sound": "ม เหมือนภาษาไทย", "ex": ["مَوْز", "กล้วย", "bananas" ], "soundEn": "m as in 'man'"
+    },
+    { "k": "nuun", "ch": "ن", "name": "نُون", "th": "น", "sound": "น เหมือนภาษาไทย (จุด 1 จุดข้างบน)", "ex": ["نَجْمَة", "ดาว", "star" ], "soundEn": "n as in 'net' (one dot above)"
+    },
+    { "k": "haa", "ch": "ه", "name": "هَاء", "th": "ห", "sound": "ห เบา ๆ เหมือนภาษาไทย", "ex": ["هِلَال", "จันทร์เสี้ยว", "crescent moon" ], "soundEn": "light h as in 'hat'"
+    },
+    { "k": "waaw", "ch": "و", "name": "وَاو", "th": "ว", "sound": "ว · หลังสระ อุ ทำให้เป็น อู · ไม่ต่อกับตัวถัดไป", "ex": ["وَرْدَة", "ดอกกุหลาบ", "rose" ], "soundEn": "w as in 'wet'; after u it makes ū; doesn't join to the next letter"
+    },
+    { "k": "yaa", "ch": "ي", "name": "يَاء", "th": "ย", "sound": "ย · หลังสระ อิ ทำให้เป็น อี (จุด 2 จุดข้างล่าง)", "ex": ["يَد", "มือ", "hand" ], "soundEn": "y as in 'yes'; after i it makes ī (two dots below)"
+    }
+  ],
+  "extra": [
+    { "k": "hamza", "ch": "ء", "name": "هَمْزَة", "nth": "ฮัมซะฮ์", "sound": "อ หยุดเสียงในคอ เขียนเดี่ยว ๆ หรือบน ا و ي (أ إ ؤ ئ)", "soundEn": "glottal stop; written alone or on ا و ي (أ إ ؤ ئ)"
+    },
+    { "k": "taa_m", "ch": "ة", "name": "تَاء مَرْبُوطَة", "nth": "ตาอ์มัรบูเฏาะฮ์", "sound": "ท้ายคำนามเพศหญิง หยุดอ่าน = ะฮ์ · อ่านต่อ = ต", "soundEn": "ends feminine nouns: -ah at a pause, -t when joined"
+    },
+    { "k": "alif_m", "ch": "ى", "name": "أَلِف مَقْصُورَة", "nth": "อะลิฟมักศูเราะฮ์", "sound": "ท้ายคำ อ่าน อา (เหมือน ا) แต่หน้าตาเหมือน ي ไม่มีจุด", "soundEn": "word-final ā written like ي without dots"
+    },
+    { "k": "laam_alif", "ch": "لا", "name": "لَام أَلِف", "nth": "ลาม-อะลิฟ", "sound": "ل + ا เขียนรวมเป็นรูปพิเศษ อ่าน ลา", "soundEn": "ل + ا joined into one special shape, read lā"
+    }
+  ],
+  "harakat": [
+    { "k": "fatha", "mark": "َ", "name": "فَتْحَة", "nth": "ฟัตหะฮ์", "v": "a", "desc": "ขีดเฉียงบนตัวอักษร = สระ อะ", "descEn": "short slanted stroke above = a"
+    },
+    { "k": "kasra", "mark": "ِ", "name": "كَسْرَة", "nth": "กัสเราะฮ์", "v": "i", "desc": "ขีดเฉียงใต้ตัวอักษร = สระ อิ", "descEn": "short slanted stroke below = i"
+    },
+    { "k": "damma", "mark": "ُ", "name": "ضَمَّة", "nth": "ฎ็อมมะฮ์", "v": "u", "desc": "หัวคล้ายเลข ๙ บนตัวอักษร = สระ อุ", "descEn": "small curl above = u"
+    },
+    { "k": "sukun", "mark": "ْ", "name": "سُكُون", "nth": "ซุกูน", "v": "", "desc": "วงกลมเล็กบนตัวอักษร = ไม่มีสระ (เป็นตัวสะกด)", "descEn": "small circle above = no vowel"
+    },
+    { "k": "shadda", "mark": "ّ", "name": "شَدَّة", "nth": "ชัดดะฮ์", "v": "", "desc": "รูปคล้าย w บนตัวอักษร = ตัวซ้อน (ออกเสียง 2 ครั้ง)", "descEn": "w-shaped mark above = doubled letter"
+    },
+    { "k": "tan_f", "mark": "ً", "name": "تَنْوِين فَتْح", "nth": "ตันวีนฟัตหะฮ์", "v": "an", "desc": "ฟัตหะฮ์ 2 ขีด = อัน (มักมี ا ตามท้าย)", "descEn": "double fatha = -an (usually followed by ا)"
+    },
+    { "k": "tan_k", "mark": "ٍ", "name": "تَنْوِين كَسْر", "nth": "ตันวีนกัสเราะฮ์", "v": "in", "desc": "กัสเราะฮ์ 2 ขีด = อิน", "descEn": "double kasra = -in"
+    },
+    { "k": "tan_d", "mark": "ٌ", "name": "تَنْوِين ضَمّ", "nth": "ตันวีนฎ็อมมะฮ์", "v": "un", "desc": "ฎ็อมมะฮ์ 2 ตัว = อุน", "descEn": "double damma = -un"
+    }
+  ],
+  "units": [
+    { "k": "u1", "th": "ตัวอักษร ا ب ت ث", "en": "Letters ا ب ت ث", "letters": ["alif", "baa", "taa", "thaa" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u2", "th": "ตัวอักษร ج ح خ", "en": "Letters ج ح خ", "letters": ["jiim", "haa_h", "khaa" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u3", "th": "ตัวอักษร د ذ ر ز", "en": "Letters د ذ ر ز", "letters": ["daal", "dhaal", "raa", "zaay" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u4", "th": "ตัวอักษร س ش ص ض", "en": "Letters س ش ص ض", "letters": ["siin", "shiin", "saad", "daad" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u5", "th": "ตัวอักษร ط ظ ع غ", "en": "Letters ط ظ ع غ", "letters": ["taa_h", "dhaa_h", "ayn", "ghayn" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u6", "th": "ตัวอักษร ف ق ك ل", "en": "Letters ف ق ك ل", "letters": ["faa", "qaaf", "kaaf", "laam" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u7", "th": "ตัวอักษร م ن ه و ي", "en": "Letters م ن ه و ي", "letters": ["miim", "nuun", "haa", "waaw", "yaa" ], "types": ["n", "N", "l" ]
+    },
+    { "k": "u8", "th": "สระสั้น อะ อิ อุ", "en": "Short vowels a i u", "harakat": ["fatha", "kasra", "damma" ], "types": ["h" ]
+    },
+    { "k": "u9", "th": "สระยาว อา อี อู", "en": "Long vowels aa ii uu", "harakat": ["fatha", "kasra", "damma" ], "long": true, "types": ["h" ]
+    },
+    { "k": "u10", "th": "ซุกูนและชัดดะฮ์", "en": "Sukun & shadda", "harakat": ["sukun", "shadda" ], "types": ["h" ]
+    },
+    { "k": "u11", "th": "ตันวีนและตาอ์มัรบูเฏาะฮ์", "en": "Tanween & taa marbuta", "harakat": ["tan_f", "tan_k", "tan_d" ], "types": ["h" ]
+    },
+    { "k": "u12", "th": "รูปอักษร ต้น กลาง ท้ายคำ", "en": "Letter positions", "letters": "all", "types": ["f" ]
+    },
+    { "k": "u13", "th": "อัล- กับอักษรสุริยะและจันทรา", "en": "al- with sun & moon letters", "types": ["s" ]
+    },
+    { "k": "u14", "th": "อ่านคำแรกของคุณ", "en": "Read your first words", "types": ["r" ]
+    }
+  ]
+}

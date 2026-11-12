@@ -1,0 +1,25 @@
+/* =====================================================================
+   ทายเพลงจากอีโมจิ / Speed Bloom · โครงจอเดียวกับ NINJA QUIZ (แทรกตอน build ต่อจาก <style id="bb-layout"> ของหน้า frozen)
+   มือถือ/แท็บเล็ตเรียงแถวเดียวเหมือนเดิม · จอกว้างหน้าแรกแบ่ง 2 คอลัมน์ · หน้าเล่น/ผล/ห้อง ไม่ยืดเกิน
+   ===================================================================== */
+@media (min-width:1024px){
+  /* แถบบน: เนื้อหาชิดขอบกรอบเว็บ (1120 + gutter) เหมือนหน้าเกมอื่น */
+  .sitebar-in{max-width:var(--bb-max,calc(1120px + 2*var(--gutter)))}
+  /* หน้าแรกของเกม: ซ้าย = ปก ชื่อเกม คำอธิบาย · ขวา = เลือกโหมด ชื่อ ปุ่มเริ่ม และห้องดวล · ล่าง = ตั้งค่าเพิ่มเติม (เต็มกว้าง) */
+  .wrap:has(>#start:not([hidden])){max-width:calc(1100px + 2*var(--gutter))}
+  #start:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;row-gap:16px;align-items:start}
+  #start>.ghead{grid-column:1;grid-row:1/span 3;padding-right:0;padding-top:0}
+  #start>#playbox{grid-column:2;grid-row:1;margin-top:0}
+  #start>#roomhead{grid-column:2;grid-row:2;align-self:end}
+  #start>#roombox{grid-column:2;grid-row:3}
+  #start>#adv{grid-column:1/-1;grid-row:4;margin-top:8px}
+  #start>:not(.ghead):not(#playbox):not(#roomhead):not(#roombox):not(#adv){grid-column:1/-1}
+  #start .ghead h1{font-size:clamp(34px,3.4vw,46px)}
+  /* ห้องดวลอยู่คอลัมน์แคบ: เรียงสร้างห้อง / เข้าห้อง เป็นแถวเดียว */
+  #start #roombox{grid-template-columns:1fr}
+  /* ปุ่มเริ่มไม่ยืดสุดกรอบ */
+  #playbox .gobtns{justify-content:start}
+  /* หน้าเล่น / ห้อง / ผล: กว้างพอดีเหมือน NINJA QUIZ */
+  .wrap:has(>#game:not([hidden])),.wrap:has(>#room:not([hidden])){max-width:calc(760px + 2*var(--gutter))}
+  .wrap:has(>#result:not([hidden])){max-width:calc(880px + 2*var(--gutter))}
+}

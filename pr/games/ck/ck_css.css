@@ -1,0 +1,233 @@
+/* ===== ชิงตำแหน่ง (Court of Whispers) · ธีมราชสำนักไทยโบราณ: แดงชาด ทอง เขียวหยก ===== */
+.ck-cs{display:inline-flex;gap:4px;align-items:flex-end}
+.ck-card{--c1:#7a1f1f;--c2:#3a0d12;position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:38px;aspect-ratio:5/7;border-radius:6px;flex:none;overflow:hidden;
+  background:radial-gradient(circle at 50% 30%,rgba(255,220,140,.25),transparent 60%),linear-gradient(160deg,var(--c1),var(--c2));border:2px solid #d9a93f;box-shadow:inset 0 0 0 2px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.45);color:#fff3d6;text-align:center}
+.ck-card i{font-style:normal;font-family:var(--emoji);font-size:17px;line-height:1}
+.ck-card b{display:none;font:700 9px var(--display);line-height:1.1;padding:0 2px}
+.ck-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ck-card.r0{--c1:#8a5a10;--c2:#3d2604}.ck-card.r1{--c1:#2b2b44;--c2:#0e0e1c}.ck-card.r2{--c1:#3d2a6b;--c2:#170d33}.ck-card.r3{--c1:#7a1f1f;--c2:#2e0808}.ck-card.r4{--c1:#1f5a46;--c2:#08261c}
+.ck-card.back{--c1:#5b1420;--c2:#2a070d;background:repeating-linear-gradient(45deg,rgba(217,169,63,.18) 0 4px,transparent 4px 9px),linear-gradient(160deg,var(--c1),var(--c2))}
+.ck-card.up{filter:grayscale(.85) brightness(.6);border-style:dashed}
+.ck-card.up::after{content:"✕";position:absolute;inset:0;display:grid;place-items:center;font:700 26px var(--display);color:rgba(255,94,138,.85)}
+.ck-card.big{width:min(30vw,128px);border-radius:12px;border-width:3px;padding:6px 4px;gap:6px}
+.ck-card.big i{font-size:clamp(30px,9vw,46px)}.ck-card.big b{display:block;font-size:clamp(12px,3.4vw,15px);color:#ffe29a}.ck-card.big small{display:block;font:600 clamp(10px,2.8vw,12px)/1.25 var(--display);color:#f4e4c4;opacity:.92}
+.ck-card.big.up::after{font-size:64px}
+/* การ์ดภาพจริง (CK_ART): ภาพมีกรอบ + มุมโปร่งใสในตัว */
+.ck-card.art{background:none;border:0;box-shadow:none;overflow:visible;padding:0;filter:drop-shadow(0 2px 4px rgba(0,0,0,.55))}
+.ck-card.art.up{filter:saturate(.45) brightness(.72) drop-shadow(0 2px 4px rgba(0,0,0,.55))}   /* การ์ดที่เปิดแล้วยังต้องดูออกว่าเป็นตำแหน่งไหน (ใช้นับการ์ด) */
+.ck-card.art.up::after{font-size:22px;color:rgba(255,94,138,.75)}.ck-card.art.big.up::after{font-size:48px}
+.ck-card.art.big{width:min(30vw,132px)}
+.ck-cw{display:inline-flex;flex-direction:column;align-items:center;gap:3px;max-width:min(34vw,150px);text-align:center}
+.ck-cw>b{font:700 clamp(12px,3.4vw,15px)/1.2 var(--display);color:#ffe29a}.ck-cw>small{font:600 clamp(10px,2.8vw,12px)/1.25 var(--display);color:var(--text-muted)}
+.ck-cw.up>b,.ck-cw.up>small{opacity:.5;text-decoration:line-through}
+.ck-pick.ex .ck-cw{max-width:min(23vw,118px)}.ck-pick.ex .ck-card.art.big{width:min(21vw,110px)}
+.ck-claim .ck-card.art{width:34px}
+.ck-cs.big{display:flex;justify-content:center;gap:12px;padding:4px 0}
+/* โต๊ะขุนนาง */
+.ck-table{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.ck-table li{display:grid;grid-template-columns:1fr auto;grid-template-areas:"nm nm" "cs co";gap:6px 8px;align-items:end;padding:8px 10px;border-radius:14px;background:linear-gradient(180deg,#3a1218,#24090d);border:2px solid #6b2a2a}
+.ck-table .nm{grid-area:nm;display:flex;align-items:center;gap:6px;min-width:0;flex-wrap:wrap}.ck-table .nm b{font:700 14px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.ck-table .ck-cs{grid-area:cs}.ck-coin{grid-area:co;font:700 16px var(--display);color:#ffd36b;white-space:nowrap}
+.ck-table li.now{border-color:#d9a93f;box-shadow:0 0 0 2px rgba(217,169,63,.45)}.ck-table li.me{outline:2px solid var(--accent-cyan);outline-offset:1px}
+.ck-table li.out{opacity:.55;filter:saturate(.4)}
+.ck-table .chip{font-size:11px;padding:1px 7px}.ck-now{background:rgba(217,169,63,.22)}.ck-tg{background:rgba(255,94,138,.2)}.ck-out{background:rgba(255,255,255,.08)}
+/* การ์ดของฉัน */
+.ck-mine{display:flex;flex-direction:column;gap:8px;border-color:#d9a93f}.ck-cn{font:700 16px var(--display);color:#ffd36b}
+/* พระราชโองการ */
+.ck-dec{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border-radius:14px;text-align:center;background:linear-gradient(90deg,rgba(217,169,63,.08),rgba(217,169,63,.22),rgba(217,169,63,.08));border:1px solid rgba(217,169,63,.6)}
+.ck-dec b{font:700 17px var(--display);color:#ffe29a}.ck-dec small{font:600 13px var(--display);color:var(--text-muted)}
+/* คำอ้างปัจจุบัน */
+.ck-cur{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:600 16px/1.4 var(--display)}
+.ck-claim{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 4px;border-radius:999px;background:rgba(217,169,63,.14);border:1px solid rgba(217,169,63,.45)}.ck-claim small{font:700 13px var(--display);color:#ffe29a}
+.ck-bl{flex-basis:100%;margin:0;font:600 15px var(--display)}
+.ck-tag{display:inline-block;margin-left:4px;padding:0 8px;border-radius:999px;background:rgba(217,169,63,.18);font:700 12px var(--display);color:#ffe29a}
+/* ปุ่มแอ็กชัน */
+.ck-sub{margin:6px 0 4px;font:700 13px var(--display);color:#ffe29a}
+.ck-acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.ck-a,.ck-t,.ck-b,.ck-p{all:unset;box-sizing:border-box;cursor:pointer;-webkit-tap-highlight-color:transparent;text-align:center}
+.ck-a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:88px;padding:10px 8px;border-radius:14px;background:var(--surface-2);border:2px solid var(--line)}
+.ck-a i{font-style:normal;font-family:var(--emoji);font-size:26px;line-height:1}.ck-a b{font:700 15px var(--display)}.ck-a small{font:600 12px var(--display);color:var(--text-muted)}
+.ck-a em{font-style:normal;font:700 11px var(--display);color:#ffe29a;background:rgba(217,169,63,.16);padding:1px 8px;border-radius:999px;margin-top:2px}
+.ck-a.on,.ck-t.on,.ck-p.on{border-color:#d9a93f;background:rgba(217,169,63,.16);box-shadow:0 0 0 2px #d9a93f}
+.ck-a.on b::before,.ck-t.on b::before{content:"✓ "}
+.ck-a:disabled,.ck-t:disabled,.ck-b:disabled{cursor:default;opacity:.45}
+.ck-a:focus-visible,.ck-t:focus-visible,.ck-b:focus-visible,.ck-p:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.ck-tgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.ck-t{display:flex;flex-direction:column;gap:2px;min-height:56px;padding:8px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line)}.ck-t b{font:700 15px var(--display)}.ck-t small{font:600 12px var(--display);color:var(--text-muted)}
+.ck-yn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ck-b{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:92px;padding:12px 8px;border-radius:16px;background:var(--surface-2);border:2px solid var(--line)}
+.ck-b i{font-style:normal;font-family:var(--emoji);font-size:28px;line-height:1}
+.ck-b b{font:700 18px var(--display)}.ck-b small{font:600 12px var(--display);color:var(--text-muted)}
+.ck-b.yes{border-color:rgba(255,94,138,.6);background:rgba(255,94,138,.1)}.ck-b:active:not(:disabled){transform:scale(.97)}
+.ck-pick{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.ck-pick.ex .ck-card.big{width:min(21vw,110px)}
+.ck-p{border-radius:14px;padding:4px;border:2px solid transparent}
+.ck-wait{text-align:center}
+/* เหตุการณ์ */
+.ck-log{list-style:none;margin:0;padding:10px 14px;display:flex;flex-direction:column;gap:6px;font:600 15px/1.4 var(--display)}
+.ck-log li{animation:ddin .4s var(--ease) both;animation-delay:var(--d,0ms)}
+.ck-hist summary{cursor:pointer;font:700 14px var(--display)}.ck-hist ol{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:4px;font:600 13px/1.4 var(--display);color:var(--text-muted)}
+.ck-big{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px;border-radius:18px;text-align:center;border:2px solid #d9a93f;background:rgba(217,169,63,.14)}
+.ck-big b{font:700 24px var(--display);color:#ffe29a}.ck-big span{font:700 15px var(--display)}
+.ck-res{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ck-res li{display:grid;grid-template-columns:28px 1fr auto auto;gap:10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);animation:ddin .4s var(--ease) both}
+.ck-res li.me{border-color:var(--accent-cyan)}.ck-res .rk{font:700 18px var(--display);color:#ffd36b;text-align:center}.ck-res em{font-style:normal;font:700 15px var(--display);color:var(--dd-ok)}
+.ck-res li:first-child{border-color:#d9a93f}
+.ck-seg{display:inline-flex;gap:4px}.ck-seg button{all:unset;cursor:pointer;padding:6px 14px;border-radius:999px;border:1px solid var(--line);font:700 14px var(--display)}.ck-seg button[aria-checked="true"]{background:#d9a93f;color:#1a0a00;border-color:#d9a93f}
+.ck-sips ul{list-style:none;margin:6px 0;padding:0;display:flex;flex-direction:column;gap:4px}.ck-sips li{display:flex;justify-content:space-between}
+.ck-ra{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.ck-ra .ck-card.big{width:96px}
+/* จอใหญ่ */
+.scr-room .ck-table{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}.scr-room .ck-card{width:52px}.scr-room .ck-table .nm b{font-size:18px}.scr-room .ck-coin{font-size:22px}
+.scr-room .ck-cur,.scr-room .ck-log{font-size:20px}
+@media (prefers-reduced-motion:reduce){.ck-log li,.ck-res li{animation:none}}
+
+/* ---------- ฉากหลังท้องพระโรง: body::before fixed ไม่รับการแตะ · จอสูงกว่ากว้าง = แนวตั้ง · กว้าง ≥ สูง = แนวนอน · cover + center · สีพื้นระหว่างโหลด #1a0709 ---------- */
+body{background-color:#1a0709}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-color:#1a0709;
+  background-image:linear-gradient(180deg,rgba(10,3,4,.45),rgba(10,3,4,.15) 35%,rgba(10,3,4,.55)),url(__PRART__bg-portrait.webp);
+  background-size:cover;background-position:center;background-repeat:no-repeat}
+@media (min-aspect-ratio:1/1){body::before{background-image:linear-gradient(180deg,rgba(10,3,4,.5),rgba(10,3,4,.15) 35%,rgba(10,3,4,.55)),url(__PRART__bg-landscape.webp)}}
+/* ---------- ไอคอนชุดของเกม (ภาพโปร่งใส) ---------- */
+.ck-ic{display:inline-block;width:1.45em;height:1.45em;object-fit:contain;vertical-align:-.38em;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+.ck-ic.big{width:44px;height:44px;vertical-align:middle}
+.ck-ic.card{width:30px;height:42px;object-fit:contain;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.ck-a .ck-ic.big{width:40px;height:40px}
+.ck-b .ck-ic.big{width:48px;height:48px}
+.ck-coin .ck-ic,.ck-cn .ck-ic{width:1.3em;height:1.3em;vertical-align:-.3em}
+.ck-dec{flex-direction:row;align-items:center;justify-content:center;gap:12px;text-align:left}.ck-dec>div{display:flex;flex-direction:column;gap:2px}
+.ck-dec .ck-ic.big{width:52px;height:52px;flex:none}
+.scr-room .ck-dec .ck-ic.big{width:72px;height:72px}.ck-ic.cardi{width:1.05em;height:1.48em;vertical-align:-.42em;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.ck-ic.dim{filter:saturate(.4) brightness(.7)}
+.ck-t small .ck-ic.cardi{width:14px;height:20px;margin-right:1px}
+.chip .ck-ic.cardi{width:12px;height:17px;vertical-align:-.25em}
+.dd-ins .ck-ic.cardi{width:.95em;height:1.33em}
+.ck-tag{white-space:nowrap}/* คำอ้างปัจจุบัน: ประโยคเดียว + ชิปคำอ้างใต้ประโยค */
+.ck-cur{flex-direction:column;justify-content:center;text-align:center}.ck-cl{margin:0}
+/* ---------- จอใหญ่ (ทีวี/โปรเจกเตอร์): ขยายตามความสูงจอ ใช้พื้นที่เต็มความกว้าง ---------- */
+.scr-room .ck-cur,.scr-room .ck-log,.scr-room .ck-hist,.scr-room .ck-dec{width:100%;max-width:none;box-sizing:border-box}
+.scr-room .ck-cur{font-size:clamp(20px,3dvh,44px)}.scr-room .ck-claim{padding:4px 18px 4px 6px}.scr-room .ck-claim .ck-card.art{width:clamp(40px,6.5dvh,90px)}.scr-room .ck-claim small{font-size:clamp(16px,2.3dvh,32px)}
+.scr-room .ck-bl{font-size:clamp(18px,2.6dvh,38px)}
+.scr-room .ck-table{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(8px,1.2dvh,18px)}
+.scr-room .ck-table li{padding:clamp(10px,1.4dvh,22px) clamp(12px,1.2vw,24px);gap:clamp(6px,1dvh,14px) 10px}
+.scr-room .ck-table .ck-card{width:clamp(52px,8.5dvh,130px)}
+.scr-room .ck-table .nm b{font-size:clamp(18px,2.7dvh,40px)}.scr-room .ck-table .chip{font-size:clamp(12px,1.6dvh,22px);padding:2px 10px}
+.scr-room .ck-coin{font-size:clamp(20px,3.2dvh,48px)}
+.scr-room .ck-log{font-size:clamp(18px,2.7dvh,40px);gap:clamp(6px,1dvh,14px)}
+.scr-room .ck-dec b{font-size:clamp(20px,3dvh,44px)}.scr-room .ck-dec small{font-size:clamp(14px,2dvh,28px)}.scr-room .ck-dec .ck-ic.big{width:clamp(52px,8dvh,110px);height:clamp(52px,8dvh,110px)}
+.scr-room .ck-big b{font-size:clamp(26px,4.2dvh,64px)}.scr-room .ck-big span{font-size:clamp(16px,2.2dvh,30px)}
+.scr-room .ck-res{display:grid;grid-template-columns:1fr 1fr;gap:clamp(6px,1dvh,14px) 14px}
+.scr-room .ck-res li{font-size:clamp(18px,2.5dvh,36px);padding:clamp(6px,1dvh,14px) 16px}.scr-room .ck-res .ck-card{width:clamp(38px,6dvh,90px)}.scr-room .ck-res em,.scr-room .ck-res .rk{font-size:clamp(18px,2.6dvh,38px)}
+.scr-room .ck-hist summary{font-size:clamp(14px,2dvh,26px)}.scr-room .ck-hist ol{font-size:clamp(14px,1.9dvh,26px)}
+/* จบเกม (จอใหญ่): สรุปจิบเป็นแถวเดียว ไม่ดันอันดับจนล้นจอ */
+body.scr .ck-sips{padding:10px 18px}body.scr .ck-sips h3{margin:0 0 4px}body.scr .ck-sips ul{flex-direction:row;flex-wrap:wrap;gap:4px 22px;margin:4px 0}body.scr .ck-sips li{gap:8px}
+@media (max-height:820px){body.scr .ck-sips small{display:none}}/* จอใหญ่: เนื้อหาเกินความสูงจอ (เช่น 8 คนบน 720p) → เริ่มจากด้านบนและเลื่อนได้ แทนการจัดกลางแล้วโดนตัดหัว */
+.scr-main:has(.ck-table){justify-content:flex-start;overflow-y:auto;scrollbar-width:thin}
+.ck-cur{flex-wrap:nowrap;align-items:center}
+.scr-room .ck-table{grid-template-columns:repeat(auto-fit,minmax(min(190px,22vw),1fr))}
+.scr-room .ck-table .ck-card{width:clamp(44px,7.5dvh,130px)}
+@media (max-height:800px){.scr-room .ck-cur{padding:10px 14px;gap:6px}.scr-room .ck-claim .ck-card.art{width:clamp(34px,5dvh,90px)}}
+/* ---------- มือถือ: การ์ดใหญ่เต็มความกว้าง · แตะการ์ดเพื่อเลือก ---------- */
+.ck-mine .ck-cs.big{gap:clamp(10px,4vw,24px)}
+.ck-mine .ck-card.art.big{width:min(40vw,190px,30dvh)}.ck-mine .ck-cw{max-width:min(44vw,210px)}
+.ck-acts.b3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ck-acts.cds{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.ck-a{min-height:96px;padding:10px 6px}
+.ck-a.cd{position:relative;justify-content:flex-start;padding:6px 4px 8px}
+.ck-a.cd .ck-card.art{width:min(100%,120px)}
+.ck-a.cd b{font-size:clamp(12px,3.4vw,15px);line-height:1.2}.ck-a.cd small{font-size:clamp(10px,2.8vw,12px);line-height:1.2}
+.ck-a .hv{position:absolute;top:2px;right:2px;padding:1px 6px;border-radius:999px;background:#1f5a46;border:1px solid #6fd3a5;font:700 10px var(--display);color:#d8ffe9;white-space:nowrap}
+.ck-t{min-height:64px}
+.ck-yn .ck-b{min-height:120px;justify-content:center}.ck-b .ck-ic.big{width:60px;height:60px}
+.ck-bc{position:relative;display:inline-block;margin-bottom:4px}.ck-bc .ck-card.art{width:clamp(56px,16vw,84px)}.ck-bc .ck-ic.bi{position:absolute;right:-12px;bottom:-6px;width:36px;height:36px}
+.ck-p{position:relative}
+.ck-p.on::after{content:"✓";position:absolute;top:0;right:0;width:30px;height:30px;border-radius:50%;background:#d9a93f;color:#1a0a00;display:grid;place-items:center;font:700 17px var(--display);box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.ck-pick .ck-p .ck-card.art.big{width:min(40vw,190px,32dvh)}.ck-pick .ck-cw{max-width:min(44vw,210px)}
+.ck-pick.ex{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:6px}.ck-pick.ex .ck-p{padding:2px}
+.ck-pick.ex .ck-cw{max-width:none;width:100%}.ck-pick.ex .ck-card.art.big{width:min(100%,150px,28dvh)}
+.ck-claim .ck-card.art{width:48px}
+/* ---------- จอใหญ่ = โต๊ะ (GM.cardFocus → .scr-focus): ที่นั่งรอบโต๊ะ · คำอ้างใหญ่กลางโต๊ะ · ขนาดตามความสูงจอ ---------- */
+.ck-tv{flex:1 1 auto;min-height:0;height:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"t t t" "l f r" "b b b";gap:clamp(6px,1.2dvh,28px) clamp(8px,1vw,28px)}
+.ck-row{list-style:none;margin:0;padding:0;display:flex;justify-content:space-evenly;gap:clamp(8px,1vw,30px);min-width:0}
+.ck-row.t{grid-area:t}.ck-row.b{grid-area:b}.ck-row.l{grid-area:l}.ck-row.r{grid-area:r}.ck-row.l,.ck-row.r{flex-direction:column;justify-content:center}.ck-row:empty{display:none}
+.ck-seat{display:flex;align-items:center;gap:clamp(6px,1dvh,22px);padding:clamp(5px,.9dvh,20px) clamp(8px,1.2dvh,26px);border-radius:clamp(10px,1.6dvh,32px);background:linear-gradient(180deg,rgba(58,18,24,.92),rgba(36,9,13,.92));border:2px solid #6b2a2a;min-width:0;transition:border-color .3s,box-shadow .3s}
+.ck-row.l .ck-seat,.ck-row.r .ck-seat{flex-direction:column}
+.ck-seat .ck-cs{gap:clamp(3px,.5dvh,10px);align-items:center}.ck-seat .ck-card{width:clamp(26px,6.4dvh,150px)}
+.ck-seat .ck-card.art.up::after{font-size:clamp(20px,4dvh,90px)}
+.ck-seat .tx{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(2px,.5dvh,10px);min-width:0}.ck-row.l .tx,.ck-row.r .tx{align-items:center}
+.ck-seat .tx b{font:700 clamp(15px,2.5dvh,56px)/1.15 var(--display);max-width:clamp(110px,20dvh,460px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ck-seat .ck-coin{font-size:clamp(16px,2.6dvh,58px);line-height:1.1}
+.ck-seat .chip{font-size:clamp(11px,1.6dvh,36px);padding:1px clamp(6px,.8dvh,16px);white-space:nowrap}
+.ck-seat.now{border-color:#d9a93f;box-shadow:0 0 0 2px rgba(217,169,63,.5),0 0 clamp(10px,2dvh,40px) rgba(217,169,63,.45)}
+.ck-seat.tgt{border-color:#ff5e8a;box-shadow:0 0 0 2px rgba(255,94,138,.4)}
+.ck-seat.out{opacity:.5;filter:saturate(.4)}
+.ck-felt{grid-area:f;container-type:size;min-height:0;min-width:0;padding:clamp(8px,1.6dvh,36px) clamp(12px,2.4dvh,60px);border-radius:clamp(24px,10dvh,240px);
+  background:radial-gradient(ellipse at 50% 45%,rgba(40,110,84,.6),rgba(12,40,30,.82) 70%);border:clamp(2px,.4dvh,8px) solid rgba(217,169,63,.7);box-shadow:inset 0 0 clamp(20px,5dvh,120px) rgba(0,0,0,.55)}
+.ck-fi{width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:clamp(12px,3dvh,70px)}
+.ck-tcs{display:flex;align-items:center;gap:clamp(10px,2dvh,48px);flex:none}
+.ck-tc{display:flex;flex-direction:column;align-items:center;gap:clamp(4px,1dvh,20px)}
+.ck-tc .ck-card{width:22dvh;width:calc(min(78cqh,44cqw)*5/7)}
+.ck-tc.bl .ck-card{width:16dvh;width:calc(min(58cqh,26cqw)*5/7)}
+.ck-tc.dk .ck-card{width:15dvh;width:calc(min(60cqh,30cqw)*5/7)}
+.ck-tc .ck-ic.tv{width:26dvh;height:26dvh;width:min(66cqh,34cqw);height:min(66cqh,34cqw)}
+.ck-tc em{font:700 clamp(14px,2.4dvh,54px)/1.2 var(--display);font-style:normal;color:#ffe29a;padding:.15em .8em;border-radius:999px;background:rgba(30,8,12,.7);border:1px solid rgba(217,169,63,.5);white-space:nowrap}
+.ck-ttx{display:flex;flex-direction:column;gap:clamp(6px,1.4dvh,30px);min-width:0;max-width:48%;max-width:min(48cqw,1400px)}
+.ck-ttx .tt{font:700 clamp(20px,3.8dvh,86px)/1.25 var(--display);color:#fff3d6}
+.ck-ttx .st{margin:0;font:700 clamp(16px,2.6dvh,58px)/1.3 var(--display);color:#ffd36b}
+.ck-ttx .ev{margin:0;font:600 clamp(14px,2.3dvh,52px)/1.35 var(--display);color:#f4e4c4;opacity:.85;min-height:1.35em}
+.ck-tdec{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.5em;align-items:center;align-self:flex-start;padding:.3em .9em .3em .4em;border-radius:clamp(10px,1.6dvh,30px);background:rgba(217,169,63,.14);border:1px solid rgba(217,169,63,.5);font-size:clamp(13px,1.9dvh,42px)}
+.ck-tdec .ck-ic{grid-row:span 2;width:2.4em;height:2.4em}.ck-tdec b{font:700 1.1em/1.2 var(--display);color:#ffe29a}.ck-tdec small{font:600 .9em/1.25 var(--display);color:#f4e4c4;opacity:.85}
+/* โต๊ะแคบ (มีอันดับข้างจอ / จอแนวตั้ง): การ์ดบน ข้อความล่าง */
+@container (max-aspect-ratio:7/5){.ck-fi{flex-direction:column;gap:clamp(6px,1.2dvh,30px)}.ck-ttx{max-width:96cqw;align-items:center;text-align:center}.ck-tdec{align-self:center}
+  .ck-tc .ck-card{width:calc(min(50cqh,40cqw)*5/7)}.ck-tc.bl .ck-card{width:calc(min(40cqh,28cqw)*5/7)}.ck-tc.dk .ck-card{width:calc(min(40cqh,28cqw)*5/7)}.ck-tc .ck-ic.tv{width:min(44cqh,34cqw);height:min(44cqh,34cqw)}}
+/* เฉลย: การ์ดที่เปิดซูมกลางจอ (ckZoom) */
+.ck-zoom{position:fixed;inset:0;z-index:60;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4vh}
+.ck-zoom .bd{position:absolute;inset:0;background:rgba(10,3,4,.62)}
+.ck-zoom .zc{position:relative;height:50vh;aspect-ratio:5/7;transform-origin:50% 50%}.ck-zoom .zc .ck-card{width:100%;height:100%;filter:drop-shadow(0 1vh 3vh rgba(0,0,0,.7))}
+.ck-zoom p{position:relative;margin:0;max-width:86vw;padding:.4em 1.1em;border-radius:999px;background:rgba(30,8,12,.9);border:2px solid #d9a93f;font:700 clamp(18px,3.2vh,72px)/1.3 var(--display);color:#fff3d6;text-align:center}
+@media (prefers-reduced-motion:reduce){.ck-zoom{display:none}.ck-seat{transition:none}}
+.ck-seat .ck-card.art.up{filter:saturate(.7) brightness(.88) drop-shadow(0 2px 4px rgba(0,0,0,.55))}
+
+/* ไพ่ตัวอย่างในกติกา: ใหญ่ขึ้น (มีเพดาน ไม่เทอะทะบนจอใหญ่) */
+.ck-ra{gap:12px}.ck-ra .ck-card.big,.ck-ra .ck-card.art.big{width:clamp(110px,26vw,150px)}.ck-ra .ck-cw{max-width:clamp(120px,28vw,160px)}
+
+/* จอกว้าง: การ์ดตำแหน่งของเราเล็กลง ปุ่มเลือกทำในตาของเราไม่ล้นขอบล่างจอ (11 พ.ย. 2569) */
+@media (min-width:900px) and (min-height:560px){body:not(.scr) .ck-mine .ck-card.art.big{width:min(130px,19dvh)}}
+/* ===== หน้าเล่น (UX_PLAY 12 พ.ย. 2569): ท้องพระโรงสูงคงที่ · ช่องการ์ดของเรา/เมนูสูงคงที่ · ปุ่มขนาดปกติในแถวปุ่ม ===== */
+.ck-strip.pr-strip li{background:linear-gradient(180deg,#3a1218,#24090d);border-color:#6b2a2a}
+.ck-strip.pr-strip li.turn{border-color:#d9a93f;box-shadow:inset 0 0 0 1px #d9a93f;background:linear-gradient(180deg,#4a2a10,#2a1508)}
+.ck-strip.pr-strip li.tg{border-color:#ff5e8a}
+.ck-strip.pr-strip li>span{font:700 11.5px/1.2 var(--display);color:#ffd36b;display:flex;align-items:center;gap:2px}
+.ck-strip .ck-ic{width:13px;height:13px;vertical-align:-2px}.ck-strip .ck-ic.cardi{width:10px;height:14px}
+.ck-court{--cc:clamp(44px,13vw,64px);position:relative;flex:none;height:calc(var(--cc)*1.4 + 24px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:8px 12px;border-radius:16px;background:linear-gradient(180deg,#3a1218,#1c0709);border:2px solid #6b2a2a;overflow:hidden}
+.ck-court.has-dec{height:calc(var(--cc)*1.4 + 52px)}
+.ck-dec2{display:flex;align-items:center;gap:6px;height:22px;flex:none;font:700 13px var(--display);color:#ffe29a;white-space:nowrap;overflow:hidden}
+.ck-dec2 .ck-ic{width:20px;height:20px}.ck-dec2 small{font:600 11.5px var(--display);color:var(--text-muted);overflow:hidden;text-overflow:ellipsis}
+.ck-cb{display:flex;align-items:center;gap:12px;min-height:0;flex:1}
+.ck-claim2{flex:none;display:grid;place-items:center;width:var(--cc)}.ck-claim2 .ck-card{width:var(--cc)}.ck-claim2 .ck-ic.big{width:calc(var(--cc)*.9);height:calc(var(--cc)*.9)}
+.ck-ct{display:flex;flex-direction:column;gap:2px;min-width:0;font:600 14px/1.35 var(--display)}
+.ck-ct>*{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ck-ct small{color:#ffe29a;font-size:12.5px}.ck-ct .ck-last{font-size:12.5px;color:var(--text-muted)}
+.ck-ct .ck-ic{width:16px;height:16px;vertical-align:-3px}
+.ck-log2{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:2px;width:100%;font:600 13.5px/1.35 var(--display);max-height:100%;overflow:hidden}
+.ck-log2 li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:ddin .4s var(--ease) both;animation-delay:var(--d,0ms)}
+.ck-log2 .ck-ic{width:16px;height:16px;vertical-align:-3px}
+.ck-acts2.on .dd-dock{display:none}
+.ck-acts2 .ck-b{min-height:0;height:100%;flex-direction:row;justify-content:center;gap:6px;padding:0 10px;border-radius:999px;font:700 14.5px var(--display);white-space:nowrap;overflow:hidden}
+.ck-acts2 .ck-b .ck-ic{width:20px;height:20px}
+/* ช่องการ์ดของเรา: สูงคงที่ ใช้ร่วมกับเมนูแอ็กชันและการเลือกการ์ด */
+.ck-zone{--ckw:min(28vw,130px,19dvh);position:relative;flex:none;height:calc(var(--ckw)*1.4 + 100px);box-sizing:border-box}
+.ck-zone>.ck-mine{height:100%;box-sizing:border-box;margin:0;padding:8px 12px;gap:4px;overflow:hidden}
+.ck-zone .ck-mine .between{flex:none;gap:8px}.ck-zone .ck-mine .between b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.ck-zone .ck-mine .ck-cn{flex:none;font-size:14px}
+.ck-zone .ck-cs.big{padding:0;min-height:0}
+.ck-zone .ck-mine .ck-card.art.big,.ck-zone .ck-pick .ck-p .ck-card.art.big{width:var(--ckw)}
+.ck-zone .ck-cw{max-width:min(40vw,190px)}.ck-zone .ck-cw>small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ck-zone .ck-pick{height:100%;align-items:center;align-content:center}
+.ck-zone .ck-pick.ex .ck-card.art.big{width:min(100%,var(--ckw))}
+.ck-zone .ck-menu{height:100%;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.ck-menu .ck-acts{gap:6px}.ck-menu .ck-sub{margin:2px 0 0;font-size:12px}
+.ck-menu .ck-a{min-height:0;padding:4px;gap:1px;border-radius:12px}
+.ck-menu .ck-acts.b3 .ck-a{flex-direction:row;justify-content:center;height:44px;gap:6px}.ck-menu .ck-acts.b3 .ck-a small{display:none}.ck-menu .ck-a .ck-ic.big{width:26px;height:26px}
+.ck-menu .ck-a b{font-size:13.5px}.ck-menu .ck-a.cd small{display:none}
+.ck-menu .ck-a.cd .ck-card.art{width:min(100%,calc(var(--ckw)*.5))}
+.ck-menu .ck-tgs{display:flex;bottom:auto;top:-8px;transform:translate(-50%,-100%)}
+.ck-menu .ck-tgs .ck-t{min-height:44px;padding:4px 12px}
+@keyframes ckTgPop{from{opacity:0}to{opacity:1}}.ck-menu .ck-tgs{animation:ckTgPop .16s ease-out both}
+@media (min-width:900px) and (min-height:560px){body:not(.scr) .ck-zone{--ckw:min(120px,17dvh)}}

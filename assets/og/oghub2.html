@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fredoka;src:url(../../gl/fonts/fredoka-700.woff);font-weight:700}
+@font-face{font-family:Fredoka;src:url(../../gl/fonts/fredoka-600.woff);font-weight:600}
+@font-face{font-family:Mitr;src:url(../../gl/fonts/mitr-600.woff);font-weight:600}
+@font-face{font-family:Mitr;src:url(../../gl/fonts/mitr-500.woff);font-weight:500}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+body{background:#080A12;background-image:radial-gradient(700px 520px at 8% 0%,rgba(169,123,255,.38),transparent 70%),radial-gradient(600px 460px at 100% 100%,rgba(255,134,207,.25),transparent 70%);color:#f6f3ff;font-family:Fredoka,Mitr,sans-serif;position:relative;box-sizing:border-box;padding:56px 0 0 64px}
+.b{display:flex;align-items:center;gap:16px}.b img{width:88px;height:88px;border-radius:24px;box-shadow:0 10px 30px -8px rgba(169,123,255,.8)}
+.b span{font:700 50px Fredoka}.b span i{font-style:normal;background:linear-gradient(120deg,#c48cff,#ff86cf);-webkit-background-clip:text;color:transparent}
+h1{margin:44px 0 0;font:600 64px/1.12 Mitr,Fredoka;width:540px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:#ffd23f}
+.sub{margin:20px 0 0;font:500 28px/1.35 Mitr,Fredoka;color:#b9b3d9;width:540px}
+.pill{position:absolute;left:64px;bottom:58px;display:flex;gap:12px}
+.pill span{padding:10px 20px;border-radius:999px;background:#1a1d38;border:1.5px solid #2b2f55;font:600 24px Mitr,Fredoka}
+.pill span b{color:#86e3ff}
+.g{position:absolute;right:-30px;top:-10px;width:600px;display:grid;grid-template-columns:1fr 1fr;gap:16px;transform:rotate(-6deg);transform-origin:center}
+.g img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;border:2px solid rgba(255,255,255,.14);box-shadow:0 18px 40px -16px rgba(0,0,0,.9)}
+.g img:nth-child(2n){transform:translateY(46px)}
+.bar{position:absolute;left:0;right:0;bottom:0;height:12px;background:linear-gradient(90deg,#86e3ff,#a97bff,#ff86cf)}
+</style></head><body>
+<div class="b"><img src="../brand/mark-512.png"><span>Beep<i>bloom</i></span></div>
+<h1 id="h"></h1><p class="sub" id="s"></p>
+<div class="pill" id="p"></div>
+<div class="g"><img src="../covers/english-480.webp"><img src="../covers/typing-480.webp"><img src="../covers/grandline-480.webp"><img src="../covers/jlpt-480.webp"><img src="../covers/ninja-480.webp"><img src="../covers/hsk-480.webp"><img src="../covers/song-480.webp"><img src="../covers/devilfruit-480.webp"></div>
+<div class="bar"></div>
+<script>const L=new URLSearchParams(location.search).get("l")||"th";const T={th:{h:"รวมเกมทาย<br><em>เล่นฟรี</em> ไม่ต้องสมัคร",s:"ฝึกภาษา อังกฤษ ญี่ปุ่น จีน · พิมพ์ดีด<br>ควิซอนิเมะ · ทายเพลงจากอีโมจิ",p:"<span><b>8</b> เกม</span><span>ชาเลนจ์ใหม่ทุกวัน</span>"},en:{h:"Free quiz games,<br><em>no sign-up</em>",s:"Languages · typing · anime quizzes · emoji songs",p:"<span><b>8</b> games</span><span>New daily challenges</span>"}}[L];
+document.getElementById("h").innerHTML=T.h;document.getElementById("s").innerHTML=T.s;document.getElementById("p").innerHTML=T.p;</script>
+</body></html>

@@ -1,0 +1,9 @@
+50333	EXCLUDE			enviable is an adjective, not an adverb; the POS tag is wrong
+50362	FIX	การอำนวยความสะดวก; การช่วยให้ง่ายขึ้น	The teacher's main role is the facilitation of discussion.	"helps the facilitation of learning" is awkward and redundant
+50364	FIX	คลั่งไคล้; หัวรุนแรง	He is a fanatic supporter of the local team.	"fanatic views on diet" is unnatural
+50441	EXCLUDE			"gypsy" is widely considered an ethnic slur against Roma people
+50536	EXCLUDE			jersey is a noun used as a modifier, not a real adjective
+50572	FIX	การเคลื่อนไหวอย่างชำนาญ; กลยุทธ์	The pilot made a quick maneuver to avoid the storm.	"needs careful maneuver" is ungrammatical (countable noun with no article)
+50637	EXCLUDE			overdraft is not a verb (overdraw is); the example "overdrafted" is not standard
+50646	FIX	แบบพ่อปกครองลูก; ควบคุมมากเกินไป	The paternalistic boss made all decisions.	Thai "แบบปกครองแบบพ่อปกครองลูก" repeats แบบ and is clumsy
+50743	EXCLUDE			quirky is not a noun; "quirkies" is not real English

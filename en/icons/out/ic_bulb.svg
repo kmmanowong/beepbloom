@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512"><defs>
+<linearGradient id="pu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99bff"/><stop offset="1" stop-color="#6b55e6"/></linearGradient>
+<linearGradient id="pu2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a76f5"/><stop offset="1" stop-color="#4d3bb8"/></linearGradient>
+<linearGradient id="li" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3dcff"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8f0b0"/><stop offset="1" stop-color="#4fbf6a"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset="1" stop-color="#f0a92e"/></linearGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe3ff"/><stop offset="1" stop-color="#4a9be0"/></linearGradient>
+<linearGradient id="re" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb08a"/><stop offset="1" stop-color="#f0533f"/></linearGradient>
+<linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc2e0"/><stop offset="1" stop-color="#e46aa8"/></linearGradient></defs><circle cx="64" cy="52" r="38" fill="url(#go)" stroke="#2a1e55" stroke-width="5"/>
+<path d="M46 78 L46 92 L82 92 L82 78" fill="url(#go)" stroke="#2a1e55" stroke-width="5" stroke-linejoin="round"/>
+<rect x="44" y="90" width="40" height="12" rx="5" fill="url(#pu)" stroke="#2a1e55" stroke-width="5"/><rect x="48" y="100" width="32" height="12" rx="5" fill="url(#pu2)" stroke="#2a1e55" stroke-width="5"/>
+<path d="M40 44 Q42 30 56 24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/><g transform="translate(64 74) scale(0.85)"><path d="M0 0 C-2 -8 -2 -12 0 -16" stroke="#2a1e55" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M0 -14 C-6 -26 -24 -26 -26 -16 C-24 -6 -8 -6 0 -14Z" fill="url(#gr)" stroke="#2a1e55" stroke-width="4" stroke-linejoin="round"/>
+<path d="M0 -14 C6 -28 26 -28 28 -17 C26 -6 8 -6 0 -14Z" fill="url(#gr)" stroke="#2a1e55" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-18 -18 C-14 -21 -10 -21 -7 -19" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/></g>
+<path d="M14 20 L22 26 M114 20 L106 26 M64 2 L64 8" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/></svg>

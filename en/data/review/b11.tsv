@@ -1,0 +1,9 @@
+32425	EXCLUDE			'wizard' as an adjective (great) is dated British slang; odd for a quiz
+40092	EXCLUDE			'anticancer' is an adjective, not a noun; example 'a new anticancer' is ungrammatical
+40095	EXCLUDE			'antipollution' is an adjective, not a noun; example is unnatural
+40145	FIX	ผิดปกติ; ไม่ตรงตามแบบทั่วไป	This weather is atypical for June.	'ผิดแบบ' is unnatural Thai
+40163	EXCLUDE			'balky' is rare/obscure American usage; unfair as a quiz item
+40226	EXCLUDE			'bloody' as an intensifier is a mild swear word; unsuitable for the game
+40230	EXCLUDE			'blurt' is a verb (blurt out); noun use is not real English
+40236	EXCLUDE			'bombard' as a noun (medieval cannon) is obscure; the common word is the verb
+40257	EXCLUDE			'brag' as a noun is rare; example 'His story was just a brag' is unnatural

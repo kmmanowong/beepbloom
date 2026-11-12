@@ -1,0 +1,16 @@
+/* ===================== Beepbloom · ปุ่มบนแถบบน (ทุกหน้าเกม · ทุกขนาดจอ) =====================
+   12 พ.ย. 2569: ขนาดตามดีไซน์แถบบนของหน้าแรก — ปุ่มไอคอน 36×36 · ไทย/EN สูง 36 (ปุ่มใน 30 · ตัวอักษร 13px) · ปุ่มกลับหน้าแรกสูง 36
+   (เดิมแต่ละเกม 44–50px ดูเทอะทะ) · ใส่ทุกหน้าผ่าน add_save ใน build.py (ท้าย <head> ให้ชนะ CSS ของแต่ละเกม) */
+:is(header.top,.sitebar) .hubback{min-height:36px!important;padding-top:2px!important;padding-bottom:2px!important;gap:7px!important}
+:is(header.top,.sitebar) .hubback img{width:30px!important;height:30px!important}
+:is(header.top,.sitebar) :is(.iconbtn,.sndbtn,.bbn-chip,#snd,#gear){width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;font-size:16px!important;padding:0!important}
+:is(header.top,.sitebar) :is(.iconbtn,.sndbtn,.bbn-chip,#snd,#gear) img{width:20px!important;height:20px!important}
+:is(header.top,.sitebar) :is(.lang,.langbar){padding:2px!important;min-height:0!important;height:36px!important;box-sizing:border-box!important;gap:0!important;align-items:center!important}
+.sitebar .langbar .pillbg{top:2px!important;bottom:2px!important}
+:is(header.top,.sitebar) :is(#lg-th,#lg-en){width:auto!important;min-width:38px!important;height:30px!important;min-height:30px!important;padding:0 9px!important;font-size:13px!important;line-height:30px!important}
+@media (max-width:520px){
+  header.top{min-height:56px!important;padding-top:6px!important;padding-bottom:6px!important}
+  .sitebar-in{min-height:56px!important}
+  :is(header.top,.sitebar) .hubback{gap:6px!important}
+  :is(header.top,.sitebar) .hubback img{width:28px!important;height:28px!important}
+}

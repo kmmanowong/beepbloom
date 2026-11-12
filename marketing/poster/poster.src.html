@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Beepbloom Poster</title>
+<style>
+@font-face{font-family:"Fredoka";src:url(../../gl/fonts/fredoka-700.woff) format("woff");font-weight:700}
+@font-face{font-family:"Mitr";src:url(../../gl/fonts/mitr-600.woff) format("woff");font-weight:600}
+@font-face{font-family:"Mitr";src:url(../../gl/fonts/mitr-500.woff) format("woff");font-weight:500}
+@font-face{font-family:"Anuphan";src:url(../../gl/fonts/anuphan.woff) format("woff");font-weight:300 700}
+:root{--bg:#0c0817;--ink:#f8f4ff;--muted:#cbbff0;--gold:#ffd23f;--pink:#ff86cf;--violet:#b47cff;--cyan:#86e3ff;--grad:linear-gradient(110deg,#86e3ff 0%,#b47cff 50%,#ff86cf 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1240px;height:1754px;background:var(--bg);overflow:hidden}
+body{position:relative;color:var(--ink);font-family:"Anuphan",sans-serif;
+  background:radial-gradient(900px 700px at 100% 0%,rgba(180,124,255,.35),transparent 70%),radial-gradient(800px 600px at 0% 38%,rgba(134,227,255,.18),transparent 70%),radial-gradient(900px 700px at 60% 100%,rgba(255,134,207,.25),transparent 70%),var(--bg)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1.5px,transparent 1.6px);background-size:34px 34px;mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.wrap{position:absolute;inset:64px 72px 60px}
+.brand{display:flex;align-items:center;gap:22px}
+.brand img{width:112px;height:112px;border-radius:30px;box-shadow:0 12px 40px -8px rgba(180,124,255,.8)}
+.brand b{font:700 76px "Fredoka";letter-spacing:.5px}.brand b span{background:linear-gradient(110deg,#c48cff,#ff86cf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{margin-left:auto;font:600 26px "Mitr";color:var(--bg);background:var(--gold);padding:12px 26px;border-radius:999px;transform:rotate(3deg);box-shadow:0 10px 30px -10px rgba(255,210,63,.8)}
+h1{margin-top:46px;font:600 128px/1.06 "Mitr";letter-spacing:-1px}
+h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .y{color:var(--gold)}
+.sub{margin-top:22px;font:500 36px/1.45 "Mitr";color:var(--muted)}
+.sub b{color:var(--ink);font-weight:600}
+.mosaic{position:absolute;left:-6px;right:-6px;top:628px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.mosaic figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 18px 40px -14px rgba(0,0,0,.9),0 0 0 3px rgba(255,255,255,.08)}
+.mosaic figure:nth-child(odd){transform:rotate(-1.6deg) translateY(6px)}.mosaic figure:nth-child(even){transform:rotate(1.4deg)}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaic figcaption{position:absolute;left:10px;bottom:8px;font:600 16px "Mitr";background:rgba(12,8,23,.78);padding:4px 14px;border-radius:999px;color:#fff;backdrop-filter:blur(4px)}
+.pills{position:absolute;left:0;right:0;top:1146px;display:flex;flex-wrap:nowrap;gap:12px;justify-content:center}
+.pill{display:flex;align-items:center;gap:10px;font:600 27px "Mitr";padding:14px 20px;white-space:nowrap;border-radius:999px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)}
+.pill i{font-style:normal;font-size:34px}
+.pill.hl{background:var(--grad);color:#170d2b;border:0}
+.cta{position:absolute;left:0;right:0;bottom:0;height:390px;border-radius:44px;padding:44px 50px;display:flex;align-items:center;gap:48px;
+  background:linear-gradient(135deg,rgba(180,124,255,.28),rgba(255,134,207,.2));border:3px solid rgba(255,255,255,.18);box-shadow:0 30px 80px -30px rgba(180,124,255,.9)}
+.cta .txt{flex:1;min-width:0}
+.cta h2{font:600 84px/1.05 "Mitr"}
+.cta h2 span{color:var(--gold)}
+.cta p{margin-top:14px;font:500 32px/1.4 "Mitr";color:var(--muted)}
+.url{margin-top:24px;display:inline-flex;align-items:center;gap:14px;font:700 46px "Fredoka";padding:14px 30px;border-radius:22px;background:#fff;color:#2a1650;letter-spacing:.3px}
+.url .ar{font-size:40px;color:#b47cff}
+.qr{position:relative;flex:none;width:320px;height:320px;background:#fff;border-radius:34px;padding:22px;box-shadow:0 0 0 10px rgba(255,255,255,.12),0 20px 50px -10px rgba(0,0,0,.8)}
+.qr svg{width:100%;height:100%;display:block}
+.qr .scan{position:absolute;left:50%;top:-30px;transform:translateX(-50%);white-space:nowrap;font:600 26px "Mitr";background:var(--gold);color:#1b1030;padding:8px 22px;border-radius:999px}
+.mascot{display:none;transform:rotate(-8deg);filter:drop-shadow(0 12px 18px rgba(0,0,0,.6))}
+.spark{position:absolute;color:var(--gold);font-size:46px;text-shadow:0 0 20px rgba(255,210,63,.8)}
+/* โพสต์โซเชียล 1080×1350 */
+body.ig{width:1080px;height:1350px}html:has(body.ig){width:1080px;height:1350px}
+body.ig .wrap{inset:48px 54px 46px}
+body.ig .brand img{width:84px;height:84px;border-radius:22px}body.ig .brand b{font-size:58px}body.ig .tag{font-size:21px;padding:9px 20px}
+body.ig h1{margin-top:28px;font-size:94px}body.ig .sub{font-size:28px;margin-top:14px}
+body.ig .mosaic{top:452px;gap:14px}body.ig .mosaic figcaption{font-size:15px;padding:3px 10px}
+body.ig .mosaic figure:nth-child(n+9){display:none}
+body.ig .pills{top:760px;gap:12px}body.ig .pill{font-size:23px;padding:11px 20px}body.ig .pill i{font-size:26px}
+body.ig .cta{height:330px;padding:30px 36px;gap:34px;border-radius:34px}
+body.ig .cta h2{font-size:66px}body.ig .cta p{font-size:24px;margin-top:8px}body.ig .url{font-size:34px;padding:10px 22px;margin-top:16px}
+body.ig .qr{width:280px;height:280px;padding:16px;border-radius:26px}body.ig .qr .scan{font-size:20px;top:-24px}
+body.ig .mascot{width:140px;right:300px;bottom:290px}
+</style>
+</head>
+<body class="__FMT__">
+<div class="dots"></div>
+<div class="wrap">
+  <div class="brand"><img src="../../assets/mascot-480.webp" alt=""><b>Beep<span>bloom</span></b><span class="tag">เล่นฟรี 100%</span></div>
+  <h1>เกมสั้นสนุก<br><span class="g">ฝึกภาษา</span> <span class="y">ท้าเพื่อน</span></h1>
+  <p class="sub"><b>อังกฤษ · ญี่ปุ่น · จีน · กวางตุ้ง · อาหรับ · ไทย</b><br>ฝึกพิมพ์ดีด · ควิซอนิเมะ · ทายเพลง · เกมปาร์ตี้ออฟฟิศ</p>
+  <div class="mosaic">
+    <figure><img src="../../assets/covers/english-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/jlpt-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/hsk-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/deskduel-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/thai-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/grandline-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/typing-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/party-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/cantonese-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/arabic-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/ninja-1280.webp" alt=""></figure>
+    <figure><img src="../../assets/covers/song-1280.webp" alt=""></figure>
+  </div>
+  <div class="pills">
+    <span class="pill hl"><i>🎮</i>13 เกม</span>
+    <span class="pill"><i>📅</i>ชาเลนจ์ใหม่ทุกวัน</span>
+    <span class="pill"><i>⚔️</i>ดวลกับเพื่อน</span>
+    <span class="pill"><i>📱</i>ไม่ต้องโหลดแอป</span>
+  </div>
+  <img class="mascot" src="../../assets/mascot_extra/m_celebrate.webp" alt="">
+  <div class="cta">
+    <div class="txt">
+      <h2>สแกน<span>เล่นเลย!</span></h2>
+      <p>เปิดบนมือถือหรือคอม เล่นได้ทันที<br>วันละไม่กี่นาที เก่งขึ้นทุกวัน</p>
+      <div class="url"><span class="ar">➜</span>beepbloom.com</div>
+    </div>
+    <div class="qr"><span class="scan">📷 สแกนเลย</span>__QR__</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* =====================================================================
+   WHO AM I? Grand Line · โครงจอเดียวกับ NINJA QUIZ
+   ส่วน "จัดวางหน้าจอ" คัดมาจาก jp/jp_css.css (เกมควิซตระกูล DF/JLPT/NINJA ใช้ร่วมกัน) ปรับให้เข้ากับคลาสของ Grand Line
+   สี/ปก/ไอคอนยังเป็นของ Grand Line เดิม (gl_css.css)
+   ===================================================================== */
+/* ---------- หน้าแรก: คอลัมน์ · การ์ดโหมด 2×2 · ท็อป 3 ---------- */
+.hcol{display:flex;flex-direction:column;gap:16px;min-width:0}
+.hcol>*{flex-shrink:0}
+.hero.hascov{align-items:stretch;text-align:left;padding:8px 0 0;gap:12px}
+.hero.hascov p{margin:0;max-width:52ch;font-size:15.5px}
+.cta2{display:grid;grid-template-columns:1fr;gap:10px;margin-top:4px}
+.cta2 .btn{width:100%}
+@media (min-width:520px){.cta2{grid-template-columns:1.4fr 1fr}}
+.ticket.cont{min-height:76px}
+.ticket.cont .bar{height:6px;margin-top:6px}
+.ticket .gt{flex:none;font-family:var(--display);font-size:28px;color:var(--text-dim)}
+.gmodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ticket.gmode{flex-direction:column;align-items:flex-start;gap:4px;padding:14px;min-height:112px}
+.gmode .mi{width:48px;height:48px;object-fit:contain;margin:-2px 0 2px -2px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.gmode b{font-family:var(--display);font-weight:700;font-size:16.5px;line-height:1.2;color:var(--text-primary)}
+html[lang="th"] .gmode b{font-weight:600}
+.gmode small{color:var(--text-muted);font-size:12.5px;line-height:1.35}
+.link{all:unset;cursor:pointer;color:var(--accent-cyan);font-family:var(--display);font-weight:600;font-size:14px;min-height:44px;display:inline-flex;align-items:center;padding:0 4px}
+.link:focus-visible{outline:2px solid var(--accent-cyan)}
+.glass.topc{padding:16px;display:flex;flex-direction:column;gap:8px}
+.topc h3{font-size:17px}
+.lb.mini li{background:var(--surface-2);padding:8px 12px}
+.lb.mini li.bstate{display:flex;justify-content:center;color:var(--text-muted);font-size:14px;text-align:center;font-weight:400}
+.lb.mini li.bstate:nth-child(1){background:var(--surface-2);border-color:var(--line)}
+.paper.weekly{align-items:center}
+/* มือถือ/แท็บเล็ต (แถวเดียว): ภารกิจสัปดาห์ไปอยู่ท้าย ให้ Daily Bounty ขึ้นมาใกล้ด้านบนเหมือน NINJA QUIZ */
+@media (max-width:1023px){#v-home .hcol{display:contents}#v-home .paper.weekly{order:1}#v-home>.disc{order:2}}
+/* ---------- จัดวางหน้าจอ: มือถือเรียงแถวเดียว · เดสก์ท็อปแบ่งคอลัมน์ ปุ่มไม่ยืดเต็มจอ ---------- */
+.btnrow{display:flex;flex-direction:column;gap:10px}
+@media (min-width:1024px){
+  html:root{--container:var(--bb-site,1100px)}   /* กรอบเดียวกับหน้าแรก (build.py LAYOUT_BASE) */
+  .wrap{max-width:var(--frame)}
+  body[data-view="play"] .wrap,body[data-view="settings"] .wrap,body[data-view="room"] .wrap,body[data-view="island"] .wrap,body[data-view="locker"] .wrap{max-width:calc(760px + 2*var(--gutter))}
+  body[data-view="result"] .wrap{max-width:calc(880px + 2*var(--gutter))}
+  /* หน้าแรก: ซ้าย = ปก ระดับ ภารกิจสัปดาห์ · ขวา = Daily Bounty */
+  #v-home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+  #v-home>.disc{grid-column:1/-1}
+  #v-home .hcol>.hero:first-child{padding-top:0}
+  #v-home .notice .cta2{grid-template-columns:auto auto;justify-content:start}
+  #v-home .notice .cta2 .btn{width:auto;padding-left:28px;padding-right:28px}
+  .btnrow{flex-direction:row;flex-wrap:wrap}
+  .btnrow .btn{width:auto;flex:0 1 auto}
+  /* เมนูเกมย้ายขึ้นแถบบน ต่อจากโลโก้ (ไม่ลอยทับเนื้อหาด้านล่าง) */
+  .top{padding-left:var(--gx-l)!important;padding-right:var(--gx-r)!important;max-width:none}
+  .dock{top:calc(var(--bb-wh,0px) + (var(--bar-h) - 48px)/2);bottom:auto;left:calc(var(--bb-fl,var(--gx-l)) + 168px)!important;transform:none!important;width:auto!important;display:flex;padding:4px;gap:4px;border-radius:999px;box-shadow:none;background:rgba(13,16,32,.6)}
+  .dock button{flex-direction:row;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;font-size:14px;white-space:nowrap}
+  .dock .di{width:24px;height:24px}.dock .di img{width:22px;height:22px}
+  body.dockon .wrap{padding-bottom:40px}
+  #v-board .lb,#v-board .tabs{max-width:760px}
+  #v-room .glass,#v-room .actdock{max-width:760px}
+  /* แผนที่ / คอลเลกชัน / ความสำเร็จ: ไม่ยืดเต็มกรอบกว้าง */
+  #v-journey,#v-coll,#v-ach{max-width:760px;margin:0 auto;width:100%}
+}
+/* แถบบนแคบ: เมนูเกมเหลือแต่ไอคอน ไม่ทับป้ายชื่อ · ชื่อเมนูยังอยู่ให้โปรแกรมอ่านหน้าจอ */
+@media (min-width:1024px) and (max-width:1279px){.dock button{padding:0 14px;min-width:48px;justify-content:center}.dock button>span:not(.di){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}

@@ -1,0 +1,137 @@
+/* ===================== TYPING SPROUT ===================== */
+:root{--f0:#ff86cf;--f1:#a97bff;--f2:#86e3ff;--f3:#3ee0a1;--f4:#ffd23f;--f5:#86e3ff;--f6:#a97bff;--f7:#ff86cf;--f8:#8c86b3}
+.kin{position:fixed;left:-200px;top:40%;width:40px;height:30px;opacity:0;font-size:16px;pointer-events:none}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.trk{display:flex;align-items:center;gap:12px;min-height:68px;padding:8px 14px;border-radius:18px;border:1.5px solid var(--line,#2b2f55);background:var(--surface,#12152a);color:var(--fg,#f6f3ff);text-align:left;cursor:pointer;font:inherit;min-width:0}
+.trk .tg{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font:600 20px var(--display,"Mitr"),sans-serif}
+.trk.t-th .tg{background:#3b2c0c;color:#ffd23f}.trk.t-en .tg{background:#13304a;color:#86e3ff;font-family:"Fredoka",sans-serif}
+.trk .tt{display:flex;flex-direction:column;min-width:0}.trk b{font:600 16px var(--display,"Mitr"),sans-serif}
+.trk small{color:var(--muted,#b9b3d9);font-size:12.5px;line-height:1.35;overflow:hidden;text-overflow:ellipsis}
+.trk[aria-selected="true"].t-th{border-color:#ffd23f;background:#231d10}.trk[aria-selected="true"].t-en{border-color:#86e3ff;background:#10222f}
+@media (max-width:420px){.trk{padding:8px 10px;gap:8px}.trk .tg{width:34px;height:34px;font-size:16px}.trk small{display:none}}
+.skill h2{margin:0 0 10px}
+.sstat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sstat>span{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:14px;background:var(--surface-2,#1a1d38);text-align:center;min-width:0}
+.sstat b{font:700 22px "Fredoka",var(--display),sans-serif;font-variant-numeric:tabular-nums}.sstat b small{font-size:13px;color:var(--muted,#b9b3d9)}
+.sstat>span>small{color:var(--muted,#b9b3d9);font-size:12px}
+.weak{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}.weak span{display:flex;gap:6px;flex-wrap:wrap}
+.kc{display:inline-grid;place-items:center;min-width:34px;height:34px;padding:0 8px;border-radius:10px;background:#3a1a27;color:#ffc2d4;font:600 18px "Mitr","Fredoka",sans-serif}
+.dmasc{width:92px;height:auto;flex:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.kbnote{margin:2px 4px 0;color:var(--dim,#8c86b3);font-size:13px;line-height:1.5}
+.phead h2{margin:0}.phead p{margin:4px 0 12px}
+.tplots{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.tplot{padding:14px;display:block;text-align:left}.tplot.locked{opacity:.7}
+.tph{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.pn{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--surface-2,#1a1d38);font:700 18px "Fredoka",sans-serif}
+.pt{flex:1;min-width:0;display:flex;flex-direction:column}.pt b{font:600 16px var(--display,"Mitr"),sans-serif}.pt small{color:var(--dim,#8c86b3);font:500 14px "Mitr","Fredoka",sans-serif;letter-spacing:.06em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pst{font:600 13px "Fredoka",sans-serif;color:#ffd23f;white-space:nowrap}
+.lessons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.les{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:60px;padding:6px 2px;border-radius:14px;border:1.5px solid var(--line,#2b2f55);background:var(--surface-2,#1a1d38);color:var(--fg,#f6f3ff);cursor:pointer;font:inherit;min-width:0}
+.les b{font:700 17px "Fredoka",sans-serif}.les small{font-size:11.5px;color:var(--muted,#b9b3d9);line-height:1.2;text-align:center;overflow:hidden;max-width:100%}
+.les.done{border-color:#5c4a17}.les.done small{color:#ffd23f;font-size:13px;letter-spacing:.04em}
+.les.lock{opacity:.5;cursor:not-allowed}
+.les:not(.lock):hover{border-color:var(--accent-purple,#a97bff)}
+/* บทเรียน */
+.lhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.lhead .lt{flex:1;min-width:0;display:flex;flex-direction:column}.lhead .lt b{font:600 18px var(--display,"Mitr"),sans-serif}
+.lstats{display:flex;gap:8px}.lstats>span{display:flex;flex-direction:column;align-items:center;padding:6px 12px;border-radius:12px;background:var(--surface,#12152a);min-width:64px}
+.lstats b{font:700 20px "Fredoka",sans-serif;font-variant-numeric:tabular-nums}.lstats small{font-size:11.5px;color:var(--muted,#b9b3d9)}
+.ltext{padding:22px 24px;font:500 34px/1.65 "Mitr","Fredoka",sans-serif;letter-spacing:.02em;max-height:240px;overflow:auto;cursor:text;word-break:break-word;color:#6f6a92}
+.ltext[lang="en"]{font-family:"Fredoka","Mitr",sans-serif;letter-spacing:.04em}
+.ltext .c{border-radius:6px;transition:color .1s}
+.ltext .c.ok{color:#7ff0bd}.ltext .c.ok.bad{color:#ffb38a}
+.ltext .c.cur{color:#080A12;background:#ffd23f;box-shadow:0 0 0 3px rgba(255,210,63,.25)}
+.ltext .c.sp.cur{background:rgba(255,210,63,.55)}
+@media (max-width:599px){.ltext{font-size:26px;padding:16px;max-height:190px}.lstats>span{min-width:52px;padding:4px 8px}}
+.shake{animation:shk .28s}
+@keyframes shk{20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}}
+.lhint{min-height:26px;margin:10px 2px;color:var(--muted,#b9b3d9);font-size:15px;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.lhint .kc{background:#3b2c0c;color:#ffd23f}
+.center{text-align:center}.tapnote{margin-top:10px}
+@media (pointer:fine){.tapnote{display:none}}
+/* แป้นพิมพ์บนจอ */
+.kbwrap{overflow:hidden;padding-bottom:4px}
+.kb{display:flex;flex-direction:column;gap:6px;align-items:center;width:max-content;margin:0 auto}
+.kr{display:flex;gap:6px}
+.k{position:relative;width:46px;height:46px;box-sizing:border-box;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--fc) 16%,#12152a);border:1.5px solid var(--fc);color:var(--fg,#f6f3ff);font:500 19px "Mitr","Fredoka",sans-serif}
+.k i{position:absolute;top:2px;right:5px;font:500 11px "Mitr","Fredoka",sans-serif;font-style:normal;color:var(--muted,#b9b3d9)}
+.k.f0{--fc:var(--f0)}.k.f1{--fc:var(--f1)}.k.f2{--fc:var(--f2)}.k.f3{--fc:var(--f3)}.k.f4{--fc:var(--f4)}.k.f5{--fc:var(--f5)}.k.f6{--fc:var(--f6)}.k.f7{--fc:var(--f7)}.k.f8{--fc:var(--f8)}
+.k.off{--fc:#2b2f55;color:#4d4870;background:#0f1224}.k.off i{color:#3d3a5c}
+.k.wide{width:70px;--fc:#2b2f55;background:#0f1224;color:#6f6a92;font:600 12px "Fredoka",sans-serif}.kr.r1 .k.wide{width:58px}.kr.r2 .k.wide{width:66px}
+.k.space{width:300px;height:40px;--fc:#2b2f55;background:#12152a}
+.k.next{background:#ffd23f;border-color:#ffd23f;color:#080A12;box-shadow:0 0 0 5px rgba(255,210,63,.28);transform:translateY(-1px)}.k.next i{color:#5a4a10}
+.k.shiftnext{background:#ffd23f;border-color:#ffd23f;color:#080A12}
+.ltext .wd{white-space:nowrap;display:inline-block}
+.ltext .c.sp{white-space:pre}
+/* ผลบทเรียน */
+.lres{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:24px}
+.lrm{width:150px;height:auto}
+.lrst{display:flex;gap:6px;font-size:38px;color:#3a3f72}.lrst .on{color:#ffd23f;text-shadow:0 0 18px rgba(255,210,63,.5)}
+.lres .sstat{width:100%;max-width:440px}.lres .cta2{width:100%;max-width:480px}
+/* งอกไว */
+.rhud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.hs{display:flex;flex-direction:column;align-items:center;padding:8px 4px;border-radius:14px;background:var(--surface,#12152a);min-width:0}
+.hs b{font:700 22px "Fredoka",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}.hs small{font-size:12px;color:var(--muted,#b9b3d9)}
+.fever{height:8px;border-radius:99px;background:#2b2f55;overflow:hidden;margin:10px 0}
+.fever i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#a97bff,#ff86cf);transition:width .2s}
+.fever.on i{background:linear-gradient(90deg,#ffd23f,#ff86cf)}
+.field{position:relative;height:min(62vh,560px);min-height:360px;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#0b0e1c 0%,#121634 70%,#1a1430 100%);border:1px solid var(--line,#2b2f55);cursor:text}
+.field.fev{box-shadow:inset 0 0 0 2px #ff86cf,0 0 30px -6px rgba(255,134,207,.6)}
+.lanes{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.lanes span+span{border-left:1px dashed #232850}
+.soil{position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(180deg,#4a2f1f,#2c1b12);border-top:4px solid #6b4429}
+.soil .sp{position:absolute;bottom:34px;width:58px;height:auto;transform:translateX(-50%);animation:grow .45s cubic-bezier(.22,1.6,.36,1)}
+@keyframes grow{from{transform:translateX(-50%) scale(.2);opacity:0}to{transform:translateX(-50%) scale(1);opacity:1}}
+.ptpop{position:absolute;bottom:90px;transform:translateX(-50%);font:700 18px "Fredoka",sans-serif;color:#ffd23f;animation:up 0.9s ease-out forwards;pointer-events:none}
+@keyframes up{to{transform:translate(-50%,-40px);opacity:0}}
+.drop{position:absolute;top:0;display:flex;flex-direction:column;align-items:center;gap:4px;will-change:transform;z-index:2}
+.drop .w{padding:7px 14px;border-radius:999px;background:#1a1d38;border:1.5px solid #3a3f72;font:500 22px "Mitr","Fredoka",sans-serif;white-space:nowrap;color:#f6f3ff}
+.field[lang="en"] .drop .w{font-family:"Fredoka","Mitr",sans-serif}
+.drop .w .ok{color:#ffd23f}
+.drop .seed{width:22px;height:26px;border-radius:50% 50% 50% 50%/55% 55% 45% 45%;background:#c69a5b;position:relative}
+.drop .seed::after{content:"";position:absolute;left:50%;top:-8px;width:12px;height:10px;border-top:3px solid #3ee0a1;border-right:3px solid #3ee0a1;border-radius:0 12px 0 0}
+.drop.tgt .w{background:#2a2160;border-color:#ffd23f;box-shadow:0 0 0 5px rgba(255,210,63,.15)}
+.drop.low .w{border-color:#ff86a8}
+.drop.pop{animation:pop .4s ease-out forwards}.drop.wilt{animation:wilt .5s ease-in forwards}
+@keyframes pop{to{opacity:0;filter:brightness(2)}}
+@keyframes wilt{to{opacity:0;filter:grayscale(1)}}
+@media (prefers-reduced-motion:reduce){.drop.pop,.drop.wilt,.soil .sp,.ptpop{animation:none}}
+@media (max-width:599px){.drop .w{font-size:18px;padding:5px 10px}.field{height:52vh;min-height:300px}.hs b{font-size:18px}}
+.cdown{position:absolute;inset:0;display:grid;place-items:center;font:700 96px "Fredoka",sans-serif;color:#ffd23f;text-shadow:0 6px 30px rgba(0,0,0,.6);z-index:5;pointer-events:none}
+.rtype{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;padding:12px 16px;border-radius:16px;background:var(--surface,#12152a);border:1px solid var(--line,#2b2f55)}
+.rtype b{font:500 26px "Mitr","Fredoka",sans-serif;min-width:60px;color:#ffd23f}
+.howto{margin-top:12px}.howto h3{margin:0 0 6px}.howto ol{margin:0;padding-left:20px;color:var(--muted,#b9b3d9);line-height:1.7}
+.mode.big{min-height:120px}
+.rows .wp{color:var(--muted,#b9b3d9);font-size:13px;white-space:nowrap}
+.lb .rows li{grid-template-columns:36px minmax(0,1fr) auto auto}
+/* ---- เล่น: หัวข้อกลุ่มโหมด ---- */
+#v-rush .gh{margin:18px 0 8px;font:600 16px var(--display,"Mitr"),sans-serif}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:420px){.modes{grid-template-columns:1fr}#v-rush .mode.big{min-height:0}}
+.joinf{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.joinf .jr{display:flex;gap:8px}.joinf input{flex:1;min-width:0;font:600 20px "Fredoka",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;border-radius:12px;border:2px solid var(--line,#2b2f55);background:var(--surface-2,#1a1d38);color:inherit}
+.joinf input:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+/* ---- ต่อสุภาษิต ---- */
+.pvbar{height:6px;border-radius:6px;background:var(--surface-2,#1a1d38);overflow:hidden;margin:-4px 0 12px}.pvbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#7ee081,#ffd23f);transition:width .2s linear}
+.pvcard{display:flex;flex-direction:column;gap:12px;padding:20px}
+.pvq{margin:0;font:600 clamp(22px,4.6vw,32px)/1.5 var(--display,"Mitr"),sans-serif;overflow-wrap:anywhere}.pvq .blank{color:#ffd23f;margin-left:.25em}
+.pvin{width:100%;font:500 clamp(20px,4vw,26px) var(--display,"Mitr"),sans-serif;padding:12px 16px;border-radius:14px;border:2px solid var(--line,#2b2f55);background:var(--surface-2,#1a1d38);color:inherit;box-sizing:border-box}
+.pvin:focus-visible{outline:3px solid #ffd23f;outline-offset:2px;border-color:#ffd23f}
+.pvhint{margin:0;min-height:1.2em}
+.pvfb{margin-top:12px;display:flex;flex-direction:column;gap:6px;padding:16px 20px;border-left:6px solid #7ee081}.pvfb.no{border-left-color:#ff6b8a}
+.pvfb .pvfull{margin:0;font:600 20px/1.5 var(--display,"Mitr"),sans-serif;overflow-wrap:anywhere}.pvfb .btn{align-self:flex-start;margin-top:6px}
+/* ---- แข่งพิมพ์ ---- */
+.track{display:flex;flex-direction:column;gap:6px;padding:12px 14px;margin-bottom:12px}
+.rlane{display:grid;grid-template-columns:minmax(52px,96px) minmax(0,1fr) 20px;align-items:center;gap:8px;font-size:13px}
+.rlane .rn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted,#b9b3d9)}.rlane.me .rn{color:#ffd23f;font-weight:700}
+.rlane .rt{position:relative;height:30px;border-bottom:2px dashed var(--line,#2b2f55)}
+.rlane .rsp{position:absolute;left:0;bottom:0;width:28px;height:28px;object-fit:contain;transition:left .12s linear}
+.rlane.gh .rsp{opacity:.6;filter:saturate(.6)}
+.rcd{position:fixed;z-index:30;pointer-events:none}
+.rres{width:100%;max-width:440px;text-align:left}
+.roomc{display:flex;flex-direction:column;gap:6px;padding:20px}.roomc h2{margin:0;font:700 28px "Fredoka",var(--display),sans-serif;letter-spacing:.04em}
+#v-room .lb{margin-top:12px}
+.rres,#v-room .rows{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.rres li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--surface-2,#1a1d38)}
+.rres li.me{outline:2px solid #ffd23f}.rres .rk{font-weight:700;color:#ffd23f}.rres .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pvcard .cta2{display:flex;flex-wrap:wrap;gap:8px}.pvcard .cta2 .btn.xl{flex:2 1 220px}.pvcard .cta2 .ghost{flex:1 1 110px}

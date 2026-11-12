@@ -1,0 +1,29 @@
+/* ===== ใครแอบกินขนมในตู้เย็น ===== */
+.fr-role{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,#123a4a,#0d2533);border:2px solid rgba(134,227,255,.4)}
+.fr-role>span{font-family:var(--emoji);font-size:44px;line-height:1}
+.fr-role div{display:flex;flex-direction:column;gap:2px;min-width:0}.fr-role b{font:700 24px var(--display)}.fr-role small{color:var(--text-muted);font:600 13px var(--display)}
+.fr-role.thief{background:linear-gradient(135deg,#4a1230,#2a0b1c);border-color:rgba(255,94,138,.6)}.fr-role.thief b{color:#ff9ab8}
+.fr-role.tv b{color:var(--accent-gold)}
+.fr-in{font-size:20px}
+.fr-mine{text-align:center;font:700 20px var(--display);color:var(--accent-gold);margin:0}
+.fr-clues{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.fr-clues li{position:relative;display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:14px;background:var(--surface-2);border:2px solid var(--line);animation:ddin .4s var(--ease) both}
+.fr-clues li b{font:700 13px var(--display);color:var(--text-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fr-clues li span{font:700 20px var(--display);word-break:break-word}
+.fr-clues li em{position:absolute;top:8px;right:10px;font-style:normal;font:700 13px var(--display);color:var(--accent-gold)}
+.fr-clues li.me{border-color:var(--accent-cyan)}.fr-clues li.acc{border-color:var(--accent-gold)}.fr-clues li.thief{border-color:var(--dd-no);background:rgba(255,94,138,.14)}
+.fr-vote{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.fr-vb,.fr-opt{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:6px;min-height:54px;padding:8px 12px;border-radius:14px;background:var(--surface-2);border:2px solid var(--line);font:700 16px var(--display);text-align:center;-webkit-tap-highlight-color:transparent}
+button.fr-vb,button.fr-opt{cursor:pointer}button.fr-vb:active:not(:disabled),button.fr-opt:active:not(:disabled){transform:scale(.97)}
+.fr-vb[aria-checked="true"],.fr-opt[aria-checked="true"]{border-color:var(--accent-gold);background:rgba(255,210,63,.16)}
+button.fr-vb:disabled:not([aria-checked="true"]),button.fr-opt:disabled:not([aria-checked="true"]){opacity:.55;cursor:default}
+.fr-vb:focus-visible,.fr-opt:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.fr-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.fr-opt.ok{border-color:var(--dd-ok);background:rgba(62,224,161,.16)}.fr-opt.no{border-color:var(--dd-no);background:rgba(255,94,138,.14)}.fr-opt.thief{border-color:var(--dd-no)}
+.fr-res{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px;border-radius:18px;text-align:center}
+.fr-res b{font:700 24px var(--display)}.fr-res small{color:var(--text-muted);font:600 14px var(--display)}
+.fr-res.ok{background:rgba(62,224,161,.12);border:2px solid rgba(62,224,161,.5)}.fr-res.ok b{color:var(--dd-ok)}
+.fr-res.bad{background:rgba(255,94,138,.12);border:2px solid rgba(255,94,138,.5)}.fr-res.bad b{color:var(--dd-no)}
+.fr-ra{gap:8px}.fr-ra .fr-opt{min-height:40px;font-size:14px}
+body.scr .fr-role b{font-size:clamp(24px,4dvh,52px)}body.scr .fr-role>span{font-size:clamp(44px,7dvh,96px)}body.scr .fr-role small{font-size:clamp(13px,2dvh,24px)}
+body.scr .fr-clues{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}body.scr .fr-clues li span{font-size:clamp(20px,3.4dvh,42px)}body.scr .fr-clues li b{font-size:clamp(13px,2dvh,24px)}
+body.scr .fr-res b{font-size:clamp(24px,4.4dvh,56px)}body.scr .fr-opt{font-size:clamp(16px,2.6dvh,32px)}

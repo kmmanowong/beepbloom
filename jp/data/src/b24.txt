@@ -1,0 +1,300 @@
+7200|N1|n|財【ざい】|fortune; riches; goods; incorporated foundation
+7201|N1|n|財政【ざいせい】|public finance; financial affairs; financial situation
+7202|N1|n|財源【ざいげん】|source of funds; resources; finances
+7203|N1|adj|貧乏【びんぼう】|poverty-stricken; destitute; poor; penurious
+7204|N1|n|貧困【ひんこん】|poverty; penury; need; destitution; shortage; lack; want
+7205|N1|adj|貧弱【ひんじゃく】|poor; meagre; meager; feeble; scanty
+7206|N1|n|貨幣【かへい】|money; currency; coin
+7207|N1|v|貫く【つらぬく】|to go through; to pierce; to penetrate; to run through (e.g. a river through a city); to pass through…
+7208|N1|n|貫禄【かんろく】|presence; dignity
+7209|N1|n|責務【せきむ】|duty; obligation
+7210|N1|n|貯蓄【ちょちく】|savings
+7211|N1|n|貴族【きぞく】|nobility; aristocracy; peerage
+7212|N1|v|貶す【けなす】|to speak ill of; to disparage
+7213|N1|n|費【ひ】|cost; expense
+7214|N1|v|費やす【ついやす】|to spend; to expend; to consume; to waste; to squander; to throw away; to devote
+7215|N1|n|賃金【ちんぎん】|wages; pay; rental payment
+7216|N1|v|賄う【まかなう】|to supply (goods, money, etc.); to cover (costs); to pay; to finance; to maintain (e.g. a family)…
+7217|N1|n|資格【しかく】|qualifications; requirements; capabilities
+7218|N1|n|資産【しさん】|property; fortune; means; assets
+7219|N1|n|資金【しきん】|funds; capital
+7220|N1|v|賑わう【にぎわう】|to be crowded with people; to be bustling with; to prosper; to flourish; to do thriving business
+7221|N1|n|賛美【さんび】|praise; glorification; extolment
+7222|N1|v|賜る【たまわる】|to be given; to be granted; to be honored with; to be honoured with; to give; to bestow; to confer; to honor…
+7223|N1|n|賠償【ばいしょう】|compensation; reparations; indemnity; damages
+7224|N1|adj|賢明【けんめい】|wise; sensible; well-advised; intelligent; sagacious
+7225|N1|n|質疑【しつぎ】|question; interpellation
+7226|N1|adj|質素【しっそ】|simple; plain; modest; frugal; reserved
+7227|N1|n|賭け【かけ】|bet; wager; stake; gamble
+7228|N1|v|賭ける【かける】|to wager; to bet; to risk; to stake; to gamble
+7229|N1|n|購入【こうにゅう】|purchase; buying
+7230|N1|n|購読【こうどく】|buying and reading (book, magazine, etc.); subscribing (incl. free subscriptions); taking (e.g. newspaper)
+7231|N1|n|購買【こうばい】|procurement; purchase; buying; school store; co-op; school canteen; tuck shop
+7232|N1|n|偽物【にせもの】|spurious article; forgery; counterfeit; imitation; sham
+7233|N1|v|赤らむ【あからむ】|to become red; to redden; to blush
+7234|N1|n|赤字【あかじ】|(being in) the red; deficit; red letter; red writing; corrections (by a teacher or proofreader) written in red
+7235|N1|n|走行【そうこう】|running (of a car, bus, etc.); traveling; travelling; running (of a program)
+7236|N1|v|赴く【おもむく】|to go in the direction of; to proceed toward; to proceed according to; to repair to; to betake oneself to…
+7237|N1|n|赴任【ふにん】|moving to a different location to start a new job; (proceeding to) new appointment
+7238|N1|n|起伏【きふく】|undulation; ups and downs; highs and lows
+7239|N1|n|起源【きげん】|origin; beginning; source
+7240|N1|n|起点【きてん】|starting point; origin
+7241|N1|x|超【ちょう】|super-; ultra-; hyper-; extreme; extremely; really; totally; absolutely; over; more than
+7242|N1|n|趣【おもむき】|meaning; tenor; gist; effect; influence; appearance; aspect; grace; charm; refinement; taste; elegance
+7243|N1|n|趣旨【しゅし】|meaning; point (e.g. of a statement); gist; effect; goal; intent; object; aim; point
+7244|N1|n|足し算【たしざん】|addition
+7245|N1|n|距離【きょり】|distance; range; interval; difference (e.g. in opinion); gap; distance; metric
+7246|N1|v|途切れる【とぎれる】|to break off; to come to an end; to be interrupted; to be cut short; to pause
+7247|N1|n|跡継ぎ【あとつぎ】|heir; inheritor; successor
+7248|N1|v|跨る【またがる】|to straddle; to sit astride; to mount; to extend over; to spread over; to span; to extend into
+7249|N1|v|踏まえる【ふまえる】|to be based on; to take into account; to build upon; to have origin in; to have one's feet firmly planted on…
+7250|N1|n|踵【かかと】|heel (of foot, shoe, stocking, etc.)
+7251|N1|v|蹴飛ばす【けとばす】|to kick away; to kick off; to kick hard; to refuse curtly; to reject outright
+7252|N1|n|身なり【みなり】|dress; attire; clothing; getup; outfit
+7253|N1|n|身振り【みぶり】|gesture; gesticulation; motion
+7254|N1|adj|身近【みぢか】|near oneself; close to one; familiar
+7255|N1|n|躾【しつけ】|discipline; training; teaching manners
+7256|N1|v|軋む【きしむ】|to jar; to creak; to grate
+7257|N1|n|軌道【きどう】|orbit; trajectory; (railroad) track; (right) track; proper course
+7258|N1|n|軍事【ぐんじ】|military affairs
+7259|N1|n|軍備【ぐんび】|armaments; military preparations
+7260|N1|n|軍服【ぐんぷく】|military uniform
+7261|N1|n|軍艦【ぐんかん】|warship; battleship
+7262|N1|n|軒並み【のきなみ】|row of houses; every house; each house; every door; all; totally; altogether; across the board
+7263|N1|v|転じる【てんじる】|to turn; to shift; to switch; to change; to alter
+7264|N1|n|転任【てんにん】|change of post
+7265|N1|n|転勤【てんきん】|job transfer; job relocation; intra-company transfer
+7266|N1|n|転回【てんかい】|revolution; rotation; turn; turning; U-turn; handspring (gymnastics); inversion
+7267|N1|n|転居【てんきょ】|moving; changing residence; change of address
+7268|N1|n|転換【てんかん】|conversion; diversion; changeover; commutation; switchover
+7269|N1|n|転校【てんこう】|changing schools
+7270|N1|n|転落【てんらく】|fall; tumble; spill; plunge; dive; fall (in position, standing, etc.); downfall; descent; degradation…
+7271|N1|adv|転々【てんてん】|moving from place to place; being passed around repeatedly; rolling about
+7272|N1|n|軸【じく】|axis; shaft; axle; center; centre; focal point; key point; stalk; stem; hanging scroll
+7273|N1|adj|軽快【けいかい】|light (of movements); nimble; sprightly; springy; light-hearted; cheerful; buoyant; jaunty…
+7274|N1|n|軽減【けいげん】|abatement; reduction
+7275|N1|adj|軽率【けいそつ】|rash; thoughtless; careless; hasty; imprudent
+7276|N1|n|軽蔑【けいべつ】|contempt; scorn; disdain; despising; looking down on
+7277|N1|adv|辛うじて【かろうじて】|barely; narrowly; only just; with difficulty
+7278|N1|n|辛抱【しんぼう】|patience; endurance; perseverance
+7279|N1|n|辞職【じしょく】|resignation
+7280|N1|n|辞退【じたい】|declining; refusal; nonacceptance; turning down; withdrawal (e.g. of candidacy)
+7281|N1|n|辟易【へきえき】|to be fed up (with); to be tired (of); to be bored (with); to be unable to bear; to be stumped…
+7282|N1|n|農地【のうち】|agricultural land; farmland
+7283|N1|n|農場【のうじょう】|farm (agriculture)
+7284|N1|n|農耕【のうこう】|farming; agriculture; cultivation
+7285|N1|n|辻褄【つじつま】|coherence; consistency
+7286|N1|v|込める【こめる】|to load (a gun, etc.); to charge; to put into (e.g. emotion, effort); to include (e.g. tax in a sales price)…
+7287|N1|v|辿り着く【たどりつく】|to finally arrive at; to reach (after a long journey or effort); to find one's way to; to manage to get to…
+7288|N1|v|辿る【たどる】|to follow (a road, path, etc.); to trace; to follow (a clue, scent, tracks, plot, etc.)…
+7289|N1|adj|迅速【じんそく】|quick; fast; rapid; swift; prompt
+7290|N1|v|近づく【ちかづく】|to approach; to draw near; to get close to; to become intimate with; to get acquainted with; to be imminent…
+7291|N1|n|近眼【きんがん】|nearsightedness; shortsightedness; myopia
+7292|N1|n|近視【きんし】|myopia; shortsightedness; nearsightedness
+7293|N1|n|近郊【きんこう】|outskirts; environs (of a city); surrounding area; surroundings
+7294|N1|v|返る【かえる】|to return; to come back; to go back; to turn over; to become extremely; to become completely
+7295|N1|n|返済【へんさい】|repayment; reimbursement; refund; redemption
+7296|N1|n|返答【へんとう】|reply; answer
+7297|N1|n|返還【へんかん】|return; restoration
+7298|N1|n|迫害【はくがい】|persecution; oppression
+7299|N1|v|追い出す【おいだす】|to drive out; to expel; to chase out; to force out from a group, organization, or community; to oust…
+7300|N1|v|追い込む【おいこむ】|to herd; to drive; to chase; to corral; to corner; to force someone into doing; to go hard; to push yourself…
+7301|N1|n|追及【ついきゅう】|investigation (e.g. into someone's guilt); questioning; pressing; hounding; pinning down; catching up…
+7302|N1|n|追放【ついほう】|exile; banishment; eviction; deportation; purge; elimination (e.g. of poverty); removal
+7303|N1|n|追跡【ついせき】|chase; pursuit; tracking; stalking; following up; tracing
+7304|N1|n|退化【たいか】|degeneration; retrogression; atrophy; regression (e.g. of society); deterioration; degeneration
+7305|N1|n|退学【たいがく】|dropping out of school; withdrawal from school; expulsion from school; dismissal…
+7306|N1|n|退治【たいじ】|extermination; elimination; eradication; destruction; suppression…
+7307|N1|n|退職【たいしょく】|retirement; resignation
+7308|N1|n|送金【そうきん】|remittance; sending money
+7309|N1|v|逃げ出す【にげだす】|to run away; to flee; to make off; to take to one's heels; to escape; to start to run away
+7310|N1|v|逃す【のがす】|to miss (e.g. a chance); to lose; to let get away; to set free; to let go; to fail to ...
+7311|N1|v|逃れる【のがれる】|to escape
+7312|N1|n|逃亡【とうぼう】|escape; flight; running away; elopement; fleeing
+7313|N1|n|逃走【とうそう】|flight; desertion; escape
+7314|N1|n|逆立ち【さかだち】|handstand; headstand; being upside down; being in reverse
+7315|N1|n|逆転【ぎゃくてん】|reversal (of a situation); turnaround; turnabout; turning the tables; sudden change…
+7316|N1|n|途上【とじょう】|on the way; en route; in the process of (development, construction, etc.); in the middle of
+7317|N1|v|途絶える【とだえる】|to stop; to cease; to come to an end; to cut off
+7318|N1|n|通【つう】|authority; expert; connoisseur; well-informed person; counter for messages, letters, notes, documents, etc.…
+7319|N1|adj|通常【つうじょう】|usual; ordinary; normal; regular; general
+7320|N1|adj|逞しい【たくましい】|burly; strong; sturdy; indomitable; indefatigable; strong-willed; resolute; bold…
+7321|N1|v|連なる【つらなる】|to extend; to stretch out; to stand in a row; to attend; to participate in; to enrol; to enroll; to join…
+7322|N1|v|連ねる【つらねる】|to line up; to put in a row; to add (to a group); to accept (as a member of an organization, etc.)…
+7323|N1|n|連中【れんちゅう】|company; lot; people; bunch; gang; troupe; company (of musicians)
+7324|N1|n|連休【れんきゅう】|consecutive holidays
+7325|N1|n|連帯【れんたい】|solidarity; joint; collective
+7326|N1|n|連日【れんじつ】|day after day; every day
+7327|N1|n|連盟【れんめい】|league; federation; union
+7328|N1|n|連邦【れんぽう】|federation (of states); confederation; commonwealth; union
+7329|N1|n|進み【すすみ】|progress
+7330|N1|n|進出【しんしゅつ】|advance (into a new market, industry, etc.); expansion (into); launch (into); entering; making inroads (into)…
+7331|N1|n|進化【しんか】|evolution; evolution; becoming more advanced; progress; development; improvement
+7332|N1|n|進呈【しんてい】|presentation (e.g. of a gift)
+7333|N1|n|進展【しんてん】|progress; development
+7334|N1|n|進度【しんど】|progress
+7335|N1|n|進行【しんこう】|moving forward (e.g. of a vehicle); onward movement; progress (of work, activities, etc.); advance…
+7336|N1|n|進路【しんろ】|route; course; path; one's future course (e.g. after graduating high school)
+7337|N1|v|逸らす【そらす】|to turn away (one's eyes, face, etc.); to avert; to divert (e.g. one's attention); to evade (e.g. a question)…
+7338|N1|v|遂げる【とげる】|to accomplish; to achieve; to carry out; to arrive at (a certain outcome); to come to; to end with
+7339|N1|adv|遅くとも【おそくとも】|at the latest
+7340|N1|v|遅らす【おくらす】|to delay; to postpone; to slow down; to retard
+7341|N1|n|遅れ【おくれ】|delay; lag; postponement; falling behind
+7342|N1|n|遊牧【ゆうぼく】|nomadism
+7343|N1|n|運命【うんめい】|fate; destiny; lot
+7344|N1|n|運営【うんえい】|management; administration; operation
+7345|N1|n|運搬【うんぱん】|transport; transportation; conveyance; carriage
+7346|N1|n|運用【うんよう】|making use of; application; practical use; effective management (e.g. of funds); operation (esp. of a boat)…
+7347|N1|n|運賃【うんちん】|(passenger) fare; freight rates; shipping expenses
+7348|N1|n|運輸【うんゆ】|transportation
+7349|N1|n|運送【うんそう】|transport; freight; shipping; moving (goods)
+7350|N1|n|過ぎ【すぎ】|past; after; too (much); over- (e.g. eating)
+7351|N1|n|過ち【あやまち】|fault; error; indiscretion; faux pas
+7352|N1|n|過労【かろう】|overwork; strain
+7353|N1|n|過多【かた】|excess; surplus; superabundance
+7354|N1|n|過密【かみつ】|overcrowding; congestion; overpopulation; crammed (schedule); congested; busy; tight
+7355|N1|n|過疎【かそ】|underpopulation; low population density; depopulation
+7356|N1|n|道場【どうじょう】|dojo; hall used for martial arts training…
+7357|N1|n|達成【たっせい】|achievement; attainment; accomplishment; realization
+7358|N1|adj|達者【たっしゃ】|in good health; healthy; well; fit; robust; skilled; proficient; adept; master; expert
+7359|N1|v|違える【ちがえる】|to change; to alter; to mistake; to make a mistake; to fail to keep (e.g. one's promise)…
+7360|N1|v|遠ざかる【とおざかる】|to go away; to become more distant; to fade away; to die away; to be estranged
+7361|N1|n|遠回り【とおまわり】|detour; roundabout way
+7362|N1|n|遠方【えんぽう】|distant place; faraway location; far away
+7363|N1|n|使い【つかい】|errand; mission; going on an errand; messenger; bearer; errand boy; errand girl; familiar spirit; use; usage…
+7364|N1|v|遣り通す【やりとおす】|to carry through; to achieve; to complete
+7365|N1|adj|遥か【はるか】|far away; far off; far; distant; in the distance; long ago; long before
+7366|N1|adj|適宜【てきぎ】|suitable; appropriate; fitting; proper; appropriately; accordingly; as required; at one's discretion
+7367|N1|n|適応【てきおう】|adaptation; accommodation; conformity
+7368|N1|n|適性【てきせい】|aptitude; aptness; suitability
+7369|N1|n|遭難【そうなん】|(meeting with) disaster; (having an) accident; mishap; shipwreck; distress
+7370|N1|v|遮る【さえぎる】|to interrupt; to obstruct (a view, someone's way, etc.); to block (light, wind, etc.); to intercept…
+7371|N1|n|選挙【せんきょ】|election
+7372|N1|n|選考【せんこう】|selection; choice; screening
+7373|N1|n|遺跡【いせき】|(archeological) remains; ruins; relics
+7374|N1|n|避難【ひなん】|taking refuge; finding shelter; evacuation; escape; seeking safe haven
+7375|N1|n|還元【かんげん】|restoration; return; reduction; resolution; deoxidization; deoxidation
+7376|N1|n|還暦【かんれき】|kanreki…
+7377|N1|n|邸宅【ていたく】|(large) house; residence; mansion
+7378|N1|n|部【ぶ】|department (in an organization, company, etc.); division; bureau; faculty…
+7379|N1|n|部下【ぶか】|subordinate person
+7380|N1|n|部門【ぶもん】|division (of a larger group); branch; field; class (subclass); group
+7381|N1|n|郷愁【きょうしゅう】|nostalgia; homesickness
+7382|N1|n|郷里【きょうり】|hometown; birthplace
+7383|N1|n|配偶者【はいぐうしゃ】|spouse; wife; husband; partner
+7384|N1|n|配分【はいぶん】|distribution; allotment
+7385|N1|n|配列【はいれつ】|arranging; ordering; sequencing; lining up; laying out; sequence (e.g. DNA sequence); arrangement; alignment…
+7386|N1|n|配布【はいふ】|distribution
+7387|N1|n|配慮【はいりょ】|consideration; concern; attention; thoughtfulness; making arrangements
+7388|N1|n|配給【はいきゅう】|distribution (e.g. films, rice); rationing (e.g. food, gasoline); food ration
+7389|N1|n|配置【はいち】|arrangement (of resources); deployment; stationing; posting; disposition
+7390|N1|n|酪農【らくのう】|dairy farming
+7391|N1|adj|惨い【むごい】|cruel; merciless; pitiless; brutal; atrocious; tragic; horrible; terrible; dreadful; miserable
+7392|N1|n|酸【さん】|acid; sourness; sour taste
+7393|N1|n|酸化【さんか】|oxidation; oxidization
+7394|N1|adj|主【おも】|chief; main; principal; important; main secondary or supporting role (in kyogen)
+7395|N1|v|重んじる【おもんじる】|to respect; to honor; to honour; to esteem; to prize
+7396|N1|v|重んずる【おもんずる】|to honor; to honour; to respect; to esteem; to prize
+7397|N1|adj|重宝【ちょうほう】|convenient; useful; handy; helpful; finding useful; coming in handy; using often; (priceless) treasure
+7398|N1|n|重複【ちょうふく】|duplication; repetition; overlapping; redundancy; restoration
+7399|N1|n|野党【やとう】|opposition party; the opposition
+7400|N1|n|野外【やがい】|outdoors; outside; open air; fields; outskirts; suburbs
+7401|N1|n|野心【やしん】|ambition; aspiration; sinister designs; treachery
+7402|N1|adj|野生【やせい】|wild; growing wild; living in the wild; I; me
+7403|N1|n|金槌【かなづち】|hammer; hopeless swimmer; person who can't swim; someone who sinks like a stone
+7404|N1|n|釣り【つり】|fishing; angling; change (for a purchase); clickbaiting; trolling; bait…
+7405|N1|n|釣鐘【つりがね】|temple bell; hanging bell; funeral bell
+7406|N1|v|鈍る【にぶる】|to become blunt; to grow dull; to become less capable; to weaken; to falter
+7407|N1|adj|鈍感【どんかん】|thickheaded; insensitive; dull; thick-skinned
+7408|N1|n|鉄棒【てつぼう】|iron rod; iron bar; iron club; horizontal bar (gymnastics)
+7409|N1|n|鉄片【てっぺん】|iron scraps
+7410|N1|n|鉄鋼【てっこう】|iron and steel
+7411|N1|n|鉛【なまり】|lead (Pb)
+7412|N1|n|鉱山【こうざん】|mine (ore)
+7413|N1|n|鉱業【こうぎょう】|mining industry
+7414|N1|n|錯覚【さっかく】|optical illusion; hallucination; misapprehension; delusion
+7415|N1|n|錯誤【さくご】|mistake; error; discrepancy; discrepancy between one's actions and intentions
+7416|N1|v|鍛える【きたえる】|to forge; to temper; to drill; to train; to discipline
+7417|N1|n|丈【たけ】|height; stature; length (esp. of clothing); all (one has); everything; magnificence (of a waka poem, etc.)
+7418|N1|adv|長々【ながなが】|for a long time; at (great) length; lengthily; long-windedly; tediously; (extending) far; (stretching) out…
+7419|N1|adj|長大【ちょうだい】|long and large; tall and large; grand; huge
+7420|N1|n|長官【ちょうかん】|secretary (government); director; chief
+7421|N1|n|長編【ちょうへん】|long (e.g. novel, film)
+7422|N1|adj|長閑【のどか】|tranquil; calm; quiet; peaceful; serene; mild (weather); balmy
+7423|N1|n|閉口【へいこう】|to be stumped; to be at a loss; to be at one's wits' end; to be nonplussed; to be fed up; to be tired (of)…
+7424|N1|n|閉鎖【へいさ】|closing; closure; shutdown; lockout
+7425|N1|n|開催【かいさい】|holding (a conference, exhibition, etc.); opening; hosting (e.g. the Olympics)
+7426|N1|n|開拓【かいたく】|reclamation (e.g. of wasteland); cultivation; development; pioneering; opening up (e.g. of a new market)…
+7427|N1|n|開発【かいはつ】|development; exploitation (of resources)
+7428|N1|adv|間々【まま】|occasionally; now and then; sometimes
+7429|N1|n|間柄【あいだがら】|relationship; relation; terms (good, friendly, etc.)
+7430|N1|v|間違う【まちがう】|to make a mistake; to be incorrect; to be wrong; to go wrong; to turn out badly
+7431|N1|n|関与【かんよ】|participation; taking part in; participating in; being concerned in
+7432|N1|n|関税【かんぜい】|customs (duties); duty; tariff
+7433|N1|n|閲覧【えつらん】|inspection; reading; perusal; browsing (the web)
+7434|N1|n|闇【やみ】|darkness; the dark; bewilderment; despair; hopelessness; hidden place; secrecy; oblivion; black market…
+7435|N1|n|防火【ぼうか】|fire prevention; fire control; fireproofing
+7436|N1|n|防衛【ぼうえい】|defense; defence; protection
+7437|N1|v|阻む【はばむ】|to prevent; to obstruct; to hinder; to block; to stand in the way of; to impede; to thwart
+7438|N1|n|阻止【そし】|obstruction; prevention; hindrance; check; blocking
+7439|N1|n|降伏【こうふく】|surrender; capitulation; submission; yield
+7440|N1|n|降水【こうすい】|rainfall; precipitation
+7441|N1|n|限定【げんてい】|limit; restriction
+7442|N1|n|除外【じょがい】|exception; exclusion
+7443|N1|adj|陰気【いんき】|gloomy; dismal; miserable; melancholy; spirit of yin
+7444|N1|n|陳列【ちんれつ】|exhibition; display; putting on show
+7445|N1|n|陶器【とうき】|pottery; earthenware; ceramics; (soft-paste) porcelain; china
+7446|N1|n|階【かい】|storey; story; floor; stairs; stage (in chronostratigraphy); counter for storeys and floors of a building
+7447|N1|n|階層【かいそう】|class; level; stratum; layer; hierarchy
+7448|N1|n|階級【かいきゅう】|(social) class; rank; grade
+7449|N1|v|隔たる【へだたる】|to be distant
+7450|N1|adv|隔週【かくしゅう】|every other week; every two weeks
+7451|N1|v|障る【さわる】|to be harmful to; to hinder; to interfere with; to irritate
+7452|N1|n|隠居【いんきょ】|retirement (from work); leading a quiet life (after retirement); retired person; retiree…
+7453|N1|n|雄【おす】|male (animal, plant)
+7454|N1|n|雅致【がち】|artistry; good taste; elegance; grace
+7455|N1|n|集計【しゅうけい】|totalization; totalisation; aggregation; tally (e.g. of votes); adding up
+7456|N1|n|雇用【こよう】|employment; hire
+7457|N1|n|雌【めす】|female (animal, plant)
+7458|N1|adj|雑【ざつ】|rough; crude; sloppy; messy; miscellaneous
+7459|N1|n|雑木【ぞうき】|various kinds of small trees; assorted trees
+7460|N1|n|雑談【ざつだん】|chatting; idle talk
+7461|N1|n|雑貨【ざっか】|miscellaneous goods; general goods; sundries
+7462|N1|n|雛【ひよこ】|young bird; chick; fledgling; greenhorn; fledgeling; novice; rookie
+7463|N1|n|難【なん】|difficulty; trouble; hardship; shortage; accident; disaster; danger; fault; defect; flaw; criticism; charge…
+7464|N1|adj|難い【かたい】|difficult; hard
+7465|N1|n|雨具【あまぐ】|rain gear
+7466|N1|n|雨天【うてん】|rainy weather
+7467|N1|n|雪崩【なだれ】|avalanche; snowslide
+7468|N1|n|滴【しずく】|drop (e.g. of water); drip
+7469|N1|n|電源【でんげん】|source of electricity; electrical power; power (button on TV, etc.)
+7470|N1|n|電線【でんせん】|electric line; electric cable; power cable; telephone line; telegraph wire
+7471|N1|v|震わせる【ふるわせる】|to (make something) quiver; to shake; to tremble; to vibrate
+7472|N1|v|霞む【かすむ】|to become misty; to become hazy; to get blurry; to grow dim; to be overshadowed; to be upstaged…
+7473|N1|n|露【ろ】|Russia
+7474|N1|adj|露骨【ろこつ】|open; unconcealed; undisguised; blatant; plain; broad; lewd; indecent; crude
+7475|N1|n|青春【せいしゅん】|youth; adolescence; springtime of life
+7476|N1|n|静止【せいし】|stillness; rest; being stationary; standing still; coming to a standstill
+7477|N1|adj|静的【せいてき】|static
+7478|N1|n|非【ひ】|fault; error; mistake; going poorly; being disadvantageous; being unfavorable; un-; non-; an-
+7479|N1|n|非行【ひこう】|delinquency; misconduct
+7480|N1|n|非難【ひなん】|criticism; blame; censure; attack; reproach
+7481|N1|v|面する【めんする】|to face on; to look out on to
+7482|N1|n|面会【めんかい】|meeting (face-to-face); seeing; visit; interview
+7483|N1|n|面皰【にきび】|pimple; acne
+7484|N1|n|面目【めんぼく】|face; honour; honor; reputation; prestige; appearance; look
+7485|N1|n|革命【かくめい】|revolution; 58th year of the sexagenary cycle (in Onmyōdō)
+7486|N1|n|革新【かくしん】|reform; innovation
+7487|N1|n|音色【ねいろ】|tone color; tone colour; tone quality; timbre
+7488|N1|n|頂【いただき】|crown (of head); summit (of mountain); spire; easy win for one; something received
+7489|N1|n|預金【よきん】|deposit; bank account
+7490|N1|adj|頑丈【がんじょう】|solid; firm; stout; burly; strong
+7491|N1|adj|頑固【がんこ】|stubborn; obstinate; pigheaded
+7492|N1|n|領土【りょうど】|territory; domain; dominion; possession
+7493|N1|n|領地【りょうち】|territory; dominion; grounds (e.g. school)
+7494|N1|n|領域【りょういき】|territory; domain; field; area; domain; sphere; realm; domain; region
+7495|N1|n|領海【りょうかい】|territorial waters
+7496|N1|n|頬っぺた【ほっぺた】|cheek
+7497|N1|adj|頻繁【ひんぱん】|frequent; incessant
+7498|N1|n|頼み【たのみ】|request; favor; favour; reliance; dependence; trust; hope
+7499|N1|n|顎【あご】|jaw; chin; barb (of a fishhook)

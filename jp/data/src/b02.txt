@@ -1,0 +1,300 @@
+600|N5|n|部屋【へや】|room; chamber; apartment; flat; pad; stable
+601|N5|n|郵便局【ゆうびんきょく】|post office
+602|N5|adj|重い【おもい】|heavy; weighty; heavy (feeling); depressed; gloomy; blue; uneasy; slow; sluggish; lumbering; ponderous…
+603|N5|n|野菜【やさい】|vegetable; marijuana; cannabis
+604|N5|n|金曜日【きんようび】|Friday
+605|N5|n|鉛筆【えんぴつ】|pencil
+606|N5|n|銀行【ぎんこう】|bank; banking institution
+607|N5|adj|長い【ながい】|long (distance, length); long (time); protracted; prolonged
+608|N5|v|閉まる【しまる】|to be shut; to close; to be closed; to be firm (of a body, face, etc.); to be well-knit; to be locked…
+609|N5|v|閉める【しめる】|to close; to shut
+610|N5|v|開く【ひらく】|To open (e.g. doors, business, files); to undo…
+611|N5|v|開ける【あける】|to open (a door, etc.); to unwrap (e.g. parcel, package); to unlock; to open (for business, etc.); to empty…
+612|N5|v|降りる【おりる】|to descend (e.g. a mountain); to go down; to come down; to alight (e.g. from bus); to get off; to disembark…
+613|N5|v|下る【くだる】|to descend; to go down; to come down; to be handed down (of an order, judgment, etc.); to pass (of time)…
+614|N5|n|階段【かいだん】|stairs; stairway; staircase
+615|N5|adj|隣【となり】|next (to); adjoining; adjacent; house next door; neighbouring house; next-door neighbour; next-door neighbor
+616|N5|n|雑誌【ざっし】|magazine; journal; periodical
+617|N5|adj|難しい【むずかしい】|difficult; hard; troublesome; complicated; serious (disease, problem, etc.); impossible; unfeasible; fussy…
+618|N5|n|雨【あめ】|rain; rainy day; rainy weather; the November suit (in hanafuda)
+619|N5|n|雪【ゆき】|snow; snowfall
+620|N5|n|電気【でんき】|electricity; (electric) light
+621|N5|n|電話【でんわ】|a device for transmitting voice over a distance using electrical signals
+622|N5|n|電車【でんしゃ】|train; electric train
+623|N5|n|青【あお】|blue; azure; green; green light (traffic); black (horse coat color); blue 5-point card; immature; unripe…
+624|N5|adj|青い【あおい】|blue; azure; green; pale (facial color); gray; grey; unripe; inexperienced
+625|N5|adj|静か【しずか】|quiet; silent; slow; unhurried; calm; peaceful
+626|N5|n|靴【くつ】|shoe; shoes; boots; footwear; footgear
+627|N5|n|靴下【くつした】|socks; sock; stockings; stocking
+628|N5|n|音楽【おんがく】|music
+629|N5|n|頭【とう】|counter for large animals (e.g. head of cattle); counter for insects in a collection…
+630|N5|v|頼む【たのむ】|to request; to ask a favor; to beg; to order (an item); to commission; to entrust; to rely on; to count on…
+631|N5|n|振り【ふり】|swing; shake; sweep; wave; wag; appearance; behaviour; behavior; pretence; pretense; (false) show; pretending…
+632|N5|n|風邪【かぜ】|(common) cold; influenza; flu; ague; inflammatory respiratory system illness (in general)
+633|N5|v|飛ぶ【とぶ】|to fly; to soar; to jump; to leap; to spring; to bound; to hop; to spatter; to scatter; to splash…
+634|N5|n|飛行機【ひこうき】|airplane; aeroplane; plane; aircraft
+635|N5|v|喰べる【たべる】|to eat; to consume (often used stylistically in literature); to make a living; to survive
+636|N5|n|食べ物【たべもの】|food
+637|N5|n|食堂【しょくどう】|dining room; dining hall; cafeteria; canteen; messroom; restaurant; eatery; snack bar; diner
+638|N5|n|飲み物【のみもの】|drink; beverage
+639|N5|v|飲む【のむ】|to drink; to swallow; to take (medicine); to smoke (tobacco); to swallow up; to engulf…
+640|N5|n|飴【あめ】|(hard) candy; toffee; rice-sugar; sugar made from the starch of rice, potatoes, etc.; amber; yellowish-brown
+641|N5|n|駅【えき】|railway station; train station; staging post on a highway (in pre-modern Japan)…
+642|N5|adj|高い【たかい】|high; tall; expensive; high-priced; high (level); above average (in degree, quality, etc.); loud…
+643|N5|n|魚【さかな】|fish
+644|N5|n|鳥【とり】|bird; bird meat (esp. chicken meat); fowl; poultry
+645|N5|v|鳴く【なく】|to make sound (of an animal); to call; to cry; to whine; to sing; to make a meld call (e.g. pung, kong)
+646|N5|n|黄色【きいろ】|Yellow; the color of gold, egg yolks, or dandelions.; High-pitched (voice)…
+647|N5|adj|黄色い【きいろい】|yellow; high-pitched (voice); shrill
+648|N5|n|黒【くろ】|black; black stone; guilt; guilty person
+649|N5|adj|黒い【くろい】|black; dark; blackish; sun-tanned (skin); suspicious; criminal; illicit; darkened and dirty; sooty…
+650|N5|n|鼻【はな】|nose
+651|N4|n|唖【おし】|muteness; speech impairment; mute; deaf-mute
+652|N4|x|嗚呼【ああ】|An interjection expressing strong emotion, surprise, or realization…
+653|N4|v|あいさつする|to greet
+654|N4|n|赤ちゃん【あかちゃん】|baby; infant
+655|N4|n|安奈【あんな】|Anna (female given name)…
+656|N4|v|苛める【いじめる】|to ill-treat; to bully; to torment; to pick on; to tease; to be tough on (e.g. one's body); to treat harshly
+657|N4|v|頂く【いただく】|to receive; to get; to accept; to take; to buy; to eat; to drink; to be crowned with; to wear (on one's head)…
+658|N4|n|一敗【いっぱい】|one defeat
+659|N4|v|居らっしゃる【いらっしゃる】|to come; to go; to be (somewhere); to be (doing)
+660|N4|v|窺う【うかがう】|to peep (through); to peek; to examine (esp. covertly); to await (one's chance); to guess; to infer…
+661|N4|n|嘘【うそ】|lie; fib; falsehood; untruth; mistake; error; unwise move; bad decision; no way!; unbelievable!; really?!
+662|N4|n|撃ち【うち】|shooting; firing a gun; hitting; striking
+663|N4|adj|上手い【うまい】|skillful; skilful; skilled; good; expert; delicious; tasty; good; nice; good (deal, idea, etc.); profitable…
+664|N4|adj|嬉しい【うれしい】|happy; glad; pleased; delighted; overjoyed; joyful; delightful; gratifying; pleasant
+665|N4|x|うん|yes; yeah; uh huh; hum; hmmm; well; erm; huh?; oof
+666|N4|x|お出でになる【おいでになる】|to be; to come; to go
+667|N4|n|お陰【おかげ】|grace (of God); benevolence (of Buddha); blessing; assistance; help; aid; effects; influence
+668|N4|adj|可笑しい【おかしい】|funny; amusing; comical; laughable; ridiculous; strange; odd; funny; peculiar; weird; wrong; unsuitable…
+669|N4|v|仰る【おっしゃる】|to say (respectful form); to be called/named
+670|N4|n|お釣り【おつり】|change (for a purchase); toilet splashback
+671|N4|n|玩具【おもちゃ】|toy; (person or thing treated as a) plaything
+672|N4|n|お金持ち【おかねもち】|rich man
+673|N4|n|お土産【おみやげ】|local specialty or souvenir bought as a gift while traveling (travelling); present brought by a visitor…
+674|N4|n|お嬢さん【おじょうさん】|(another's) daughter; young lady
+675|N4|n|お宅【おたく】|your house; your home; your family; your husband; your organization; you
+676|N4|n|お礼【おれい】|thanks; gratitude; manners; etiquette; bow; reward; gift; ceremony; ritual
+677|N4|n|お祝い【おいわい】|congratulation; congratulations; celebration; festival; congratulatory gift; present
+678|N4|n|お祭り【おまつり】|festival; feast; carnival; matsuri
+679|N4|n|お見舞い【おみまい】|visit (to someone affected by illness or misfortune); call; inquiry (about someone's health)…
+680|N4|n|滑腔【かっこう】|smoothbore; the state of a firearm or cannon barrel having a smooth interior without rifling
+681|N4|v|構う【かまう】|to mind, to care about, to be concerned with; to look after, to take care of, to attend to (someone)…
+682|N4|adv|屹度【きっと】|surely; undoubtedly; almost certainly; most likely (e.g. 90 percent); sternly; severely; having no slack…
+683|N4|v|下さる【くださる】|(honorific) to give; to bestow; (auxiliary verb) to do something for someone; please do (following て-form)
+684|N4|v|呉れる【くれる】|to give; to let (one) have; to give; to do for one; to take the trouble to do; to do to someone's disadvantage
+685|N4|v|けがする|to injure
+686|N4|n|けれど|however
+687|N4|v|けんかする|to quarrel
+688|N4|adv|斯う【こう】|in this way; like this; thus; such; of this kind
+689|N4|n|事【こと】|thing; matter; affair; incident; (following a verb) nominalizer; the act of doing ~; circumstances; situation…
+690|N4|n|この間【このあいだ】|the other day; lately; recently; during this period; meanwhile; in the meantime
+691|N4|adv|この頃【このごろ】|these days; nowadays; now; at present; recently
+692|N4|x|此れから【これから】|from now on; after this; in the future; in future; from here; from this point
+693|N4|n|ご馳走【ごちそう】|treat (esp. food and drink); entertainment; treating someone (to a meal); taking someone to dinner…
+694|N4|n|塵【ゴミ】|rubbish; trash; garbage; refuse; litter
+695|N4|x|ご覧になる【ごらんになる】|to see; to look; to watch; to try to ...
+696|N4|n|ご存知【ごぞんじ】|knowing; being aware (of); (an) acquaintance
+697|N4|n|再来月【さらいげつ】|month after next
+698|N4|n|再来週【さらいしゅう】|week after next
+699|N4|v|叱る【しかる】|to scold; to reprimand; to rebuke; to tell off; to chide
+700|N4|adv|確り【しっかり】|tightly (holding on); firmly; securely; strongly (built); solidly; sturdily; steadily; properly; well…
+701|N4|adv|暫く【しばらく】|for a moment; for a minute; for a while; for some time; for the time being; for now; it's been a long time…
+702|N4|n|邪魔【じゃま】|hindrance; obstacle; obstruction; nuisance; bother; interruption; intrusion (on someone's time or space)
+703|N4|n|すく|juvenile rabbitfish (Siganus fuscescens)…
+704|N4|adv|すっかり|all; completely; totally; entirely; thoroughly
+705|N4|adv|すっと|straight; quickly; directly; all of a sudden; quietly; gently; softly; to feel refreshed; to feel satisfied
+706|N4|adj|素晴らしい【すばらしい】|wonderful; splendid; magnificent
+707|N4|n|修理【しゅうり】|repair; mending; fixing; servicing
+708|N4|x|すると|(and) then; and; thereupon; whereupon; in that case; then; so
+709|N4|adv|随分【ずいぶん】|very; extremely; surprisingly; fairly; quite; terrible; horrid; contemptible; reprehensible; remarkable…
+710|N4|adv|是非【ぜひ】|certainly; without fail; right and wrong; pros and cons
+711|N4|adv|全然【ぜんぜん】|(not) at all; (not) in the slightest; wholly; entirely; completely; totally; extremely; very
+712|N4|adv|然う【そう】|so; like that; in that way; (with negative) that much; so much; very; (interjection) yes; that's right; I see
+713|N4|x|其れで【それで】|so; therefore; and; (and) then
+714|N4|x|其れに【それに】|besides; in addition; also; moreover
+715|N4|adv|それ程【それほど】|to that degree; to that extent; that much
+716|N4|adv|そろそろ|soon; before long; any time now; momentarily; slowly; quietly; steadily; gradually; gingerly; already…
+717|N4|adj|そんな|such; that sort of; that kind of; like that; no way!; never!
+718|N4|adv|そんなに|so much; so; like that
+719|N4|adj|大抵【たいてい】|mostly; ordinarily; usually; generally; probably; most; almost all; ordinary; proper; appropriate; moderate
+720|N4|adv|偶に【たまに】|occasionally; once in a while; now and then
+721|N4|x|だから|so; therefore; accordingly; consequently; on those grounds; like I said; I told you already
+722|N4|adj|駄目【だめ】|no good; not serving its purpose; useless; broken; hopeless; wasted; in vain; purposeless; cannot; must not…
+723|N4|adv|些とも【ちっとも】|(not) at all; (not) a bit; (not) in the least; (not) in the slightest
+724|N4|x|ちゃん|suffix for familiar person
+725|N4|n|積もり【つもり】|intention; plan; purpose; expectation; belief; assumption; thought; conviction; estimate; estimation…
+726|N4|x|出来るだけ【できるだけ】|as much as one can; as much as possible; if at all possible
+727|N4|adv|到頭【とうとう】|finally; at last; in the end; ultimately
+728|N4|n|床屋【とこや】|barbershop; barber shop; barber
+729|N4|adv|どんどん|drumming (noise); beating; pounding; banging; booming; rapidly; quickly; steadily; continuously…
+730|N4|v|為さる【なさる】|to do
+731|N4|adv|成るべく【なるべく】|as (much) as possible; as (much) as one can; wherever practicable; if possible
+732|N4|x|成る程【なるほど】|I see; that's right; indeed
+733|N4|n|匂い【におい】|smell; scent; odour; odor; stench; aura; whiff; smack; flavour; flavor…
+734|N4|v|濡れる【ぬれる】|to get wet
+735|N4|n|値段【ねだん】|price; cost
+736|N4|adj|熱心【ねっしん】|zealous; enthusiastic; ardent; fervent; keen
+737|N4|n|喉【のど】|throat; singing voice; gutter (inner margins of a book)
+738|N4|n|筈【はず】|should (be); bound (to be); expected (to be); must (be); nock (of a bow); nock (of an arrow)…
+739|N4|adv|はっきり|clearly; plainly; distinctly; to be clear; to be definite; to be certain; to be exact; to become clear
+740|N4|n|卑下【ひげ】|self-abasement; self-depreciation; humility
+741|N4|adj|酷い【ひどい】|cruel; heartless; hard; harsh; severe; violent; intense; strong; heavy; extreme; very bad; terrible; awful…
+742|N4|v|びっくりする|to be surprised
+743|N4|n|武道【ぶどう】|martial arts; military arts; Bushido
+744|N4|adv|殆ど【ほとんど】|almost; nearly; mostly; practically; virtually; hardly; barely; scarcely; little; large majority…
+745|N4|n|程【ほど】|extent; degree; measure; limit; bounds; (span of) time; (a) distance; the state of; the status of…
+746|N4|v|褒める【ほめる】|to praise; to commend; to compliment; to speak well of; to speak highly of
+747|N4|adj|真面目【まじめ】|serious; earnest; sober; grave; honest; sincere
+748|N4|adv|先ず【まず】|first; first of all; to begin with; probably; almost; nearly; anyway; for now; for the time being
+749|N4|x|又は【または】|or; either ... or ...
+750|N4|x|もう直ぐ【もうすぐ】|soon; shortly; before long; nearly; almost
+751|N4|adv|若し【もし】|if; in case; supposing
+752|N4|adv|勿論【もちろん】|of course; certainly; naturally
+753|N4|adv|最も【もっとも】|most; extremely
+754|N4|v|貰う【もらう】|to receive; to take; to accept (something from someone)…
+755|N4|adv|漸と【やっと】|at last; finally; barely; narrowly; just; by the skin of one's teeth
+756|N4|n|やはり|as I thought; absolutely
+757|N4|adj|宜しい【よろしい】|good; OK; all right; fine; very well
+758|N4|n|アクセサリー|accessory (fashion); jewelry; accessory (audio, car, camera, etc.)
+759|N4|n|亜細亜【アジア】|Asia
+760|N4|n|アナウンサー|announcer; presenter; broadcaster; reporter…
+761|N4|n|阿弗利加【アフリカ】|Africa
+762|N4|n|亜米利加【アメリカ】|(United States of) America; United States; US; USA; America (land mass); the Americas
+763|N4|n|アルコール|Alcohol…
+764|N4|n|アルバイト|part-time job; side job; part-time worker
+765|N4|n|エスカレーター|escalator; moving staircase that automatically carries people up or down…
+766|N4|n|オートバイ|motorcycle; motorbike
+767|N4|n|カーテン|curtain; curtains
+768|N4|n|ガス|gas; fuel gas; vapor; fart
+769|N4|n|ガソリン|gasoline; petrol
+770|N4|n|ガソリンスタンド|gas station; petrol station; filling station
+771|N4|n|硝子【ガラス】|A hard, brittle, transparent material made by fusing silica with soda and lime…
+772|N4|n|ケーキ|cake
+773|N4|n|コンサート|concert
+774|N4|n|コンピュータ|computer
+775|N4|n|サラダ|salad
+776|N4|n|サンダル|sandal
+777|N4|n|サンドイッチ|sandwich
+778|N4|n|ジャム|jam
+779|N4|n|スクリーン|screen
+780|N4|n|ステレオ|stereo (sound); stereo (player, set); stereo; stereophonic; stereoscopic
+781|N4|n|ステーキ|steak
+782|N4|n|スーツ|suit (clothing); suit
+783|N4|n|スーツケース|suitcase
+784|N4|adj|ソフト|soft; software; soft hat; felt hat; soft serve ice cream; softball
+785|N4|n|タイプ|a category or kind of something; a classification based on shared characteristics
+786|N4|v|チェックする|to check
+787|N4|n|テキスト|text; textbook
+788|N4|n|テニス|tennis
+789|N4|n|ハンドバッグ|handbag; purse
+790|N4|n|パソコン|personal computer; PC
+791|N4|n|パート|part; part-timer; part-time (work)
+792|N4|n|ビル|multi-floor building; multi-storey building
+793|N4|n|ピアノ|piano (instrument); piano (dynamic)
+794|N4|n|ＦＡＸ【ファックス】|fax; facsimile; fax machine
+795|N4|n|プレゼント|gift; present
+796|N4|n|ベル|bell (electrical device that rings when pressed); bell (musical instrument); bell (church bell)
+797|N4|n|レジ|(cash) register; checkout (counter); cashier
+798|N4|n|レポート|report
+799|N4|n|ワープロ|word processor
+800|N4|n|一度【いちど】|once; one time; on one occasion; temporarily; for a moment; one degree; one tone; one musical interval
+801|N4|adv|一生懸命【いっしょうけんめい】|very hard; with utmost effort; as hard as one can; with all one's might; for dear life
+802|N4|adj|丁寧【ていねい】|polite; courteous; civil; careful; close; thorough; conscientious
+803|N4|v|上がる【あがる】|to rise; to go up; to come up; to ascend; to be raised; to enter (esp. from outdoors); to come in; to go in…
+804|N4|v|下げる【さげる】|to hang; to suspend; to wear (e.g. decoration); to lower; to reduce; to bring down; to demote; to move back…
+805|N4|v|下がる【さがる】|to come down; to go down; to fall; to drop; to sink; to hang; to dangle; to move back; to step back…
+806|N4|n|下宿【げしゅく】|boarding; lodging; board and lodging; room and board; boarding house; lodging house; lodgings
+807|N4|n|下着【したぎ】|underwear; undergarment; underclothes; lingerie
+808|N4|n|不便【ふべん】|inconvenience; inexpediency; unhandiness
+809|N4|n|世界【せかい】|the world; society; the universe; sphere; circle; world; world-renowned; world-famous…
+810|N4|n|世話【せわ】|care; looking after; help; assistance; aid; trouble; bother; good offices; recommendation; introduction…
+811|N4|n|両方【りょうほう】|both; both sides; both parties
+812|N4|adv|中々【なかなか】|very; considerably; easily; readily; fairly; by no means; not readily; middle; half-way point; excellent…
+813|N4|n|中学校【ちゅうがっこう】|junior high school; middle school; lower secondary school
+814|N4|adj|久しぶり【ひさしぶり】|a long time (since the last time); first in a long time; it's been a long time; long time no see
+815|N4|v|乗り換える【のりかえる】|to transfer (trains); to change (bus, train); to change (to another ideology, party, company, etc.)…
+816|N4|n|乗り物【のりもの】|vehicle; conveyance; (means of) transport; ride (at a fair, amusement park, etc.); attraction
+817|N4|v|乾く【かわく】|to get dry
+818|N4|n|予定【よてい】|plans; arrangement; schedule; program; programme
+819|N4|n|予約【よやく】|reservation; appointment; booking; advance order; contract; subscription; pledge; programming (e.g. a device)…
+820|N4|n|予習【よしゅう】|preparation for a lesson
+821|N4|n|事務所【じむしょ】|office
+822|N4|n|事故【じこ】|accident; incident; trouble; circumstances; reasons
+823|N4|n|二階建て【にかいだて】|two-storied building
+824|N4|v|亡くなる【なくなる】|to die; to pass away; to be deceased; to be lost; to pass on
+825|N4|n|交通【こうつう】|traffic; transportation; communication; exchange (of ideas, etc.); intercourse
+826|N4|n|人口【じんこう】|population; common talk
+827|N4|n|人形【にんぎょう】|doll; puppet; marionette; puppet (person under the control of another); straw man; yes-man
+828|N4|n|今夜【こんや】|this evening; tonight
+829|N4|n|今度【こんど】|this time; now; next time; another time; shortly; soon; recently; lately; the other day
+830|N4|n|仕方【しかた】|way; method; means; resource; course
+831|N4|v|付く【つく】|to be attached; to be connected with; to adhere; to stick; to cling; to remain imprinted; to scar; to stain…
+832|N4|n|代わり【かわり】|substitute; replacement; substituting; replacing; stand-in; proxy; alternate; deputy; relief; compensation…
+833|N4|n|以上【いじょう】|not less than ...; ... and over; ... and above; ... and upwards; ... or more…
+834|N4|n|以下【いか】|not exceeding ...; not more than ...; ... and under; ... and below; ... or fewer…
+835|N4|n|以内【いない】|within; inside of; less than
+836|N4|n|以外【いがい】|excluding; except (for); apart from; other than; besides; outside (a boundary, scope, etc.)
+837|N4|n|会場【かいじょう】|assembly hall; meeting place; venue; site; grounds
+838|N4|n|会話【かいわ】|conversation; talk; chat
+839|N4|n|会議【かいぎ】|meeting; conference; session; assembly; council
+840|N4|n|会議室【かいぎしつ】|conference room; council room
+841|N4|v|伝える【つたえる】|to convey; to report; to transmit; to communicate; to tell
+842|N4|v|似る【にる】|to resemble; to look like; to be like; to be alike; to be similar
+843|N4|n|住所【じゅうしょ】|address (of a home, business, etc.); residence; domicile
+844|N4|adv|例えば【たとえば】|for example; for instance; e.g.
+845|N4|n|倍【ばい】|double; twice (as much); times (as much); -fold; 1-nth; 1 to n; 1 in n
+846|N4|v|倒れる【たおれる】|to fall (over, down); to collapse; to take a fall; to topple; to be destroyed (in a collapse); to collapse…
+847|N4|n|僕【しもべ】|servant; manservant; menial
+848|N4|n|億【おく】|hundred million; 100,000,000; 10^8
+849|N4|n|先輩【せんぱい】|senior (at work or school); superior; elder; older graduate; progenitor
+850|N4|n|光【ひかり】|light; illumination; ray; beam; gleam; glow; happiness; hope; influence; power; vision; eyesight…
+851|N4|v|光る【ひかる】|to shine; to glitter; to be bright
+852|N4|n|入学【にゅうがく】|admission (to a school or university); entrance; enrolment; enrollment; matriculation
+853|N4|n|入院【にゅういん】|hospitalization; hospitalisation
+854|N4|n|公務員【こうむいん】|public employee; government employee; public-sector worker; public servant; civil servant
+855|N4|n|具合【ぐあい】|condition; state; health; state (of health); way; manner; circumstance; luck; face; dignity; decency…
+856|N4|v|写す【うつす】|to copy; to duplicate; to reproduce; to trace; to transcribe; to describe; to depict; to portray; to express…
+857|N4|v|冷える【ひえる】|to grow cold (from room temperature, e.g. in refrigerator); to get chilly; to cool down
+858|N4|n|冷房【れいぼう】|air conditioning; air cooling
+859|N4|adj|凄い【すごい】|terrible; dreadful; amazing (e.g. of strength); great (e.g. of skills); wonderful; terrific…
+860|N4|n|出席【しゅっせき】|attendance; presence; appearance
+861|N4|n|出発【しゅっぱつ】|departure; leaving; setting off
+862|N4|n|別【べつ】|distinction; difference; discrimination; separate; different; another; extra; exception; exclusion…
+863|N4|v|別れる【わかれる】|to part (usu. of people); to part from; to part with; to be apart from; to separate (of a couple)…
+864|N4|n|利用【りよう】|use; utilization; utilisation; application
+865|N4|v|割れる【われる】|to break; to be smashed; to split; to crack; to fissure; to be torn; to be divided (opinion, vote, etc.)…
+866|N4|n|割合【わりあい】|rate; ratio; percentage; proportion; comparatively; contrary to expectations
+867|N4|n|勉【つとむ】|A common Japanese male given name.; (Archaic) To work; to serve…
+868|N4|v|動く【うごく】|to move; to stir; to shift; to shake; to swing; to operate; to run; to work; to function; to change; to vary…
+869|N4|n|動物園【どうぶつえん】|zoo; zoological gardens
+870|N4|v|勝つ【かつ】|to win; to gain victory
+871|N4|v|包む【つつむ】|to wrap up; to pack; to bundle; to do up; to cover; to envelop; to shroud; to engulf; to conceal (a feeling)…
+872|N4|n|医学【いがく】|medical science; medicine
+873|N4|n|１０分【じっぷん】|ten minutes
+874|N4|n|卒業【そつぎょう】|graduation; completion (of a course); moving on (from); outgrowing (something)…
+875|N4|n|危険【きけん】|danger; peril; hazard; risk
+876|N4|n|原因【げんいん】|cause; origin; source
+877|N4|adj|厳しい【きびしい】|strict; severe; rigid; rigorous; harsh (weather); intense; bitter; difficult; tough; tight (situation)
+878|N4|v|参る【まいる】|to go; to come; to call; to be defeated; to collapse; to die; to be annoyed; to be nonplussed…
+879|N4|n|反対【はんたい】|opposition; resistance; antagonism; hostility; objection; reverse; opposite; inverse; contrary
+880|N4|v|取り替える【とりかえる】|to exchange; to swap; to barter; to trade; to replace; to substitute
+881|N4|v|受ける【うける】|to receive; to get; to catch (e.g. a ball); to be struck by (wind, waves, sunlight, etc.)…
+882|N4|n|受付【うけつけ】|reception (desk); information desk; receptionist; information clerk; receipt; acceptance
+883|N4|v|召し上がる【めしあがる】|to eat; to drink
+884|N4|n|台風【たいふう】|typhoon; hurricane
+885|N4|v|合う【あう】|to fit; to match; to be correct (e.g. calculations, answers); to suit; to look good on; to harmonize with…
+886|N4|v|向かう【むかう】|to face; to turn toward; to head toward; to go toward; to make for (a destination)…
+887|N4|n|君【きみ】|you (informal, used by males toward equals or subordinates); lord; master; sovereign; ruler; dear…
+888|N4|n|周り【まわり】|circumference; girth; surroundings; neighbourhood; neighborhood; vicinity; people surrounding oneself…
+889|N4|n|味【あじ】|flavor; flavour; taste; charm; appeal; uniqueness; attractiveness; experience; taste (e.g. of victory); smart…
+890|N4|n|味噌【みそ】|miso; fermented condiment usu. made from soybeans; innards (from crabs, shrimps, etc.) resembling miso…
+891|N4|n|品物【しなもの】|article; item; thing; goods; wares
+892|N4|v|喜ぶ【よろこぶ】|to be delighted; to be glad; to be pleased; to rejoice; to congratulate…
+893|N4|v|噛む【かむ】|to bite; to chew; to gnaw; to masticate; to fumble one's words (esp. during a play, broadcast, etc.)…
+894|N4|v|廻る【まわる】|to turn; to revolve; to rotate around an axis; to go around; to visit several places in succession…
+895|N4|adj|国際【こくさい】|international; diplomatic intercourse
+896|N4|n|地理【ちり】|geography
+897|N4|n|地震【じしん】|earthquake
+898|N4|n|坂【さか】|slope; incline; hill; milestone; (age) mark
+899|N4|n|固い【かたい】|hard

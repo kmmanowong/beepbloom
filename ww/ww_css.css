@@ -1,0 +1,207 @@
+/* ===================== ใครคือหมาป่า (WEREWOLF) ===================== */
+/* สีกรอบการ์ดตามฝ่าย: หมู่บ้าน #86e3ff · หมาป่า #ff3346 · ฝ่ายตัวเอง #D4FF2E · ครึ่งดีครึ่งร้าย #B9A6FF (ww/PLAN.md) */
+:root{--ww-ink:#0B1030;--ww-lime:#D4FF2E;--ww-blue:#86e3ff;--ww-red:#ff3346;--ww-lav:#B9A6FF;--ww-violet:#6B4BD8;--ww-card:rgba(16,19,44,.9);--ww-card2:rgba(28,32,64,.92);
+  --ww-line:rgba(185,166,255,.24);--ww-r:18px;--ww-sl:env(safe-area-inset-left,0px);--ww-sr:env(safe-area-inset-right,0px);--ww-sb:env(safe-area-inset-bottom,0px)}
+html,body{background:var(--ww-ink)}
+/* ---------- พื้นหลัง: ไล่สีตามช่วงเกม (ยังไม่มีภาพ ww-night / ww-day) ---------- */
+#ww-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--ww-ink);transition:background .6s}
+body[data-time=plain] #ww-bg{background:radial-gradient(900px 600px at 80% -10%,rgba(107,75,216,.35),transparent 70%),radial-gradient(700px 500px at 0% 110%,rgba(134,227,255,.12),transparent 70%),var(--ww-ink)}
+body[data-time=night] #ww-bg{background:radial-gradient(420px 420px at 82% 8%,rgba(255,244,200,.16),transparent 60%),radial-gradient(900px 700px at 50% 120%,rgba(107,75,216,.3),transparent 70%),#070A22}
+body[data-time=day] #ww-bg{background:radial-gradient(800px 500px at 20% -10%,rgba(255,206,120,.22),transparent 70%),radial-gradient(900px 600px at 100% 100%,rgba(134,227,255,.16),transparent 70%),#151A3A}
+body[data-time=end] #ww-bg{background:radial-gradient(900px 600px at 50% -10%,rgba(212,255,46,.16),transparent 70%),radial-gradient(900px 600px at 50% 110%,rgba(255,51,70,.14),transparent 70%),#0B1030}
+#app,.sitefoot{position:relative;z-index:1}
+#app.wrap{max-width:1232px;margin:0 auto;padding-left:max(16px,var(--ww-sl));padding-right:max(16px,var(--ww-sr))}
+/* ปลด max-width 760px ของการ์ดในห้อง (มาจาก CSS กลางของ dd/jp) · ให้การ์ดเต็มคอลัมน์ของกริดเสมอ */
+#app #v-room .card{max-width:none}
+#app .card{background:var(--ww-card);border:1px solid var(--ww-line);border-radius:var(--ww-r);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ww-pad{padding:18px}
+#app h3{margin:0 0 10px;font-size:20px}#app h4{margin:16px 0 6px;font-size:15px;color:var(--ww-lav);letter-spacing:.02em}
+#app .btn{background:var(--ww-lime);color:#0B1030}#app .btn.ghost{background:transparent;color:var(--text-primary);border:1.5px solid var(--ww-line)}
+#app .btn:focus-visible,#app button:focus-visible,#app select:focus-visible{outline:3px solid var(--ww-blue);outline-offset:2px}
+.small{font-size:14px}.muted{color:var(--text-muted)}.eyebrow{color:var(--ww-lav)}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:999px;background:rgba(185,166,255,.14);border:1px solid var(--ww-line);font-size:13px;white-space:nowrap}
+.ww-okc{color:var(--ww-lime)}.ww-warnc{color:#ffd48a}
+.ww-tm{display:inline-block;padding:1px 8px;margin-right:4px;border-radius:999px;font-size:12px;border:1px solid currentColor}
+.ww-tm.t-V{color:var(--ww-blue)}.ww-tm.t-W{color:#ff8592}.ww-tm.t-S{color:var(--ww-lime)}
+/* ---------- การ์ดบท (ภาพแทนที่อีโมจิได้ทันทีเมื่อมี ww/art/<img>.webp) ---------- */
+.ww-card{--fc:var(--ww-blue);position:relative;display:flex;flex-direction:column;width:100%;aspect-ratio:5/7;border-radius:16px;overflow:hidden;
+  background:linear-gradient(180deg,#1b2150 0%,#0d1132 72%,#080b24 100%);border:3px solid var(--fc);box-shadow:0 0 0 1px rgba(0,0,0,.5) inset,0 0 18px -4px var(--fc)}
+.ww-card.f-V{--fc:#86e3ff}.ww-card.f-W{--fc:#ff3346}.ww-card.f-S{--fc:#D4FF2E}.ww-card.f-H{--fc:#B9A6FF}.ww-card.f-B{--fc:#D4FF2E}
+.ww-art{flex:1;min-height:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--fc) 26%,transparent),transparent 65%)}
+.ww-art img{width:100%;height:100%;object-fit:cover;display:block}
+.ww-em{font-size:clamp(40px,12vw,86px);line-height:1;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+.ww-cn{padding:8px 8px 10px;text-align:center;background:rgba(5,7,22,.72);border-top:1px solid color-mix(in srgb,var(--fc) 45%,transparent);display:flex;flex-direction:column;gap:1px}
+.ww-cn b{font-size:15px;line-height:1.2}.ww-cn small{font-size:12px;color:var(--text-muted)}
+.ww-tag{position:absolute;left:6px;right:6px;padding:3px 6px;border-radius:999px;font-size:11px;font-weight:700;text-align:center}
+.ww-tag.w{top:6px;background:var(--ww-red);color:#fff}.ww-tag.d{top:6px;background:rgba(5,7,22,.88);color:#fff;border:1px solid var(--ww-line)}
+.ww-tag.w+.ww-tag.d{top:30px}
+.ww-mini{flex:none;width:34px;height:46px;display:grid;place-items:center;border-radius:8px;font-size:20px;border:2px solid var(--ww-blue);background:#141a44}
+.ww-mini.f-W{border-color:var(--ww-red)}.ww-mini.f-S{border-color:var(--ww-lime)}.ww-mini.f-H{border-color:var(--ww-lav)}
+/* ---------- หน้าแรก ---------- */
+.ww-hero{display:grid;gap:16px;margin:8px 0 16px}
+.ww-cover{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:22px;border:1px solid var(--ww-line);background:var(--ww-ink)}
+.ww-ht h2{margin:0;font-size:clamp(28px,5vw,44px);color:var(--ww-lime)}.ww-ht h2 span{color:var(--ww-lav);font-size:.6em;letter-spacing:.06em}
+.ww-ht p{margin:6px 0 10px;color:var(--text-muted)}
+.ww-pitch{margin:0;padding:0;list-style:none;display:grid;gap:6px}.ww-pitch li{padding:10px 14px;border-radius:14px;background:var(--ww-card);border:1px solid var(--ww-line)}
+.ww-pitch li::before{content:"🌕 "}
+.ww-homeg{display:grid;gap:14px;margin-bottom:14px}
+.ww-homeg+.card,.ww-homeg~.card{margin-bottom:14px}
+.ww-res{display:flex;align-items:center;gap:12px}.ww-res>div{flex:1;display:flex;flex-direction:column}
+.ww-steps{margin:0;padding:0;list-style:none;display:grid;gap:10px}.ww-steps li{display:flex;gap:12px;align-items:flex-start}
+.ww-steps .n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ww-lime);color:#0B1030;font-weight:700}
+.ww-gal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.ww-gal li{display:flex;flex-direction:column;gap:8px}.ww-gal p{margin:0;line-height:1.5}
+@media (min-width:900px){.ww-hero{grid-template-columns:1.3fr 1fr;align-items:center}.ww-homeg{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}}
+.ww-joinc{max-width:520px;margin:24px auto;display:flex;flex-direction:column;gap:12px;text-align:center}
+.ww-code{font-family:var(--display);font-size:clamp(34px,7vw,56px);letter-spacing:.08em;margin:2px 0;color:var(--ww-lime)}
+.ww-sw{margin:2px 0}.ww-sw small{display:block;color:var(--text-muted);font-size:13px;line-height:1.45}
+/* ---------- ล็อบบี้ ---------- */
+.ww-lobby{display:grid;gap:14px;padding-bottom:24px}
+.ww-lcol,.ww-rcol{display:grid;gap:14px;align-content:start;min-width:0}
+/* section.card เป็น flex แนวตั้ง → บังคับแนวนอน: รหัส+ปุ่มชิดซ้าย · QR ชิดขวา (แคบ = QR ตกลงบรรทัดใหม่ชิดซ้าย) */
+#app .ww-codec{flex-direction:row;gap:16px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ww-codet{flex:1 1 260px;min-width:0}
+.ww-codeb{gap:8px;flex-wrap:wrap;margin-top:6px}
+.ww-qr{margin:0;text-align:center}.ww-qr>div{width:148px;height:148px;padding:8px;background:#fff;border-radius:14px}.ww-qr svg{width:100%;height:100%;display:block}
+.ww-gm{border-color:var(--ww-lav)!important}.ww-gml{margin:0 0 10px;color:var(--ww-lav)}
+.ww-seats{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ww-seats li{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border-radius:14px;background:var(--ww-card2);min-height:52px}
+.ww-seats li.me{outline:2px solid rgba(212,255,46,.55)}.ww-seats li.dead{opacity:.55}.ww-seats li.dead .nm b{text-decoration:line-through}
+.ww-seats .nm{flex:1;min-width:90px;display:flex;flex-direction:column}.ww-seats .nm small{color:var(--text-muted)}
+.ww-seats.big li{font-size:20px}
+.ww-sn{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(134,227,255,.16);border:1px solid rgba(134,227,255,.5);font-weight:700;font-size:14px}
+.ww-mv{display:flex;gap:4px}.ww-mv .iconbtn:disabled{opacity:.3;cursor:default}
+.ww-st{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--ww-line)}.ww-st.off{border-color:rgba(255,120,120,.6);color:#ffb3b3}
+.ww-set{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ww-set li{display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:12px;background:var(--ww-card2)}.ww-set li.zero{opacity:.6}
+.ww-set .nm{flex:1;min-width:0;display:flex;flex-direction:column}.ww-set .nm small{color:var(--text-muted);font-size:12px}
+.ww-n{min-width:28px;text-align:center;font:700 18px var(--display)}
+.ww-sel select{min-height:48px;padding:0 14px;border-radius:12px;background:var(--ww-card2);color:var(--text-primary);border:1.5px solid var(--ww-line);font:inherit}
+#app .ww-lobby .btn.block+.btn,#l-leave{margin-top:10px}
+@media (min-width:900px){.ww-lobby{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+/* ---------- ในเกม: แถบบน ---------- */
+.ww-top{position:sticky;top:var(--bar-h,56px);z-index:15;display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:10px 14px;border-radius:16px;background:rgba(11,16,48,.94);border:1px solid var(--ww-line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.ww-tt{flex:1;min-width:0;display:flex;flex-direction:column}.ww-tt small{color:var(--ww-lav);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ww-tt b{font-size:18px}
+.ww-time{flex:none;min-width:76px;text-align:center;font:700 26px var(--display);font-variant-numeric:tabular-nums;padding:4px 12px;border-radius:12px;background:rgba(212,255,46,.12);color:var(--ww-lime);border:1px solid rgba(212,255,46,.35)}
+.ww-time.low{background:rgba(255,51,70,.18);color:#ff9aa5;border-color:rgba(255,51,70,.5)}
+.ww-dayt{flex:none;display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--text-muted)}.ww-dayt b{font:700 16px var(--display);color:var(--text-primary);font-variant-numeric:tabular-nums}
+.ww-pause{display:flex;flex-direction:column;gap:8px;padding:14px;margin-bottom:12px;border-color:#ffd48a!important}
+.ww-grid{display:grid;gap:12px;padding-bottom:24px}
+.ww-act{padding:16px}.ww-side{display:grid;gap:12px;align-content:start}
+@media (min-width:900px){.ww-grid{grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);align-items:start}}
+body[data-view=room] .sitefoot{display:none}
+/* ---------- แผงเฟส ---------- */
+.ww-do{margin:0 0 10px;font-size:17px;line-height:1.55}.ww-do.big{font-size:clamp(19px,2.4vw,26px);font-weight:700}
+.ww-flag{margin:10px 0;padding:10px 12px;border-radius:12px;background:rgba(185,166,255,.16);border:1px solid rgba(185,166,255,.55);font-weight:700}
+.ww-ok{color:var(--ww-lime);font-weight:700}
+.ww-q{font-size:18px;margin:0 0 14px}.ww-qb{justify-content:flex-end;gap:8px}
+.ww-task{margin:10px 0;padding:12px;border-radius:14px;background:rgba(5,7,22,.4);border:1px solid var(--ww-line)}
+.ww-pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;margin:8px 0}
+.ww-pk{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:64px;padding:10px 12px;border-radius:14px;background:var(--ww-card2);border:2px solid var(--ww-line)}
+.ww-pk b{font-size:16px;line-height:1.25;word-break:break-word}.ww-pk small{color:var(--text-muted);font-size:12px}
+.ww-pk .ww-sn{width:24px;height:24px;font-size:12px}
+.ww-pk:hover:not(:disabled){border-color:rgba(134,227,255,.6)}.ww-pk:disabled{cursor:not-allowed;opacity:.5}
+.ww-pk.on{border-color:var(--ww-lime);background:rgba(212,255,46,.1)}
+.ww-pk:focus-visible{outline:3px solid var(--ww-blue);outline-offset:2px}
+.ww-wt{font-size:12px;font-weight:700;color:#ff9aa5}
+.ww-agree{margin:0 0 6px;font-weight:700;color:#ffd48a}.ww-agree.ok{color:var(--ww-lime)}
+.ww-res{margin:8px 0;padding:12px;border-radius:12px;font-size:18px;font-weight:700}.ww-res.w{background:rgba(255,51,70,.18);border:1px solid rgba(255,51,70,.6)}.ww-res.v{background:rgba(134,227,255,.14);border:1px solid rgba(134,227,255,.5)}
+.ww-wb{gap:8px;flex-wrap:wrap;margin:8px 0}
+/* ภารกิจหลอก: แตะดาว */
+.ww-stars{margin-top:10px}
+.ww-sky{position:relative;height:220px;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 70% 20%,rgba(255,244,200,.12),transparent 50%),linear-gradient(180deg,#0a0e2c,#121848);border:1px solid var(--ww-line)}
+.ww-star{all:unset;position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;display:grid;place-items:center;font-size:30px;cursor:pointer;border-radius:50%;animation:ww-tw 1.6s ease-in-out infinite alternate}
+.ww-star:focus-visible{outline:3px solid var(--ww-blue)}
+@keyframes ww-tw{from{transform:scale(.9);filter:brightness(.85)}to{transform:scale(1.08);filter:brightness(1.2)}}
+@media (prefers-reduced-motion:reduce){.ww-star{animation:none}#ww-bg{transition:none}}
+/* ข่าว / โหวต */
+.ww-news{margin:0 0 12px;padding:12px 14px;border-radius:14px;background:rgba(5,7,22,.45);border:1px solid var(--ww-line)}.ww-news h4{margin-top:0!important}.ww-news ul{margin:0;padding-left:18px}.ww-news p{margin:0}
+.ww-vb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.ww-vote{all:unset;box-sizing:border-box;cursor:pointer;min-height:76px;display:grid;place-items:center;border-radius:16px;font:700 20px var(--display);border:2px solid var(--ww-line);background:var(--ww-card2);text-align:center}
+.ww-vote.y.on{background:rgba(255,51,70,.22);border-color:var(--ww-red)}.ww-vote.n.on{background:rgba(134,227,255,.18);border-color:var(--ww-blue)}
+.ww-vote:focus-visible{outline:3px solid var(--ww-lime);outline-offset:2px}
+.ww-sent{margin:12px 0;padding:14px;border-radius:14px;background:var(--ww-card2);text-align:center}.ww-sent>b{font:700 clamp(22px,3vw,34px) var(--display);color:var(--ww-lime)}
+.ww-bar{display:block;height:12px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden;margin:8px 0}.ww-bar i{display:block;height:100%;width:var(--w);background:var(--ww-lime);border-radius:6px}
+.ww-bar.y i{background:var(--ww-red)}.ww-bar.n i{background:var(--ww-blue)}.ww-bar.a i{background:var(--ww-lav)}
+.ww-vrow{display:grid;grid-template-columns:96px 1fr 32px;gap:10px;align-items:center}.ww-vrow b{text-align:right}
+/* ---------- การ์ดของฉัน: กดค้างเพื่อดู (ปล่อย = คว่ำ) ---------- */
+.ww-peek{all:unset;box-sizing:border-box;display:block;width:min(100%,240px);margin:0 auto;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.ww-peek:focus-visible{outline:3px solid var(--ww-blue);outline-offset:4px;border-radius:16px}
+.ww-face{display:none}.ww-bk{display:block}
+body.ww-peeking .ww-face{display:block}body.ww-peeking .ww-bk{display:none}
+.ww-sec,.ww-sec-i{display:none}body.ww-peeking .ww-sec{display:block}body.ww-peeking .ww-sec-i{display:inline}
+.ww-sec{margin-top:12px}.ww-kn{margin:0;padding-left:18px}
+.ww-note{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:rgba(255,51,70,.16);border:1px solid rgba(255,51,70,.55);font-weight:700}
+.ww-back .ww-cn b{font-size:14px}
+.ww-pt{font-size:16px}
+/* ---------- จอกลาง / ผู้คุมเกม ---------- */
+body.ww-scr .ww-do{font-size:clamp(18px,1.8vw,28px)}body.ww-scr .ww-time{font-size:clamp(26px,3vw,44px)}body.ww-scr .ww-tt b{font-size:clamp(18px,2vw,28px)}
+.ww-sl{display:grid;gap:16px;padding-bottom:24px}
+.ww-slc{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.ww-code.big{font-size:clamp(44px,8vw,96px);line-height:1;margin:6px 0;white-space:nowrap}
+.ww-qr.big>div{width:min(42vh,340px);height:min(42vh,340px);padding:14px;background:#fff;border-radius:20px}.ww-qr.big svg{width:100%;height:100%;display:block}
+.ww-sll{margin:0;font:600 clamp(16px,1.6vw,22px) var(--display);color:var(--text-muted);word-break:break-all}
+@media (min-aspect-ratio:1/1) and (min-width:900px){.ww-sl{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}}
+/* ---------- เฉลย ---------- */
+.ww-win{display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px;border-radius:16px;margin-bottom:12px;text-align:center;border:2px solid var(--ww-lime);background:rgba(212,255,46,.1)}
+.ww-win b{font:700 clamp(24px,4vw,40px) var(--display)}.ww-win.t-W{border-color:var(--ww-red);background:rgba(255,51,70,.14)}.ww-win.t-V{border-color:var(--ww-blue);background:rgba(134,227,255,.12)}.ww-win.t-L{border-color:#ff8fc8;background:rgba(255,143,200,.12)}
+.ww-sec2{margin-top:12px}
+.ww-rv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
+.ww-rv li{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}.ww-rv li>b{font-size:14px;word-break:break-word}
+.ww-rv li.win .ww-card{box-shadow:0 0 0 3px var(--ww-lime),0 0 22px -4px var(--ww-lime)}
+.ww-rv .ww-em{font-size:42px}.ww-rv .ww-cn b{font-size:13px}.ww-rv .ww-cn small{font-size:11px}
+.ww-tl{margin:0;padding-left:0;list-style:none;display:grid;gap:10px}.ww-tl>li{padding:10px 12px;border-radius:12px;background:var(--ww-card2)}.ww-tl ul{margin:6px 0 0;padding-left:18px;line-height:1.6}
+.ww-endb{margin-top:16px;justify-content:center}
+/* มือถือแนวนอน (จอเตี้ย) */
+@media (max-height:500px) and (min-aspect-ratio:1/1){body[data-view=room] .top{position:static}.ww-top{top:0;padding:6px 12px;margin-bottom:8px}.ww-tt small{display:none}.ww-time{font-size:20px;padding:2px 10px;min-width:64px}.ww-sky{height:160px}}
+/* จอใหญ่มาก: จอกลาง (?screen=1) ขยายให้อ่านจากไกล · จอผู้เล่น/ผู้คุมเกมขยายนิดเดียวตอน 2K+ (ไม่ให้ UI โตเกิน) */
+@media (min-width:2400px){.top,#app,#ovl .sheet{zoom:1.2}}
+@media (min-width:1900px){body.ww-scr .top,body.ww-scr #app{zoom:1.3}}
+@media (min-width:2500px){body.ww-scr .top,body.ww-scr #app{zoom:1.7}}
+
+/* ===== ภาพฉาก (ww/art · ใส่ผ่าน build: __WWART__) · ทับด้วยเงาเข้มให้อ่านตัวหนังสือได้ ===== */
+body[data-time=night] #ww-bg{background:linear-gradient(180deg,rgba(7,10,34,.55),rgba(7,10,34,.9) 70%),url(__WWART__ww-night-l.webp) center top/cover no-repeat,#070A22}
+body[data-time=day] #ww-bg{background:linear-gradient(180deg,rgba(21,26,58,.45),rgba(21,26,58,.88) 70%),url(__WWART__ww-day-l.webp) center top/cover no-repeat,#151A3A}
+@media (orientation:portrait){body[data-time=night] #ww-bg{background:linear-gradient(180deg,rgba(7,10,34,.5),rgba(7,10,34,.9) 65%),url(__WWART__ww-night-p.webp) center top/cover no-repeat,#070A22}
+  body[data-time=day] #ww-bg{background:linear-gradient(180deg,rgba(21,26,58,.4),rgba(21,26,58,.88) 65%),url(__WWART__ww-day-p.webp) center top/cover no-repeat,#151A3A}}
+.ww-winimg{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;margin:0 0 12px;box-shadow:0 18px 40px -18px rgba(0,0,0,.85)}
+/* ปกไพ่ของฉัน */
+.ww-bkp{margin-top:12px}.ww-bkp summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+.ww-bkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;margin-top:8px}
+.ww-bkc{all:unset;box-sizing:border-box;cursor:pointer;border-radius:10px;padding:3px;border:2px solid transparent;transition:transform .15s}
+.ww-bkc img{display:block;width:100%;height:auto;aspect-ratio:5/7;border-radius:8px}
+.ww-bkc[aria-checked="true"]{border-color:#D4FF2E;box-shadow:0 0 0 3px rgba(212,255,46,.25)}.ww-bkc:hover{transform:translateY(-2px)}.ww-bkc:focus-visible{outline:2px solid #D4FF2E;outline-offset:2px}
+
+/* ===== ชุดบท: แตะเพื่อดูความสามารถ ===== */
+.ww-rinfo{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;flex:1;min-width:0;min-height:44px;cursor:pointer;border-radius:12px;padding:2px 4px}
+.ww-rinfo:hover{background:rgba(255,255,255,.05)}.ww-rinfo:focus-visible{outline:2px solid #D4FF2E;outline-offset:2px}
+.ww-rinfo .nm i{font-style:normal;font-size:.8em;color:#86e3ff;opacity:.85}
+.ww-mini img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.ww-infos{max-width:560px}
+.ww-info{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:16px;align-items:start;margin-bottom:14px}
+.ww-info .ww-card{width:100%}.ww-infot h3{margin:0}.ww-infot p{margin:6px 0 0;line-height:1.55}
+@media (max-width:460px){.ww-info{grid-template-columns:1fr;justify-items:center;text-align:center}.ww-info .ww-card{max-width:200px}}
+/* ส่วนเกี่ยวกับเกม (ฉีดตอน build) ต้องอยู่เหนือฉากพื้นหลังที่ fixed */
+.bb-about{position:relative;z-index:1}
+/* ===== การ์ดที่มีภาพ: ภาพคือการ์ดทั้งใบ (มีกรอบสีฝ่าย + แถบมืดด้านล่างสำหรับชื่อในตัว) · ไม่ใส่กรอบ/พื้น CSS ซ้อน · ชื่อวางทับแถบมืดของภาพ ===== */
+.ww-card.art{border:0;background:none;box-shadow:none;border-radius:4.5%/3.2%;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--fc) 45%,transparent)) drop-shadow(0 4px 10px rgba(0,0,0,.45));container-type:inline-size;overflow:visible}
+.ww-card.art .ww-art{position:absolute;inset:0;background:none}
+.ww-card.art .ww-art img{width:100%;height:100%;object-fit:fill}
+.ww-card.art .ww-cn{position:absolute;left:7%;right:7%;bottom:4.5%;height:19%;padding:0 2%;background:none;border:0;justify-content:center;align-items:center;gap:1.5cqw}
+.ww-card.art .ww-cn b{font-size:clamp(11px,10.5cqw,30px);line-height:1.15;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.ww-card.art .ww-cn small{font-size:clamp(9px,6.4cqw,18px);line-height:1.1;color:#c9cdf5}
+.ww-card.art .ww-tag{z-index:1}
+/* หลังการ์ด: ไม่มีแถบชื่อในภาพ → ป้ายบอกวิธีดูเป็นแคปซูลทับด้านล่าง */
+.ww-card.art.ww-back .ww-cn{left:12%;right:12%;bottom:6%;height:auto;padding:1.6cqw 3cqw;border-radius:999px;background:rgba(5,7,22,.78)}
+.ww-card.art.ww-back .ww-cn b{font-size:clamp(10px,7cqw,20px)}.ww-card.art.ww-back .ww-cn small{font-size:clamp(9px,5cqw,14px)}
+.ww-rv .ww-card.art .ww-cn b{font-size:clamp(9px,10cqw,22px)}.ww-rv .ww-card.art .ww-cn small{font-size:clamp(8px,6cqw,14px)}
+
+/* 12 พ.ย. 2569: หน้าแรก — ห้องล่าสุดรวมเป็นการ์ดเดียว แถวละห้อง (เดิมการ์ดใหญ่ห้องละใบ) · แถวการ์ดเต็มความกว้าง (เดิมหดเหลือครึ่งจอเพราะ #v-home align-items:start ของ dd) */
+#v-home>.ww-homeg{align-self:stretch;width:100%}
+.ww-resl .ww-rl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ww-rl li{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.ww-rl li>div{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.ww-rl b{font:700 18px var(--display);letter-spacing:.04em}
+.ww-rl .btn{min-height:38px;padding:0 16px;font-size:15px;flex:none}
+.ww-rl .iconbtn{width:36px;height:36px;min-width:36px;flex:none}
+@media (min-width:900px){.ww-homeg{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:stretch}.ww-homeg>.card{margin:0}}

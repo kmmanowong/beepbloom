@@ -1,0 +1,20 @@
+/* =====================================================================
+   DEVIL FRUIT LAB · ใช้โครงจอเดียวกับ NINJA QUIZ (df_css.css + jp_css.css)
+   ไฟล์นี้คืนสีประจำเกม (ฟ้า ม่วง ชมพู) ที่ jp_css.css ทับไว้ และปรับเมนูล่างให้พอดี 5 ปุ่ม
+   ===================================================================== */
+:root{--accent-purple:#a97bff;--grad:linear-gradient(120deg,#86e3ff 0%,#a97bff 48%,#ff5fa2 100%)}
+body{background-image:radial-gradient(760px 520px at 15% -10%,rgba(169,123,255,.24),transparent 70%),radial-gradient(620px 460px at 100% 0%,rgba(255,95,162,.14),transparent 70%),radial-gradient(700px 520px at 50% 110%,rgba(134,227,255,.09),transparent 70%)}
+.dock{grid-template-columns:repeat(5,1fr)}
+.chead .bar i{background:var(--cc)}
+/* หน้าแรก: ปกไม่ถูกบีบ · การ์ดโหมด 2×2 แบบ NINJA QUIZ */
+.dhero .gcover{max-width:none}
+.status .rt{flex:1}
+.status .rbar{margin-top:6px}
+.hmodes .mode{align-items:flex-start}
+.hmodes .mode .mi{font-size:30px;line-height:1.1}
+@media (min-width:1024px){
+  .hmodes{grid-template-columns:1fr 1fr}
+  /* เส้นทางผลไม้: 2 คอลัมน์แบบเส้นทางนินจา ไม่ยืดเต็มกรอบ */
+  .cats{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+  #v-practice,#v-cat{max-width:760px;margin:0 auto;width:100%}
+}

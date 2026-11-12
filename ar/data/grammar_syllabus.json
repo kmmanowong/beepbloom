@@ -1,0 +1,30 @@
+{
+  "1": [
+    ["this_gender", "هٰذَا / هٰذِهِ / ذٰلِكَ / تِلْكَ กับเพศของคำนาม", "this & that with masculine / feminine nouns"],
+    ["fem_ta", "เพศหญิงด้วย ة (طَالِب → طَالِبَة)", "making feminine with ة"],
+    ["pron_subj", "สรรพนามประธาน أَنَا أَنْتَ هُوَ هِيَ نَحْنُ هُمْ", "subject pronouns"],
+    ["pron_poss", "คำต่อท้ายแสดงความเป็นเจ้าของ ـِي ـكَ ـكِ ـهُ ـهَا ـنَا", "possessive suffixes"],
+    ["nominal", "ประโยคนาม: ประธาน + ภาคแสดง (ผันตามเพศ)", "nominal sentences & gender agreement"],
+    ["adj_phrase", "คำนาม + คุณศัพท์ กับ ال (الْبَيْتُ الْكَبِيرُ / الْبَيْتُ كَبِيرٌ)", "noun–adjective phrases vs sentences"],
+    ["idafa", "อิฎอฟะฮ์: ของ… (كِتَابُ الطَّالِبِ)", "iḍāfa (X of Y)"],
+    ["preps", "คำบุพบท فِي عَلَى مِنْ إِلَى مَعَ تَحْتَ", "prepositions"],
+    ["questions", "คำถาม مَا مَنْ أَيْنَ كَيْفَ مَتَى هَلْ كَمْ", "question words"],
+    ["past_verb", "กริยาอดีต كَتَبْتُ / كَتَبَ / كَتَبَتْ / كَتَبْنَا", "past tense verbs"],
+    ["negation", "ปฏิเสธด้วย لَيْسَ และ لَا", "negation with لَيْسَ and لَا"],
+    ["have_inda", "บอกว่า \"มี\" ด้วย عِنْدَ", "saying \"have\" with عِنْدَ"]
+  ],
+  "2": [
+    ["present_verb", "กริยาปัจจุบันผันตามบุคคล أَكْتُبُ / يَكْتُبُ / تَكْتُبِينَ / يَكْتُبُونَ", "present tense conjugation"],
+    ["future", "อนาคต سَـ / سَوْفَ และปฏิเสธด้วย لَنْ", "future with سَـ / سَوْفَ and لَنْ"],
+    ["imperative", "ประโยคคำสั่ง اُكْتُبْ / اُكْتُبِي / اُكْتُبُوا และ لَا تَـ", "imperative and prohibition"],
+    ["plurals", "พหูพจน์ ـُونَ / ـَات / พหูพจน์ผิดรูป และสิ่งไม่มีชีวิตใช้เพศหญิงเอกพจน์", "plurals and non-human agreement"],
+    ["dual", "ทวิพจน์ (สอง) ـَانِ / ـَيْنِ", "the dual"],
+    ["numbers", "ตัวเลข 3–10 กับคำนาม (เพศกลับกัน)", "numbers 3–10 with nouns"],
+    ["comparative", "เปรียบเทียบ أَفْعَلُ مِنْ และขั้นสูงสุด", "comparatives and superlatives"],
+    ["relative", "คำเชื่อม الَّذِي / الَّتِي / الَّذِينَ", "relative pronouns"],
+    ["kana", "كَانَ: ประโยคอดีต (ภาคแสดงเป็นฟัตหะฮ์)", "كَانَ and its predicate"],
+    ["inna", "إِنَّ / أَنَّ / لِأَنَّ (ประธานเป็นฟัตหะฮ์)", "إِنَّ, أَنَّ and لِأَنَّ"],
+    ["past_neg", "ปฏิเสธอดีต لَمْ + กริยาปัจจุบัน และ مَا + กริยาอดีต", "past negation with لَمْ and مَا"],
+    ["verb_prep", "กริยาที่ใช้คู่กับคำบุพบท (بَحَثَ عَنْ، اِسْتَمَعَ إِلَى…)", "verbs with prepositions"]
+  ]
+}

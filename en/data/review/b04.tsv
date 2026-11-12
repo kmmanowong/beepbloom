@@ -1,0 +1,4 @@
+20690	EXCLUDE			"latter" is not used as an adverb (only adjective/pronoun); example also misuses it for "later"
+20733	EXCLUDE			"lyric" as adjective is rare/technical (lyric poetry); odd for an A2 quiz item (learners know "lyrics" noun)
+20760	FIX	เมลอน; แตง	This melon is very sweet.	แตงโม means watermelon, not melon
+20861	EXCLUDE			lowercase "pacific" (peaceful) is rare/literary; source likely meant Pacific (Ocean); unfair at A2

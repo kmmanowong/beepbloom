@@ -1,0 +1,61 @@
+/* =====================================================================
+   CANTONESE QUIZ · ต่อยอดจาก df_css.css + jp_css.css (โหลดก่อนไฟล์นี้)
+   สีประจำระดับ: 粵拼 แดงฮ่องกง · L1 ส้ม · L2 เขียวหยก · L3 ฟ้า · L4 ม่วง · L5 ชมพู
+   ===================================================================== */
+:root{--y0:#e85d5d;--y1:#f2a03d;--y2:#3fb8a0;--y3:#4f8fe0;--y4:#8f6ee8;--y5:#d0589c;
+  --zh:"Noto Sans HK","Noto Sans TC","PingFang HK","Microsoft JhengHei",sans-serif}
+body{background-image:radial-gradient(760px 520px at 12% -10%,rgba(232,93,93,.20),transparent 70%),radial-gradient(620px 460px at 100% 0%,rgba(242,160,61,.12),transparent 70%),radial-gradient(700px 520px at 50% 110%,rgba(63,184,160,.10),transparent 70%)}
+.n0{--lc:var(--y0)}.n1{--lc:var(--y1)}.n2{--lc:var(--y2)}.n3{--lc:var(--y3)}.n4{--lc:var(--y4)}.n5{--lc:var(--y5)}
+[lang="zh-HK"],.zh,.qword,.qsent,.jword,.mchip>span:first-child{font-family:var(--zh)}
+.lvb[lang="zh-HK"],.lvseg b[lang="zh-HK"]{font-family:var(--zh);letter-spacing:0}
+/* ตัวเลือกระดับ: มีกี่ระดับก็แบ่งเท่า ๆ กัน (รุ่นแรกมี 3 ระดับ) */
+.lvseg{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+/* คำอ่าน: Jyutping (+ คำอ่านไทย) ใต้อักษรจีน */
+.yrd{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+.yrd .jy{color:var(--accent-cyan);font-size:14px;letter-spacing:.01em;overflow-wrap:anywhere}
+.yrd .thr{color:var(--text-muted);font-size:12.5px}
+.yrd.inl{display:inline;font-size:inherit}
+.yrd.inl .jy,.yrd.inl .thr{font-size:inherit}
+.yrd.qrd{align-items:center;margin-top:6px}
+.yrd.qrd .jy{font-size:clamp(17px,4.6vw,21px)}
+.yrd.qrd .thr{font-size:clamp(15px,4vw,18px);margin-top:2px}
+.yrd.sm .jy{font-size:14px}.yrd.sm .thr{font-size:12px}
+.jw b{font-family:var(--zh);font-size:20px}
+.wtop .jw b{font-size:26px}
+.wbig b{font-family:var(--zh)}
+.wr.yjy{color:var(--accent-cyan)}
+/* โจทย์ */
+.yq .qword{font-size:clamp(44px,14vw,72px);letter-spacing:.04em}
+.qjy{font-family:var(--display);font-size:clamp(30px,9vw,44px);font-weight:700;line-height:1.2;letter-spacing:.02em;overflow-wrap:anywhere}
+.qthr{color:var(--text-muted);font-size:clamp(17px,4.8vw,21px);margin-top:6px}
+.qsent{font-family:var(--zh)}
+.qstr{align-self:stretch;text-align:left;margin-top:8px}
+.jch .ch .nm.stk{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0}
+.jch .ch .jword{font-size:22px;line-height:1.25}
+.jch .ch .jyc{font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:.02em}
+/* วรรณยุกต์ 6 เสียง */
+.tcard{padding:14px 16px}
+.tones h3{margin:0 0 4px}
+.tlist6{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.tlist6 li{display:grid;grid-template-columns:28px 44px minmax(0,1fr) auto auto;align-items:center;gap:10px;padding:8px 10px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.tlist6 .tn{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--y0);color:#fff;font-family:var(--display);font-weight:700}
+.tlist6 .tcv{color:var(--text-dim)}
+.tlist6 .tx{display:flex;flex-direction:column;min-width:0}
+.tlist6 .tx b{font-size:14.5px}
+.tlist6 .tx small{color:var(--text-muted);font-size:12px;line-height:1.35}
+.tlist6 .tex{display:flex;flex-direction:column;align-items:center;line-height:1.15}
+.tlist6 .tex .zh{font-size:24px;font-weight:700}
+.tlist6 .tex small{color:var(--accent-cyan);font-size:12px}
+.tlist6 .say{width:40px;height:40px;font-size:16px}
+.tones.compact .tlist6 li{padding:6px 8px}
+.tgd{border-radius:14px;background:var(--surface);border:1px solid var(--line);padding:8px 12px;margin:6px 0}
+.tgd summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}
+.tglink{display:inline-block;margin-top:6px;font-size:13.5px;text-align:left}
+@media (max-width:399px){.tlist6 li{grid-template-columns:24px 36px minmax(0,1fr) auto;gap:8px}.tlist6 .tcv{width:36px}.tlist6 li .say{display:none}}
+/* สมุดศัพท์: ตัวกรองหัวข้อ */
+#bk-tw:empty{display:none}
+.bktopic{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bktopic select{min-height:44px;padding:0 12px;border-radius:12px;background:var(--surface-2);border:1.5px solid var(--line);color:var(--fg);font:inherit;font-size:15px;max-width:100%}
+.rdemo{margin-top:4px}
+.rdemo .zh{font-size:18px;color:var(--fg)}
+.rdemo .jy{color:var(--accent-cyan)}

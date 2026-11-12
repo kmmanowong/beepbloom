@@ -1,0 +1,11 @@
+42631	FIX	ไม่รู้ประสาโลก; ไม่ใฝ่ทางโลก	She was shy and rather unworldly.	"ไม่รู้จักโลก" is unnatural Thai
+42664	EXCLUDE			verse as a verb is archaic; only the adjective "versed" (well versed in) is used, so the POS tag is wrong
+42749	FIX	บ้างาน	Her workaholic lifestyle left no time for friends.	"He is a workaholic manager" is unnatural; it reads like the noun
+42757	SPELL:worn-out	สึกหรอ; ขาดรุ่งริ่ง; เหนื่อยล้ามาก	He finally threw away his worn-out shoes.	Headword "wornout" is misspelled (worn-out / worn out)
+50055	EXCLUDE			"apt to" is not a verb (it is the adjective apt + to) and duplicates the apt entry
+50062	EXCLUDE			automatic is not a verb in English (automate); the example is ungrammatical
+50065	FIX	หัวล้าน; ผมเริ่มบาง (จนล้าน)	He started balding in his twenties.	Thai "หัวล้าน (กลายเป็น)" is awkward
+50131	SPELL:chauffeur	คนขับรถส่วนตัว	The chauffeur opened the car door.	Headword "chauffer" is misspelled (chauffeur)
+50132	SPELL:chauffeur	ขับรถรับส่ง (ให้)	He chauffeured the guests to the hotel.	Headword "chauffer" is misspelled; the example also used "chauffered"
+50203	FIX	ตามบริบท; ในเชิงบริบท	Contextually, his remark made perfect sense.	"The word is used contextually" has almost no meaning
+50244	FIX	ทำให้เสื่อม; ลดเกียรติ; ย่อยสลาย	Plastic takes years to degrade.	The example uses the sense "break down", which the Thai gloss did not cover

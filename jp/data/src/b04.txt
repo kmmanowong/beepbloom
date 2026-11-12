@@ -1,0 +1,300 @@
+1200|N4|v|謝る【あやまる】|to apologize; to apologise; to refuse; to decline; to be unable to bear; to be defeated (by); to be at a loss
+1201|N4|n|警察【けーさつ】|police; police force
+1202|N4|v|負ける【まける】|to lose; to be defeated; to succumb; to give in; to surrender; to yield; to be inferior to…
+1203|N4|n|貿易【ぼうえき】|(foreign) trade; (international) commerce; importing and exporting
+1204|N4|n|贈り物【おくりもの】|present; gift
+1205|N4|n|赤ん坊【あかんぼう】|baby; infant
+1206|N4|v|起こす【おこす】|to raise; to raise up; to set up; to pick up; to wake; to wake up; to waken; to awaken; to cause…
+1207|N4|n|趣味【しゅみ】|hobby; pastime; tastes; preference; liking
+1208|N4|v|足す【たす】|to add (numbers); to add (something); to top up (with something); to take care of (e.g. one's business)
+1209|N4|v|足りる【たりる】|to be sufficient; to be enough; to be worth doing; to be worthy of; to deserve; to do (the job); to serve…
+1210|N4|n|踊り【おどり】|dance
+1211|N4|v|踊る【おどる】|to dance (orig. a hopping dance); to be manipulated; to dance to someone's tune
+1212|N4|v|踏む【ふむ】|to step on; to tread on; to trample on; to set foot on (e.g. foreign soil); to stand on; to visit…
+1213|N4|n|輸入【ゆにゅう】|import; importation; introduction; afferent
+1214|N4|n|輸出【ゆしゅつ】|export; exportation; efferent
+1215|N4|n|辞典【じてん】|dictionary; lexicon
+1216|N4|v|込む【こむ】|to be crowded; to be packed; to be congested; to go into…
+1217|N4|v|迎える【むかえる】|to go out to meet; to receive; to welcome; to greet; to salute; to call for; to summon; to invite…
+1218|N4|n|近所【きんじょ】|neighbourhood; neighborhood; vicinity
+1219|N4|n|返事【へんじ】|reply; answer; response
+1220|N4|n|退院【たいいん】|leaving hospital; discharge from hospital
+1221|N4|v|送る【おくる】|to send; to dispatch; to forward; to transmit; to ship; to see (someone) off; to escort; to accompany…
+1222|N4|v|逃げる【にげる】|to run away; to escape; to flee (from danger, capture, etc.); to avoid; to shirk…
+1223|N4|n|途中【とちゅう】|on the way; en route; in the middle of; midway; halfway
+1224|N4|v|通う【かよう】|to go to and from (a place); to go back and forth between; to run between (e.g. bus, train, etc.)…
+1225|N4|v|通る【とおる】|to pass through; to go through; to travel along; to pass (an exam, inspection, etc.); to be accepted…
+1226|N4|v|連れる【つれる】|to take (someone) with one; to bring along; to go with; to be accompanied by
+1227|N4|n|連絡【れんらく】|contacting; (making) contact; getting in touch; communication; correspondence…
+1228|N4|v|進む【すすむ】|to advance; to go forward; to move ahead; to make progress; to improve…
+1229|N4|v|遅れる【おくれる】|to be late; to be delayed; to fall behind schedule; to be overdue…
+1230|N4|n|遊び【あそび】|play; playing; game; pleasure; amusement; pastime; recreation; diversion…
+1231|N4|v|運ぶ【はこぶ】|to carry; to transport; to move something from one place to another; to use (a tool)…
+1232|N4|n|運動【うんどう】|exercise; physical training; workout; sports; athletics; appeal; campaign; drive; crusade; movement; motion…
+1233|N4|n|運転【うんてん】|operation (of a machine); running; working; driving (a vehicle); use (of capital, funds, etc.); management…
+1234|N4|n|運転手【うんてんしゅ】|driver; chauffeur
+1235|N4|v|過ぎる【すぎる】|to pass through; to pass by; to go beyond; to pass (of time); to elapse; to have expired; to have ended…
+1236|N4|n|道具【どうぐ】|tool; implement; instrument; utensil; apparatus; means; furniture
+1237|N4|n|遠く【とおく】|far away; distant place; a (great) distance; a long way off; afar; long ago; far back; far (into the future)…
+1238|N4|n|遠慮【えんりょ】|reserve; constraint; restraint; modesty; diffidence; declining; refraining; forethought; foresight
+1239|N4|adj|適当【てきとう】|suitable; proper; appropriate; adequate; fit; perfunctory; half-minded; sloppy; lazy; careless
+1240|N4|v|選ぶ【えらぶ】|to choose; to select; to pick (out)
+1241|N4|n|郊外【こうがい】|suburb; residential area on the outskirt of a city; commuter belt
+1242|N4|n|部長【ぶちょう】|head (chief, director) of a section or department; head of a (school) club; head of a (school) team
+1243|N4|n|都【みやこ】|capital (city); metropolis; imperial capital; seat of government; city…
+1244|N4|n|都合【つごう】|circumstances; condition; convenience; arranging; managing; lending money; raising money; in all; in total…
+1245|N4|v|釣る【つる】|to fish; to angle; to catch; to lure in; to tempt; to attract; to entice; to allure
+1246|N4|n|鏡【かがみ】|mirror; looking-glass; barrel head…
+1247|N4|n|間【あいだ】|space (between); gap; interval; distance; stretch; period of time (during, while); duration; interval…
+1248|N4|v|間に合う【まにあう】|to be in time (for); to serve (suit, meet) the purpose; to be good enough; to be enough; to manage; to make do
+1249|N4|v|間違える【まちがえる】|to make a mistake (in); to commit an error; to get wrong; to do incorrectly…
+1250|N4|n|関係【かんけい】|relation; relationship; connection; participation; involvement; concern; influence; effect; sexual relations…
+1251|N4|v|降り出す【ふりだす】|to begin to rain; to begin to snow
+1252|N4|n|隅【すみ】|corner; nook; recess; downstage right (on a noh stage)
+1253|N4|v|集める【あつめる】|to collect; to assemble; to gather
+1254|N4|v|集まる【あつまる】|to gather; to collect; to assemble
+1255|N4|n|雲【くも】|cloud; something resembling a cloud
+1256|N4|n|電報【でんぽう】|telegram
+1257|N4|n|電灯【でんとう】|electric light
+1258|N4|adv|非常に【ひじょうに】|very; extremely; exceedingly
+1259|N4|n|音【おと】|sound; noise; (musical) note; fame
+1260|N4|n|飛行場【ひこうじょう】|airfield; airport
+1261|N4|n|食事【しょくじ】|meal; dinner; diet
+1262|N4|n|食料品【しょくりょうひん】|foodstuff; groceries
+1263|N4|v|飾る【かざる】|to decorate; to ornament; to adorn; to display; to exhibit; to put on show; to arrange…
+1264|N4|n|首【くび】|neck; head; dismissal (from a job); firing; sacking
+1265|N4|n|駐車場【ちゅうしゃじょう】|parking lot; car park; carpark; parking garage
+1266|N4|v|騒ぐ【さわぐ】|to make noise; to make racket; to be noisy; to rustle; to swoosh; to make merry; to clamor; to clamour…
+1267|N4|v|驚く【おどろく】|to be surprised; to be astonished; to be startled; to be amazed; to be impressed; to marvel at; to be alarmed…
+1268|N4|n|高校【こうこう】|senior high school; high school
+1269|N4|n|高校生【こうこうせい】|senior high school student
+1270|N4|n|高等学校【こうとうがっこう】|senior high school; high school
+1271|N4|n|髪【かみ】|hair (on the head)
+1272|N4|v|鳴る【なる】|to sound; to ring; to resound; to echo; to roar
+1273|N3|adj|生憎【あいにく】|unfortunately; sorry, but ...
+1274|N3|n|彼方此方【あちこち】|here and there; various places; all around; all over; everywhere; muddled; confused; in the wrong order…
+1275|N3|x|あっ|ah; oh; hey!
+1276|N3|adj|凡ゆる【あらゆる】|all; every
+1277|N3|x|有難う【ありがとう】|thank you; thanks
+1278|N3|x|或いは【あるいは】|or; either ... or; maybe; perhaps; possibly; some ... and others ...; sometimes ... and at other times ...
+1279|N3|adv|あんなに|to that extent; to that degree; so much; so
+1280|N3|x|言い【いい】|saying; speaking (conjunctive form of 言う, used as a prefix in compound words); way of speaking…
+1281|N3|x|行けない【いけない】|bad; wrong; naughty; must not (do, be); should not; ought not to; useless; no good; bad; hopeless…
+1282|N3|n|何れ【いずれ】|which; where; who; all; both; anyway; anyhow; at any rate; in any case; sooner or later; one of these days…
+1283|N3|n|悪戯【いたずら】|mischief; prank; trick; practical joke; mischievous; naughty; pastime; hobby; playing with (e.g. a lighter)…
+1284|N3|x|頂きます【いただきます】|thank you (for the meal just served); I receive (this meal)
+1285|N3|adv|何時か【いつか】|sometime; someday; one day; some time or other; the other day
+1286|N3|adv|何時でも【いつでも】|always; all the time; at all times; (at) any time; whenever (you like)
+1287|N3|adv|何時までも【いつまでも】|forever; eternally; for good; as long as one likes; indefinitely
+1288|N3|n|苛々【いらいら】|to get irritated; to get annoyed; to be on the edge; to fret; to lose patience
+1289|N3|x|らっしゃい|welcome (contracted form of いらっしゃい); come in; come on over; hello (greeting to customers)
+1290|N3|adj|所謂【いわゆる】|what is called; what you call; what they call; so-called
+1291|N3|n|鵜飼い【うかい】|cormorant fishing; cormorant fisherman
+1292|N3|v|唸る【うなる】|to groan; to moan; to roar; to howl; to growl; to hum (engine, wind, etc.); to buzz; to whiz; to sough…
+1293|N3|n|お喋り【おしゃべり】|chattering; talk; idle talk; chat; chitchat; chatty; talkative; chatterbox; blabbermouth
+1294|N3|n|お祖父さん【おじいさん】|grandfather; male senior-citizen; old man
+1295|N3|adv|恐らく【おそらく】|probably; (most) likely; in all likelihood; I suspect; I dare say
+1296|N3|n|お前【おまえ】|you; before (a god, nobleman, etc.); in front of
+1297|N3|x|御目出度う【おめでとう】|congratulations!; well done!; best wishes!; all the best!
+1298|N3|x|おや|oh!; oh?; my!
+1299|N3|adv|凡そ【およそ】|about; roughly; approximately; generally; on the whole; as a rule; completely; quite; entirely; altogether…
+1300|N3|n|お互い【おたがい】|each other; one another
+1301|N3|n|お昼【おひる】|lunch; noon; midday; daytime; waking up; getting up; rising
+1302|N3|adv|可也【かなり】|considerably; fairly; quite; rather; pretty
+1303|N3|x|かも知れない【かもしれない】|may; might; perhaps; may be; possibly
+1304|N3|adj|可哀想【かわいそう】|poor; pitiable; pathetic; pitiful
+1305|N3|adj|可愛らしい【かわいらしい】|lovely; sweet; pretty; cute; adorable
+1306|N3|n|がっかり|to be disappointed; to be dejected; to be downhearted; to be discouraged; to be disheartened…
+1307|N3|adv|きちんと|properly; accurately; exactly; precisely; regularly; neatly; tidily; orderly
+1308|N3|adj|きつい|tough; hard; severe; demanding; harsh; determined; strong-minded; forceful; formidable; fierce…
+1309|N3|adv|ぐっすり|soundly (sleeping); fast (asleep)
+1310|N3|n|吝嗇【ケチ】|stinginess; miserliness; penny-pinching; miser; pinchpenny; shabby; cheap; mangy; poor; paltry; petty…
+1311|N3|n|これ等【これら】|these
+1312|N3|adv|こんなに|so; like this; in this way; this much; to this extent
+1313|N3|x|今日は【こんにちは】|hello; good day; good afternoon; a standard greeting used during daytime (from late morning to early evening)
+1314|N3|x|御免なさい【ごめんなさい】|I'm sorry; my apologies; excuse me; pardon me
+1315|N3|adv|さっぱり|feeling refreshed; feeling relieved; neat; tidy; clean; frank; open-hearted; plain; simple; light; completely…
+1316|N3|x|偖【さて】|well; now; then
+1317|N3|adv|ざっと|roughly; approximately; round about; more or less; cursorily; briefly; quickly; lightly; roughly
+1318|N3|x|然も【しかも】|moreover; furthermore; nevertheless; and yet
+1319|N3|adv|頻りに【しきりに】|frequently; repeatedly; often; incessantly; constantly; eagerly; keenly; strongly; intently; hard; terribly…
+1320|N3|x|従って【したがって】|therefore; consequently; accordingly
+1321|N3|adv|屡々【しばしば】|often; again and again; frequently; repeatedly
+1322|N3|n|姉妹【しまい】|sisters
+1323|N3|v|仕舞う【しまう】|to put away; to put back; to store; to finish; to close; to end…
+1324|N3|x|仕舞った【しまった】|darn it!; darn!; oops!; oh dear!; oh no!
+1325|N3|v|喋る【しゃべる】|to talk; to chat; to speak; to blab; to chatter; to prattle (often implying excessive or careless talking)…
+1326|N3|adv|凝乎と【じっと】|motionlessly (e.g. stand, wait); (be) still; fixedly (e.g. gaze, stare); intently (e.g. listen, think)…
+1327|N3|adj|素敵【すてき】|wonderful; lovely; splendid; nice; great; fantastic
+1328|N3|x|即ち【すなわち】|that is (to say); namely; i.e.; precisely; exactly; just; nothing but; neither more nor less; (and) then
+1329|N3|x|済みません【すみません】|excuse me; pardon me; I'm sorry; I beg your pardon; thank you; you shouldn't have; it's too much
+1330|N3|adv|ずっと|continuously; the whole time; all the way; throughout; much (more); (by) far; far and away; a lot…
+1331|N3|x|其処で【そこで】|so; accordingly; now; then; thereupon
+1332|N3|x|而して【そして】|and; and then; thus; and now; and finally
+1333|N3|adv|そっくり|all; altogether; entirely; completely; exactly alike (e.g. in appearance); spitting image of; identical…
+1334|N3|adv|そっと|softly; gently; quietly; lightly; stealthily; secretly; in secret; to leave alone; to leave as it is
+1335|N3|x|その内【そのうち】|before very long; soon; someday; one of these days; sooner or later; of the previously mentioned…
+1336|N3|adv|其のまま【そのまま】|without change; as is; just like; extremely similar; immediately; just after; without a pause
+1337|N3|adv|其れ其れ【それぞれ】|each; respectively
+1338|N3|x|其れでも【それでも】|but (still); and yet; nevertheless; even so; notwithstanding
+1339|N3|x|其れとも【それとも】|or; or else
+1340|N3|adj|只【ただ】|ordinary; common; usual; free of charge; unaffected; as is; safe; only; merely; just; simply; but; however…
+1341|N3|adv|たっぷり|plentifully; amply; abundantly; copiously; generously; loosely; with room to spare; with enough space…
+1342|N3|n|例え【たとえ】|example; simile; metaphor; allegory; fable; parable
+1343|N3|adv|度々【たびたび】|often; again and again; over and over again; repeatedly; frequently
+1344|N3|adj|堪らない【たまらない】|unbearable; intolerable; cannot stand; irresistible; exquisite; fantastic; cannot help (doing); dying to (do)
+1345|N3|x|だけど|but; however; although
+1346|N3|x|だって|after all; because; but; even; too; as well; also; they say; I hear; you mean
+1347|N3|adv|ちゃんと|diligently; seriously; earnestly; reliably; steadily; perfectly; properly; exactly; orderly; punctually…
+1348|N3|n|頂戴【ちょうだい】|receiving; getting; accepting; being given; eating; drinking; having; please (give me; do for me)
+1349|N3|adv|詰まり【つまり】|that is to say; that is; in other words; I mean; that (this, it) means; in short; in brief; to sum up…
+1350|N3|n|出【で】|coming out; going out; outflow; efflux; rising (of the Sun or the Moon); attending (work)…
+1351|N3|x|ですから|so; therefore; accordingly; consequently; on those grounds
+1352|N3|x|所が【ところが】|even so; however; still; whereupon; even though
+1353|N3|x|所で【ところで】|by the way; incidentally; well; now; even if; no matter (what, where, how, etc.)
+1354|N3|adv|兎に角【とにかく】|anyway; anyhow; at any rate; in any case; at least; setting aside ...; regardless of ...; really; truly…
+1355|N3|n|貪【たん】|coveting; raga (desire)
+1356|N3|adj|とんでも無い【とんでもない】|unthinkable; unexpected; absurd; outrageous; preposterous; absolutely not!; far from it!; impossible!…
+1357|N3|n|同化【どうか】|assimilation; absorption; adaptation; assimilation; anabolism; assimilation (phonology)
+1358|N3|x|如何しても【どうしても】|by all means; at any cost; no matter what; at any rate; surely; whether (one is) willing or not…
+1359|N3|n|何処か【どこか】|somewhere; in some respects; in some way
+1360|N3|adj|どんな|what kind of; what sort of; what; no matter what (kind of); whatever; any; all
+1361|N3|adv|どんなに|how; how much; to what extent; no matter how (much); however
+1362|N3|adv|尚【なお】|still; yet; more; still more; greater; further; furthermore; in addition; moreover; note that ...; as if…
+1363|N3|x|何故なら【なぜなら】|because; the reason is; if you want to know why
+1364|N3|x|何も【なにも】|(not) anything; (nothing) at all; (not) any; nothing; and everything else; and all; (not) at all…
+1365|N3|adv|にっこり|sweetly (smiling); broadly (grinning)
+1366|N3|x|ね|sentence-ending particle expressing agreement-seeking, confirmation, or mild emphasis…
+1367|N3|adv|のんびり|at leisure; in a relaxed manner; in a carefree manner; quietly; peacefully
+1368|N3|n|鋏【はさみ】|scissors; shears; clippers; hole punch
+1369|N3|adv|ばったり|with a clash; with a thud; with a bang; with a flop; plump; unexpectedly (meeting someone); suddenly (ending)…
+1370|N3|n|吃驚【びっくり】|to be surprised; to be amazed; to be frightened; to be astonished; to get startled…
+1371|N3|adv|ぴったり|tightly; closely; exactly; precisely; suddenly (stopping); perfectly (suited); ideally
+1372|N3|adv|不図【ふと】|suddenly; casually; accidentally; incidentally; unexpectedly
+1373|N3|adv|略【ほぼ】|almost; roughly; approximately; about; around
+1374|N3|adv|ぼんやり|dimly; faintly; indistinctly; vaguely; absentmindedly; vacantly; carelessly; idly; aimlessly; absence of mind…
+1375|N3|adv|まあ|just (e.g. "just wait here"); come now; now, now; tolerably; passably; moderately; reasonably; fairly…
+1376|N3|x|真逆【まさか】|by no means; never!; well, I never!; you don't say!; certainly (not); something unexpected; emergency…
+1377|N3|adv|正に【まさに】|exactly; just; precisely; really; truly; right (when); just (as); just (about to); on the point of…
+1378|N3|adv|益々【ますます】|increasingly; more and more; decreasingly (when declining); less and less
+1379|N3|adv|丸で【まるで】|quite; entirely; completely; at all; as if; as though; just like
+1380|N3|adv|若しも【もしも】|if; in case; supposing
+1381|N3|adv|軈て【やがて】|before long; soon; shortly; almost; nearly; finally; in the end; eventually
+1382|N3|adv|矢張り【やはり】|as expected; sure enough; just as one thought; after all (is said and done); in the end; as one would expect…
+1383|N3|adv|稍【やや】|a little; partially; somewhat; slightly; semi-
+1384|N3|adv|ゆっくり|slowly; unhurriedly; without haste; leisurely; at one's leisure; easily (e.g. in time); well; sufficiently…
+1385|N3|n|宵【よい】|evening; early night hours
+1386|N3|x|より|than; rather than; instead of; over; above; from; out of; since; at; on (and after); except; but; other than…
+1387|N3|n|よると|according to
+1388|N3|x|宜しく【よろしく】|well; properly; suitably; best regards; please remember me; please treat me favorably (favourably)…
+1389|N3|adj|我儘【わがまま】|selfish; egoist; self-indulgent; wilful; willful
+1390|N3|adv|態と【わざと】|on purpose; deliberately; intentionally
+1391|N3|n|アイスクリーム|ice cream; icecream
+1392|N3|n|アイロン|iron (for pressing clothes); hair iron; hair tong; curling tong
+1393|N3|n|ＯＵＴ【アウト】|out (of a ball; in tennis, etc.); outside the line; out; putout; outer; external; outside; exit; exit here…
+1394|N3|n|アルバム|album
+1395|N3|n|インク|ink
+1396|N3|n|ウイスキー|whisky; whiskey
+1397|N3|n|エネルギー|energy; energy; strength; power; stamina; get-up-and-go; energy source; energy resource; food energy; calories
+1398|N3|n|エンジン|engine
+1399|N3|n|オフィス|office
+1400|N3|n|オーバー|overcoat; exceeding; going over; going beyond; exaggerated; overdone; over the top; over par; overexposure
+1401|N3|n|カー|car; automobile; (used as a prefix in compound words relating to automobiles)
+1402|N3|n|カード|card (information, filing, etc.); card (greetings, congratulations, etc.); (Western) playing cards…
+1403|N3|n|キャプテン|captain
+1404|N3|n|キャンプ|camp; camping
+1405|N3|n|クラシック|classical music; classic; classical; classic (work); the classics
+1406|N3|n|クリスマス|Christmas
+1407|N3|n|クリーム|cream; ice cream
+1408|N3|n|グラス|glass (drinking vessel); glass (material); glasses (eyewear)
+1409|N3|n|グラウンド|(sports) ground; (playing) field; playground; stadium
+1410|N3|n|グループ|group (usu. of people)
+1411|N3|n|ケース|case; container; box; instance; example; situation; ammunition case
+1412|N3|n|ゲーム|game
+1413|N3|n|コピー|a duplicate of something; the act of making a copy…
+1414|N3|n|コーチ|coach
+1415|N3|n|コード|code; program; code; regulation; rules; code; symbol set
+1416|N3|n|ゴール|goal (in soccer, hockey, etc.); basket (in basketball); finish line; finishing line; winning post…
+1417|N3|n|サイン|autograph; signature; sign; signal; indication
+1418|N3|n|サービス|service; serving others; hospitality; discount; complimentary gift; special offer (for customers)…
+1419|N3|n|ジェット機【ジェットき】|jet aeroplane; jet airplane
+1420|N3|n|ジュース|juice; soft drink (usu. fruit-based); sweetened drink
+1421|N3|n|ジーンズ|jeans; denim; jean
+1422|N3|n|スイッチ|switch; switch; points; switch (from one thing to another); change
+1423|N3|n|スキー|skiing; ski; skis
+1424|N3|n|スケート|skating (esp. ice); skate; skates
+1425|N3|n|スタイル|(one's) figure; build; physique; shape; style
+1426|N3|n|スタンド|stands; bleachers; stand (e.g. newspaper stand); counter (e.g. lunch counter); stand (e.g. inkstand)…
+1427|N3|n|スター|star (actor, athlete, etc.); celebrity; star (symbol); asterisk; (celestial) star
+1428|N3|n|スピーチ|speech
+1429|N3|n|スープ|(Western) soup
+1430|N3|n|セット|set (of things); combo; setting up; preparing; arranging; placing; positioning; setting (hair)…
+1431|N3|n|センター|centre; center; center fielder
+1432|N3|n|ソファ|sofa; couch
+1433|N3|n|タイプライター|typewriter
+1434|N3|n|タオル|towel
+1435|N3|n|ダイヤ|diamond
+1436|N3|n|ダンス|dance; dancing
+1437|N3|n|チャンス|chance; opportunity; good opportunity; favorable timing
+1438|N3|n|チーズ|cheese; tee (piping); T-joint; cheese (said when taking a photograph)
+1439|N3|n|チーム|A group of people gathering or working together for a common purpose.…
+1440|N3|n|テント|a portable shelter made of fabric stretched over a frame, used for camping, military, or temporary accommodati…
+1441|N3|n|デモ|demonstration; protest; (giving a) demo; demonstration; presentation
+1442|N3|n|デート|date (with someone); (social) outing (for two); date night; date (day)
+1443|N3|n|トップ|top; first place; lead; head; top (of an organization); leader; head; chief…
+1444|N3|n|トラック|truck; lorry
+1445|N3|n|トランプ|(Western) playing cards
+1446|N3|n|トンネル|tunnel; to tunnel (through a potential barrier); letting a grounder go through one's legs
+1447|N3|n|ドライブ|drive; trip by car; driving; to (go for a) drive; to go on a trip by car; to drive (e.g. a car)…
+1448|N3|n|ドラマ|(non-documentary) television series; TV drama; teledrama; play; drama; dramatic incident; spectacle; tragedy
+1449|N3|n|ドレス|dress
+1450|N3|n|ノック|knock; knocking; fungo hitting; hitting balls for fielding practice; tap…
+1451|N3|n|ハイキング|hiking
+1452|N3|adj|ハンサム|handsome
+1453|N3|n|バイオリン|violin
+1454|N3|n|バッグ|bag
+1455|N3|n|バン|bun (hairstyle)
+1456|N3|n|パイプ|pipe; tube (for transporting liquids or gases); Western-style tobacco pipe; intermediary; go-between…
+1457|N3|n|パイロット|pilot
+1458|N3|n|パス|To pass (an exam or test); A free pass or ticket (e.g., transit pass); To pass a ball or object in sports
+1459|N3|n|パスポート|passport
+1460|N3|n|パーセント【ぱーせんと】|percent; percentage; parts per hundred; ratio; proportion
+1461|N3|n|ビデオ|video (esp. a televised image); videotape; VHS tape; videocassette; videocassette recorder; VCR…
+1462|N3|n|麦酒【ビール】|beer; an alcoholic beverage made by fermenting barley malt with hops and yeast
+1463|N3|n|ピクニック|picnic; outing; hike
+1464|N3|n|ピン|pin (e.g. hairpin, safety pin); (bowling) pin; pin; flagstick
+1465|N3|n|ブレーキ|brake; (a) stop (to a development, behavior, etc.); (the) brakes
+1466|N3|n|プラス|plus; addition; positive (number); plus sign; positive symbol; advantage; plus; asset; positive factor…
+1467|N3|n|プラン|plan; scheme; (payment) plan; package; deal; offer
+1468|N3|n|プロ|professional; pro; program; production; proletarian; proletariat; propaganda
+1469|N3|n|ベルト|belt (worn around the waist); (machine) belt; belt; zone; area
+1470|N3|n|ベンチ|bench
+1471|N3|n|ペンキ|paint
+1472|N3|n|ホーム|platform
+1473|N3|n|ボーイ|boy; bellboy; porter; waiter
+1474|N3|n|ボート|boat; rowboat; rowing boat
+1475|N3|n|ボール|ball; ball (pitch delivered outside the strike zone)
+1476|N3|n|マイク|mike; mic; microphone
+1477|N3|n|マスター|to master (a skill); proprietor; manager; owner; barkeeper; leader; chief; head…
+1478|N3|n|ママ|mom; mommy; mum; mummy; mother; female proprietress (of a bar, etc.)
+1479|N3|n|マーケット|market
+1480|N3|n|ミス|mistake; error; blunder; failure; slip-up; miss
+1481|N3|n|ミルク|milk; infant formula; formula; baby milk; condensed milk
+1482|N3|n|メモ|note; memo; memorandum
+1483|N3|n|メンバー|member; participant; attendee; lineup (sport)
+1484|N3|n|ユーモア|humor; humour; joke
+1485|N3|n|ヨット|yacht (esp. a sailing boat with one mast); sailing boat; sailboat
+1486|N3|n|欧羅巴【ヨーロッパ】|Europe
+1487|N3|n|ライター|lighter
+1488|N3|n|ラケット|racket; paddle (in table-tennis)
+1489|N3|n|ロケット|rocket
+1490|N3|n|ワイン|wine
+1491|N3|adv|一人一人【ひとりひとり】|each (person); individually; one by one; one at a time; in turn
+1492|N3|adv|一体【いったい】|(what) the heck; (why) in the world; (who) on earth; one object; one body; unity; one form; one style…
+1493|N3|n|一家【いっか】|a family; a household; a home; one's family; whole family; (one's own) style; school; gang; (yakuza) family
+1494|N3|adv|一層【いっそう】|even more; still more; all the more; more than ever; one layer; lowest floor (of a building); rather; sooner…
+1495|N3|adv|一度に【いちどに】|all at once
+1496|N3|n|一方【いっぽう】|one (esp. of two); the other; one way; the other way; one direction; on the one hand; on the other hand…
+1497|N3|n|ひと時【ひととき】|a (short) time; a while; moment; one time (in the past); a period; former times; two-hour period
+1498|N3|n|一生【いっしょう】|whole life; a lifetime; all through life; one existence; a generation…
+1499|N3|n|一瞬【いっしゅん】|instant; moment; for an instant

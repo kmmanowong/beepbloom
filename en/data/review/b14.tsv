@@ -1,0 +1,10 @@
+41348	FIX	กระเทียมต้น; ต้นลีก	Add some leek to the soup.	"ต้นกระเทียมต้น" repeats "ต้น"; the standard Thai name is "กระเทียมต้น"
+41375	EXCLUDE			"ling" (a fish) is too obscure, and "ปลาลิง" is not a real Thai name
+41450	FIX	เป็นระบบเมตริก; ที่ใช้หน่วยเมตริก	Most countries use the metric system.	the Thai gloss was a noun phrase for an adjective
+41451	EXCLUDE			"micro" as a noun for a microcomputer is dated and obscure
+41472	FIX	ความเข้าใจผิด	It is a common misconception that bats are blind.	in the old example, "It" referred to nothing, so the sentence was unnatural
+41527	EXCLUDE			"nano" as a noun is not standard usage, and the example was unnatural
+41555	EXCLUDE			"netsurfer" is a dated, obscure coinage
+41605	EXCLUDE			"Olympia" is a proper place name, not general vocabulary
+41661	FIX	บดบัง; ทำให้ด้อยลง	Her sister's success overshadowed her own.	"The rain overshadowed the wedding" is unnatural
+41669	EXCLUDE			"ow" is an interjection; the noun tag is not real usage

@@ -1,0 +1,83 @@
+/* =====================================================================
+   ARABIC QUIZ · ต่อยอดจาก jp_css.css + โครงจาก en_css.css (โหลดต่อท้าย)
+   สีตามปก (กรมท่า ฟ้าอมเขียว ทอง): ตัวอักษร ทอง · A1 ฟ้าอมเขียว · A2 ฟ้า · B1 คราม · B2 ม่วง · C1 ม่วงชมพู · C2 ชมพู
+   ===================================================================== */
+:root{--e0:#d9a441;--e1:#2fa39a;--e2:#3d8fc9;--e3:#5b6fd6;--e4:#7d5ad0;--e5:#a457b8;--e6:#c0548f;
+  --grad:linear-gradient(120deg,#f3d28a 0%,#5fd3c4 50%,#7d8cff 100%);
+  --arf:"Noto Naskh Arabic","Amiri","Scheherazade New","Geeza Pro","Traditional Arabic","Sakkal Majalla","Arabic Typesetting","Segoe UI","Tahoma",serif}
+body{background-image:radial-gradient(760px 520px at 12% -10%,rgba(47,163,154,.22),transparent 70%),radial-gradient(620px 460px at 100% 0%,rgba(217,164,65,.14),transparent 70%),radial-gradient(700px 520px at 50% 110%,rgba(61,143,201,.14),transparent 70%)}
+.n0{--lc:var(--e0)}.n1{--lc:var(--e1)}.n2{--lc:var(--e2)}.n3{--lc:var(--e3)}.n4{--lc:var(--e4)}.n5{--lc:var(--e5)}.n6{--lc:var(--e6)}
+.chead.n6{--cc:var(--lc)}
+.qword,.jch .ch .nm{font-family:var(--display),"Anuphan",system-ui,sans-serif}
+.lvseg{grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column}
+/* อักษรอาหรับ: ฟอนต์นัสค์ ตัวใหญ่ ระยะบรรทัดกว้างให้ฮะเราะกาตไม่ชนกัน */
+.ar{font-family:var(--arf);direction:rtl;unicode-bidi:isolate;line-height:1.9;font-weight:400;letter-spacing:0;font-size:1.25em}
+.ar.big{font-size:1.55em}.ar.xl{font-size:clamp(44px,12vw,64px)}
+.qword .ar{font-size:clamp(40px,11vw,60px);line-height:1.7}
+.qword.huge .ar{font-size:clamp(64px,20vw,104px);line-height:1.5}
+.qrd,.rd{font-family:"Anuphan",var(--body);color:var(--accent-cyan,#5fd3c4);font-weight:600}
+.qrd{font-size:17px;margin-top:-4px}
+.rd{display:block;font-size:13px;line-height:1.3}
+.jch .ch .nm .ar{display:block}
+.jch .ch .nm.rdbig{font-family:"Anuphan",var(--body);font-size:20px;font-weight:700}
+.jch.letters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.jch.letters .ch{justify-content:center;min-height:86px}
+.jch.letters .ch .ar.big{font-size:44px;line-height:1.3}
+.forms{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 0}
+.forms>span{display:grid;justify-items:center;padding:4px 12px;border-radius:12px;background:var(--surface-2)}
+.forms small{font-size:11px;color:var(--text-dim)}
+.wrow .jw .ar.big{font-size:1.6em;line-height:1.5}
+.mchip .ar{font-size:1.2em}
+.exl small{display:block;width:100%}
+.qsent[dir="rtl"],.qdia[dir="rtl"]{font-family:var(--arf);font-weight:400;font-size:clamp(24px,6.4vw,30px);line-height:2}
+.qdia[dir="rtl"]{text-align:right}
+.lvseg button b{white-space:nowrap}
+@media (max-width:399px){.lvseg button small{display:none}.lvseg button{min-height:46px}}
+/* โจทย์ */
+.qword{letter-spacing:.01em;overflow-wrap:anywhere}
+.qpos{color:var(--text-dim);font-size:14px;margin-top:2px}
+.qsent{font-size:clamp(19px,5vw,23px);line-height:1.5;font-weight:600;text-align:center}
+.qdia{text-align:left;font-size:clamp(17px,4.6vw,20px);line-height:1.5;font-weight:600;display:grid;gap:6px;max-width:560px;margin:0 auto}
+.qdia p{margin:0;padding:8px 12px;border-radius:14px;background:var(--surface-2)}
+.qdia p:nth-child(2n){background:rgba(143,123,255,.16)}
+.gap{display:inline-block;min-width:64px;border-bottom:3px solid var(--accent-cyan);color:transparent;line-height:1;margin:0 3px;transform:translateY(-4px)}
+.gins{font-family:"Mitr",var(--display);font-size:16px;color:var(--fg)}
+.qcard.t-g .qask{font-size:16px}
+.jch.long .ch .nm{font-size:17px;line-height:1.35}
+.jch.sent .ch{text-align:right;direction:rtl}
+.jch.sent .ch .nm{font-size:15.5px;font-weight:600;line-height:1.4}
+
+/* เฉลย */
+.wex{margin:6px 0 0;font-size:14.5px;color:var(--text-muted)}
+.gcard .wtop b{font-size:18px;line-height:1.35}
+.gexp{font-family:"Anuphan",var(--body);font-size:15px;line-height:1.55;color:var(--fg)}
+/* บทเรียน */
+.unit.gu{background:linear-gradient(160deg,rgba(143,123,255,.18),rgba(194,84,159,.12))}
+.unit.gu small{font-size:11px}
+.gtopic{padding:12px 14px;border-radius:14px;background:var(--surface-2);margin:6px 0 10px}
+.gtopic b{font-family:"Mitr",var(--display);font-weight:500;font-size:17px}
+.gtopic p{margin:4px 0 0}
+.glist{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:6px}
+.glist li{padding:8px 12px;border-radius:12px;background:var(--surface-2);font-weight:600;font-size:15px}
+.glist li::before{content:"✓ ";color:#7ed98b}
+.exl{display:flex;gap:8px;align-items:center;justify-content:space-between}
+
+/* ข้อฟังเสียง */
+.bigsay{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin:4px auto 0;width:132px;height:132px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#8fe6da,var(--e1) 62%,#1d6f69);color:#fff;box-shadow:0 18px 40px -16px rgba(107,111,224,.8),inset 0 -6px 0 rgba(0,0,0,.18);transition:transform .12s}
+.bigsay span{font-size:46px;line-height:1}
+.bigsay small{font-size:11.5px;font-weight:600;max-width:110px;text-align:center;line-height:1.25;color:rgba(255,255,255,.92)}
+.bigsay:hover{transform:scale(1.03)}.bigsay:active{transform:scale(.97)}
+.bigsay:focus-visible{outline:3px solid var(--accent-cyan);outline-offset:4px}
+.bigsay.on{animation:bsPulse 1s ease-in-out infinite}
+@keyframes bsPulse{50%{box-shadow:0 0 0 14px rgba(107,111,224,.2),0 18px 40px -16px rgba(107,111,224,.8)}}
+@media (prefers-reduced-motion:reduce){.bigsay.on{animation:none}}
+.daily .dfr.kana span{background:#f3efff;color:#4a3bb8;font-family:var(--display)}
+/* ไอคอนเกม (PNG โปร่งใส) */
+.eic{display:inline-block;width:1.25em;height:1.25em;object-fit:contain;vertical-align:-.25em;pointer-events:none}
+.mode .mi .eic{width:40px;height:40px}
+.row-card .ic .eic{width:34px;height:34px}
+.daily .dfr .eic.big{width:84px;height:84px;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35));transform:rotate(-6deg)}
+.dock .di .eic{width:24px;height:24px;vertical-align:middle}
+.fbh b .eic.sm{width:22px;height:22px;margin-right:6px;vertical-align:-5px}
+.eic.xs{width:18px;height:18px;margin-right:4px;vertical-align:-4px}

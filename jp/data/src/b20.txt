@@ -1,0 +1,300 @@
+6000|N1|n|戦力【せんりょく】|war potential; military strength; fighting power; ability (to compete); capabilities; valuable asset
+6001|N1|n|戦災【せんさい】|war damage
+6002|N1|n|戦術【せんじゅつ】|tactics
+6003|N1|n|戦闘【せんとう】|battle; fight; combat
+6004|N1|n|戯曲【ぎきょく】|drama; play; Chinese opera
+6005|N1|n|戸籍【こせき】|family register; census
+6006|N1|n|戸締まり【とじまり】|locking up (doors and windows); fastening the doors
+6007|N1|n|所在【しょざい】|location (of); position; whereabouts; place where one is
+6008|N1|adj|所定【しょてい】|prescribed; designated; appointed; fixed
+6009|N1|n|所属【しょぞく】|belonging to (a group, organization, etc.); affiliation (with); being attached to; being under the control of…
+6010|N1|n|所得【しょとく】|income; earnings
+6011|N1|n|所持【しょじ】|possession; having (on one's person); carrying (with one)
+6012|N1|n|扉【とびら】|door; gate; opening; title page
+6013|N1|adv|手元【てもと】|at hand; on hand; nearby; close at hand; way of moving one's arms; skill; money at hand; pocket money; grip…
+6014|N1|n|手分け【てわけ】|division of labour; division of labor; splitting into groups (e.g. to search)
+6015|N1|n|手回し【てまわし】|turning by hand; hand-turned; hand-cranked; preparations; arrangements
+6016|N1|n|手引き【てびき】|guidance; lead; acting as guide; giving assistance; introduction; good offices; influence; connections; guide…
+6017|N1|n|手当【てあて】|salary; pay; compensation; allowance (e.g. housing allowance); benefit; medical care; treatment…
+6018|N1|n|手がかり【てがかり】|clue; lead; key; trail; scent; handhold; hold
+6019|N1|v|手掛ける【てがける】|to handle, to take charge of, to be in charge of; to undertake, to start, to initiate
+6020|N1|n|手数【てすう】|trouble; bother; number of moves (in go, shogi, etc.); number of punches
+6021|N1|n|手本【てほん】|model; (good) example; exemplar; paragon; model handwriting; model drawing; copybook
+6022|N1|n|手法【しゅほう】|technique; method
+6023|N1|n|手はず【てはず】|arrangements; plan; programme; program; preparations
+6024|N1|n|手芸【しゅげい】|handicrafts
+6025|N1|adj|手軽【てがる】|easy; simple; informal; offhand; cheap
+6026|N1|adj|手近【てぢか】|near; close by; within reach; handy; familiar
+6027|N1|n|手遅れ【ておくれ】|being too late; losing one's final chance
+6028|N1|n|手配【てはい】|arrangement; preparations; search (by police)
+6029|N1|n|手錠【てじょう】|handcuffs; manacles; confinement in chains (Edo-era judicial corporal punishment)
+6030|N1|n|手際【てぎわ】|skill; ability; dexterity; performance; workmanship; craftsmanship; execution
+6031|N1|n|手順【てじゅん】|process; procedure; sequence; protocol; instruction
+6032|N1|v|打ち切る【うちきる】|to stop; to abort; to discontinue; to close
+6033|N1|v|打ち合わせる【うちあわせる】|to knock together; to strike against each other; to arrange (e.g. a meeting); to discuss (in advance)
+6034|N1|n|打ち消し【うちけし】|negation; denial; negative
+6035|N1|v|撃ち込む【うちこむ】|to shoot into; to fire into (a target or enemy position); to devote oneself to; to throw oneself into…
+6036|N1|v|打ち付ける【うちつける】|to nail (to something); to nail down; to fasten (to); to drive (a nail; into); to bang (e.g. one's head)…
+6037|N1|n|打撃【だげき】|blow; shock; strike; damage; batting
+6038|N1|n|打開【だかい】|break in the deadlock
+6039|N1|n|扱い【あつかい】|treatment; service; dealing (with); handling; management; handling (of a machine, tool, etc.); operation; use…
+6040|N1|n|扶養【ふよう】|support (e.g. of one's dependents); maintenance
+6041|N1|n|承諾【しょうだく】|consent; approval; acceptance; agreement; compliance
+6042|N1|n|義【ぎ】|righteousness; justice; morality; honor; meaning; significance (of a word); ceremony; rite; ritual (as 儀)…
+6043|N1|n|技能【ぎのう】|technical skill; ability; capacity
+6044|N1|n|把握【はあく】|grasp (of the situation, meaning, etc.); understanding; control; hold; grip
+6045|N1|n|抑制【よくせい】|control; restraint; suppression; constraint; curtailment
+6046|N1|n|抑圧【よくあつ】|check; restraint; oppression; suppression
+6047|N1|v|抓る【つねる】|to pinch; to nip
+6048|N1|v|投げ出す【なげだす】|to throw down; to throw out; to stretch out (one's legs); to abandon; to resign; to give freely…
+6049|N1|n|投入【とうにゅう】|throwing in; inserting; depositing (e.g. a ballot); investment; commitment (of funds, personnel, etc.)…
+6050|N1|n|投資【とうし】|investment
+6051|N1|n|抗争【こうそう】|rivalry; feud; conflict; dispute; struggle
+6052|N1|n|抗議【こうぎ】|protest; objection
+6053|N1|v|折り返す【おりかえす】|to turn up (hem, sleeves, etc.); to fold back (e.g. page); to turn back; to double back; to return…
+6054|N1|n|折衷【せっちゅう】|compromise; cross; blending; eclecticism
+6055|N1|v|抜かす【ぬかす】|to omit; to leave out; to skip; to overtake; to pass; to say; to speak
+6056|N1|v|抜け出す【ぬけだす】|to slip out; to sneak away; to break free; to get through (a difficult situation); to break into the lead…
+6057|N1|v|押し寄せる【おしよせる】|to advance on; to close in; to march on; to descend on (the enemy); to move towards
+6058|N1|v|押し込む【おしこむ】|to push into; to cram into; to stuff into; to crowd into; to break in; to burgle; to burglarize
+6059|N1|n|抽選【ちゅうせん】|lottery; raffle; drawing (of lots)
+6060|N1|v|担う【になう】|to carry on one's shoulder; to shoulder; to bear; to bear (a burden, responsibility, etc.)…
+6061|N1|n|担架【たんか】|stretcher; litter; gurney
+6062|N1|v|攫う【さらう】|to carry off; to run away with; to sweep away; to snatch; to kidnap; to take entirely for oneself…
+6063|N1|n|拒否【きょひ】|refusal; rejection; denial; veto
+6064|N1|n|拒絶【きょぜつ】|refusal; rejection
+6065|N1|v|拗れる【こじれる】|to get complicated; to grow worse; to turn sour
+6066|N1|n|拘束【こうそく】|restriction; restraint; binding; constraint
+6067|N1|n|招き【まねき】|invitation
+6068|N1|n|拝借【はいしゃく】|borrowing
+6069|N1|n|拝啓【はいけい】|Dear (so and so); Dear Sir; Dear Madam; To Whom It May Concern
+6070|N1|n|拡散【かくさん】|spreading; disseminating; scattering; diffusion (of light, gas)
+6071|N1|n|持ち【もち】|having; holding; possessing; owning; using; wear; durability; life; charge; expense…
+6072|N1|n|持ちきり【もちきり】|hot topic; talk of the town
+6073|N1|v|持てる【もてる】|to be able to possess (hold, get, etc.); to be well liked; to be popular…
+6074|N1|v|持て成す【もてなす】|to treat (a guest); to receive; to entertain; to be hospitable to; to make welcome
+6075|N1|n|持続【じぞく】|continuation; persisting; lasting; sustaining; enduring
+6076|N1|n|指令【しれい】|order; directive; instructions; command
+6077|N1|n|指図【さしず】|directions; instructions; orders; command
+6078|N1|v|指差す【ゆびさす】|to point at
+6079|N1|n|指揮【しき】|command; direction; supervision; conducting (an orchestra, choir, etc.)
+6080|N1|n|指摘【してき】|pointing out; identification
+6081|N1|n|指示【しじ】|indication; denotation; designation; instructions; directions
+6082|N1|v|挑む【いどむ】|to challenge; to throw down the gauntlet; to pick a fight with; to tackle; to take on (a challenge)…
+6083|N1|n|挑戦【ちょうせん】|challenge; defiance; dare; attempt; try
+6084|N1|n|振り出し【ふりだし】|shaking (something) out; starting point; beginning; outset; drawing (e.g. of a bill); issue; draft…
+6085|N1|n|振動【しんどう】|oscillation; vibration; swing (e.g. of a pendulum)
+6086|N1|n|振興【しんこう】|promotion; encouragement
+6087|N1|n|捕吏【ほり】|constable; policeman
+6088|N1|n|捕獲【ほかく】|capture; seizure
+6089|N1|n|捕虜【ほりょ】|prisoner (of war); POW; captive
+6090|N1|n|捕鯨【ほげい】|whaling; whale hunting; whale fishing
+6091|N1|v|捗る【はかどる】|to make (good) progress; to move right ahead (with the work); to advance
+6092|N1|n|捜査【そうさ】|search (esp. in criminal investigations); investigation; inquiry; enquiry
+6093|N1|n|捜索【そうさく】|search (esp. for someone or something missing); manhunt; legally authorized search of a person, building, etc.
+6094|N1|v|捧げる【ささげる】|to lift up; to hold up; to hold above eye level; to give; to offer; to consecrate; to devote; to sacrifice…
+6095|N1|v|据える【すえる】|to place (in position); to fix; to set (e.g. table); to lay (foundation); to install; to seat (someone)…
+6096|N1|v|据え付ける【すえつける】|to install; to equip; to mount; to fix (in place); to set up
+6097|N1|v|捲る【まくる】|to turn up; to roll up (e.g. sleeves); to do over and over again; to do relentlessly…
+6098|N1|v|捩れる【ねじれる】|to get twisted; to get crooked; to get warped; to become twisted (of a mind, relationship, etc.)…
+6099|N1|v|授ける【さずける】|to grant; to give; to confer; to award; to teach; to instruct; to impart (knowledge)
+6100|N1|n|手のひら【てのひら】|palm (of the hand)
+6101|N1|n|排水【はいすい】|drainage; draining; pumping out (water); sewerage; displacement
+6102|N1|n|排除【はいじょ】|exclusion; removal; elimination; clearing away; getting rid of
+6103|N1|n|掛け【かけ】|credit; money owed on an account; bill; hanger; holder; rest; rack; peg; in the process of (doing)…
+6104|N1|n|採択【さいたく】|adoption; selection; choice
+6105|N1|n|採掘【さいくつ】|mining; digging; working (a mine)
+6106|N1|n|採決【さいけつ】|vote; ballot; division
+6107|N1|n|採用【さいよう】|use; adoption; acceptance; appointment; employment; engagement; recruitment
+6108|N1|n|採算【さいさん】|profit
+6109|N1|n|採集【さいしゅう】|collecting; gathering
+6110|N1|n|探検【たんけん】|exploration; expedition
+6111|N1|v|接ぐ【つぐ】|to join; to piece together; to set (bones); to graft (onto a tree)
+6112|N1|n|接続詞【せつぞくし】|conjunction
+6113|N1|n|接触【せっしょく】|touch; contact; touching
+6114|N1|v|控える【ひかえる】|to be temperate in; to refrain; to abstain; to hold back; to restrain oneself from excessive ...…
+6115|N1|n|控え室【ひかえしつ】|waiting room; anteroom; antechamber; green room
+6116|N1|n|控除【こうじょ】|subtraction; deduction (e.g. of tax)
+6117|N1|n|推測【すいそく】|guess; conjecture
+6118|N1|n|推理【すいり】|reasoning; inference; deduction; mystery genre; detective genre
+6119|N1|n|推進【すいしん】|propulsion; drive; promotion (of a policy, project, movement, etc.); furtherance; advancement; pushing forward
+6120|N1|n|措置【そち】|measure; step; action
+6121|N1|v|掬う【すくう】|to scoop; to ladle out
+6122|N1|v|掲げる【かかげる】|to put up (a notice, sign, etc.); to hang out (e.g. a banner); to fly (e.g. a flag); to hoist; to raise…
+6123|N1|n|掲載【けいさい】|publication (e.g. of an article in a newspaper); carrying (e.g. a story); running (e.g. a serial)…
+6124|N1|v|かき回す【かきまわす】|to stir; to churn; to poke (a fire); to disturb (water); to rummage around; to throw into confusion…
+6125|N1|n|揃い【そろい】|set; suit; uniform collection; matching items; entirely; all; every one; nothing but
+6126|N1|v|揉める【もめる】|to disagree; to dispute; to fight (over)
+6127|N1|n|描写【びょうしゃ】|depiction; description; portrayal
+6128|N1|n|提供【ていきょう】|offer; tender; providing; supplying; making available; sponsoring (a TV program)
+6129|N1|n|提携【ていけい】|cooperation; tie-up; joint business; partnership; alliance
+6130|N1|n|提示【ていじ】|presentation (of a passport, ID, etc.); showing; production (e.g. of documents)…
+6131|N1|n|換算【かんさん】|conversion (e.g. yen to dollars); change; exchange; translation (numerical)
+6132|N1|v|揺さぶる【ゆさぶる】|to shake; to jolt; to rock; to swing; to sway; to shake (e.g. the political world); to disturb; to shock…
+6133|N1|v|揺らぐ【ゆらぐ】|to swing; to sway; to shake; to tremble; to waver; to feel shaken; to become unstable
+6134|N1|v|損なう【そこなう】|to harm; to hurt; to injure; to damage; to spoil; to fail to do; to do amiss; to miss one's opportunity to do…
+6135|N1|n|損失【そんしつ】|loss (of assets, profit, etc.)
+6136|N1|v|携わる【たずさわる】|to engage in; to participate in; to take part in; to be involved in
+6137|N1|n|携帯【けいたい】|carrying (on one's person or in the hand); mobile phone; cell phone
+6138|N1|v|摘む【つむ】|to pick; to pluck; to snip; to cut; to nip; to trim
+6139|N1|v|操る【あやつる】|to operate (e.g. a machine); to handle; to manage; to control; to maneuver…
+6140|N1|n|操縦【そうじゅう】|steering; piloting; flying; control; operation; management (of people); handling; manipulation; maneuvering
+6141|N1|v|掠れる【かすれる】|to get blurred; to get hoarse; to get husky; to graze; to scrape; to touch
+6142|N1|n|すれ違い【すれちがい】|passing each other; missing (meeting) each other; failing to meet; (being at) cross purposes; discrepancy…
+6143|N1|adj|擽ったい【くすぐったい】|ticklish; embarrassing
+6144|N1|n|支持【しじ】|support; backing; endorsement; approval; propping up; holding up; support
+6145|N1|v|改まる【あらたまる】|to be renewed; to change; to be improved; to be reformed; to be revised; to be corrected…
+6146|N1|n|改修【かいしゅう】|repair; improvement
+6147|N1|n|改定【かいてい】|revision (of a rule, price, etc.); alteration; change
+6148|N1|n|改悪【かいあく】|changing (something) for the worse; disimprovement; deterioration
+6149|N1|n|改良【かいりょう】|improvement; reform
+6150|N1|n|改訂【かいてい】|revision (of text); alteration; change
+6151|N1|n|改革【かいかく】|reform; reformation; reorganization
+6152|N1|n|攻め【せめ】|attack; offence; offense; assault; top (dominant partner of a homosexual relationship); barrage (of)…
+6153|N1|v|放り出す【ほうりだす】|to throw out; to drop; to toss; to dump; to abandon; to neglect; to leave behind; to give up; to dismiss…
+6154|N1|v|放り込む【ほうりこむ】|to throw into; to toss into
+6155|N1|n|放出【ほうしゅつ】|release; emission; ejection
+6156|N1|n|放射【ほうしゃ】|radiation; emission
+6157|N1|n|放射能【ほうしゃのう】|radioactivity
+6158|N1|n|放棄【ほうき】|abandonment; renouncement; renunciation; resignation; abdication
+6159|N1|n|放置【ほうち】|leaving as is; leaving alone; leaving to chance; neglecting; abandoning
+6160|N1|n|政権【せいけん】|(political) administration; political power
+6161|N1|n|政策【せいさく】|political measures; policy
+6162|N1|n|古【ふる】|used item; secondhand item; old; used; previous
+6163|N1|n|故人【こじん】|the deceased; the departed; old friend; longtime acquaintance
+6164|N1|adj|敏感【びんかん】|sensitive; alert; aware; susceptible
+6165|N1|n|救い【すくい】|help; rescue; aid; relief; salvation; solace; (source of) comfort; saving grace; (religious) salvation…
+6166|N1|n|救援【きゅうえん】|relief; rescue
+6167|N1|n|救済【きゅうさい】|relief; aid; help; rescue; (religious) salvation; (Christian) grace
+6168|N1|n|敗戦【はいせん】|defeat; lost battle; losing a war
+6169|N1|n|教え【おしえ】|teaching; instruction; teachings; precept; lesson
+6170|N1|n|教員【きょういん】|teacher; instructor; teaching staff; faculty member
+6171|N1|n|教材【きょうざい】|teaching materials
+6172|N1|n|教科【きょうか】|subject; curriculum
+6173|N1|n|教習【きょうしゅう】|training; instruction
+6174|N1|n|教職【きょうしょく】|the teaching profession; education of laity
+6175|N1|n|教訓【きょうくん】|lesson; precept; teachings; moral
+6176|N1|adv|敢えて【あえて】|purposely (of something needless, unexpected or seemingly counterproductive, etc.)…
+6177|N1|v|ばら撒く【ばらまく】|to scatter; to disseminate (e.g. a rumor); to spread (e.g. germs); to broadcast…
+6178|N1|n|敬具【けいぐ】|yours sincerely; sincerely yours; yours truly
+6179|N1|n|数詞【すうし】|numeral
+6180|N1|v|整える【ととのえる】|to put in order; to arrange; to tidy up; to fix; to straighten; to get ready; to prepare; to arrange…
+6181|N1|n|整列【せいれつ】|standing in a row; forming a line; alignment
+6182|N1|adj|整然【せいぜん】|orderly; regular; systematic; well-organized; well-organised
+6183|N1|n|文化財【ぶんかざい】|cultural assets; cultural property
+6184|N1|n|文書【ぶんしょ】|document; writing; letter; papers; notes; document addressed to someone
+6185|N1|n|文語【ぶんご】|written language; literary language; classical (or formal) written style based on Heian-period Japanese
+6186|N1|n|斑【むら】|unevenness (of colour, paint, etc.); irregularity; nonuniformity; blotchiness…
+6187|N1|n|料【りょう】|fee; charge; rate; material
+6188|N1|n|斜面【しゃめん】|slope; slanting surface; bevel
+6189|N1|adv|断然【だんぜん】|firmly; flatly; resolutely; decisively; absolutely; definitely (wrong, different, etc.); absolutely; by far…
+6190|N1|n|断言【だんげん】|assertion; declaration; affirmation
+6191|N1|n|断面【だんめん】|section; cross section; profile
+6192|N1|x|新【しん】|new; neo-; newness; novelty; Gregorian calendar; Xin dynasty (of China; 9-23 CE); Hsin dynasty
+6193|N1|n|新人【しんじん】|newcomer; new figure; new member; recruit; rookie; modern humans (from Cro-Magnon man onwards); Homo sapiens
+6194|N1|n|新入生【しんにゅうせい】|new student; freshman; first-year student
+6195|N1|adj|新婚【しんこん】|newly-wed; newly married
+6196|N1|n|新築【しんちく】|new building; new construction
+6197|N1|adj|新興【しんこう】|rising; developing; emergent; burgeoning; new
+6198|N1|n|方式【ほうしき】|form; method; system; formula
+6199|N1|n|方策【ほうさく】|plan; policy
+6200|N1|x|於いて【おいて】|at (a time or place); in; on; in (a situation, matter, etc.); on (a point); when it comes to; regarding…
+6201|N1|v|施す【ほどこす】|to give (time, money, goods); to donate; to do; to perform; to conduct; to apply (processing, makeup, etc.)…
+6202|N1|n|施行【しこう】|putting in force (a law); putting into operation; putting into effect; enforcement…
+6203|N1|n|施設【しせつ】|facility; facilities; institution; establishment; home (for the elderly, orphans, etc.)
+6204|N1|n|旅券【りょけん】|passport
+6205|N1|n|旅客【りょかく】|passenger; traveller; traveler; tourist
+6206|N1|adj|既婚【きこん】|married
+6207|N1|n|日の丸【ひのまる】|red or gold circle representing the Sun; national flag of Japan; Japanese flag; Hinomaru; Japan…
+6208|N1|n|日取り【ひどり】|fixed date; appointed day
+6209|N1|n|日向【ひなた】|sunny place; in the sun
+6210|N1|adv|日夜【にちや】|day and night; around the clock; always; constantly
+6211|N1|n|日当【にっとう】|daily allowance; daily wages
+6212|N1|n|日焼け【ひやけ】|sunburn; suntan; tan; becoming discolored from the sun (e.g. of paper); yellowing…
+6213|N1|adv|日頃【ひごろ】|usually; habitually; always; for a long time
+6214|N1|n|旦那【だんな】|master (of a house, shop, etc.); husband; sir; boss; master; governor…
+6215|N1|n|旧事【きゅうじ】|past events; bygones
+6216|N1|n|旧知【きゅうち】|old friend; old acquaintance
+6217|N1|v|早める【はやめる】|to bring forward (e.g. by 3 hours); to advance; to hasten (e.g. one's death); to expedite; to precipitate…
+6218|N1|adj|早急【そうきゅう】|immediate; prompt; quick; rapid; urgent
+6219|N1|n|昆虫【こんちゅう】|insect; bug
+6220|N1|n|昇進【しょうしん】|promotion; advancement; rising in rank
+6221|N1|v|明かす【あかす】|to pass (the night); to spend; to reveal; to divulge; to disclose; to expose; to prove; to verify
+6222|N1|adj|明くる【あくる】|next (day, morning, etc.); following
+6223|N1|adj|明朗【めいろう】|cheerful; bright; clear; clean; honest; fair
+6224|N1|adj|明白【めいはく】|obvious; clear; plain; evident; apparent
+6225|N1|adj|明瞭【めいりょう】|clear; plain; distinct; obvious; evident
+6226|N1|adj|易い【やすい】|easy; likely to ...; have a tendency to ...; easy to ...
+6227|N1|n|星座【せいざ】|constellation; astrological sign; star sign; zodiac sign
+6228|N1|v|映える【はえる】|to shine; to glow; to look attractive; to look nice; to be set off (by)
+6229|N1|n|映像【えいぞう】|image (on a screen); picture (e.g. on a TV); video; film; footage; reflection; image (in one's mind)…
+6230|N1|n|映写【えいしゃ】|projection
+6231|N1|n|是正【ぜせい】|correction; revision; redressing; rectifying
+6232|N1|n|昼飯【ひるめし】|lunch; midday meal
+6233|N1|n|時刻表【じこくひょう】|timetable; schedule
+6234|N1|n|時差【じさ】|time difference
+6235|N1|adv|時折【ときおり】|sometimes; at intervals; occasionally; on occasion; from time to time
+6236|N1|adj|普遍【ふへん】|universal; general; ubiquitous; omnipresent
+6237|N1|n|晴天【せいてん】|fine weather (i.e. little or no clouds); fair weather; clear weather; clear sky; fair skies
+6238|N1|n|暗殺【あんさつ】|assassination
+6239|N1|n|暗示【あんじ】|hint; suggestion; clue; implication; suggestion
+6240|N1|n|暗算【あんざん】|mental arithmetic
+6241|N1|n|暦【こよみ】|calendar; almanac
+6242|N1|n|暴力【ぼうりょく】|violence; mayhem
+6243|N1|n|暴動【ぼうどう】|insurrection; riot; uprising; rebellion; revolt
+6244|N1|n|暴露【ばくろ】|disclosure; exposure; revelation
+6245|N1|n|暴風【ぼうふう】|storm; windstorm; gale
+6246|N1|n|曲【きょく】|composition; piece of music; song; track (on a record); tune; melody; air; enjoyment; fun; interest; pleasure
+6247|N1|v|書き取る【かきとる】|to write down (what someone says); to take down dictation; to take notes (e.g. of a lecture)…
+6248|N1|n|書評【しょひょう】|book review
+6249|N1|n|最善【さいぜん】|the very best; utmost
+6250|N1|adv|最早【もはや】|already; now; no longer; not any more
+6251|N1|n|月並み【つきなみ】|every month; trite; commonplace; conventional; hackneyed
+6252|N1|n|月謝【げっしゃ】|monthly tuition fee
+6253|N1|n|月賦【げっぷ】|monthly installment (instalment); monthly payment
+6254|N1|v|有する【ゆうする】|to have; to possess; to own; to be endowed with
+6255|N1|adj|有りのまま【ありのまま】|as it is; plain (truth); bare; undisguised; unvarnished
+6256|N1|adj|有力【ゆうりょく】|influential; prominent; leading; strong; powerful; likely; plausible; promising
+6257|N1|adj|有望【ゆうぼう】|promising; hopeful; full of promise
+6258|N1|n|有様【ありさま】|state; condition; circumstances; sight; spectacle; the way things should be; ideal state; truth
+6259|N1|n|有機【ゆうき】|organic
+6260|N1|adj|有益【ゆうえき】|beneficial; profitable; useful; helpful; instructive
+6261|N1|n|朗読【ろうどく】|reading aloud; recitation
+6262|N1|adj|望ましい【のぞましい】|desirable; hoped for; preferable; advisable
+6263|N1|n|朝寝坊【あさねぼう】|sleeping late in the morning; sleeping in; lie-in; oversleeping; late riser…
+6264|N1|n|期【き】|period; time; opportunity; chance; occasion; age; term (e.g. in office); session (e.g. of parliament)…
+6265|N1|n|期日【きじつ】|fixed date; appointed date; set date; deadline; due date
+6266|N1|n|期末【きまつ】|end of term
+6267|N1|n|未【ひつじ】|the Sheep (eighth sign of the Chinese zodiac); the Ram; the Goat…
+6268|N1|adj|未婚【みこん】|unmarried; not yet married
+6269|N1|adj|未定【みてい】|not yet fixed; undecided; pending; TBD
+6270|N1|adj|未熟【みじゅく】|unripe; green; immature; immature; inexperienced; unskilled; green
+6271|N1|adj|未知【みち】|not yet known; unknown; strange
+6272|N1|n|未練【みれん】|lingering attachment; lingering affection; regret; reluctance; ruefulness
+6273|N1|adj|未開【みかい】|uncivilized; uncivilised; primitive; savage; undeveloped (land); unexplored (territory, field, etc.)…
+6274|N1|n|末期【まつご】|hour of death; one's last moments; end of one's life
+6275|N1|adj|本の【ほんの】|mere; only; just; slight
+6276|N1|n|本体【ほんたい】|substance; true form; true character; main part; main unit; body (of a machine)…
+6277|N1|n|本名【ほんみょう】|real name
+6278|N1|n|本場【ほんば】|home (of something); place famous for its ...; center (e.g. of manufacture); best place (for)…
+6279|N1|n|本文【ほんぶん】|text (of a book, document, etc.); body (of a letter); this passage; this sentence
+6280|N1|n|本格【ほんかく】|original method; original procedure; genuine way (of doing something)
+6281|N1|n|本気【ほんき】|seriousness; earnestness; truth; sanctity
+6282|N1|n|本能【ほんのう】|instinct
+6283|N1|n|本質【ほんしつ】|essence; true nature; substance; reality
+6284|N1|n|本音【ほんね】|real intention; motive; true opinion; what one really thinks
+6285|N1|n|本館【ほんかん】|main building (as opposed to an annex, outbuilding, etc.); this library; this museum; this theatre; this hall…
+6286|N1|v|朽ちる【くちる】|to rot; to decay; to die in obscurity; to be forgotten with time
+6287|N1|n|杖【つえ】|cane; walking stick; staff; wand
+6288|N1|x|つかの間【つかのま】|moment; brief space of time
+6289|N1|n|束縛【そくばく】|restraint; restriction; fetters; yoke; shackles; binding; confinement with rope
+6290|N1|n|条約【じょうやく】|treaty; pact; convention; agreement
+6291|N1|n|来場【らいじょう】|attendance
+6292|N1|n|杯【さかずき】|sake cup; cup for alcoholic beverages
+6293|N1|n|林業【りんぎょう】|forestry
+6294|N1|n|枚【まい】|counter for thin, flat objects (e.g. sheets of paper, plates, coins); counter for portions of gyōza or soba…
+6295|N1|v|果たす【はたす】|to accomplish; to achieve; to carry out; to fulfill; to fulfil; to do ... completely; to do ... entirely
+6296|N1|n|果て【はて】|end; extremity; limit; result; outcome; upshot; consequence
+6297|N1|v|果てる【はてる】|to end; to be finished; to be exhausted; to die; to perish; to do utterly; to do completely
+6298|N1|adj|儚い【はかない】|fleeting; transient; short-lived; momentary; ephemeral; empty (dream, etc.); mere (hope); faint (possibility)
+6299|N1|n|枠【わく】|frame; framework; border; box; limit; restriction; quota; category; bracket; class…

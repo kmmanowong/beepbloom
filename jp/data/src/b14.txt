@@ -1,0 +1,300 @@
+4200|N2|v|突き当たる【つきあたる】|to run into; to collide with; to crash into; to bump against; to come to the end of (a street)…
+4201|N2|v|突く【つく】|to prick; to stab; to poke; to prod; to push; to thrust; to nudge; to use (a cane); to prop oneself up with…
+4202|N2|v|突っ込む【つっこむ】|to thrust (something) into (something); to cram; to stuff; to shove; to plunge into; to charge into…
+4203|N2|n|窓口【まどぐち】|counter; window; teller window; ticket window; contact person; point of contact
+4204|N2|v|立ち止まる【たちどまる】|to stop (in one's tracks); to come to a stop; to halt; to pause; to stand still
+4205|N2|n|童話【どうわ】|children's story; fairy tale
+4206|N2|n|競馬【けいば】|horse racing
+4207|N2|n|竹【たけ】|bamboo (any grass of subfamily Bambusoideae); middle (of a three-tier ranking system)
+4208|N2|n|符号【ふごう】|sign; mark; symbol; code; sign (e.g. positive, negative)
+4209|N2|n|筆者【ひっしゃ】|writer; author
+4210|N2|n|筆記【ひっき】|(taking) notes; copying
+4211|N2|n|等分【とうぶん】|division into equal parts; equal parts
+4212|N2|n|箒【ほうき】|broom
+4213|N2|n|算数【さんすう】|arithmetic; calculation
+4214|N2|n|算盤【そろばん】|abacus; soroban; calculation (esp. of profit and loss); reckoning
+4215|N2|n|箸【はし】|chopsticks
+4216|N2|n|粒【つぶ】|grain; bead; drop; counter for small round objects including grains, seeds, pills, drops
+4217|N2|adj|粗い【あらい】|coarse; rough
+4218|N2|n|糊【のり】|paste; glue; clothing starch
+4219|N2|n|系統【けいとう】|system; lineage; ancestry; family line; group (e.g. of colors) (colours); family (e.g. of languages); party…
+4220|N2|n|紅葉【こうよう】|leaves turning red (in autumn); red leaves; autumn colours; fall colors
+4221|N2|n|純情【じゅんじょう】|pure heart; naivete; innocence
+4222|N2|adj|純粋【じゅんすい】|pure; true; genuine; unmixed
+4223|N2|n|紙くず【かみくず】|wastepaper; scrap of paper; paper scraps
+4224|N2|n|紙幣【しへい】|paper money; note; bill
+4225|N2|n|素人【しろうと】|amateur; layman; ordinary person; novice; respectable woman (i.e. not a prostitute, hostess, geisha)…
+4226|N2|adj|素直【すなお】|obedient; meek; docile; unaffected; honest; frank; upfront (about one's feelings); straight (e.g. hair)…
+4227|N2|n|素質【そしつ】|makings (of); aptitude; talent; qualities; nature; character; temperament
+4228|N2|n|索引【さくいん】|index (in a book)
+4229|N2|n|紫【むらさき】|purple; violet; purple gromwell (Lithospermum erythrorhizon); red gromwell; red-root gromwell; soy sauce
+4230|N2|n|紺【こん】|navy blue; deep blue
+4231|N2|n|終了【しゅうりょう】|end; close; termination
+4232|N2|n|終点【しゅうてん】|terminus; last stop (e.g. train)
+4233|N2|v|組み立てる【くみたてる】|to assemble; to put together; to set up; to construct; to build; to form (words, sentences, etc.)
+4234|N2|n|組み合わせ【くみあわせ】|combination; assortment; set; matching (in a contest); pairing; combination
+4235|N2|n|経度【けいど】|longitude
+4236|N2|v|絞る【しぼる】|to wring (towel, rag); to squeeze; to squeeze (fruit to extract juice); to press; to extract; to milk…
+4237|N2|n|給与【きゅうよ】|pay; salary; wages; allowance; grant; supply; providing with
+4238|N2|n|統一【とういつ】|unity; consolidation; uniformity; unification; compatible
+4239|N2|n|統計【とうけい】|statistics
+4240|N2|x|絵の具【えのぐ】|paint; coloring materials; colors; colours
+4241|N2|adv|絶えず【たえず】|constantly; always; continually; steadily
+4242|N2|n|継続【けいぞく】|continuation; continuance; going on
+4243|N2|adv|続々【ぞくぞく】|successively; one after another
+4244|N2|n|綱【つな】|rope; cord; line; grand champion's braided belt
+4245|N2|n|総理大臣【そうりだいじん】|prime minister (as the head of a cabinet government); premier
+4246|N2|n|線路【せんろ】|railway track; railway line; railroad; railway; track
+4247|N2|v|締め切る【しめきる】|to close up; to shut up (e.g. behind doors); to cut off (e.g. because a deadline has expired)…
+4248|N2|n|締め切り【しめきり】|deadline; closing; cut-off; closing (a door, window, etc.); cofferdam
+4249|N2|v|編む【あむ】|to knit; to plait; to braid; to compile (anthology, dictionary, etc.); to edit
+4250|N2|n|編み物【あみもの】|knitting; knitted material; crochet
+4251|N2|n|編集【へんしゅう】|editing; compilation
+4252|N2|n|緯度【いど】|latitude
+4253|N2|v|縛る【しばる】|to tie, to bind (with rope, string, etc.); to restrict, to restrain, to constrain (freedom, actions)…
+4254|N2|n|縞【しま】|stripe; bar; streak; (weaved) stripe pattern (of 2 or more different colors)
+4255|N2|v|縫う【ぬう】|to sew; to stitch; to weave one's way (e.g. through a crowd)
+4256|N2|v|縮む【ちぢむ】|to shrink; to contract; to diminish (in size)
+4257|N2|v|縮める【ちぢめる】|to shorten; to reduce; to condense; to shrink; to crumple (fabric); to wrinkle; to make (one's body) smaller…
+4258|N2|v|縮れる【ちぢれる】|to be wavy; to be curled; to be frizzled
+4259|N2|n|縮小【しゅくしょう】|reduction; curtailment; cut; cutback; scaling down
+4260|N2|n|繋がり【つながり】|connection; link; relationship
+4261|N2|v|繋がる【つながる】|to be tied together; to be connected to; to be linked to; to lead to; to be related to…
+4262|N2|v|繋げる【つなげる】|to connect; to tie; to fasten; to transfer (phone call)
+4263|N2|v|纏まる【まとまる】|to find resolution; to be settled; to be agreed on; to be completed; to be collected; to be assembled…
+4264|N2|v|纏める【まとめる】|to collect; to put (it all) together; to integrate; to consolidate; to unify; to summarize; to aggregate…
+4265|N2|n|缶詰【かんづめ】|canned food; tinned food; confining someone (e.g. so they can concentrate on work)…
+4266|N2|n|羊毛【ようもう】|wool
+4267|N2|n|美容【びよう】|beauty; good figure; (beautiful) appearance; (beautiful) features; beautification; beauty treatment…
+4268|N2|n|群れ【むれ】|group; crowd; flock; herd; bevy
+4269|N2|adj|羨ましい【うらやましい】|envious; jealous; enviable (position, etc.)
+4270|N2|v|羨む【うらやむ】|to envy; to be envious of; to be jealous of
+4271|N2|n|習字【しゅうじ】|penmanship; calligraphy
+4272|N2|v|耕す【たがやす】|to till; to plow; to plough; to cultivate
+4273|N2|n|耕地【こうち】|arable land; plantation; farmland; fazenda; hacienda; large estate
+4274|N2|n|職人【しょくにん】|craftsman; artisan; tradesman; worker; workman
+4275|N2|n|肌着【はだぎ】|underwear; underclothes; lingerie; chemise; singlet
+4276|N2|n|肘【ひじ】|elbow
+4277|N2|n|肯定【こうてい】|affirmation; affirmative
+4278|N2|n|育児【いくじ】|childcare; child-rearing; nursing; upbringing
+4279|N2|v|背負う【せおう】|to carry on one's back; to bear on one's back; to take on (responsibility, burden, debt); to shoulder…
+4280|N2|n|胡椒【こしょう】|pepper
+4281|N2|n|能率【のうりつ】|efficiency; moment
+4282|N2|n|脂【あぶら】|fat; tallow; lard; grease
+4283|N2|n|脱線【だっせん】|derailment; digression; deviation
+4284|N2|n|腰掛け【こしかけ】|seat; bench; temporary job while looking for a better job or until one marries
+4285|N2|v|腰掛ける【こしかける】|to sit (down)
+4286|N2|v|膨らます【ふくらます】|to swell; to expand; to inflate; to bulge
+4287|N2|v|膨らむ【ふくらむ】|to expand; to swell (out); to get big; to become inflated
+4288|N2|adj|膨大【ぼうだい】|huge; vast; enormous; colossal; extensive; swelling; expansion
+4289|N2|adj|臨時【りんじ】|temporary; provisional; interim; special; extraordinary; extra
+4290|N2|n|自治【じち】|self-government; autonomy; local (governmental) autonomy
+4291|N2|n|自然科学【しぜんかがく】|natural science
+4292|N2|n|自習【じしゅう】|self-study; teaching oneself; studying by oneself (at school) while the teacher is absent
+4293|N2|n|自衛【じえい】|self-defense; self-defence
+4294|N2|adj|至急【しきゅう】|urgent; pressing; immediate; prompt; express; urgently; promptly; at once; right away; without delay
+4295|N2|n|船便【ふなびん】|surface mail (by ship); sea mail; ferry service; steamer service
+4296|N2|n|艶【つや】|gloss; luster; lustre; shine; sheen; mellowness (of a voice); youthfulness (e.g. of skin); interest; appeal…
+4297|N2|n|芯【しん】|wick; marrow; staple (for stapler); (pencil) lead; stuffing; core; heart; centre; center…
+4298|N2|n|花嫁【はなよめ】|bride
+4299|N2|n|花火【はなび】|fireworks
+4300|N2|n|芸能【げいのう】|public entertainment; performing arts; accomplishments; attainments
+4301|N2|adj|若々しい【わかわかしい】|youthful; young; young-looking
+4302|N2|n|苦心【くしん】|pains; hard work; effort; trouble; labour
+4303|N2|n|苦情【くじょう】|complaint; troubles; objection; grievance
+4304|N2|n|英和【えいわ】|English-Japanese; English-Japanese dictionary
+4305|N2|n|英文【えいぶん】|English writing; English sentence; English text; English literature; English lit
+4306|N2|v|茂る【しげる】|to grow thickly; to be in full leaf; to be rampant; to luxuriate; to be luxurious
+4307|N2|n|草履【ぞうり】|zori; traditional Japanese thonged sandals
+4308|N2|adj|荒い【あらい】|rough; wild; violent; rude; coarse; immoderate; extravagant; reckless
+4309|N2|n|落し物【おとしもの】|lost property; something dropped and left behind; dropping something (without realising); losing something
+4310|N2|v|落ち着く【おちつく】|to calm down; to compose oneself; to regain presence of mind; to relax; to calm down; to settle down…
+4311|N2|n|落第【らくだい】|failure (in an examination); failing to advance (to the next year); falling short of the standard…
+4312|N2|v|著す【あらわす】|to write; to publish
+4313|N2|n|葬式【そうしき】|funeral
+4314|N2|v|蒔く【まく】|to sow; to plant; to seed; to sow (the seeds of; e.g. conflict)…
+4315|N2|adj|蒸し暑い【むしあつい】|humid; sultry
+4316|N2|v|蒸かす【ふかす】|to steam (food)
+4317|N2|n|蒸気【じょうき】|steam; vapour; vapor; steamboat; steam locomotive
+4318|N2|n|蒸発【じょうはつ】|evaporation; disappearance (of a person); vanishing without a trace
+4319|N2|v|蓄える【たくわえる】|to store; to save up; to stock up on; to lay in stock; to set aside; to accumulate (e.g. knowledge)…
+4320|N2|n|蓋【ふた】|cover; lid; cap
+4321|N2|v|薄める【うすめる】|to dilute; to water down
+4322|N2|adj|薄暗い【うすぐらい】|dim; gloomy
+4323|N2|n|薬品【やくひん】|medicine; chemicals
+4324|N2|n|薬局【やっきょく】|pharmacy; drugstore; chemist's (shop); hospital pharmacy; dispensary
+4325|N2|n|薬指【くすりゆび】|ring finger; third finger; fourth finger (esp. in piano-playing); fourth toe
+4326|N2|n|薬缶【やかん】|kettle; bald head
+4327|N2|v|蘇る【よみがえる】|to be resurrected; to be resuscitated; to be rehabilitated; to be revived; to be refreshed…
+4328|N2|adj|二次【にじ】|second; secondary; quadratic (function, equation, etc.); second-order…
+4329|N2|n|蚊【か】|mosquito
+4330|N2|n|蛇口【じゃぐち】|faucet; tap
+4331|N2|n|蛍光灯【けいこうとう】|fluorescent lamp; fluorescent light; person who is slow to react; someone slow on the uptake
+4332|N2|n|蝋燭【ろうそく】|candle
+4333|N2|n|血圧【けつあつ】|blood pressure
+4334|N2|n|血液【けつえき】|blood
+4335|N2|n|行事【ぎょうじ】|event; function
+4336|N2|n|行列【ぎょうれつ】|line; queue; procession; parade; matrix
+4337|N2|n|街角【まちかど】|street corner
+4338|N2|n|衣食住【いしょくじゅう】|food, clothing and shelter; necessities of life
+4339|N2|n|表紙【ひょうし】|cover (of a book, magazine, etc.); binding; to appear on the cover of a magazine
+4340|N2|n|裁縫【さいほう】|sewing; needlework
+4341|N2|v|裂く【さく】|to tear; to rip up; to cut up; to cleave; to cut open (esp. the abdomen)…
+4342|N2|n|裏口【うらぐち】|backdoor; rear entrance; rear exit; unauthorized; illicit; illegal
+4343|N2|v|裏返す【うらがえす】|to turn inside out; to turn the other way; to turn (something) over
+4344|N2|v|補う【おぎなう】|to supplement; to make up for; to compensate for; to fill a shortage; to cover a loss or deficiency
+4345|N2|n|製作【せいさく】|manufacture; production; production (of a film, play, TV show, etc.)
+4346|N2|n|複写【ふくしゃ】|copying; duplication; reproduction; copy
+4347|N2|adj|複数【ふくすう】|plural; multiple; plural (number)
+4348|N2|n|襖【ふすま】|fusuma; Japanese sliding screen
+4349|N2|n|西暦【せいれき】|Common Era; CE; Christian Era; anno domini; AD; Western (Gregorian) calendar
+4350|N2|n|要旨【ようし】|(main) point; gist; key points; essentials; substance
+4351|N2|n|要領【ようりょう】|point; gist; essentials; tenets; outline; knack; trick; the ropes
+4352|N2|v|見下ろす【みおろす】|to overlook; to command a view of; to look down on; to despise; to look down on
+4353|N2|n|見出し【みだし】|heading; headline; title; caption; index; headword
+4354|N2|n|見学【けんがく】|inspection; study by observation; field trip; tour; review; sitting out (e.g. PE class)
+4355|N2|v|見慣れる【みなれる】|to get used to seeing; to become accustomed to seeing; to be familiar with
+4356|N2|n|見かけ【みかけ】|outward appearance; apparent
+4357|N2|n|見本【みほん】|sample; specimen; pattern; model; example
+4358|N2|v|見直す【みなおす】|to look at again; to re-examine (policy, estimate, plan, etc.); to review; to get a better opinion of…
+4359|N2|v|見舞う【みまう】|to visit and comfort or console; to go to see (e.g. someone in hospital)…
+4360|N2|v|見送る【みおくる】|to see (someone) off; to escort; to watch (someone or something) go out of sight; to follow with one's eyes…
+4361|N2|n|規律【きりつ】|order; observance; discipline; rules; law; regulations
+4362|N2|v|覗く【のぞく】|to peek (through a keyhole, gap, etc.); to look down into (a ravine, etc.)…
+4363|N2|n|親指【おやゆび】|thumb; big toe
+4364|N2|n|親類【しんるい】|relative; relation; kin
+4365|N2|n|観念【かんねん】|idea; notion; concept; conception; sense (e.g. of duty); resignation (to one's fate); acceptance…
+4366|N2|n|観測【かんそく】|observation; survey; measurement; opinion; prediction; thinking
+4367|N2|n|角度【かくど】|angle
+4368|N2|n|解放【かいほう】|release; unleashing; liberation; emancipation; setting free; deallocation (of computer memory)
+4369|N2|n|解散【かいさん】|breaking up (a meeting, gathering, etc.); dispersal (e.g. of a crowd)…
+4370|N2|n|解答【かいとう】|answer; solution
+4371|N2|n|解説【かいせつ】|explanation; commentary; exposition; elucidation
+4372|N2|v|言いつける【いいつける】|to tell (to do); to order; to direct; to instruct; to tell (on someone); to report; to snitch; to often say…
+4373|N2|v|言い出す【いいだす】|to begin to say; to start talking; to broach (a matter); to bring up; to come out with…
+4374|N2|n|言葉遣い【ことばづかい】|speech; expression; wording; language
+4375|N2|v|討つ【うつ】|to attack and defeat (an enemy); to slay; to strike down; to avenge (a murder, wrong, etc.); to take revenge…
+4376|N2|n|記号【きごう】|sign; symbol; mark
+4377|N2|v|訳す【やくす】|to translate; to interpret
+4378|N2|v|診る【みる】|to examine (medically); to have a look at; to check (a patient's pulse)
+4379|N2|n|診断【しんだん】|diagnosis; medical examination
+4380|N2|n|評論【ひょうろん】|criticism; critique
+4381|N2|v|詫びる【わびる】|to apologize; to apologise; to make an apology
+4382|N2|v|詰まる【つまる】|to be blocked; to be clogged; to be stopped up; to be packed; to be full; to be crowded…
+4383|N2|v|話しかける【はなしかける】|to address (someone); to accost a person; to talk (to someone); to begin to talk; to start a conversation
+4384|N2|adj|話し中【はなしちゅう】|busy (phone); in talks; discussion underway
+4385|N2|n|話し合い【はなしあい】|discussion; talk; tête-à-tête; conference
+4386|N2|v|誓う【ちかう】|to swear; to vow; to take an oath; to pledge
+4387|N2|n|課程【かてい】|course; curriculum
+4388|N2|n|課税【かぜい】|taxation
+4389|N2|n|調味料【ちょうみりょう】|seasoning; flavoring; flavouring; condiment
+4390|N2|n|調整【ちょうせい】|adjustment; regulation; coordination; reconciliation; tuning
+4391|N2|n|調節【ちょうせつ】|regulation; adjustment; control
+4392|N2|v|乞う【こう】|to beg; to ask; to request; to invite; to pray; to wish
+4393|N2|v|論ずる【ろんずる】|to discuss; to talk about; to deal with (a topic); to argue; to dispute; to take into consideration…
+4394|N2|n|謎々【なぞなぞ】|riddle; puzzle; enigma
+4395|N2|adj|謙虚【けんきょ】|modest; humble
+4396|N2|n|謙遜【けんそん】|modesty; humility; being humble
+4397|N2|n|講師【こうし】|speaker; lecturer; lecturer (at a university or college); instructor; part-time teacher…
+4398|N2|n|警備【けいび】|defense; defence; guard; policing; security
+4399|N2|n|貝【かい】|shellfish; seashell; shell
+4400|N2|n|貨物【かもつ】|cargo; freight; money or assets
+4401|N2|n|貯蔵【ちょぞう】|storage; preservation
+4402|N2|n|貸出【かしだし】|lending; loaning
+4403|N2|n|貸家【かしや】|house for rent
+4404|N2|n|貸間【かしま】|room to let; room for rent
+4405|N2|n|資料【しりょう】|material; materials; data; information; documents
+4406|N2|n|賞品【しょうひん】|prize; trophy
+4407|N2|n|賞金【しょうきん】|prize money; monetary award; reward
+4408|N2|n|赤道【せきどう】|equator
+4409|N2|n|起床【きしょう】|rising (from one's bed); getting up; getting out of bed
+4410|N2|n|超過【ちょうか】|excess; surplus; exceeding (a limit, estimate, etc.); going over
+4411|N2|v|足る【たる】|to be sufficient; to be enough; to be worth doing; to be worthy of; to deserve; to do (the job); to serve…
+4412|N2|n|足袋【たび】|tabi; traditional split-toe socks
+4413|N2|n|足跡【あしあと】|footprints; record of page visitors (e.g. in social networking sites)
+4414|N2|v|跳ねる【はねる】|to jump; to leap; to prance; to spring up; to bound; to break up; to close; to come to an end…
+4415|N2|n|踏切【ふみきり】|railway crossing; railroad crossing; train crossing; level crossing; starting line; scratch; determination…
+4416|N2|v|蹴る【ける】|to kick; to refuse; to reject; to stamp (on the ground); to firmly press one's feet (against something)
+4417|N2|n|身分【みぶん】|(social) standing; status; position; rank; identity; birth; origin; one's circumstances; one's means
+4418|N2|n|車庫【しゃこ】|garage; carport; depot (for trains, buses, etc.); shed; carbarn
+4419|N2|n|車掌【しゃしょう】|(train) conductor
+4420|N2|n|車輪【しゃりん】|(vehicle) wheel
+4421|N2|v|転がす【ころがす】|to roll; to wheel; to trundle; to drive (a car); to turn over; to tip over; to throw down; to leave…
+4422|N2|v|転がる【ころがる】|to roll; to tumble; to fall over; to roll over; to lie down; to be scattered about; to be lying around…
+4423|N2|v|載る【のる】|to be placed on; to be set on; to be piled on; to be loaded on; to appear (in print); to be mentioned…
+4424|N2|n|輸血【ゆけつ】|blood transfusion
+4425|N2|n|輸送【ゆそう】|transport; transportation; transit; conveyance
+4426|N2|n|農村【のうそん】|agricultural community; farm village; rural
+4427|N2|n|農産物【のうさんぶつ】|agricultural produce
+4428|N2|n|農薬【のうやく】|agricultural chemical (i.e. pesticide, herbicide, fungicide, etc.); agrochemical; agrichemical
+4429|N2|adv|近々【ちかぢか】|soon; before long; shortly; in the near future; close (by); near; nearby
+4430|N2|v|近づける【ちかづける】|To bring close; to bring near; to move something closer to a target.; To allow someone to approach…
+4431|N2|v|近寄る【ちかよる】|to approach; to draw near
+4432|N2|v|迫る【せまる】|to approach; to draw near; to be imminent; to press (someone for something); to urge; to compel
+4433|N2|n|述語【じゅつご】|predicate; predicate
+4434|N2|n|迷信【めいしん】|superstition; superstitious belief
+4435|N2|v|追いかける【おいかける】|to chase; to run after; to pursue; subsequently; following that; (and) then
+4436|N2|v|追い越す【おいこす】|to pass (e.g. car); to overtake; to surpass; to outstrip; to get ahead of; to outdistance
+4437|N2|n|追加【ついか】|addition; supplement; appending; appendix
+4438|N2|v|退く【のく】|to step aside; to move out of the way; to make room; to withdraw; to retreat; to recede…
+4439|N2|v|退ける【しりぞける】|to refuse; to reject; to turn down; to dismiss; to repel; to repulse; to drive away; to beat off; to defeat…
+4440|N2|n|送り仮名【おくりがな】|kana written after a kanji to complete the full (usually kun) reading of the word; declensional kana ending
+4441|N2|n|送別【そうべつ】|farewell; send-off
+4442|N2|n|送料【そうりょう】|postage; carriage; shipping charge
+4443|N2|v|逃がす【にがす】|to set free; to let go; to release (e.g. a captured animal); to miss (e.g. a chance); to let escape; to lose
+4444|N2|adj|逆さ【さかさ】|inverted; upside down; reversed; back to front
+4445|N2|adj|逆さま【さかさま】|inverted; upside down; reversed; back to front; wrong way round
+4446|N2|v|透き通る【すきとおる】|to be transparent; to be see-through; to be clear; to be clear (of a voice or sound)
+4447|N2|adj|透明【とうめい】|transparent; clear
+4448|N2|v|這う【はう】|to crawl; to creep; to go on all fours; to slither; to wriggle; to trail (of vines, flowers, etc.); to spread…
+4449|N2|v|通りかかる【とおりかかる】|to happen to pass by
+4450|N2|n|通勤【つうきん】|commuting to work
+4451|N2|n|通帳【つうちょう】|passbook; bankbook
+4452|N2|n|通用【つうよう】|(common) use (of a language, currency, etc.); current use; circulation; currency; validity (e.g. of a ticket)…
+4453|N2|n|通知【つうち】|notice; notification; report; posting; notification (on a smartphone, PC, etc.)
+4454|N2|n|通訳【つうやく】|interpretation (i.e. oral translation); interpreter
+4455|N2|n|通貨【つうか】|currency
+4456|N2|n|通路【つうろ】|passage; pathway; roadway; avenue; aisle
+4457|N2|n|速力【そくりょく】|speed
+4458|N2|n|速達【そくたつ】|express; special delivery
+4459|N2|n|造船【ぞうせん】|shipbuilding
+4460|N2|n|連合【れんごう】|union; combination; alliance; confederation; coalition; association…
+4461|N2|v|逸れる【それる】|to turn away; to bear off; to veer away; to swerve from; to miss (e.g. a target)…
+4462|N2|n|遊園地【ゆうえんち】|amusement park
+4463|N2|n|運河【うんが】|(navigable) canal; waterway
+4464|N2|n|過剰【かじょう】|excess; surplus; superabundance; overabundance
+4465|N2|n|過半数【かはんすう】|majority
+4466|N2|n|過失【かしつ】|accident (caused by negligence); error; blunder; fault; defect
+4467|N2|n|過程【かてい】|process; course; mechanism
+4468|N2|n|道順【みちじゅん】|route; way; course; directions
+4469|N2|n|遠足【えんそく】|school trip; field trip; excursion; outing; long walk; excursion (on foot)
+4470|N2|v|遡る【さかのぼる】|to go upstream; to go up (a river); to go back (to the past or origin); to date back (to); to trace back (to)…
+4471|N2|v|会う【あう】|to meet; to see (someone); to encounter; to come across; to experience (misfortune); to be subjected to (遭う)
+4472|N2|n|郡【ぐん】|district; county; district (of 2-20 50-home neighbourhoods or townships, in the ritsuryō period)…
+4473|N2|n|部品【ぶひん】|parts; accessories; components
+4474|N2|n|部首【ぶしゅ】|radical (of a kanji character)
+4475|N2|n|郵送【ゆうそう】|mailing; posting
+4476|N2|n|都心【としん】|city centre (esp. of Tokyo); heart of a city; downtown area
+4477|N2|v|酌む【くむ】|to pour (sake); to serve; to drink (together); to consider (feelings, the situation, etc.)…
+4478|N2|v|配る【くばる】|to distribute; to hand out; to deliver; to station; to post; to place (people in positions)…
+4479|N2|n|酒場【さかば】|bar; pub; tavern
+4480|N2|n|酔っ払い【よっぱらい】|drunkard
+4481|N2|n|酢【す】|vinegar
+4482|N2|n|酸性【さんせい】|acidity; acidic
+4483|N2|adj|醜い【みにくい】|ugly; unattractive; bad-looking; unsightly; unseemly; disgraceful; shameful; dishonorable
+4484|N2|adj|重たい【おもたい】|heavy; weighty; heavy (feeling, atmosphere, etc.); serious; gloomy; depressing
+4485|N2|v|重なる【かさなる】|to be piled up; to lie on top of one another; to come one after another; to happen over and over…
+4486|N2|v|重ねる【かさねる】|to pile up; to heap up; to stack up; to put on top of another; to repeat many times over…
+4487|N2|n|重体【じゅうたい】|serious condition; critical condition
+4488|N2|n|重力【じゅうりょく】|gravity; gravitation; gravitational pull
+4489|N2|n|重役【じゅうやく】|(company) director; executive; top management; important post; role with heavy responsibilities
+4490|N2|n|重点【じゅうてん】|important point; emphasis; stress; importance; priority; iteration mark; colon (punctuation)
+4491|N2|n|重量【じゅうりょう】|weight
+4492|N2|n|金魚【きんぎょ】|goldfish (Carassius auratus)
+4493|N2|n|釘【くぎ】|nail; spike; tack; rivet; brad
+4494|N2|n|釜【かま】|iron pot; kettle
+4495|N2|n|針路【しんろ】|course; direction
+4496|N2|n|針金【はりがね】|wire
+4497|N2|v|釣り合う【つりあう】|to balance; to be in harmony; to be in equilibrium; to suit; to go well together; to be a good match
+4498|N2|adj|鈍い【にぶい】|dull; blunt (of a blade or edge); not sharp; slow; sluggish…
+4499|N2|n|鈴【すず】|bell (often globular)

@@ -1,0 +1,300 @@
+4500|N2|n|鉄橋【てっきょう】|railway bridge; iron bridge
+4501|N2|n|鉄砲【てっぽう】|gun; firearm; wooden pole that wrestlers strike in practice; puffer fish
+4502|N2|n|鉢【はち】|bowl; pot; basin; flowerpot; crown; brainpan
+4503|N2|n|鉱物【こうぶつ】|mineral
+4504|N2|n|銅【どう】|copper (Cu); bronze (medal)
+4505|N2|adv|銘々【めいめい】|each; individual
+4506|N2|n|錆【さび】|rust
+4507|N2|v|錆びる【さびる】|to rust; to become rusty
+4508|N2|n|録音【ろくおん】|(audio) recording
+4509|N2|n|鐘【かね】|bell (often a large hanging bell); chime
+4510|N2|n|鑑賞【かんしょう】|appreciation (of art, music, poetry, etc.)
+4511|N2|n|長女【ちょうじょ】|eldest daughter; first-born daughter
+4512|N2|v|長引く【ながびく】|to be prolonged; to drag on; to take a long time; to persist; to linger
+4513|N2|n|長所【ちょうしょ】|strong point; merit; virtue; advantage
+4514|N2|n|長方形【ちょうほうけい】|rectangle; oblong
+4515|N2|n|長男【ちょうなん】|eldest son (may be the only son); first-born son
+4516|N2|n|長短【ちょうたん】|(relative) length; advantages and disadvantages; pluses and minuses; strong and weak points…
+4517|N2|n|閉会【へいかい】|closure (of a ceremony, event, meeting, etc.)
+4518|N2|n|開会【かいかい】|opening of a meeting
+4519|N2|n|開放【かいほう】|opening (a door, window, etc.); leaving open; opening up (e.g. to the public); allowing (public) access
+4520|N2|n|開通【かいつう】|opening (of a new road, railway, etc.); going into operation (e.g. telephone communication)…
+4521|N2|adv|間もなく【まもなく】|soon; shortly; before long; in a short time; in a little while; having no time to ...; with no time to ...
+4522|N2|n|間接【かんせつ】|indirection; indirectness
+4523|N2|n|間隔【かんかく】|space; interval; space character; whitespace
+4524|N2|n|関東【かんとう】|Kantō (region comprising Tokyo and surrounding prefectures); Kantō (eastern half of Japan…
+4525|N2|n|防止【ぼうし】|prevention; check
+4526|N2|n|防犯【ぼうはん】|prevention of crime; security (device, camera, etc.)
+4527|N2|n|付属【ふぞく】|being attached (to); being affiliated (to); belonging (to); going with; attached school; affiliated school
+4528|N2|n|限度【げんど】|limit; bounds
+4529|N2|adj|険しい【けわしい】|precipitous; rugged; inaccessible; impregnable; steep; grim; severe; stern
+4530|N2|n|日差し【ひざし】|sunlight; rays of the Sun
+4531|N2|n|随筆【ずいひつ】|essays; miscellaneous writings; literary jottings
+4532|N2|v|隔てる【へだてる】|to separate (by distance, time, etc.); to isolate; to partition; to divide; to interpose; to have between…
+4533|N2|n|隙間【すきま】|gap; opening; aperture; crevice; crack; spare moment; interval; break; unguarded moment; carelessness…
+4534|N2|n|障子【しょうじ】|shoji (paper sliding door)
+4535|N2|n|集会【しゅうかい】|meeting; assembly; gathering; congregation; convention
+4536|N2|n|集合【しゅうごう】|meeting up; gathering; assembly; set
+4537|N2|n|集金【しゅうきん】|money collection
+4538|N2|n|雑巾【ぞうきん】|house-cloth; dust cloth
+4539|N2|n|雑音【ざつおん】|noise (usu. unpleasant); interference (e.g. radio); static; noise; gossip; irresponsible criticism
+4540|N2|n|雨戸【あまど】|sliding storm shutter
+4541|N2|n|零点【れいてん】|zero (points, marks); no marks; zero (of a function); root; zero degrees (Celsius); freezing point
+4542|N2|n|電力【でんりょく】|electric power
+4543|N2|n|電柱【でんちゅう】|utility pole; power pole; telephone pole; telegraph pole
+4544|N2|n|電池【でんち】|battery; cell
+4545|N2|n|電波【でんぱ】|radio wave; reception; signal; saying strange things
+4546|N2|n|電流【でんりゅう】|electric current
+4547|N2|n|電球【でんきゅう】|light bulb
+4548|N2|n|青少年【せいしょうねん】|young people; youth; the younger generation
+4549|N2|adj|青白い【あおじろい】|pale; pallid; bluish-white
+4550|N2|v|静まる【しずまる】|to become quiet; to quiet down; to quieten down; to calm down; to die down; to subside; to abate…
+4551|N2|adj|面倒くさい【めんどくさい】|bothersome; tiresome; bother to do
+4552|N2|n|面接【めんせつ】|interview (e.g. for a job)
+4553|N2|n|面積【めんせき】|area (measurement); square measure; size (of land); floor space
+4554|N2|n|響めき【どよめき】|commotion; stir
+4555|N2|v|響く【ひびく】|to resound; to be heard far away; to reverberate; to shake; to vibrate; to come (home)…
+4556|N2|n|頂点【ちょうてん】|vertex; apex; top (e.g. of a mountain); summit; peak; top (of a profession, field, etc.); summit…
+4557|N2|n|項目【こうもく】|item; heading; category; clause; headword (in a dictionary, encyclopedia, etc.); entry
+4558|N2|adv|順々【じゅんじゅん】|in order; in turn
+4559|N2|n|順序【じゅんじょ】|order; sequence; procedure
+4560|N2|v|預かる【あずかる】|to look after; to take care of; to keep in custody; to be entrusted with; to take charge of…
+4561|N2|n|領事【りょうじ】|consul
+4562|N2|n|領収【りょうしゅう】|receipt (of money); receiving
+4563|N2|n|頭脳【ずのう】|head; brains; intellect; understanding
+4564|N2|adj|頼もしい【たのもしい】|reliable; dependable; trustworthy; reassuring; hopeful; promising
+4565|N2|n|題名【だいめい】|title; caption; heading
+4566|N2|n|顕微鏡【けんびきょう】|microscope
+4567|N2|n|風呂敷【ふろしき】|furoshiki; wrapping cloth; cloth wrapper
+4568|N2|n|風船【ふうせん】|balloon (toy or decoration); balloon (hot-air or gas)
+4569|N2|v|飛び込む【とびこむ】|to jump in (to water, etc.); to enter (a situation) impulsively
+4570|N2|n|食器【しょっき】|tableware
+4571|N2|n|食塩【しょくえん】|table salt
+4572|N2|v|飢える【うえる】|to starve; to be famished; to be hungry; to be starved of (e.g. love); to be thirsty for (e.g. knowledge)…
+4573|N2|n|飢饉【ききん】|famine; crop failure; chronic shortage (e.g. of water)
+4574|N2|adv|飽くまで【あくまで】|to the end; to the bitter end; to the last; stubbornly; persistently; after all; it must be remembered; only…
+4575|N2|n|飾り【かざり】|decoration; ornament; trimmings
+4576|N2|n|餅【もち】|mochi; small rice cake made from glutinous rice
+4577|N2|n|養分【ようぶん】|nutrient; nourishment
+4578|N2|n|香水【こうすい】|perfume; scent
+4579|N2|adj|騒々しい【そうぞうしい】|noisy; loud; boisterous; clamorous; raucous; turbulent; unsettled; restless
+4580|N2|adj|騒がしい【さわがしい】|noisy; boisterous; turbulent (era, etc.); troubled
+4581|N2|v|驚かす【おどろかす】|to surprise; to frighten; to create a stir
+4582|N2|v|高める【たかめる】|to raise; to lift; to boost; to enhance
+4583|N2|adj|高層【こうそう】|high-rise (building); multistory; multistoried; tall; high (altitude); upper (atmosphere, air current, etc.)
+4584|N2|n|高度【こうど】|altitude; height; elevation; high-degree; high-grade; advanced; sophisticated; strong
+4585|N2|adj|高等【こうとう】|high class; high grade
+4586|N2|adj|高級【こうきゅう】|high-class; high-grade; high-quality; high-end; luxury; high-ranking; high-level; senior
+4587|N2|n|髭【ひげ】|moustache; mustache; beard; whiskers; sideburns; whiskers (on a cat, etc.); feelers (on an insect, etc.)…
+4588|N2|v|鳴らす【ならす】|to ring; to sound; to chime; to beat; to snort (nose); to be popular; to be esteemed; to be reputed; to state…
+4589|N2|n|麓【ふもと】|foot (of a mountain or hill); bottom; base
+4590|N1|adj|悪どい【あくどい】|gaudy; showy; garish; loud; crooked; vicious; wicked; nasty; unscrupulous
+4591|N1|v|あざ笑う【あざわらう】|to laugh at; to ridicule; to mock; to make fun of; to sneer at
+4592|N1|adv|あっさり|easily; readily; quickly; flatly (refuse); lightly (seasoned food, applied make-up, etc.); plainly; simply
+4593|N1|adj|あべこべ|contrary; opposite; inverse; reverse; back-to-front
+4594|N1|adj|あやふや|uncertain; indefinite; vague; ambiguous; equivocal
+4595|N1|x|あら|oh!; ah!; oh no
+4596|N1|n|霰【あられ】|hail (esp. hailballs under 5 mm); graupel; dicing; small cubes…
+4597|N1|adj|いい加減【いいかげん】|irresponsible; perfunctory; careless; lukewarm; half-baked; halfhearted; vague; (already) enough…
+4598|N1|adv|いざ|now; come (now); well
+4599|N1|adv|いっそ|rather; sooner; preferably; might as well; just; on the contrary; if anything
+4600|N1|adv|嫌に【いやに】|awfully; terribly
+4601|N1|adv|うんざり|tedious; boring; being fed up with
+4602|N1|n|鱝【えい】|ray (any fish of superorder Batoidea)
+4603|N1|adj|多い【おおい】|many; numerous; a lot; large amount of; large quantity of; a lot; much; frequent; common
+4604|N1|adj|おっかない|frightening; scary; extreme; exaggerated; huge
+4605|N1|adv|オドオド|timidly; nervously; hesitantly; trembling (with fear); fearfully
+4606|N1|n|お世辞【おせじ】|flattery; compliment
+4607|N1|n|お使い【おつかい】|errand; mission; going on an errand; messenger; bearer; errand boy; errand girl; familiar spirit
+4608|N1|n|お供【おとも】|attendant; companion
+4609|N1|n|お宮【おみや】|Shinto shrine
+4610|N1|n|お手上げ【おてあげ】|being done for; giving up; being in a hopeless situation; not knowing what to do; being brought to one's knees
+4611|N1|n|お産【おさん】|(giving) birth; childbirth; delivery
+4612|N1|n|お襁褓【おむつ】|diaper; nappy
+4613|N1|adv|がっくし|feeling dejected; being crestfallen; feeling let down…
+4614|N1|adv|がっしり|firmly; solidly; sturdily; strongly; toughly
+4615|N1|adv|がっちり|solid; robust; well-built; tight; taut; shrewd; calculating; astute
+4616|N1|x|がる|to show signs of being; to feel; to think; to behave as if one were; to pretend; to act as if
+4617|N1|adv|きちっと|exactly; perfectly
+4618|N1|adv|きっかり|exactly; just; precisely; punctually; exactly on time
+4619|N1|adv|きっちり|exactly; precisely; punctually; on the dot; closely; tightly; (fitting) perfectly; properly; without fail
+4620|N1|adv|きっぱり|clearly; plainly; distinctly; decisively; flatly
+4621|N1|adv|くっきり|clearly (standing out); distinctly; sharply; boldly; in sharp relief
+4622|N1|v|くっ付ける【くっつける】|to attach; to stick together; to paste; to glue; to place together; to put side by side…
+4623|N1|adv|ぐっと|suddenly; at once; in one go; with a jerk; with a gulp; considerably; very much; a lot; firmly…
+4624|N1|x|くらい|approximately; about; around; or so; to (about) the extent that; (almost) enough that; so ... that ...…
+4625|N1|n|げっそり|to be disheartened; to be dejected; to be discouraged; to be disappointed; suddenly (losing a lot of weight)…
+4626|N1|v|拘る【こだわる】|to be particular about; to be fastidious about; to insist on; to fixate on; to be obsessed with…
+4627|N1|x|御座います【ございます】|to be; to exist; to be (doing); did; (have) done
+4628|N1|adv|颯と【さっと】|quickly (esp. actions); suddenly (esp. wind, rain, etc.)
+4629|N1|x|さん|Mr.; Mrs.; Miss; Ms.; -san; politeness marker
+4630|N1|n|梓【あずさ】|Japanese cherry birch (Betula grossa); yellow catalpa (Catalpa ovata); Japanese mallotus (Mallotus japonicus)…
+4631|N1|v|しくじる|to fail; to blunder; to mess up; to screw up; to be dismissed; to be fired
+4632|N1|adj|しぶとい|tenacious; tough; enduring; dogged; headstrong
+4633|N1|adv|しょっちゅう|always; all the time; constantly; frequently; often
+4634|N1|adv|じっくり|(slowly and) carefully; without haste; thoroughly; deliberately; closely
+4635|N1|adj|すばしっこい|quick; nimble; agile; sharp; shrewd; smart; quick-witted
+4636|N1|adv|すんなり|slim; slender; lithe; supple; smoothly; without resistance; without trouble; without difficulty…
+4637|N1|adv|ズバリ|decisively; decidedly; boldly; once and for all; unreservedly; precisely; exactly
+4638|N1|adj|ずぶ濡れ【ずぶぬれ】|dripping wet; soaked; drenched
+4639|N1|adv|ずらっと|in a line; in a row
+4640|N1|adv|ずるずる|(dragging a large or heavy item) slowly; (falling) little by little; (slipping) gradually…
+4641|N1|n|ずれ|gap; lag; slippage; difference; discrepancy; shear (e.g. shear stress)
+4642|N1|v|ずれる|to slide; to slip off; to get dislocated; to be out of alignment; to get dislodged
+4643|N1|adj|ぞんざい|rough; careless; slovenly; slipshod; rude
+4644|N1|adv|たった|Only; merely; just; no more than (emphasizing a small quantity or degree).…
+4645|N1|adj|だぶだぶ|loose (of clothing); baggy; flabby; saggy; sloshing; slopping; overflowing; plenty (of pouring a liquid)…
+4646|N1|n|だらけ|full of (e.g. mistakes); riddled with; covered all over with (blood, mud, etc.)
+4647|N1|n|ちやほや|to make a fuss over; to pamper; to spoil; to indulge; to flatter (with attention)
+4648|N1|adv|ちょくちょく|often; frequently; now and then; occasionally
+4649|N1|adv|ちらっと|at a glance; by accident
+4650|N1|adv|てっきり|surely; certainly; without doubt
+4651|N1|adv|てんで|(not) at all; completely; utterly; entirely; altogether; very; extremely
+4652|N1|adj|でかい|huge; big; gargantuan
+4653|N1|x|と|if; when; and; with; used for quoting (thoughts, speech, etc.); promoted pawn; indicates a question
+4654|N1|adj|飛んだ【とんだ】|unexpected; unlikely; strange; terrible; awful; horrible; serious; outrageous; very; extremely
+4655|N1|adv|どうにか|in some way or other; one way or another; somehow; only just; barely
+4656|N1|adv|どうやら|possibly; apparently; (seem) likely; seemingly; somehow or other; with difficulty; barely; after a fashion
+4657|N1|x|なんか|something like ...; things like ...; someone like ...; the likes of ...
+4658|N1|adv|何だかんだ【なんだかんだ】|something or other; one thing or another; this or that
+4659|N1|x|にも関わらず【にもかかわらず】|in spite of; despite; although; nonetheless; nevertheless; but; (and) yet
+4660|N1|n|ねじ回し【ねじまわし】|screwdriver
+4661|N1|v|バテる|to be exhausted; to be worn out
+4662|N1|adv|ひょっと|possibly; perhaps; perchance; unintentionally; accidentally
+4663|N1|adj|びっしょり|wet through; drenched
+4664|N1|n|ビリ|last (on the list); (at the) bottom; (in) last position; tailender
+4665|N1|adj|ふんだん|plentiful; abundant; ample; lavish
+4666|N1|adj|ぶかぶか|too large (clothing); baggy; loose-fitting; bulging; warping; parp; toot; blast
+4667|N1|adv|ぶらぶら|dangling; swaying; swinging; (walking) leisurely; aimlessly; strolling; wandering; rambling; idly; lazily…
+4668|N1|adj|ペコペコ|very hungry; starving; famished; bowing repeatedly; kowtowing; bowing and scraping; being obsequious…
+4669|N1|adv|ほっと|with a feeling of relief; with a sigh of relief; deeply (sigh)
+4670|N1|adv|ぼつぼつ|gradually; little by little; in a breezy manner; soon; before long; here and there; scattered; spots; dots…
+4671|N1|v|ぼやく|to grumble; to complain
+4672|N1|v|ぼやける|to become dim; to become blurred
+4673|N1|v|まごつく|to be flustered; to be confused; to be at a loss (usually due to being unaccustomed to something)…
+4674|N1|adv|諸に【もろに】|completely; all the way; altogether; bodily
+4675|N1|adj|ややこしい|complicated; complex; intricate; confusing; difficult
+4676|N1|v|やり遂げる【やりとげる】|to accomplish; to finish; to carry through; to follow through
+4677|N1|n|ゆとり|elbowroom; leeway; room; reserve; margin
+4678|N1|n|アクセル|accelerator (pedal); gas pedal
+4679|N1|n|アップ|rise; increase; raising; lifting; going up; upload; posting online; close-up; completion of filming…
+4680|N1|n|アプローチ|approach; method of approaching a subject or problem; making contact with someone…
+4681|N1|n|アマチュア|amateur
+4682|N1|n|アラブ|Arab; Arab countries; Arab (horse); Arabian
+4683|N1|n|亜爾加里【アルカリ】|alkali
+4684|N1|n|アルミ|aluminum; aluminium
+4685|N1|n|アワー|hour
+4686|N1|n|アンケート|questionnaire; survey; poll
+4687|N1|n|アンコール|encore
+4688|N1|n|イエス|Jesus (Christ)
+4689|N1|n|インターチェンジ|interchange; service interchange
+4690|N1|adj|インターナショナル|international
+4691|N1|n|インターホン|intercom
+4692|N1|n|インテリ|intellectual; educated person; intelligentsia
+4693|N1|n|インフォメーション|information
+4694|N1|n|インフレ|inflation
+4695|N1|n|エアメール|airmail; air mail
+4696|N1|adj|エレガント|elegant
+4697|N1|n|エンジニア|engineer
+4698|N1|n|オリエンテーション|orientation
+4699|N1|n|オレンジ|orange (fruit, colour)
+4700|N1|n|オンライン|online; on the line (of a ball; in tennis, volleyball, etc.)
+4701|N1|x|ＯＫ【オッケー】|OK; okay; fine (without); not needed; unnecessary; all right
+4702|N1|adj|オートマチック|automatic; automatic firearm; automatic transmission
+4703|N1|n|オープン|opening; start; inauguration (of a store, business, etc.); open; unrestricted; public; frank; open…
+4704|N1|n|カクテル|cocktail
+4705|N1|n|カット|cut; cutting; omission; cutting; reduction; haircut; (continuous) shot (in a film or TV show)…
+4706|N1|n|カテゴリ|category
+4707|N1|n|カムバック|comeback
+4708|N1|n|カメラマン|photographer; cameraman; camera operator; cinematographer
+4709|N1|n|カルテ|patient's chart; clinical records; record (e.g. student, equipment maintenance, etc.)
+4710|N1|n|カンニング|cheating (on an examination); cribbing
+4711|N1|n|カーペット|carpet
+4712|N1|n|ガイド|guide; tour guide; conductor; guiding; leading; guidebook; guide (on a fishing rod); guide ring
+4713|N1|n|ガイドブック|guidebook
+4714|N1|n|ガレージ|garage
+4715|N1|n|キャッチ|catch; catching; obtaining (e.g. information); receiving (e.g. radio transmission or phone call); catch…
+4716|N1|n|キャリア|career; occupation; personal history; professional experience…
+4717|N1|n|クイズ|quiz
+4718|N1|n|クラブ|nightclub; sports club; team; (golf) club; clubs (suit)
+4719|N1|n|クレーン|crane (machine)
+4720|N1|n|グラフ|graph; chart; diagram
+4721|N1|n|グレー|grey; gray
+4722|N1|n|ゲスト|guest
+4723|N1|n|コマーシャル|commercial (TV or radio advertisement); commercial
+4724|N1|n|コミュニケーション|communication; the exchange of information, ideas, or feelings between people; interpersonal interaction…
+4725|N1|n|コメント|comment
+4726|N1|n|コンタクト|contact; touch; contact lens
+4727|N1|n|コンテスト|contest
+4728|N1|n|コントラスト|contrast
+4729|N1|n|コントロール|control
+4730|N1|n|コンパス|compass (for drawing circles, etc.); pair of compasses; (mariner's) compass; length of one's stride…
+4731|N1|n|コーナー|corner; bend; turn; segment (within a radio or TV program); session; column (newspaper, etc.); area…
+4732|N1|n|サイクル|cycle
+4733|N1|n|サイズ|size
+4734|N1|v|サボる|to be truant; to slack off; to play hooky; to skip school; to cut class
+4735|N1|x|サンキュー|thank you; thanks
+4736|N1|n|サンタクロース|Santa Claus
+4737|N1|n|システム|system; organization; institution; scheme; (computer) system; architecture
+4738|N1|adj|シック|chic; stylish; smart
+4739|N1|n|シナリオ|script; screenplay; scenario
+4740|N1|n|ショック|physical shock; impact; blow; emotional shock; disturbance; trauma (from encountering something unexpected)…
+4741|N1|n|ショー|show; performance; show; exhibition; expo; fair; convention; TV show
+4742|N1|n|シート|sheet (of paper, stamps, etc.); a single uncut sheet of stamps; waterproof cover; tarpaulin…
+4743|N1|n|ジャズ|jazz
+4744|N1|n|ジャンパー|(short) jacket; blouson; windbreaker; jumper; ski jumper; jumping event athlete; jumper lead; jumper wire
+4745|N1|n|ジャンプ|jump; jumping event (skiing, track and field); jumping (to another page after clicking a hyperlink)…
+4746|N1|adj|ジャンボ|jumbo; jumbo-sized; jumbo jet
+4747|N1|n|ジャンル|genre; category; kind
+4748|N1|n|Ｇパン【ジーパン】|jeans; dungarees
+4749|N1|n|スタジオ|studio
+4750|N1|n|スチーム|steam
+4751|N1|n|ストライキ|strike (i.e. industrial action)
+4752|N1|n|ストレス|stress
+4753|N1|n|ストロボ|stroboscope; strobe lamp; stroboscopic lamp; (camera) flash
+4754|N1|n|ストロー|drinking straw; straw
+4755|N1|n|スピード|speed
+4756|N1|n|スプリング|(coil) spring; spring (season); light overcoat (worn in spring and autumn); topcoat
+4757|N1|n|スペース|space; room; space (between letters, words, etc.); space (piece of type); (outer) space
+4758|N1|n|スポーツカー|sports car
+4759|N1|n|スラックス|slacks
+4760|N1|n|セクション|section
+4761|N1|n|セックス|sex; sexual intercourse; (one's) sex; gender
+4762|N1|n|セレモニー|ceremony
+4763|N1|n|センス|sense; taste; the ability to perceive subtle nuances or qualities in things; good judgment; flair; knack
+4764|N1|n|セール|sale
+4765|N1|n|ゼリー|jello; jelly; gelatin dessert; gel; jelly
+4766|N1|n|ソックス|socks
+4767|N1|n|ソロ|solo
+4768|N1|n|ソース|sauce; Worcestershire sauce
+4769|N1|n|タイトル|title
+4770|N1|n|タイピスト|typist
+4771|N1|n|タイマー|timer; time switch; stopwatch; time keeper; self-timer; (delay) timer
+4772|N1|n|タイミング|timing
+4773|N1|n|タイム|time (for, to do); time (to finish a race, lap, etc.); time-out
+4774|N1|adj|タイムリー|timely; well-timed; clutch hit; run-scoring hit; RBI hit
+4775|N1|n|タイル|tile
+4776|N1|n|タレント|(TV or radio) entertainer; television personality; radio personality; talent; skill…
+4777|N1|n|タワー|tower
+4778|N1|n|ダウン|fall; decrease; drop; going down; knocking down; flooring; being knocked down; being floored…
+4779|N1|v|ダブる|to be duplicated; to be repeated; to overlap; to fall together (of dates, etc.); to coincide…
+4780|N1|n|ダンプ|dump; dump truck
+4781|N1|n|打【ダース】|dozen
+4782|N1|n|チェンジ|change; changing; exchange (e.g. of goods); change of sides (in baseball, American football, etc.)…
+4783|N1|n|チャイム|chime; bell (e.g. doorbell)
+4784|N1|n|チャネル|channel
+4785|N1|n|チームワーク|teamwork
+4786|N1|n|ティッシュペーパー|tissue paper; tissue; facial tissue
+4787|N1|n|テレックス|telex; teletypewriter exchange
+4788|N1|n|デコレーション|decoration
+4789|N1|n|デザイン|design; planning; conception; to design; to plan; to conceive
+4790|N1|n|デザート|dessert
+4791|N1|n|デッサン|rough sketch
+4792|N1|n|デモンストレーション|demonstration; protest; (giving a) demo; demonstration; presentation; exhibition game; exhibition match
+4793|N1|n|データ|data; facts; information; data processed by a computer
+4794|N1|n|トラブル|dispute; altercation; conflict; quarrel; malfunction; failure; breakdown; technical problem
+4795|N1|n|トランジスタ|transistor
+4796|N1|n|トーン|tone; pitch; sound quality; tone; shade; color tone
+4797|N1|adj|ドライ|dry; dry (tone, humour, etc.); unemotional; matter-of-fact; businesslike; practical; dry (of alcohol)
+4798|N1|n|ドライクリーニング|dry cleaning
+4799|N1|n|ドライバー|driver (of a vehicle); motorist; screwdriver; driver (club); (device) driver

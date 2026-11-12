@@ -1,0 +1,17 @@
+/* ---------- games: ชั้นวางตามหมวด ---------- */
+.shelves{display:grid;gap:28px}
+.shelf-h{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:12px}
+.shelf-h h3{margin:0;font:700 clamp(18px,4.4vw,22px)/1.2 var(--display);display:flex;align-items:center;gap:8px}
+.shelf-h h3 .e{font-family:var(--emoji);font-size:.9em}
+.shelf-h p{margin:2px 0 0;color:var(--text-dim);font-size:13.5px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+@media (max-width:899px){
+  .shelf{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:74%;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));scroll-padding-left:max(16px,env(safe-area-inset-left,0px));scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .shelf::-webkit-scrollbar{display:none}
+  .shelf>*{scroll-snap-align:start}
+}
+@media (min-width:600px) and (max-width:899px){.shelf{grid-auto-columns:44%}}
+.cart h4{font:700 17px/1.2 var(--display);margin:0}
+.shelf .cart p{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.dchip{font:700 11.5px var(--display);padding:3px 9px;border-radius:999px;background:#3b2c0c;color:var(--gold);white-space:nowrap}
+.dchip.done{background:#173a2f;color:#7ff0bd}

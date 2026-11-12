@@ -1,0 +1,382 @@
+<style>
+:root{--ink:#0c0817;--shelf:#171030;--shelf2:#1f1640;--line:#382b62;--fg:#f8f4ff;--muted:#c9bfe8;--dim:#a194cc;--coin:#ffd23f;--ok:#3ee0a1;--bad:#ff8ca8;--sky:#86e3ff;--vio:#b47cff;--pink:#ff86cf;
+  --grad:linear-gradient(120deg,#86e3ff 0%,#b47cff 48%,#ff86cf 100%);
+  --display:"Fredoka","Mitr","Leelawadee UI","Thonburi",system-ui,sans-serif;--body:"Anuphan","Sarabun","Leelawadee UI","Thonburi",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55;background-image:radial-gradient(800px 460px at 10% -10%,rgba(180,124,255,.18),transparent 70%);background-repeat:no-repeat;min-height:100vh}
+a{color:var(--coin)}
+:focus-visible{outline:2px solid var(--coin);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.top{position:sticky;top:0;z-index:20;background:rgba(12,8,23,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:60px;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 20px var(--display)}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand span{background:linear-gradient(120deg,#c48cff,#ff86cf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{font:600 12px var(--display);color:var(--ink);background:var(--coin);border-radius:999px;padding:2px 8px;margin-left:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0 18px;border-radius:999px;font:600 15px var(--display);background:var(--grad);color:#1b0b35;border:0;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.ghost{background:var(--shelf);color:var(--fg);border:1px solid var(--line)}
+.btn.danger{background:#5a1630;color:#ffd6e0;border:1px solid #8a2f4e}
+.btn.sm{min-height:34px;padding:0 12px;font-size:13.5px}
+.btn:disabled{opacity:.5;cursor:default}
+.card{background:var(--shelf);border:1px solid var(--line);border-radius:16px;padding:16px}
+h1{font:700 26px/1.2 var(--display);margin:24px 0 4px}
+h2{font:700 18px/1.3 var(--display);margin:0 0 10px}
+h3{font:600 15px/1.3 var(--display);margin:0 0 8px;color:var(--muted)}
+p{margin:0}
+.mut{color:var(--dim);font-size:13.5px}
+.msg{min-height:20px;font-size:14px;color:var(--bad)}
+.msg.ok{color:var(--ok)}
+/* login */
+.login{max-width:400px;margin:64px auto 0;display:grid;gap:14px}
+.login h1{margin:0;text-align:center}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+input[type=text],input[type=password],input[type=date],input[type=search],input[type=url],select,textarea{width:100%;min-height:44px;padding:9px 12px;border-radius:12px;background:#0b0e22;border:1.5px solid var(--line);color:var(--fg);font:500 15px var(--body)}
+textarea{min-height:70px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--vio);outline:none}
+/* tabs */
+.tabs{display:flex;gap:4px;padding:4px;margin:18px 0 16px;border-radius:999px;background:var(--shelf);border:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs button{all:unset;cursor:pointer;flex:1 0 auto;text-align:center;min-height:40px;padding:0 16px;border-radius:999px;font:600 14.5px var(--display);color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--fg);color:var(--ink)}
+.tabs button:focus-visible{outline:2px solid var(--coin)}
+/* grid */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{background:var(--shelf);border:1px solid var(--line);border-radius:16px;padding:14px}
+.stat b{display:block;font:700 28px/1.1 var(--display);color:var(--coin);font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:13px}
+.stat i{display:block;font-style:normal;color:var(--dim);font-size:12px;margin-top:2px}
+.grid2{display:grid;gap:12px;margin-top:12px}
+@media (min-width:900px){.grid2{grid-template-columns:1fr 1fr}}
+.sec{margin-top:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>label{flex:1 1 180px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+th{font:600 13px var(--display);color:var(--muted);background:var(--shelf2);position:sticky;top:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.wrap-t{white-space:normal;min-width:220px;overflow-wrap:anywhere}
+tr:last-child td{border-bottom:0}
+tr.sel td{background:rgba(255,140,168,.12)}
+.chip{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--shelf2);border:1px solid var(--line);color:var(--muted)}
+.chip.on{background:rgba(62,224,161,.15);border-color:rgba(62,224,161,.5);color:var(--ok)}
+.chip.warn{background:rgba(255,210,63,.12);border-color:rgba(255,210,63,.45);color:#ffe39a}
+.chip.off{background:rgba(255,140,168,.12);border-color:rgba(255,140,168,.45);color:var(--bad)}
+/* toggle */
+.tg{display:flex;align-items:center;gap:10px;cursor:pointer;color:var(--fg);font-weight:600}
+.tg input{appearance:none;-webkit-appearance:none;width:46px;height:26px;border-radius:999px;background:#2b2450;border:1px solid var(--line);position:relative;cursor:pointer;flex:none;margin:0}
+.tg input::after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:var(--dim);transition:transform .15s}
+.tg input:checked{background:#1f6b52;border-color:var(--ok)}
+.tg input:checked::after{transform:translateX(20px);background:#fff}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.games label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;background:var(--shelf2);border:1px solid var(--line);color:var(--fg)}
+.games label small{color:var(--dim);display:block;font-size:12px}
+/* แดชบอร์ด */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.link{all:unset;cursor:pointer;color:var(--coin);text-decoration:underline;text-underline-offset:2px}.link:focus-visible{outline:2px solid var(--coin)}
+.dbar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px}.dbar #d-when{margin-right:auto}
+.tg.sm{font-weight:500;font-size:13.5px;color:var(--muted)}.tg.sm input{width:38px;height:22px}.tg.sm input::after{width:16px;height:16px}.tg.sm input:checked::after{transform:translateX(16px)}
+.dh{margin:22px 0 10px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.dh small{font:500 13px var(--body)}
+.errbox{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:12px;background:rgba(255,140,168,.12);border:1px solid rgba(255,140,168,.45);color:var(--bad);margin-bottom:10px}
+.alerts{display:grid;gap:8px}.alerts:empty{display:none}
+.alert{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;font-size:14px;background:rgba(255,210,63,.1);border:1px solid rgba(255,210,63,.45);color:#ffe39a}
+.alert.bad{background:rgba(255,140,168,.12);border-color:rgba(255,140,168,.5);color:#ffd0dc}.alert.ok{background:rgba(62,224,161,.1);border-color:rgba(62,224,161,.45);color:#b9f5dc}
+.alert .grow{flex:1;min-width:0}
+#d-stats{grid-template-columns:repeat(2,minmax(0,1fr))}@media (min-width:700px){#d-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:420px){#d-stats{grid-template-columns:1fr 1fr}#d-stats .stat b{font-size:24px}}
+.stat{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:2px;min-height:118px}
+.stat .dl{font:600 12.5px var(--display);color:var(--dim)}.stat .dl.up{color:var(--ok)}.stat .dl.dn{color:var(--bad)}
+.stat svg{display:block;width:100%;height:28px;margin-top:auto}
+.stat.sk b,.stat.sk small,.stat.sk i{color:transparent!important;background:linear-gradient(90deg,var(--shelf2),#2a2050,var(--shelf2));background-size:200% 100%;border-radius:6px;animation:sk 1.2s linear infinite}
+@keyframes sk{to{background-position:-200% 0}}@media (prefers-reduced-motion:reduce){.stat.sk b,.stat.sk small,.stat.sk i{animation:none}}
+.seg{display:flex;flex-wrap:wrap;gap:4px}.seg button{all:unset;cursor:pointer;padding:5px 12px;border-radius:999px;font:600 13px var(--display);color:var(--muted);background:var(--shelf2);border:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--ink)}.seg button:focus-visible{outline:2px solid var(--coin)}
+.chart .gl{stroke:var(--line);stroke-dasharray:3 4}
+.ev td.h{text-align:center;font-variant-numeric:tabular-nums}
+.ev th:first-child,.ev td:first-child{position:sticky;left:0;z-index:1;background:var(--shelf)}
+.ev thead th:first-child{z-index:2;background:var(--shelf2)}
+.ev tr.sub th{padding-left:26px;font-weight:500;color:var(--muted);font-size:13px}
+.ev tr.grp th button{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:center}.ev tr.grp th button:focus-visible{outline:2px solid var(--coin)}
+.ev tr.grp th button i{font-style:normal;color:var(--dim);transition:transform .15s;display:inline-block}.ev tr.grp[aria-expanded="true"] th button i{transform:rotate(90deg)}
+.ev tr.tot th,.ev tr.tot td{font-weight:700;border-top:2px solid var(--line)}
+.ev td.t{text-align:center;font-weight:700}
+.ev small{color:var(--dim)}
+.secnote{font-size:12.5px;color:var(--dim);margin-top:6px}
+@media (max-width:560px){#who{display:none!important}.brand{font-size:17px}.brand img{width:28px;height:28px}.top .wrap{gap:8px}}
+/* ป๊อปอัป: รูป/ลิงก์ตามภาษา */
+.poplang{display:grid;gap:10px}@media (min-width:860px){.poplang{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.poplang fieldset{margin:0;padding:10px 12px 12px;border:1px solid var(--line);border-radius:12px;display:grid;gap:8px;min-width:0}
+.poplang legend{padding:0 6px;font:600 14px var(--display);color:var(--fg)}
+.pvrow{display:grid;gap:14px}@media (min-width:760px){.pvrow{grid-template-columns:1fr 1fr}}.pvrow>div{display:grid;gap:6px;align-content:start}
+.pvlink{overflow-wrap:anywhere}
+.upl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.upl .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#0b0e22}.upl small{flex:1 1 120px;min-width:0;overflow-wrap:anywhere}
+.ok-t{color:var(--ok)!important}.upl.drop{outline:2px dashed var(--vio);outline-offset:4px;border-radius:10px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.gal figure{margin:0;padding:8px;border-radius:12px;background:var(--shelf2);border:1px solid var(--line);display:grid;gap:6px}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#0b0e22}.gal figcaption{font-size:12px;color:var(--dim);overflow-wrap:anywhere}
+.gal .row{gap:4px}.gal .btn.sm{min-height:30px;padding:0 9px;font-size:12.5px}
+/* ตั้งค่า: สถานะ + ทางลัด */
+.sumrow{display:flex;flex-wrap:wrap;gap:8px}
+.sumrow a{display:inline-flex;gap:6px;align-items:center;padding:7px 12px;border-radius:999px;background:var(--shelf2);border:1px solid var(--line);color:var(--fg);text-decoration:none;font-size:14px}
+.sumrow a b{font-weight:700}.sumrow a.on{border-color:rgba(62,224,161,.6)}.sumrow a.on b{color:var(--ok)}.sumrow a.bad{border-color:rgba(255,140,168,.6)}.sumrow a.bad b{color:var(--bad)}
+.dirty{color:var(--coin)!important}
+#p-set form{scroll-margin-top:76px}
+/* ลำดับเกมบนหน้าแรก */
+.gcat{margin-top:14px}.gcat h3{display:flex;align-items:center;gap:8px}.gcat.off{opacity:.55}
+.gord{display:grid;gap:6px;margin:0;padding:0}
+.gord li{list-style:none;display:grid;grid-template-columns:72px minmax(0,1fr) auto auto;align-items:center;gap:8px;padding:6px 10px;border-radius:12px;background:var(--shelf2);border:1px solid var(--line)}
+.gord li.hid{opacity:.55}
+.gord input[type=number]{width:72px;min-height:38px;padding:6px 8px;border-radius:10px;background:#0b0e22;border:1.5px solid var(--line);color:var(--fg);font:600 15px var(--display);text-align:center}
+.gord .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gord .nm small{display:block;color:var(--dim);font-size:12px}
+.gord .mv{display:flex;gap:4px}.gord .mv button{all:unset;cursor:pointer;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--shelf);border:1px solid var(--line);font-size:15px}
+.gord .mv button:disabled{opacity:.3;cursor:default}.gord .mv button:focus-visible{outline:2px solid var(--coin)}
+@media (max-width:520px){.gord li{grid-template-columns:60px minmax(0,1fr) auto;}.gord li .tg{grid-column:2/4;justify-self:end}.gord input[type=number]{width:60px}}
+/* ผู้ใช้ */
+.ulist button{all:unset;cursor:pointer;display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;box-sizing:border-box;padding:8px 12px;border-radius:12px;background:var(--shelf2);border:1px solid var(--line)}
+.ulist button:hover,.ulist button[aria-current="true"]{border-color:var(--vio)}.ulist button:focus-visible{outline:2px solid var(--coin)}
+.ulist{display:grid;gap:6px}.ulist .av{font-size:24px;text-align:center}.ulist small{display:block;color:var(--dim);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.kv div{padding:8px 12px;border-radius:12px;background:var(--shelf2);border:1px solid var(--line);min-width:0}.kv small{display:block;color:var(--dim);font-size:12px}.kv b{display:block;overflow-wrap:anywhere;font-weight:600}
+.uhead{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.uhead .av{font-size:44px;line-height:1}
+/* preview banner */
+.pv{border-radius:12px;padding:10px 14px;display:flex;gap:10px;align-items:center}
+.pv.t-info{background:linear-gradient(90deg,#2a2160,#1e2a5c)}.pv.t-warn,.pv.t-maint{background:linear-gradient(90deg,#5a3a06,#4a2a10);color:#ffe9b0}.pv.t-party{background:linear-gradient(110deg,#5b2a8a,#8a2f6e 55%,#2f5f8a)}
+/* chart */
+.chart svg{display:block;width:100%;height:auto}
+.chart .lbl{fill:var(--muted);font:12px var(--body)}
+.chart .val{fill:var(--fg);font:600 12px var(--display)}
+.chart .ax{stroke:var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.empty{padding:14px;text-align:center;color:var(--dim)}
+.banner-off{margin-top:12px;padding:10px 14px;border-radius:12px;background:rgba(255,210,63,.1);border:1px solid rgba(255,210,63,.4);color:#ffe39a;font-size:14px}
+.pvpop{max-width:360px;border-radius:20px;overflow:hidden;background:#1a1236;border:1px solid rgba(255,255,255,.14)}.pvpop img{display:block;width:100%;max-height:200px;object-fit:cover}.pvpop .pb{padding:14px 16px}.pvpop b{display:block;font-size:18px;margin-bottom:6px}.pvpop p{margin:0 0 10px;white-space:pre-line;color:#cbbff0}.pvpop .pbtn{display:inline-block;padding:8px 16px;border-radius:999px;background:linear-gradient(110deg,#86e3ff,#b47cff,#ff86cf);color:#170d2b;font-weight:700}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand"><img src="__MARK96__" alt="" width="34" height="34"><span>Beepbloom</span><small>ADMIN</small></div>
+  <span class="mut" id="who" hidden></span>
+  <button class="btn ghost sm" type="button" id="logout" hidden>ออกจากระบบ</button>
+</div></header>
+<main class="wrap" id="main">
+  <p class="banner-off" id="offline" hidden>หน้านี้เป็นพรีวิวแบบ static (ไม่มี API) · ข้อมูลที่เห็นเป็นตัวอย่างเพื่อดูหน้าตาเท่านั้น</p>
+
+  <form class="card login" id="login" autocomplete="on" novalidate hidden>
+    <h1>เข้าสู่ระบบแอดมิน</h1>
+    <p class="mut" style="text-align:center">สำหรับผู้ดูแล Beepbloom เท่านั้น</p>
+    <label>ชื่อผู้ใช้<input type="text" id="l-user" name="username" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" required></label>
+    <label>รหัสผ่าน<input type="password" id="l-pw" name="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit" id="l-go">เข้าสู่ระบบ</button>
+    <p class="msg" id="l-msg" role="alert"></p>
+  </form>
+
+  <div id="app" hidden>
+    <div class="tabs" role="tablist" aria-label="เมนูแอดมิน">
+      <button type="button" role="tab" id="tab-dash" aria-controls="p-dash" aria-selected="true">📊 แดชบอร์ด</button>
+      <button type="button" role="tab" id="tab-set" aria-controls="p-set" aria-selected="false">⚙️ ตั้งค่า</button>
+      <button type="button" role="tab" id="tab-users" aria-controls="p-users" aria-selected="false">👤 ผู้ใช้</button>
+      <button type="button" role="tab" id="tab-tools" aria-controls="p-tools" aria-selected="false">🧰 เครื่องมือ</button>
+      <button type="button" role="tab" id="tab-log" aria-controls="p-log" aria-selected="false">📜 บันทึก</button>
+    </div>
+
+    <!-- แดชบอร์ด -->
+    <section id="p-dash" role="tabpanel" aria-labelledby="tab-dash">
+      <div class="dbar">
+        <p class="mut" id="d-when" role="status">กำลังโหลด…</p>
+        <label class="tg sm"><input type="checkbox" id="d-auto"> อัปเดตอัตโนมัติทุก 1 นาที</label>
+        <button class="btn ghost sm" type="button" id="d-reload">↻ รีเฟรช</button>
+      </div>
+      <div class="errbox" id="d-err" hidden><span id="d-err-t"></span><button class="btn ghost sm" type="button" id="d-retry">ลองอีกครั้ง</button></div>
+      <div class="alerts" id="d-alerts"></div>
+      <h2 class="dh">วันนี้ <small class="mut">เทียบกับเมื่อวาน · เส้นเล็ก = 7 วัน</small></h2>
+      <div class="stats" id="d-stats" aria-busy="true"></div>
+      <div class="card sec"><div class="row" style="justify-content:space-between"><h2 style="margin:0">📈 ภาพรวม 7 วัน</h2><div class="seg" id="d-ov-pick" role="group" aria-label="เลือกข้อมูลกราฟ"></div></div><div class="chart sec" id="c-over"></div></div>
+      <div class="grid2">
+        <div class="card"><h2>🔥 เกมยอดนิยม · 7 วัน</h2><p class="mut">จำนวนครั้งที่เริ่มเล่น (ทุกคน ไม่ต้องล็อกอิน)</p><div class="chart" id="c-top7"></div></div>
+        <div class="card"><h2>🏆 ผู้เล่นชาเลนจ์วันนี้ ต่อเกม</h2><p class="mut">จากกระดานรายวัน (รวมคนไม่ล็อกอิน)</p><div class="chart" id="c-today"></div></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h2>ผู้เล่นชาเลนจ์รายวัน · 7 วัน</h2><p class="mut">6 เกมแรก + อื่น ๆ · ชี้/แตะแท่งเพื่อดูตัวเลข</p><div class="chart" id="c-daily"></div></div>
+        <div class="card"><h2>รอบที่เล่น (ล็อกอิน) · 7 วัน</h2><p class="mut">ประวัติการเล่นในบัญชี · 6 เกมแรก + อื่น ๆ</p><div class="chart" id="c-plays"></div></div>
+      </div>
+      <div class="card sec">
+        <div class="row" style="justify-content:space-between"><h2 style="margin:0">🥇 Top 10 ชาเลนจ์วันนี้</h2><label style="flex:0 1 280px">เกม<select id="d-top-g"></select></label></div>
+        <div class="tbl sec"><table><thead><tr><th>#</th><th>ชื่อ</th><th class="num">คะแนน</th><th>ระดับ/ภาษา</th><th>สถานะ</th></tr></thead><tbody id="d-top"></tbody></table></div>
+        <p class="mut" style="margin-top:6px">ลบคะแนนทดสอบ/ไม่เหมาะสมได้ที่ <button class="link" type="button" data-go="tools">🧰 เครื่องมือ</button></p>
+      </div>
+      <h2 class="dh">รายละเอียด 7 วัน <small class="mut">สีเข้ม = ตัวเลขสูง · กดชื่อเกมเพื่อดูแยกโหมด</small></h2>
+      <div class="row" style="margin-bottom:8px"><label style="flex:0 1 320px"><span class="sr-only">กรองตาราง</span><input type="search" id="d-filter" placeholder="🔎 กรองชื่อเกม/หน้า ในตารางด้านล่าง"></label><button class="btn ghost sm" type="button" id="d-expand">กางทั้งหมด</button></div>
+      <section class="card" id="d-plays7"></section>
+      <section class="card sec" id="d-party7"></section>
+      <section class="card sec" id="d-views7"></section>
+      <section class="card sec" id="d-sec"></section>
+      <div class="grid2">
+        <div class="card"><h2>⏱️ เกมที่เริ่มเล่น · 24 ชม.</h2><p class="mut">ตามประเภทเซสชัน (ระบบล้างเซสชันเก่าเป็นระยะ)</p><div class="chart" id="c-sess"></div></div>
+        <div class="card"><div class="row" style="justify-content:space-between"><h2 style="margin:0">📜 บันทึกล่าสุด</h2><button class="btn ghost sm" type="button" data-go="log">ดูทั้งหมด</button></div><div class="tbl sec"><table><tbody id="d-log"></tbody></table></div></div>
+      </div>
+    </section>
+
+    <!-- ตั้งค่า -->
+    <section id="p-set" role="tabpanel" aria-labelledby="tab-set" hidden>
+      <nav class="card setnav" aria-label="สถานะและทางลัดในหน้าตั้งค่า"><h3 style="margin:0 0 8px">สถานะตอนนี้ <small class="mut">กดเพื่อไปที่ส่วนนั้น</small></h3><div class="sumrow" id="s-sum"><span class="mut">กำลังโหลด…</span></div></nav>
+      <form class="card sec" id="f-pop" novalidate>
+        <h2>🪧 ป๊อปอัปแบนเนอร์</h2>
+        <div style="display:grid;gap:10px">
+          <label class="tg"><input type="checkbox" id="p-on"> แสดงป๊อปอัป</label>
+          <div class="row">
+            <label>ความถี่<select id="p-freq"><option value="daily">วันละครั้ง (ต่อเครื่อง)</option><option value="once">ครั้งเดียว (ต่อเครื่อง)</option></select></label>
+            <label>แสดงที่<select id="p-where"><option value="all">ทุกหน้า</option><option value="home">หน้าแรกเท่านั้น</option></select></label>
+          </div>
+          <div class="row">
+            <label>เริ่ม (ไม่บังคับ)<input type="date" id="p-from"></label>
+            <label>สิ้นสุด (ไม่บังคับ)<input type="date" id="p-to"></label>
+          </div>
+          <label>หัวข้อภาษาไทย<input type="text" id="p-tth" maxlength="80" placeholder="เช่น เกมใหม่! DESK DUEL"></label>
+          <label>หัวข้อภาษาอังกฤษ<input type="text" id="p-ten" maxlength="80" placeholder="e.g. New game: DESK DUEL"></label>
+          <label>ข้อความภาษาไทย<textarea id="p-th" maxlength="600" placeholder="รายละเอียดสั้น ๆ"></textarea></label>
+          <label>ข้อความภาษาอังกฤษ<textarea id="p-en" maxlength="600" placeholder="Short details"></textarea></label>
+          <div class="row">
+            <label>ข้อความปุ่ม ไทย<input type="text" id="p-bth" maxlength="30" placeholder="เล่นเลย"></label>
+            <label>ข้อความปุ่ม อังกฤษ<input type="text" id="p-ben" maxlength="30" placeholder="Play now"></label>
+          </div>
+          <h3 style="margin:6px 0 0">รูปภาพและลิงก์ปุ่ม แยกตามภาษา (ไม่บังคับทุกช่อง)</h3>
+          <p class="mut" style="margin:0">รูป: กด “อัปโหลดรูป” (ย่อเหลือด้านยาวสุด 1600px และบีบอัดเป็น WebP/JPEG ≤ 300 KB ให้อัตโนมัติ) หรือพิมพ์ path ของไฟล์บนเว็บเรา ขึ้นต้นด้วย / · ลิงก์: ขึ้นต้นด้วย / (หน้าในเว็บ) หรือ http(s):// (เว็บอื่น) · ผู้เล่นกดแล้วเปิดแท็บใหม่ · ช่องภาษาที่ว่าง = ใช้ของอีกภาษา แล้วค่อยใช้ “ค่าเริ่มต้น”</p>
+          <input type="file" id="p-file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+          <div class="poplang">
+            <fieldset><legend>🇹🇭 ภาษาไทย</legend>
+              <label>รูปภาพ<input type="text" id="p-img_th" maxlength="300" placeholder="/covers/deskduel-800.webp"></label>
+              <div class="upl"><button class="btn ghost sm" type="button" data-up="img_th">📤 อัปโหลดรูป</button><img class="thumb" id="p-tb-img_th" alt="" hidden><small class="mut" id="p-up-img_th"></small></div>
+              <label>ลิงก์ปุ่ม<input type="url" id="p-link_th" maxlength="300" placeholder="/games/desk-duel"></label>
+            </fieldset>
+            <fieldset><legend>🇬🇧 English</legend>
+              <label>รูปภาพ<input type="text" id="p-img_en" maxlength="300" placeholder="/covers/deskduel-en-800.webp"></label>
+              <div class="upl"><button class="btn ghost sm" type="button" data-up="img_en">📤 อัปโหลดรูป</button><img class="thumb" id="p-tb-img_en" alt="" hidden><small class="mut" id="p-up-img_en"></small></div>
+              <label>ลิงก์ปุ่ม<input type="url" id="p-link_en" maxlength="300" placeholder="/games/desk-duel?lang=en"></label>
+            </fieldset>
+            <fieldset><legend>ค่าเริ่มต้น (ทั้งสองภาษา)</legend>
+              <label>รูปภาพ<input type="text" id="p-img" maxlength="300" placeholder="/covers/deskduel-800.webp"></label>
+              <div class="upl"><button class="btn ghost sm" type="button" data-up="img">📤 อัปโหลดรูป</button><img class="thumb" id="p-tb-img" alt="" hidden><small class="mut" id="p-up-img"></small></div>
+              <label>ลิงก์ปุ่ม<input type="url" id="p-link" maxlength="300" placeholder="/games/desk-duel"></label>
+            </fieldset>
+          </div>
+          <details id="p-gal"><summary>🖼️ รูปที่อัปโหลดไว้แล้ว (เลือกใช้ซ้ำ / ลบ)</summary><div class="gal sec" id="p-gal-l"><p class="mut">กำลังโหลด…</p></div></details>
+          <p class="mut" style="margin:0">บันทึกป๊อปอัปแต่ละครั้งนับเป็นป๊อปอัปใหม่ ทุกคนจะเห็นอีกครั้งตามความถี่ที่ตั้ง · ผู้เล่นเห็นภายในราว 1–2 นาที</p>
+          <div><h3>ตัวอย่าง (ตามภาษาของหน้าเว็บที่ผู้เล่นเปิด)</h3><div class="pvrow"><div><small class="mut">🇹🇭 ไทย</small><div class="pvpop" id="p-pv"></div><small class="mut pvlink" id="p-pv-l"></small></div><div><small class="mut">🇬🇧 English</small><div class="pvpop" id="p-pv-en"></div><small class="mut pvlink" id="p-pv-len"></small></div></div></div>
+          <div class="row"><button class="btn" type="submit">บันทึกป๊อปอัป</button><p class="msg" id="p-msg" role="status"></p></div>
+        </div>
+      </form>
+      <form class="card" id="f-ann" novalidate>
+        <h2>📣 แถบประกาศ (ทุกหน้า)</h2>
+        <div style="display:grid;gap:10px">
+          <label class="tg"><input type="checkbox" id="a-on"> แสดงประกาศ</label>
+          <label>ข้อความภาษาไทย<textarea id="a-th" maxlength="300" placeholder="เช่น ฉลองผู้เล่นครบ 10,000 คน! Daily วันนี้ได้ค่าหัว x2"></textarea></label>
+          <label>ข้อความภาษาอังกฤษ<textarea id="a-en" maxlength="300" placeholder="e.g. 10,000 players! Double Bounty on today's Daily"></textarea></label>
+          <div class="row">
+            <label>โทนสี<select id="a-tone"><option value="info">📣 ข้อมูล (ม่วง)</option><option value="warn">⚠️ แจ้งเตือน (ส้ม)</option><option value="party">🎉 ฉลอง (ชมพู)</option></select></label>
+            <label>ลิงก์ (ไม่บังคับ: /path หรือ https://…)<input type="url" id="a-link" maxlength="300" placeholder="/games/grand-line"></label>
+          </div>
+          <div><h3>ตัวอย่าง</h3><div class="pv t-info" id="a-pv"><span aria-hidden="true">📣</span><span id="a-pv-t" class="mut">(ยังไม่มีข้อความ)</span></div></div>
+          <div class="row"><button class="btn" type="submit">บันทึกประกาศ</button><p class="msg" id="a-msg" role="status"></p></div>
+        </div>
+      </form>
+      <form class="card sec" id="f-mt" novalidate>
+        <h2>🛠️ โหมดปิดปรับปรุง</h2>
+        <p class="mut" style="margin-bottom:10px">เมื่อเปิด: ห้ามเริ่มเกมใหม่ สร้างห้อง และเข้าห้อง DESK DUEL ใหม่ (ตอบ 503 maintenance) · เกมที่เล่นค้างอยู่ ซิงก์บัญชี และหน้าแอดมินยังใช้งานได้ · ทุกหน้าจะแสดงแถบแจ้ง</p>
+        <div style="display:grid;gap:10px">
+          <label class="tg"><input type="checkbox" id="m-on"> เปิดโหมดปิดปรับปรุง</label>
+          <label>ข้อความภาษาไทย<textarea id="m-th" maxlength="300"></textarea></label>
+          <label>ข้อความภาษาอังกฤษ<textarea id="m-en" maxlength="300"></textarea></label>
+          <div class="row"><button class="btn" type="submit">บันทึกโหมดปิดปรับปรุง</button><p class="msg" id="m-msg" role="status"></p></div>
+        </div>
+      </form>
+      <form class="card sec" id="f-games" novalidate>
+        <h2>🎮 เกมบนหน้าแรก</h2>
+        <p class="mut" style="margin-bottom:10px">ปิดสวิตช์ = ซ่อนการ์ดเกมจากชั้นวางและคลังเกมบนหน้าแรก (ลิงก์ตรงยังเข้าเล่นได้) · เลขลำดับน้อยขึ้นก่อน (ใช้กับชั้นเกม ผลค้นหา และรายการ “ส่งคำท้า”) · กด ↑ ↓ เพื่อสลับกับเกมข้างเคียงในหมวด</p>
+        <h3>หมวดหมู่ (ชั้นเกม)</h3>
+        <div class="tbl"><table><thead><tr><th>หมวด</th><th>แสดงบนหน้าแรก</th><th>สุ่มลำดับเกมในหมวด</th><th class="num">เกม</th></tr></thead><tbody id="g-cats"></tbody></table></div>
+        <div class="row sec">
+          <label style="flex:0 1 420px">การเรียงบนหน้าแรก<select id="g-rand"><option value="off">ตามเลขลำดับ (ไม่สุ่ม)</option><option value="cats">สุ่มเฉพาะหมวดที่ติ๊ก “สุ่ม” (ทุกครั้งที่โหลดหน้า)</option><option value="all">สุ่มทั้งหน้า: ทุกหมวด + ลำดับชั้น (ทุกครั้งที่โหลดหน้า)</option></select></label>
+          <button class="btn ghost sm" type="button" id="g-renum" style="align-self:flex-end">เรียงเลขใหม่ 10, 20, 30…</button>
+          <button class="btn ghost sm" type="button" id="g-reset" style="align-self:flex-end">ลำดับเริ่มต้น</button>
+        </div>
+        <p class="mut" style="margin-top:4px">หมวดที่ปิด: ชั้นและชิปหมวดหายจากหน้าแรก · เกมที่อยู่เฉพาะในหมวดนั้นจะไม่ขึ้นในผลค้นหาและ “ส่งคำท้า” ด้วย (ลิงก์ตรงยังเล่นได้)</p>
+        <div class="row sec"><label style="flex:0 1 320px"><span class="sr-only">กรองชื่อเกม</span><input type="search" id="g-q" placeholder="🔎 กรองชื่อเกม เช่น quiz, ไพ่"></label><span class="mut" id="g-cnt"></span></div>
+        <div id="g-list"></div>
+        <div class="row sec"><button class="btn" type="submit">บันทึกเกมบนหน้าแรก</button><p class="msg" id="g-msg" role="status"></p></div>
+      </form>
+      <p class="mut sec">ค่าที่บันทึกแล้วจะเห็นบนเว็บภายในประมาณ 1–2 นาที (แคชฝั่งเซิร์ฟเวอร์ 30 วินาที + เบราว์เซอร์ 60 วินาที)</p>
+    </section>
+
+    <!-- ผู้ใช้ -->
+    <section id="p-users" role="tabpanel" aria-labelledby="tab-users" hidden>
+      <form class="card" id="f-usr" novalidate autocomplete="off" role="search">
+        <h2>👤 ค้นหาผู้ใช้</h2>
+        <div class="row">
+          <label>ชื่อเล่น / ชื่อผู้ใช้ / อีเมล / ไอดีบัญชี<input type="search" id="us-q" maxlength="64" placeholder="เช่น mint_01 หรือ @gmail.com" autocapitalize="none" spellcheck="false"></label>
+          <button class="btn" type="submit" style="align-self:flex-end">ค้นหา</button>
+        </div>
+        <p class="mut sec" id="us-info">ช่องว่าง + กดค้นหา = ผู้ใช้ที่เข้าใช้ล่าสุด 20 คน · ข้อมูลอ่านอย่างเดียว ไม่แสดงรหัสผ่าน/แฮช/โทเคน · การเปิดดูโปรไฟล์ถูกบันทึกในแท็บบันทึก</p>
+        <div class="ulist sec" id="us-list"></div>
+      </form>
+      <div class="card sec" id="us-prof" hidden></div>
+    </section>
+
+    <!-- เครื่องมือ -->
+    <section id="p-tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+      <div class="card">
+        <h2>🧹 ลบคะแนนชาเลนจ์รายวัน (ทดสอบ / ไม่เหมาะสม)</h2>
+        <div class="row">
+          <label>เกม<select id="t-game"></select></label>
+          <label>วันที่ (เวลาไทย)<input type="date" id="t-day"></label>
+          <button class="btn ghost" type="button" id="t-load" style="align-self:flex-end">โหลดรายชื่อ</button>
+        </div>
+        <div class="row sec">
+          <label>กรองชื่อ<input type="search" id="t-q" placeholder="เช่น Tester"></label>
+          <button class="btn ghost sm" type="button" id="t-selq" style="align-self:flex-end">เลือกทุกแถวที่ตรงกับตัวกรอง</button>
+          <button class="btn ghost sm" type="button" id="t-clear" style="align-self:flex-end">ล้างที่เลือก</button>
+        </div>
+        <p class="mut sec" id="t-info"></p>
+        <div class="tbl sec" style="max-height:460px;overflow:auto"><table><thead><tr><th><input type="checkbox" id="t-all" aria-label="เลือกทั้งหมดที่แสดง"></th><th>#</th><th>ชื่อ</th><th class="num">คะแนน</th><th class="num">ถูก</th><th>ระดับ/ภาษา</th><th>บัญชี</th><th>สถานะ</th><th>เวลา</th></tr></thead><tbody id="t-rows"><tr><td colspan="9" class="empty">เลือกเกมและวันที่ แล้วกด “โหลดรายชื่อ”</td></tr></tbody></table></div>
+        <div class="row sec"><button class="btn danger" type="button" id="t-del" disabled>ลบแถวที่เลือก</button><p class="msg" id="t-msg" role="status"></p></div>
+      </div>
+      <div class="card sec">
+        <div class="row" style="justify-content:space-between"><h2 style="margin:0">🚪 ห้องที่เปิดอยู่ <small class="mut" id="r-cnt"></small></h2><button class="btn ghost sm" type="button" id="r-load">↻ โหลดห้อง</button></div>
+        <div class="row sec"><label style="flex:0 1 320px"><span class="sr-only">กรองห้อง</span><input type="search" id="r-q" placeholder="🔎 กรองโค้ดห้อง / เกม / เจ้าของห้อง"></label></div>
+        <h3 class="sec">ห้องแข่ง (ทุกเกม)</h3>
+        <div class="tbl"><table><thead><tr><th>โค้ด</th><th>เกม</th><th>เจ้าของห้อง</th><th class="num">ผู้เล่น*</th><th>สถานะ</th><th>สร้างเมื่อ</th><th>หมดอายุ</th><th></th></tr></thead><tbody id="r-rows"></tbody></table></div>
+        <p class="mut" style="margin-top:4px">* นับจากเซสชันที่ยังไม่ถูกล้าง (โดยประมาณ)</p>
+        <h3 class="sec">DESK DUEL</h3>
+        <div class="tbl"><table><thead><tr><th>โค้ด</th><th class="num">ผู้เล่น</th><th>รอบ</th><th>ภาษา</th><th>สถานะ</th><th>สร้างเมื่อ</th><th>หมดอายุ</th><th></th></tr></thead><tbody id="r-dd"></tbody></table></div>
+        <p class="msg sec" id="r-msg" role="status"></p>
+      </div>
+      <form class="card sec" id="f-upw" novalidate autocomplete="off">
+        <h2>🔑 รีเซ็ตรหัสผ่านผู้ใช้</h2>
+        <p class="mut" style="margin-bottom:10px">เฉพาะบัญชีแบบชื่อผู้ใช้ + รหัสผ่าน (บัญชี Google ไม่มีรหัสผ่านในระบบเรา) · ตั้งรหัสชั่วคราว แล้วส่งให้เจ้าของบัญชีหลังยืนยันตัวตนแล้วเท่านั้น · ผู้ใช้จะถูกออกจากระบบทุกเครื่อง · บันทึกการทำงานเก็บแค่ชื่อผู้ใช้ ไม่เก็บรหัส</p>
+        <div class="row">
+          <label>ชื่อผู้ใช้<input type="text" id="u-name" maxlength="21" placeholder="เช่น mint_01" autocapitalize="none" spellcheck="false" autocomplete="off"></label>
+          <label>รหัสผ่านชั่วคราว<input type="password" id="u-pw" maxlength="72" autocomplete="new-password" spellcheck="false"></label>
+          <button class="btn ghost sm" type="button" id="u-gen" style="align-self:flex-end">🎲 สุ่มรหัส</button>
+        </div>
+        <div class="row sec"><button class="btn" type="submit" id="u-go">ตั้งรหัสชั่วคราว</button><p class="msg" id="u-msg" role="status"></p></div>
+      </form>
+      <div class="card sec">
+        <h2>🗑️ ล้างข้อมูลหมดอายุ</h2>
+        <p class="mut" style="margin-bottom:10px">ลบห้องหมดอายุ (พร้อมคะแนน/เซสชันของห้องนั้น), ห้อง DESK DUEL หมดอายุ, เซสชันเกมเก่ากว่า 6 ชม., รหัสย้ายเซฟหมดอายุ, session ที่หมดอายุ และ rate limit เก่า</p>
+        <div class="row"><button class="btn ghost" type="button" id="c-run">ล้างตอนนี้</button><p class="msg" id="c-msg" role="status"></p></div>
+      </div>
+    </section>
+
+    <!-- บันทึก -->
+    <section id="p-log" role="tabpanel" aria-labelledby="tab-log" hidden>
+      <div class="card">
+        <div class="row" style="justify-content:space-between"><h2 style="margin:0">📜 บันทึกการทำงาน</h2><button class="btn ghost sm" type="button" id="lg-load">↻ รีเฟรช</button></div>
+        <div class="row sec">
+          <label style="flex:0 1 260px">ประเภท<select id="lg-act"><option value="">ทั้งหมด</option></select></label>
+          <label style="flex:1 1 220px">ค้นในรายละเอียด<input type="search" id="lg-q" placeholder="เช่น @mint_01, ABC234, announce"></label>
+        </div>
+        <p class="mut sec" id="lg-info" role="status"></p>
+        <div class="tbl sec"><table><thead><tr><th>เวลา</th><th>การกระทำ</th><th>รายละเอียด</th></tr></thead><tbody id="lg-rows"></tbody></table></div>
+        <div class="row sec"><button class="btn ghost" type="button" id="lg-more" hidden>โหลดเพิ่มอีก 100 รายการ</button></div>
+      </div>
+    </section>
+  </div>
+</main>

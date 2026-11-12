@@ -1,0 +1,10 @@
+40533	EXCLUDE			"cripple" as a noun for a person is an offensive term
+40551	EXCLUDE			"cyberaddict" is too obscure for a fair quiz item
+40554	EXCLUDE			"cyberpet" is a dated, obscure coinage
+40555	EXCLUDE			"cyberschool" is too obscure for a fair quiz item
+40559	EXCLUDE			"damn" as an adjective is a swear-word intensifier, not suitable for a learner game; the Thai "ตัวบ้า" is also unnatural
+40560	EXCLUDE			"damn" as an adverb is a swear-word intensifier, not suitable for a learner game
+40616	FIX	รอง (ตำแหน่ง); ผู้ช่วย; ผู้แทน	The deputy ran the meeting while the boss was away.	the example used "deputy" as a noun modifier; the new one uses it as a head noun
+40700	FIX	หายนะ; ชะตากรรมร้าย	A sense of doom filled the room.	"the doom of the planet" is unnatural
+40716	FIX	สินเดิม (ที่ฝ่ายหญิงนำมา); สินสอด	Her family paid a large dowry to the groom.	a dowry is normally paid by the bride's family, so "His family paid a dowry" is misleading
+40822	EXCLUDE			"exaggerate" is tagged as a noun, but it is only a verb

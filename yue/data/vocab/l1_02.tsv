@@ -1,0 +1,175 @@
+numbers	零	ling4	num	ศูนย์	zero	一百零五蚊。	หนึ่งร้อยห้าเหรียญ	One hundred and five dollars.
+numbers	一	jat1	num	หนึ่ง	one	我要一杯咖啡。	ฉันขอกาแฟหนึ่งแก้ว	I'd like a cup of coffee.
+numbers	二	ji6	num	สอง (ใช้ตอนนับเลข)	two (in counting and numbers)	二加二等於四。	สองบวกสองเท่ากับสี่	Two plus two equals four.
+numbers	兩	loeng5	num	สอง (ใช้หน้าลักษณนาม)	two (before a classifier)	我有兩個仔。	ฉันมีลูกชายสองคน	I have two sons.
+numbers	三	saam1	num	สาม	three	佢三歲。	เขาอายุสามขวบ	He is three years old.
+numbers	四	sei3	num	สี่	four	我哋四個人。	พวกเรามีสี่คน	There are four of us.
+numbers	五	ng5	num	ห้า	five	等五分鐘。	รอห้านาที	Wait five minutes.
+numbers	六	luk6	num	หก	six			
+numbers	七	cat1	num	เจ็ด	seven			
+numbers	八	baat3	num	แปด	eight	佢住八樓。	เขาอยู่ชั้นแปด	He lives on the eighth floor.
+numbers	九	gau2	num	เก้า	nine			
+numbers	十	sap6	num	สิบ	ten	十蚊一個。	อันละสิบเหรียญ	Ten dollars each.
+numbers	十一	sap6 jat1	num	สิบเอ็ด	eleven			
+numbers	二十	ji6 sap6	num	ยี่สิบ	twenty			
+numbers	廿	jaa6	num	ยี่สิบ (ภาษาพูด)	twenty (colloquial)	佢今年廿歲。	ปีนี้เขาอายุยี่สิบ	He is twenty this year.
+numbers	三十	saam1 sap6	num	สามสิบ	thirty			
+numbers	一百	jat1 baak3	num	หนึ่งร้อย	one hundred	呢件衫一百蚊。	เสื้อตัวนี้ราคาหนึ่งร้อยเหรียญ	This shirt is a hundred dollars.
+numbers	百	baak3	num	ร้อย	hundred			
+numbers	千	cin1	num	พัน	thousand			
+numbers	一千	jat1 cin1	num	หนึ่งพัน	one thousand	呢部電話一千幾蚊。	โทรศัพท์เครื่องนี้ราคาพันกว่าเหรียญ	This phone costs a thousand-odd dollars.
+numbers	萬	maan6	num	หมื่น	ten thousand			
+numbers	一萬	jat1 maan6	num	หนึ่งหมื่น	ten thousand	佢每個月賺一萬蚊。	เขาได้เงินเดือนละหนึ่งหมื่นเหรียญ	He earns ten thousand dollars a month.
+numbers	半	bun3	num	ครึ่ง	half	我食半碗飯就夠。	ฉันกินข้าวครึ่งชามก็พอ	Half a bowl of rice is enough for me.
+numbers	第一	dai6 jat1	num	ที่หนึ่ง; แรก	first	我第一次嚟香港。	ฉันมาฮ่องกงเป็นครั้งแรก	It's my first time in Hong Kong.
+numbers	號碼	hou6 maa5	n	หมายเลข; เบอร์	number (phone, etc.)	你電話號碼係幾多？	เบอร์โทรศัพท์ของคุณคืออะไร	What's your phone number?
+money	錢	cin2	n	เงิน	money	我冇錢。	ฉันไม่มีเงิน	I have no money.
+money	蚊	man1	cl	เหรียญ, ดอลลาร์ (หน่วยเงิน ภาษาพูด)	dollar (colloquial)	一杯奶茶廿五蚊。	ชานมแก้วละยี่สิบห้าเหรียญ	A milk tea is twenty-five dollars.
+money	毫	hou4	cl	สิบเซนต์ (หน่วยเงิน)	ten cents (unit)	三蚊五毫。	สามเหรียญห้าสิบเซนต์	Three dollars fifty.
+money	毫子	hou4 zi2	n	เหรียญสิบเซนต์; เศษสตางค์	ten-cent coin; small coins	我得返幾個毫子。	ฉันเหลือแค่เหรียญไม่กี่อัน	I've only got a few coins left.
+money	平	peng4	adj	ถูก (ราคา)	cheap	呢度啲嘢好平。	ของที่นี่ถูกมาก	Things here are very cheap.
+money	貴	gwai3	adj	แพง	expensive	太貴喇！	แพงเกินไปแล้ว	Too expensive!
+money	找錢	zaau2 cin2	v	ทอนเงิน	give change	佢未找錢俾我。	เขายังไม่ได้ทอนเงินให้ฉัน	He hasn't given me my change yet.
+money	散紙	saan2 zi2	n	เงินย่อย; เหรียญ/แบงก์ย่อย	small change	你有冇散紙？	คุณมีเงินย่อยไหม	Do you have any small change?
+money	現金	jin6 gam1	n	เงินสด	cash	呢度淨係收現金。	ที่นี่รับแต่เงินสด	Cash only here.
+money	俾錢	bei2 cin2	v	จ่ายเงิน	pay	我去俾錢先。	ฉันไปจ่ายเงินก่อนนะ	I'll go and pay first.
+money	買	maai5	v	ซื้อ	buy	我想買呢件衫。	ฉันอยากซื้อเสื้อตัวนี้	I want to buy this shirt.
+money	賣	maai6	v	ขาย	sell			
+money	價錢	gaa3 cin4	n	ราคา	price	呢度啲價錢好公道。	ราคาที่นี่ยุติธรรมดี	The prices here are fair.
+money	埋單	maai4 daan1	v	เช็กบิล; เก็บเงิน	ask for the bill (at a restaurant)	唔該，埋單！	ขอเช็กบิลด้วยครับ	The bill, please!
+money	八達通	baat3 daat6 tung1	n	บัตรอ็อกโทปุส (บัตรเติมเงินของฮ่องกง)	Octopus card	可唔可以用八達通？	ใช้บัตรอ็อกโทปุสได้ไหม	Can I pay with Octopus?
+money	信用卡	seon3 jung6 kaat1	n	บัตรเครดิต	credit card			
+money	銀包	ngan4 baau1	n	กระเป๋าสตางค์	wallet	我唔見咗個銀包。	กระเป๋าสตางค์ของฉันหาย	I've lost my wallet.
+money	港幣	gong2 bai6	n	เงินดอลลาร์ฮ่องกง	Hong Kong dollar			
+money	減價	gaam2 gaa3	v	ลดราคา	be on sale; reduce the price	今日全部減價。	วันนี้ลดราคาทุกอย่าง	Everything is on sale today.
+money	打折	daa2 zit3	v	ลดราคา (เป็นเปอร์เซ็นต์)	give a discount	可唔可以打折？	ลดราคาได้ไหม	Can you give a discount?
+money	免費	min5 fai3	adj	ฟรี	free of charge	入場免費。	เข้าชมฟรี	Admission is free.
+money	搵錢	wan2 cin2	v	หาเงิน	earn money	佢好努力搵錢。	เขาหาเงินอย่างขยันขันแข็ง	He works hard to earn money.
+money	慳錢	haan1 cin2	v	ประหยัดเงิน	save money	搭巴士慳錢啲。	นั่งรถเมล์ประหยัดเงินกว่า	Taking the bus saves money.
+money	夠	gau3	adj	พอ	enough	我啲錢唔夠。	เงินของฉันไม่พอ	I don't have enough money.
+time	點半	dim2 bun3	time	ครึ่ง (เช่น สามโมงครึ่ง)	half past (the hour)	我哋七點半食飯。	เรากินข้าวตอนเจ็ดโมงครึ่ง	We eat at half past seven.
+time	個字	go3 zi6	n	ห้านาที (หน่วยตามช่องบนหน้าปัดนาฬิกา)	five minutes (one numeral on the clock face)	等多兩個字。	รออีกสิบนาที	Wait another ten minutes.
+time	分鐘	fan1 zung1	n	นาที	minute	行路十分鐘。	เดินสิบนาที	It's a ten-minute walk.
+time	鐘頭	zung1 tau4	n	ชั่วโมง	hour	我等咗你一個鐘頭。	ฉันรอคุณมาหนึ่งชั่วโมงแล้ว	I've waited an hour for you.
+time	個鐘	go3 zung1	n	ชั่วโมง (ภาษาพูด)	hour (colloquial)	搭車要一個鐘。	นั่งรถต้องใช้เวลาหนึ่งชั่วโมง	The ride takes an hour.
+time	鐘	zung1	n	นาฬิกา (แขวน/ตั้งโต๊ะ)	clock	個鐘行快咗。	นาฬิกาเดินเร็วไป	The clock is fast.
+time	手錶	sau2 biu1	n	นาฬิกาข้อมือ	wristwatch			
+time	時間	si4 gaan3	n	เวลา	time	你有冇時間？	คุณมีเวลาไหม	Do you have time?
+time	而家	ji4 gaa1	time	ตอนนี้	now	我而家好忙。	ตอนนี้ฉันยุ่งมาก	I'm very busy now.
+time	今日	gam1 jat6	time	วันนี้	today	今日好熱。	วันนี้ร้อนมาก	It's very hot today.
+time	聽日	ting1 jat6	time	พรุ่งนี้	tomorrow	聽日見！	เจอกันพรุ่งนี้	See you tomorrow!
+time	尋日	cam4 jat6	time	เมื่อวาน	yesterday	尋日落雨。	เมื่อวานฝนตก	It rained yesterday.
+time	前日	cin4 jat6	time	เมื่อวานซืน	the day before yesterday			
+time	後日	hau6 jat6	time	มะรืนนี้	the day after tomorrow			
+time	朝早	ziu1 zou2	time	ตอนเช้า	morning	我朝早飲咖啡。	ฉันดื่มกาแฟตอนเช้า	I drink coffee in the morning.
+time	晏晝	aan3 zau3	time	ตอนเที่ยง; ตอนกลางวัน	noon; early afternoon	晏晝食咩好？	ตอนเที่ยงกินอะไรดี	What shall we have for lunch?
+time	下晝	haa6 zau3	time	ตอนบ่าย	afternoon	我下晝返工。	ฉันไปทำงานตอนบ่าย	I work in the afternoon.
+time	夜晚	je6 maan5	time	ตอนกลางคืน	night; evening	夜晚好凍。	ตอนกลางคืนหนาวมาก	It's very cold at night.
+time	今朝	gam1 ziu1	time	เช้านี้	this morning			
+time	今晚	gam1 maan5	time	คืนนี้	tonight	今晚去邊度食飯？	คืนนี้ไปกินข้าวที่ไหน	Where shall we eat tonight?
+time	琴晚	kam4 maan5	time	เมื่อคืน	last night	琴晚我好早瞓。	เมื่อคืนฉันนอนเร็วมาก	I went to bed early last night.
+time	聽朝	ting1 ziu1	time	พรุ่งนี้เช้า	tomorrow morning			
+time	一陣	jat1 zan6	time	สักครู่; เดี๋ยว	a moment; a while	等一陣。	รอสักครู่	Wait a moment.
+time	等陣	dang2 zan6	time	เดี๋ยว; ทีหลัง	later; in a bit	等陣再傾。	เดี๋ยวค่อยคุยกัน	Let's talk later.
+time	頭先	tau4 sin1	time	เมื่อกี้	just now; a moment ago	頭先有人搵你。	เมื่อกี้มีคนมาหาคุณ	Someone was looking for you just now.
+time	遲到	ci4 dou3	v	มาสาย	be late	唔好遲到！	อย่ามาสายนะ	Don't be late!
+time	準時	zeon2 si4	adj	ตรงเวลา	on time; punctual			
+time	日日	jat6 jat6	adv	ทุกวัน	every day	我日日搭地鐵。	ฉันนั่งรถไฟใต้ดินทุกวัน	I take the MTR every day.
+time	今年	gam1 nin2	time	ปีนี้	this year			
+time	舊年	gau6 nin2	time	ปีที่แล้ว	last year	舊年我去咗泰國。	ปีที่แล้วฉันไปเมืองไทย	I went to Thailand last year.
+time	出年	ceot1 nin2	time	ปีหน้า	next year			
+time	生日	saang1 jat6	n	วันเกิด	birthday	生日快樂！	สุขสันต์วันเกิด	Happy birthday!
+days	星期一	sing1 kei4 jat1	time	วันจันทร์	Monday	星期一要返工。	วันจันทร์ต้องไปทำงาน	I have to work on Monday.
+days	星期二	sing1 kei4 ji6	time	วันอังคาร	Tuesday			
+days	星期三	sing1 kei4 saam1	time	วันพุธ	Wednesday	星期三見。	เจอกันวันพุธ	See you on Wednesday.
+days	星期四	sing1 kei4 sei3	time	วันพฤหัสบดี	Thursday			
+days	星期五	sing1 kei4 ng5	time	วันศุกร์	Friday	星期五夜晚去飲嘢。	คืนวันศุกร์ไปดื่มกัน	Let's go for drinks on Friday night.
+days	星期六	sing1 kei4 luk6	time	วันเสาร์	Saturday			
+days	星期日	sing1 kei4 jat6	time	วันอาทิตย์	Sunday	星期日我唔使返工。	วันอาทิตย์ฉันไม่ต้องไปทำงาน	I don't work on Sundays.
+days	禮拜日	lai5 baai3 jat6	time	วันอาทิตย์ (ภาษาพูด)	Sunday (colloquial)	禮拜日去飲茶。	วันอาทิตย์ไปกินติ่มซำกัน	Let's go for dim sum on Sunday.
+days	星期幾	sing1 kei4 gei2	q	วันอะไร (ของสัปดาห์)	which day of the week	今日星期幾？	วันนี้วันอะไร	What day is it today?
+days	禮拜	lai5 baai3	n	สัปดาห์ (ภาษาพูด)	week (colloquial)	我下個禮拜去台灣。	สัปดาห์หน้าฉันจะไปไต้หวัน	I'm going to Taiwan next week.
+days	週末	zau1 mut6	time	สุดสัปดาห์	weekend	週末你做咩？	สุดสัปดาห์คุณทำอะไร	What are you doing at the weekend?
+days	一月	jat1 jyut6	time	มกราคม	January			
+days	二月	ji6 jyut6	time	กุมภาพันธ์	February			
+days	三月	saam1 jyut6	time	มีนาคม	March			
+days	四月	sei3 jyut6	time	เมษายน	April	泰國四月好熱。	เมืองไทยเดือนเมษายนร้อนมาก	Thailand is very hot in April.
+days	五月	ng5 jyut6	time	พฤษภาคม	May			
+days	六月	luk6 jyut6	time	มิถุนายน	June			
+days	七月	cat1 jyut6	time	กรกฎาคม	July	七月成日打風。	เดือนกรกฎาคมมีพายุไต้ฝุ่นบ่อย	There are often typhoons in July.
+days	八月	baat3 jyut6	time	สิงหาคม	August			
+days	九月	gau2 jyut6	time	กันยายน	September			
+days	十月	sap6 jyut6	time	ตุลาคม	October			
+days	十一月	sap6 jat1 jyut6	time	พฤศจิกายน	November			
+days	十二月	sap6 ji6 jyut6	time	ธันวาคม	December	十二月好凍。	เดือนธันวาคมหนาวมาก	December is very cold.
+days	個月	go3 jyut6	n	เดือน (ระยะเวลา)	month (duration)	我學咗三個月廣東話。	ฉันเรียนภาษากวางตุ้งมาสามเดือนแล้ว	I've studied Cantonese for three months.
+days	號	hou6	n	วันที่	date (day of the month)	我五號生日。	วันเกิดฉันคือวันที่ห้า	My birthday is on the 5th.
+days	幾號	gei2 hou6	q	วันที่เท่าไร	what date	今日幾號？	วันนี้วันที่เท่าไร	What's the date today?
+days	放假	fong3 gaa3	v	หยุด; มีวันหยุด	have a holiday; be off	聽日放假。	พรุ่งนี้วันหยุด	Tomorrow is a day off.
+days	公眾假期	gung1 zung3 gaa3 kei4	n	วันหยุดนักขัตฤกษ์	public holiday			
+family	爸爸	baa4 baa1	n	พ่อ	dad; father	我爸爸係司機。	พ่อของฉันเป็นคนขับรถ	My dad is a driver.
+family	媽媽	maa4 maa1	n	แม่	mum; mother	媽媽煮飯好好食。	แม่ทำอาหารอร่อยมาก	Mum's cooking is delicious.
+family	老豆	lou5 dau6	n	พ่อ (ภาษาพูด)	dad (informal)	我老豆今年六十歲。	ปีนี้พ่อฉันอายุหกสิบ	My dad is sixty this year.
+family	哥哥	go4 go1	n	พี่ชาย	elder brother	我哥哥喺英國讀書。	พี่ชายฉันเรียนอยู่ที่อังกฤษ	My elder brother studies in the UK.
+family	家姐	gaa1 ze1	n	พี่สาว	elder sister	我家姐結咗婚。	พี่สาวฉันแต่งงานแล้ว	My elder sister is married.
+family	細佬	sai3 lou2	n	น้องชาย	younger brother	我細佬十歲。	น้องชายฉันอายุสิบขวบ	My younger brother is ten.
+family	細妹	sai3 mui2	n	น้องสาว	younger sister			
+family	老公	lou5 gung1	n	สามี	husband	佢老公係老師。	สามีของเธอเป็นครู	Her husband is a teacher.
+family	老婆	lou5 po4	n	ภรรยา	wife	我老婆鍾意紅色。	ภรรยาฉันชอบสีแดง	My wife likes red.
+family	仔	zai2	n	ลูกชาย	son	佢個仔好乖。	ลูกชายของเธอเรียบร้อยมาก	Her son is very well-behaved.
+family	女	neoi2	n	ลูกสาว	daughter	我個女讀小學。	ลูกสาวฉันเรียนชั้นประถม	My daughter is in primary school.
+family	仔女	zai2 neoi2	n	ลูก ๆ	children (sons and daughters)	你有冇仔女？	คุณมีลูกไหม	Do you have children?
+family	爺爺	je4 je2	n	ปู่	paternal grandfather			
+family	嫲嫲	maa4 maa4	n	ย่า	paternal grandmother	嫲嫲住喺新界。	ย่าอยู่ที่นิวเทอริทอรีส์	Grandma lives in the New Territories.
+family	公公	gung4 gung1	n	ตา	maternal grandfather			
+family	婆婆	po4 po2	n	ยาย	maternal grandmother			
+family	屋企人	uk1 kei2 jan4	n	ครอบครัว; คนในบ้าน	family members	我好掛住屋企人。	ฉันคิดถึงครอบครัวมาก	I miss my family a lot.
+family	屋企	uk1 kei2	n	บ้าน; ครอบครัว	home; family	我返屋企喇。	ฉันกลับบ้านแล้วนะ	I'm going home now.
+family	兄弟姊妹	hing1 dai6 zi2 mui6	n	พี่น้อง	siblings	你有冇兄弟姊妹？	คุณมีพี่น้องไหม	Do you have any siblings?
+family	阿姨	aa3 ji1	n	น้า/ป้า (พี่สาวน้องสาวของแม่); คุณป้า	aunt (mother's sister); auntie			
+family	叔叔	suk1 suk1	n	อา (น้องชายของพ่อ); คุณลุง	uncle (father's younger brother); mister			
+family	舅父	kau5 fu2	n	ลุง/น้า (พี่ชายน้องชายของแม่)	uncle (mother's brother)			
+family	親戚	can1 cik1	n	ญาติ	relatives	過年要探親戚。	ช่วงตรุษจีนต้องไปเยี่ยมญาติ	We visit relatives at Chinese New Year.
+family	奶奶	naai4 naai2	n	แม่สามี	mother-in-law (husband's mother)			
+colours	顏色	ngaan4 sik1	n	สี	colour	你鍾意咩顏色？	คุณชอบสีอะไร	What colour do you like?
+colours	紅色	hung4 sik1	n	สีแดง	red	紅色好吉利。	สีแดงเป็นสีมงคล	Red is a lucky colour.
+colours	白色	baak6 sik1	n	สีขาว	white	我要白色嗰件。	ฉันเอาตัวสีขาว	I'll take the white one.
+colours	黑色	haak1 sik1	n	สีดำ	black	佢著黑色衫。	เขาใส่เสื้อสีดำ	He's wearing black.
+colours	藍色	laam4 sik1	n	สีน้ำเงิน; สีฟ้า	blue	個天係藍色嘅。	ท้องฟ้าเป็นสีฟ้า	The sky is blue.
+colours	綠色	luk6 sik1	n	สีเขียว	green			
+colours	黃色	wong4 sik1	n	สีเหลือง	yellow	香蕉係黃色嘅。	กล้วยเป็นสีเหลือง	Bananas are yellow.
+colours	橙色	caang2 sik1	n	สีส้ม	orange (colour)			
+colours	紫色	zi2 sik1	n	สีม่วง	purple			
+colours	粉紅色	fan2 hung4 sik1	n	สีชมพู	pink	我個女鍾意粉紅色。	ลูกสาวฉันชอบสีชมพู	My daughter likes pink.
+colours	灰色	fui1 sik1	n	สีเทา	grey	今日個天灰色。	วันนี้ท้องฟ้าสีเทา	The sky is grey today.
+colours	啡色	fe1 sik1	n	สีน้ำตาล	brown			
+colours	金色	gam1 sik1	n	สีทอง	gold			
+colours	咩色	me1 sik1	q	สีอะไร	what colour	你架車咩色？	รถของคุณสีอะไร	What colour is your car?
+colours	淺色	cin2 sik1	adj	สีอ่อน	light-coloured	我想要淺色啲。	ฉันอยากได้สีอ่อนกว่านี้	I'd like a lighter colour.
+weather	天氣	tin1 hei3	n	อากาศ; สภาพอากาศ	weather	今日天氣好好。	วันนี้อากาศดีมาก	The weather is lovely today.
+weather	落雨	lok6 jyu5	v	ฝนตก	rain (verb)	落雨記得帶遮。	ฝนตกอย่าลืมพกร่ม	Remember an umbrella when it rains.
+weather	大雨	daai6 jyu5	n	ฝนตกหนัก	heavy rain			
+weather	好熱	hou2 jit6	phr	ร้อนมาก	very hot	香港夏天好熱。	ฤดูร้อนที่ฮ่องกงร้อนมาก	Hong Kong summers are very hot.
+weather	好凍	hou2 dung3	phr	หนาวมาก	very cold	今朝好凍。	เช้านี้หนาวมาก	It's very cold this morning.
+weather	凍	dung3	adj	หนาว; เย็น	cold			
+weather	暖	nyun5	adj	อุ่น	warm			
+weather	太陽	taai3 joeng4	n	ดวงอาทิตย์; แดด	sun	今日好大太陽。	วันนี้แดดจัดมาก	The sun is really strong today.
+weather	風	fung1	n	ลม	wind	海邊啲風好舒服。	ลมริมทะเลสบายมาก	The sea breeze is lovely.
+weather	大風	daai6 fung1	adj	ลมแรง	windy	今日好大風。	วันนี้ลมแรงมาก	It's very windy today.
+weather	打風	daa2 fung1	v	มีพายุไต้ฝุ่นเข้า	(a typhoon) hit	聽日可能打風。	พรุ่งนี้อาจมีพายุไต้ฝุ่นเข้า	A typhoon may hit tomorrow.
+weather	八號風球	baat3 hou6 fung1 kau4	n	สัญญาณพายุหมายเลข 8	typhoon signal no. 8	掛八號風球唔使返工。	ถ้าขึ้นสัญญาณพายุหมายเลข 8 ไม่ต้องไปทำงาน	You don't have to work when Signal No. 8 is up.
+weather	黑雨	haak1 jyu5	n	สัญญาณเตือนพายุฝนสีดำ	black rainstorm (warning)			
+weather	行雷	haang4 leoi4	v	ฟ้าร้อง	thunder (verb)	行雷喇，快啲返屋企。	ฟ้าร้องแล้ว รีบกลับบ้านเถอะ	It's thundering, hurry home.
+weather	落雪	lok6 syut3	v	หิมะตก	snow (verb)	香港唔會落雪。	ฮ่องกงไม่มีหิมะตก	It doesn't snow in Hong Kong.
+weather	天晴	tin1 cing4	adj	ฟ้าใส; อากาศแจ่มใส	sunny; clear			
+weather	翳焗	ai3 guk6	adj	อบอ้าว	muggy; stuffy	今日好翳焗。	วันนี้อบอ้าวมาก	It's really muggy today.
+weather	遮	ze1	n	ร่ม	umbrella	唔該借把遮俾我。	ขอยืมร่มหน่อยได้ไหม	Could you lend me an umbrella?
+weather	溫度	wan1 dou6	n	อุณหภูมิ	temperature			
+weather	度	dou6	cl	องศา	degree	今日三十三度。	วันนี้สามสิบสามองศา	It's 33 degrees today.
+weather	天文台	tin1 man4 toi4	n	หอดูดาวฮ่องกง (หน่วยงานพยากรณ์อากาศ)	Hong Kong Observatory	天文台話聽日落雨。	หอดูดาวบอกว่าพรุ่งนี้ฝนจะตก	The Observatory says it will rain tomorrow.
+weather	夏天	haa6 tin1	n	ฤดูร้อน	summer			
+weather	冬天	dung1 tin1	n	ฤดูหนาว	winter	冬天要著多件衫。	ฤดูหนาวต้องใส่เสื้อเพิ่ม	Wear an extra layer in winter.
+weather	回南天	wui4 naam4 tin1	n	ช่วงอากาศชื้นจัด (ลมใต้ช่วงต้นปี)	humid "south wind" spell (early spring)	回南天啲地好濕。	ช่วงอากาศชื้นจัด พื้นเปียกมาก	During the humid spell the floors get really wet.
+weather	冷氣	laang5 hei3	n	เครื่องปรับอากาศ; แอร์	air conditioning	開冷氣啦。	เปิดแอร์เถอะ	Turn on the air-con.
+weather	雲	wan4	n	เมฆ	cloud			
+weather	霧	mou6	n	หมอก	fog			

@@ -1,0 +1,300 @@
+6600|N1|n|特権【とっけん】|privilege; special right
+6601|N1|n|特派【とくは】|send specially; special envoy
+6602|N1|n|特産【とくさん】|being produced in a particular region; local specialty
+6603|N1|n|特許【とっきょ】|patent; special permission; license; licence; concession; charter
+6604|N1|n|特集【とくしゅう】|feature (e.g. newspaper); special edition; report
+6605|N1|n|犠牲【ぎせい】|sacrifice; victim (esp. someone killed); casualty; sacrifice (to a deity)
+6606|N1|v|犯す【おかす】|to commit (e.g. crime); to perpetrate; to make (e.g. mistake); to break (e.g. rule); to violate…
+6607|N1|n|状【じょう】|form; shape; appearance; state; condition; circumstances; letter; correspondence
+6608|N1|n|独創【どくそう】|originality
+6609|N1|n|独占【どくせん】|monopoly; monopolization; exclusivity; hogging; keeping to oneself
+6610|N1|adj|独自【どくじ】|original; unique; distinctive; characteristic; peculiar; independent; one's own; personal
+6611|N1|n|独裁【どくさい】|dictatorship; despotism; autocracy; running (a company, etc.) despotically
+6612|N1|adj|猛烈【もうれつ】|fierce; intense; severe; violent; strong
+6613|N1|n|獣【けもの】|beast; brute; animal; animal with human characteristics
+6614|N1|n|獲得【かくとく】|acquisition; possession
+6615|N1|n|獲物【えもの】|prey; catch; kill; game; spoils; trophy; loot; plunder
+6616|N1|n|玄人【くろうと】|expert; professional; master; connoisseur; woman in the nightlife business; demimondaine…
+6617|N1|v|率いる【ひきいる】|to lead; to spearhead (a group); to command (troops)
+6618|N1|n|班【はん】|group; party; team; squad; section
+6619|N1|n|現像【げんぞう】|development (of film); photographic processing
+6620|N1|n|現地【げんち】|actual place; actual location; the spot; the scene; the field; place where one is currently living
+6621|N1|n|現行【げんこう】|present; current; in operation
+6622|N1|n|球根【きゅうこん】|(plant) bulb
+6623|N1|n|理屈【りくつ】|theory; reason; logic; (unreasonable) argument; strained logic; excuse; pretext
+6624|N1|n|理性【りせい】|reason; reasoning power; (one's) sense
+6625|N1|n|理論【りろん】|theory
+6626|N1|v|甘える【あまえる】|to behave like a spoiled child; to fawn on; to take advantage of…
+6627|N1|adj|甘口【あまくち】|sweet flavour; sweet flavor; mildness; flattery; stupidity
+6628|N1|adv|甚だ【はなはだ】|very; greatly; extremely; exceedingly; highly
+6629|N1|v|生かす【いかす】|to make (the best) use of; to put to good use; to leverage (skills, attributes, experience, etc.)…
+6630|N1|adv|生まれつき【うまれつき】|by nature; by birth; naturally; natural; innate
+6631|N1|v|生やす【はやす】|to grow; to cultivate; to let grow (e.g. weeds)
+6632|N1|n|生死【せいし】|life and death; life or death; samsara (cycle of death and rebirth); death
+6633|N1|adj|生ぬるい【なまぬるい】|lukewarm; tepid; half-hearted; vague; weak; lenient; mild; soft
+6634|N1|n|生理【せいり】|physiology; menstruation; one's period
+6635|N1|adj|生真面目【きまじめ】|overserious; deeply sincere; very earnest
+6636|N1|n|生育【せいいく】|birth and growth; giving birth and raising; development; breeding
+6637|N1|adj|生臭い【なまぐさい】|smelling of fish; fishy; smelling of blood; bloody; degenerate (of a monk); depraved; corrupt; fallen…
+6638|N1|n|生計【せいけい】|livelihood; living
+6639|N1|n|生身【なまみ】|living flesh; flesh and blood; physical body of Buddha or a bodhisattva
+6640|N1|v|生む【うむ】|to give birth; to bear (a child); to produce; to create; to give rise to; to lay (an egg)
+6641|N1|n|産休【さんきゅう】|maternity leave; paternity leave
+6642|N1|n|産出【さんしゅつ】|production; output; turning out
+6643|N1|n|産婦人科【さんふじんか】|maternity and gynaecology department (gynecology); department of obstetrics and gynaecology (gynecology)
+6644|N1|adj|産後【さんご】|after childbirth; postpartum
+6645|N1|n|産物【さんぶつ】|product; produce; result; fruit
+6646|N1|n|甥【おい】|nephew
+6647|N1|n|用件【ようけん】|business; thing to be done; something that should be performed; information that should be conveyed
+6648|N1|n|用品【ようひん】|articles; supplies (e.g. office supplies); things (for); utensils; goods
+6649|N1|n|用法【ようほう】|way of using (something); usage; use; directions (for use)
+6650|N1|n|用紙【ようし】|blank form; sheets of paper; sheet of paper
+6651|N1|n|田園【でんえん】|the country; countryside; rural districts; cultivated land; fields
+6652|N1|n|鎧【よろい】|armor; armour
+6653|N1|v|申し入れる【もうしいれる】|to propose; to suggest
+6654|N1|v|申し出る【もうしでる】|to offer; to propose; to suggest; to put forward; to request
+6655|N1|n|申し分【もうしぶん】|complaint; protest; objection; fault; one's say; what one has to say; claim
+6656|N1|n|申し込み【もうしこみ】|application; entry; request; subscription; offer
+6657|N1|n|申し出【もうしで】|proposal; offer; request; application
+6658|N1|n|申告【しんこく】|report; return (e.g. tax); statement; declaration; notification
+6659|N1|n|画【かく】|stroke (of a kanji)
+6660|N1|n|画期【かっき】|transition from one epoch to another; change of era
+6661|N1|x|畜生【ちくしょう】|damn it; damn; son of a bitch; for Christ's sake; beast; animal; person reborn into the animal realm; brute…
+6662|N1|n|畜産【ちくさん】|animal husbandry; livestock industry
+6663|N1|n|略奪【りゃくだつ】|pillage; plunder; looting; robbery
+6664|N1|n|略語【りゃくご】|abbreviation; acronym
+6665|N1|n|番目【ばんめ】|the nth ...; divisions of a kabuki performance
+6666|N1|n|異動【いどう】|(personnel) change; transfer; relocation; reassignment; reshuffle
+6667|N1|n|異性【いせい】|the opposite sex; isomerism
+6668|N1|n|異見【いけん】|different opinion; different view; dissenting view; objection; scolding; reprimand; rebuke; admonition…
+6669|N1|n|異論【いろん】|different opinion; objection
+6670|N1|n|異議【いぎ】|objection; dissent; protest
+6671|N1|adj|疎か【おろそか】|negligent; neglectful; careless; remiss
+6672|N1|n|疑惑【ぎわく】|doubt; misgivings; distrust; suspicion
+6673|N1|n|疲労【ひろう】|fatigue; weariness; exhaustion; tiredness; fatigue (of metal, etc.)
+6674|N1|n|病【やまい】|illness; disease; bad habit; weakness; fault
+6675|N1|v|病む【やむ】|to fall ill; to suffer from (e.g. a disease); to have something wrong with (e.g. an inner organ)
+6676|N1|x|症【しょう】|illness; condition; -pathy
+6677|N1|v|痛む【いたむ】|to hurt; to ache; to feel a pain; to be injured; to be spoiled (e.g. food); to be damaged
+6678|N1|v|痛める【いためる】|to hurt; to injure; to cause pain; to harm; to damage; to spoil; to worry; to bother; to be grieved over…
+6679|N1|adj|痛切【つうせつ】|keen; acute; heartfelt
+6680|N1|n|痛感【つうかん】|feeling keenly; fully realizing
+6681|N1|n|癌【がん】|cancer
+6682|N1|n|発【はつ】|departure; departing from ...; leaving at (e.g. 8:30); sent from ...; (a letter, etc.) dated ...…
+6683|N1|n|発作【ほっさ】|fit; attack; spasm; ictus; paroxysm
+6684|N1|n|発掘【はっくつ】|excavation; exhumation; digging up; unearthing; discovery (of a new fact, talent, etc.); finding; unearthing
+6685|N1|n|発生【はっせい】|occurrence; incidence; outbreak; birth (e.g. of civilization); generation (of power, heat, etc.); production…
+6686|N1|n|発病【はつびょう】|onset of an illness; falling ill
+6687|N1|n|発育【はついく】|(physical) growth; development
+6688|N1|n|発芽【はつが】|germination; sprouting; budding
+6689|N1|n|発言【はつげん】|statement; remark; observation; utterance; speech
+6690|N1|n|発足【ほっそく】|starting; inauguration; launch; founding; establishment
+6691|N1|n|登校【とうこう】|attendance (at school); going to school
+6692|N1|n|登録【とうろく】|registration; accession; register; entry; record
+6693|N1|n|白状【はくじょう】|confession
+6694|N1|x|的【てき】|-ical; -ive; -al; -ic; -y; -like; -ish; -sort of; -kind of; (something) like; along the lines of; -wise…
+6695|N1|n|皇居【こうきょ】|Imperial Palace (of Japan); imperial residence
+6696|N1|n|皺【しわ】|wrinkle; crease; ripple
+6697|N1|n|盗み【ぬすみ】|stealing; theft
+6698|N1|v|盛り上がる【もりあがる】|to swell; to rise; to bulge; to be piled up; to rouse; to get excited
+6699|N1|adj|盛大【せいだい】|grand; magnificent; lavish; large scale; prosperous; forceful; powerful; vigorous
+6700|N1|n|盛装【せいそう】|dressing up in fine clothes; splendid clothes; one's best clothes
+6701|N1|n|監視【かんし】|monitoring; watching; observation; surveillance; guarding
+6702|N1|n|目つき【めつき】|look (in someone's eyes); expression (of the eyes); eyes
+6703|N1|n|目方【めかた】|weight
+6704|N1|n|目盛り【めもり】|gradations (on a ruler, thermometer, etc.); division; scale
+6705|N1|adj|目覚ましい【めざましい】|remarkable; striking; brilliant; splendid; spectacular
+6706|N1|v|目覚める【めざめる】|to wake up; to awake; to awaken to (instinct, ability, perception, etc.); to become aware of…
+6707|N1|n|目論見【もくろみ】|plan; scheme; plot; design; project
+6708|N1|n|目録【もくろく】|catalogue; catalog; inventory; list of betrothal presents; gift register; (table of) contents
+6709|N1|n|盲点【もうてん】|blind spot (on the retina); blind spot; weak point; loophole
+6710|N1|adv|直ぐ【すぐ】|immediately; at once; right away; directly; soon; before long; shortly; easily; readily; without difficulty…
+6711|N1|n|直感【ちょっかん】|intuition; instinct; hunch
+6712|N1|n|直面【ちょくめん】|confrontation; to face; to confront; to encounter
+6713|N1|n|相場【そうば】|market price; speculation (e.g. on stocks); reputation (according to conventional wisdom); estimation; esteem
+6714|N1|n|相対【あいたい】|involving only the parties concerned; tete-a-tete
+6715|N1|adj|相応【そうおう】|suitable; appropriate; befitting; becoming; adequate; conjoining; association; samprayukta
+6716|N1|adj|相応しい【ふさわしい】|appropriate; adequate; suitable; fitting; worthy
+6717|N1|n|盾【たて】|shield; buckler; escutcheon; pretext
+6718|N1|v|省みる【かえりみる】|to reflect on (oneself, past conduct, etc.); to contemplate; to examine; to think over; to introspect
+6719|N1|n|眉【まゆ】|eyebrow; eyebrows
+6720|N1|n|看護【かんご】|nursing; (army) nurse
+6721|N1|n|真っ二つ【まっぷたつ】|in two equal parts
+6722|N1|adv|誠に【まことに】|indeed; really; absolutely; truly; actually
+6723|N1|n|真ん中【まんなか】|middle; centre; center; midpoint; heart
+6724|N1|adj|真ん丸い【まんまるい】|perfectly round; perfectly circular
+6725|N1|adj|真ん前【まんまえ】|right in front; just opposite; under the nose
+6726|N1|n|真上【まうえ】|right above; just above; directly above; directly overhead
+6727|N1|n|真下【ました】|right under; directly below; right beneath
+6728|N1|n|真実【しんじつ】|truth; reality; truly; really; absolute truth
+6729|N1|n|真心【まごころ】|sincerity; true heart; devotion
+6730|N1|n|真珠【しんじゅ】|pearl
+6731|N1|n|真理【しんり】|truth
+6732|N1|n|真相【しんそう】|truth; real situation
+6733|N1|adj|眠たい【ねむたい】|sleepy; drowsy
+6734|N1|n|眼球【がんきゅう】|eyeball
+6735|N1|n|眼科【がんか】|ophthalmology
+6736|N1|n|着【ちゃく】|arrival; arriving at ...; counter for items or suits of clothing; nth place (in a race); counter for moves
+6737|N1|n|着工【ちゃっこう】|starting (construction) work
+6738|N1|n|着席【ちゃくせき】|taking a seat; sitting down (in one's seat)
+6739|N1|n|着手【ちゃくしゅ】|starting work (on); setting to work (on); setting about (doing); beginning; commencing; commencing (a crime)
+6740|N1|n|着目【ちゃくもく】|attention; giving one's attention; focusing
+6741|N1|n|着色【ちゃくしょく】|colouring; coloring; colorant
+6742|N1|n|着陸【ちゃくりく】|landing; alighting; touch down
+6743|N1|v|着飾る【きかざる】|to dress up
+6744|N1|v|瞑る【つぶる】|to close (one's eyes); to shut
+6745|N1|n|瞬き【まばたき】|blink (of eyes); wink; twinkling (of stars); flicker (of light); blink (of light)
+6746|N1|n|矢【や】|arrow; wedge; chock
+6747|N1|n|矢鱈に【やたらに】|randomly;recklessly;blindly
+6748|N1|n|知性【ちせい】|intelligence
+6749|N1|adj|知的【ちてき】|intellectual
+6750|N1|n|短大【たんだい】|junior college; vocationally oriented two or three year post-secondary education institution
+6751|N1|n|短歌【たんか】|tanka; 31-mora Japanese poem
+6752|N1|n|短気【たんき】|short temper; quick temper; hot temper; impatience; irritability
+6753|N1|n|短波【たんぱ】|short wave
+6754|N1|n|短縮【たんしゅく】|shortening; contraction; reduction; curtailment; abbreviation
+6755|N1|n|砂利【じゃり】|gravel; ballast; pebbles; child; rugrat; ankle-biter
+6756|N1|v|研ぐ【とぐ】|to sharpen; to hone; to whet; to grind; to wash (rice); to scour; to polish; to burnish
+6757|N1|n|破壊【はかい】|destruction; disruption; (application) crash
+6758|N1|n|破損【はそん】|damage; breakage
+6759|N1|n|破棄【はき】|tearing up and discarding (e.g. documents); destruction; annulment; cancellation; abrogation; voiding…
+6760|N1|n|破裂【はれつ】|bursting; rupture; explosion; breakdown (of talks, negotiations, etc.); breaking off
+6761|N1|n|碁盤【ごばん】|Go board
+6762|N1|adj|碌な【ろくな】|satisfactory; decent; good; proper; respectable
+6763|N1|adv|碌に【ろくに】|(not) well; (not) properly; (not) enough; (not) sufficiently; (not) satisfactorily
+6764|N1|n|碑【いしぶみ】|stone monument bearing an inscription (esp. memorial for future generations); stele; stela
+6765|N1|n|確保【かくほ】|securing; obtaining; ensuring; guarantee; maintaining; belay; belaying
+6766|N1|n|確信【かくしん】|conviction; belief; confidence
+6767|N1|n|確定【かくてい】|decision; settlement; confirmation; establishment
+6768|N1|n|確立【かくりつ】|establishment; settlement
+6769|N1|n|磁器【じき】|porcelain; china; chinaware
+6770|N1|n|磁気【じき】|magnetism
+6771|N1|n|社交【しゃこう】|social life; social intercourse
+6772|N1|n|社宅【しゃたく】|company housing; housing provided by one's company
+6773|N1|n|祈り【いのり】|prayer; supplication; act of praying to gods or Buddha for protection or salvation; earnest wish; hope
+6774|N1|n|祝賀【しゅくが】|celebration; congratulations
+6775|N1|n|神殿【しんでん】|temple; shrine; sanctuary
+6776|N1|n|神秘【しんぴ】|mystery; mysteriousness; secret
+6777|N1|n|神聖【しんせい】|holiness; sacredness; sanctity; dignity
+6778|N1|n|票【ひょう】|vote; ballot; label; ticket; tag; stub
+6779|N1|v|禁じる【きんじる】|to forbid; to ban; to prohibit; to suppress (a feeling, laughter, etc.); to hold back (e.g. tears)
+6780|N1|v|禁ずる【きんずる】|to forbid; to ban; to prohibit; to suppress (a feeling, laughter, etc.); to hold back (e.g. tears)
+6781|N1|n|禁物【きんもつ】|thing that should be (carefully) avoided; no-no; thing to definitely not do; something forbidden; taboo
+6782|N1|n|福祉【ふくし】|welfare; well-being; social welfare; social security; social service
+6783|N1|n|私有【しゆう】|private ownership
+6784|N1|n|私物【しぶつ】|private property; personal belongings; personal effects
+6785|N1|n|私用【しよう】|personal use; private use; private business; personal business
+6786|N1|n|科【か】|department; section; faculty; school; arm; course (of study); branch of study; specialization…
+6787|N1|n|秘書【ひしょ】|(private) secretary; treasured book; secret book
+6788|N1|n|秩序【ちつじょ】|order; discipline; regularity; system; method
+6789|N1|v|称する【しょうする】|to call; to name; to call oneself ...; to go by the name of ...; to purport (to be); to profess; to claim…
+6790|N1|n|移住【いじゅう】|migration; move; emigration; immigration
+6791|N1|n|移民【いみん】|immigration; emigration; immigrant; emigrant
+6792|N1|n|移行【いこう】|transition; changeover; switchover; shift; transfer (of powers, weight, etc.)…
+6793|N1|n|税務署【ぜいむしょ】|tax office
+6794|N1|adj|種々【しゅじゅ】|various; a variety of; all kinds of; many; diverse
+6795|N1|n|稲光【いなびかり】|(flash of) lightning
+6796|N1|n|穂【ほ】|ear (of a cereal plant); head; spike; point (of a brush, spear, etc.); tip; (pointed) head; crest (of a wave)…
+6797|N1|adj|究極【きゅうきょく】|ultimate; final; last; eventual
+6798|N1|adj|虚しい【むなしい】|empty; hollow; meaningless; vain; futile; useless; sad; lonely; desolate
+6799|N1|n|虚ろ【うつろ】|cavity; hollow; void; hollow (voice, smile, etc.); blank (eyes, look, etc.); vacant (expression, stare, etc.)…
+6800|N1|n|空腹【くうふく】|empty stomach; hunger
+6801|N1|n|空間【くうかん】|space; room; airspace
+6802|N1|v|突っ張る【つっぱる】|to cramp up; to tighten; to stiffen; to be insistent; to persist (in one's opinion); to stick to one's guns…
+6803|N1|adv|突如【とつじょ】|suddenly; all of a sudden; unexpectedly
+6804|N1|n|突破【とっぱ】|breaking through; breakthrough; penetration; surmounting (a difficulty); overcoming; getting over…
+6805|N1|n|窒息【ちっそく】|suffocation; choking; asphyxia
+6806|N1|n|窮乏【きゅうぼう】|poverty; destitution; privation; indigence; penury
+6807|N1|adj|窮屈【きゅうくつ】|narrow; tight; cramped; formal; stiff; strict; ceremonious; rigid; constrained; uncomfortable…
+6808|N1|v|立ち寄る【たちよる】|to drop in (at); to drop by; to call at; to stop by; to stop off
+6809|N1|n|立体【りったい】|solid body; three-dimensional object; multi-storey car park
+6810|N1|n|立方【たちかた】|way of standing; dancer (in a Japanese dance performance)
+6811|N1|n|立法【りっぽう】|legislation; lawmaking
+6812|N1|n|竿【さお】|rod; pole; neck (of a shamisen, etc.); shamisen; beam (i.e. the crossbar of a balance)…
+6813|N1|x|第【だい】|prefix for forming ordinal numbers
+6814|N1|n|等級【とうきゅう】|grade; class; degree; rank; rating; magnitude
+6815|N1|n|筒【つつ】|pipe; tube; cylinder; gun barrel; gun; cannon; well lining; well curb
+6816|N1|n|策【さく】|plan; policy; means; measure; stratagem; fifth principle of the Eight Principles of Yong; right upward flick
+6817|N1|n|箇条書き【かじょうがき】|itemized form; itemised form; itemization; itemisation
+6818|N1|v|築く【きずく】|to build; to construct; to erect; to build up (a reputation, position, fortune, etc.)…
+6819|N1|v|籠もる【こもる】|to shut oneself in (e.g. one's room); to be confined in; to seclude oneself; to hide away…
+6820|N1|adj|簡易【かんい】|simple; simplified; easy; plain
+6821|N1|adj|簡潔【かんけつ】|concise; brief; succinct; compact (style)
+6822|N1|adj|簡素【かんそ】|simple; plain; modest
+6823|N1|n|くじ引き【くじびき】|lottery; drawn lot
+6824|N1|adj|粉々【こなごな】|in very small pieces
+6825|N1|n|粉末【ふんまつ】|fine powder
+6826|N1|adj|粋【いき】|chic; smart; stylish; tasteful; refined; understanding; considerate; thoughtful; sensible…
+6827|N1|n|粘り【ねばり】|stickiness; viscosity; tenacity; persistence
+6828|N1|v|粘る【ねばる】|to be sticky; to be adhesive; to persevere; to persist; to stick to; to hold out; to linger
+6829|N1|n|粥【かゆ】|thin rice porridge; watery cooked rice; rice gruel; congee; breakfast (in Zen temples)
+6830|N1|adj|精密【せいみつ】|precise; exact; detailed; accurate; minute
+6831|N1|adj|精巧【せいこう】|elaborate; delicate; exquisite
+6832|N1|n|系【けい】|system; lineage; group; corollary; system (range of strata that correspond to a particular time period)…
+6833|N1|n|納入【のうにゅう】|payment (of taxes, fees, etc.); supply (of goods); delivery
+6834|N1|adj|紛らわしい【まぎらわしい】|easily mixed up (e.g. similar words); easily mistaken; confusing; misleading; equivocal
+6835|N1|v|紛れる【まぎれる】|to disappear into; to be lost in; to slip into; to get mixed in among…
+6836|N1|n|紛争【ふんそう】|dispute; conflict; trouble; unrest; strife
+6837|N1|n|紛失【ふんしつ】|loss; going missing
+6838|N1|adj|素っ気ない【そっけない】|cold; short; curt; blunt
+6839|N1|adj|素早い【すばやい】|quick; swift; nimble; agile; quick (understanding, judgement, etc.); alert; prompt
+6840|N1|adj|素朴【そぼく】|simple; artless; naive; unsophisticated
+6841|N1|n|素材【そざい】|ingredient; (raw) material; resource; unprocessed timber; raw timber; subject matter; topic
+6842|N1|n|紡績【ぼうせき】|spinning (textiles); spun yarn
+6843|N1|adj|細やか【こまやか】|tender; warm; caring; thoughtful; meticulous; detailed; attentive; deep (of a colour); thick (e.g. fog)
+6844|N1|n|細工【さいく】|work; workmanship; craftsmanship; handiwork; artifice; trick; device; tampering; doctoring
+6845|N1|n|細胞【さいぼう】|cell; cell (in an organization, esp. a communist party)
+6846|N1|n|細菌【さいきん】|bacterium; bacteria; germ
+6847|N1|n|紳士【しんし】|gentleman
+6848|N1|n|終始【しゅうし】|beginning and end; doing something from beginning to end; being unchanged from beginning to end…
+6849|N1|n|終日【しゅうじつ】|all day; for a whole day
+6850|N1|v|組み合わせる【くみあわせる】|to put together; to combine; to join together; to join up; to match against (e.g. in a sport)
+6851|N1|v|組み込む【くみこむ】|to insert; to include; to incorporate; to install; to embed
+6852|N1|v|経る【へる】|to pass; to elapse; to go by; to pass through; to go through; to experience; to go through; to undergo
+6853|N1|n|経歴【けいれき】|personal history; background; career
+6854|N1|n|経緯【けいい】|details; particulars; sequence of events; circumstances; situation; longitude and latitude; warp and weft…
+6855|N1|n|経費【けいひ】|expenses; expenditure; outgoings; outlays; costs
+6856|N1|n|経路【けいろ】|course; route; path; channel; process; stages
+6857|N1|n|経過【けいか】|passage (of time); elapsing; lapse; progress; development; course (of events); transit
+6858|N1|n|結び【むすび】|ending; conclusion; join; union; connecting; knot; knotting; onigiri; rice ball
+6859|N1|n|結びつき【むすびつき】|connection; relation
+6860|N1|v|結びつく【むすびつく】|to be related; to be connected; to be joined together; to result in; to lead to; to bring about
+6861|N1|v|結びつける【むすびつける】|to tie (to); to fasten; to attach; to join; to bind; to connect (one thing with another); to link…
+6862|N1|n|結合【けつごう】|combination; union; joining; linking; coupling; bond; join (in relational algebra)
+6863|N1|n|結成【けっせい】|formation; combination
+6864|N1|n|結晶【けっしょう】|crystal; crystallization; crystallisation; fruits (of labor, union, etc.)
+6865|N1|n|結束【けっそく】|union; unity; solidarity; bundling; binding; tying; putting on (clothes, armour, etc.)
+6866|N1|n|結核【けっかく】|tuberculosis; TB; concretion
+6867|N1|v|絡む【からむ】|to twine; to get tangled; to get entangled; to get caught (in); to be involved (e.g. of money in a matter)…
+6868|N1|v|給う【たまう】|(Auxiliary) To do (respectful)…
+6869|N1|n|給仕【きゅうじ】|waiting on a table; serving (at dinner); waiter; waitress; waitperson; server; cabin boy; office boy…
+6870|N1|n|給食【きゅうしょく】|provision of lunch (e.g. at office, school, etc.); providing a meal; lunch service
+6871|N1|n|統制【とうせい】|regulation; control
+6872|N1|n|統合【とうごう】|integration; unification; unity; combination; consolidation
+6873|N1|n|統治【とうち】|rule; reign; government; governing
+6874|N1|n|統率【とうそつ】|command; lead; generalship; leadership
+6875|N1|v|絶える【たえる】|to die out; to peter out; to become extinct; to cease; to be stopped; to be discontinued; to be cut off
+6876|N1|v|断つ【たつ】|to sever; to cut off; to suppress; to eradicate; to exterminate; to abstain (from); to give up
+6877|N1|n|絶望【ぜつぼう】|despair; hopelessness
+6878|N1|n|絶版【ぜっぱん】|out of print
+6879|N1|n|継ぎ目【つぎめ】|joint; seam; joining point
+6880|N1|v|継ぐ【つぐ】|to succeed (a person, to a position, etc.); to inherit; to take over; to follow; to patch (clothes); to mend…
+6881|N1|n|網【あみ】|net; netting; web
+6882|N1|v|綴じる【とじる】|to bind; to file; to finish (a dish) by pouring beaten egg into the broth; to sew up; to stitch together
+6883|N1|v|綻びる【ほころびる】|to come apart at the seams; to be ripped; to be torn; to begin to open; to begin to bloom; to smile broadly…
+6884|N1|n|緊急【きんきゅう】|urgency; emergency
+6885|N1|x|総【そう】|whole; total; gross; entire; overall
+6886|N1|n|総会【そうかい】|general meeting
+6887|N1|n|総合【そうごう】|synthesis; combination; integration; putting together; general; combined; composite; mixed; integrated…
+6888|N1|n|編【へん】|compilation (of a text); editing; volume (of a text); completed literary work
+6889|N1|v|緩める【ゆるめる】|to loosen; to slacken; to relax (attention, efforts, etc.); to let down (one's guard); to relieve (tension)…
+6890|N1|adj|緩やか【ゆるやか】|loose; slack; gentle (slope, curve); slow (speed); lenient; liberal; lax
+6891|N1|n|緩和【かんわ】|relief; mitigation; alleviation; relaxation (of restrictions, tensions, etc.); easing
+6892|N1|v|練る【ねる】|to knead; to work (dough, clay, etc.); to polish; to refine; to improve (a plan, writing, etc.); to train…
+6893|N1|n|縁側【えんがわ】|engawa; external corridor on the outer side of traditional Japanese houses…
+6894|N1|n|縁談【えんだん】|marriage proposal; marriage talks
+6895|N1|v|縮まる【ちぢまる】|to shorten; to narrow; to close; to shrink
+6896|N1|n|繁栄【はんえい】|prosperity; thriving; flourishing
+6897|N1|n|繁殖【はんしょく】|breeding; propagation; reproduction; multiplication; increase
+6898|N1|n|繁盛【はんじょう】|prosperity; flourishing; thriving
+6899|N1|n|繊維【せんい】|fibre; fiber

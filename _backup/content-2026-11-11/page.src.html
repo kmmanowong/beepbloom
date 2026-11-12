@@ -1,0 +1,81 @@
+<title>__TITLE__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="__DESC__">
+<meta name="theme-color" content="#07080F">
+__HEAD__
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Mitr:wght@500;600&family=Anuphan:wght@400;500;600&family=Noto+Color+Emoji&display=swap">
+<style>
+:root{--ink:#07080F;--shelf:#11131F;--line:#2A2E48;--fg:#F7F7FF;--muted:#B4B6D6;--dim:#858AB0;--coral:#B9A6FF;--coin:#ffd23f;--grad:linear-gradient(120deg,#D4FF2E 0%,#B9A6FF 48%,#FF8FB8 100%);
+  --display:"Fredoka","Mitr","Leelawadee UI","Thonburi",system-ui,sans-serif;--body:"Anuphan","Sarabun","Leelawadee UI","Thonburi",system-ui,sans-serif;--emoji:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.7;background-image:radial-gradient(800px 460px at 10% -10%,rgba(180,124,255,.18),transparent 70%);background-repeat:no-repeat}
+a{color:var(--coin)}
+:focus-visible{outline:2px solid var(--coin);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;gap:12px;padding-block:14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);margin-right:auto}
+.brand img{width:38px;height:38px;object-fit:contain;display:block}
+.brand b{font-family:var(--display);font-weight:700;font-size:22px}
+.brand b span{color:#D6FF28}
+.lang{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--shelf);border:1px solid var(--line)}
+.lang button{font:600 14px var(--display);color:var(--muted);background:none;border:0;border-radius:999px;min-height:40px;min-width:48px;padding:0 12px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--fg);color:var(--ink)}
+main{padding-block:32px 56px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 6px;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:20px;margin:32px 0 6px}
+p,li{color:var(--muted)}
+.upd{color:var(--dim);font-size:14px;margin:0}
+.box{background:var(--shelf);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px var(--display);background:var(--grad);color:#1b0b35;box-shadow:0 4px 0 #5b33b8;border:0;cursor:pointer;text-decoration:none}
+.btn.ghost{background:var(--shelf);color:var(--fg);border:1px solid var(--line);box-shadow:none}
+.ok{color:#D4FF2E;font-weight:600;margin-left:8px}
+.big{font-family:var(--emoji);font-size:72px;line-height:1;margin-bottom:12px}
+.center{text-align:center;padding-block:56px}
+.center p{max-width:30rem;margin:8px auto 24px}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.center .row+p,.center .row+p+p{margin:28px auto 12px;color:var(--muted);font-size:15px}
+[data-lg-only]{display:none}
+html[lang="th"] [data-lg-only="th"],html[lang="en"] [data-lg-only="en"]{display:block}
+html[lang="th"] [data-t="en"],html[lang="en"] [data-t="th"]{display:none}
+main ul{padding-left:1.2em}
+main li{margin:4px 0}
+h3{font-family:var(--display);font-weight:600;font-size:16px;margin:20px 0 4px;color:var(--fg)}
+.summary{display:grid;gap:6px;margin:16px 0 0;padding:16px 18px 16px 2.2em;background:var(--shelf);border:1px solid var(--line);border-radius:14px}
+.summary li{margin:0;color:var(--fg)}
+.tbl{overflow-x:auto;margin-top:10px;border:1px solid var(--line);border-radius:12px}
+.tbl table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px;line-height:1.55}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line);color:var(--muted)}
+.tbl th{font-family:var(--display);font-weight:600;color:var(--fg);background:var(--shelf)}
+.tbl tr:last-child td{border-bottom:0}
+.law{color:var(--dim);font-size:14px}
+#delete{scroll-margin-top:16px}
+</style>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="__LINK_HOME__" aria-label="Beepbloom"><img src="__MARK96__" alt="" width="38" height="38"><b>Beep<span>bloom</span></b></a>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-lg="th" aria-pressed="true">ไทย</button><button type="button" data-lg="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main class="wrap" id="main">
+__BODY__
+</main>
+__FOOTER__
+<script>
+(()=>{"use strict";
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+let UI=get("esqLang")||(/^th/i.test((navigator.languages&&navigator.languages[0])||navigator.language||"th")?"th":"en");
+const set=lg=>{UI=lg;document.documentElement.lang=lg;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lg===lg)));try{localStorage.setItem("esqLang",JSON.stringify(lg))}catch(e){}};
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button");if(b)set(b.dataset.lg)});
+set(UI);
+const wipe=document.getElementById("wipe");
+if(wipe)wipe.addEventListener("click",()=>{
+  if(!confirm(UI==="th"?"ลบข้อมูล Beepbloom ทั้งหมดในเครื่องนี้ (ชื่อ คะแนน ความคืบหน้า และการตั้งค่า)? ย้อนกลับไม่ได้":"Delete all Beepbloom data on this device (name, scores, progress and settings)? This can't be undone."))return;
+  const keys=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^(esq|gl|bb)/.test(k))keys.push(k)}}catch(e){}
+  keys.forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+  document.querySelectorAll(".ok").forEach(o=>o.hidden=false);wipe.disabled=true});
+// ถ้าเข้าสู่ระบบอยู่ แสดงปุ่มลบบัญชีแยกจากการลบข้อมูลในเครื่อง
+const acct=()=>{const A=window.BBAuth,i=document.getElementById("acct-in"),o=document.getElementById("acct-out");if(!A||!i)return;const on=A.state==="authenticated";i.hidden=!on;if(o)o.hidden=on};
+const w8=()=>{if(window.BBAuth){BBAuth.subscribe(acct);acct()}else setTimeout(w8,100)};if(document.getElementById("acct-in"))w8();
+})();
+</script>

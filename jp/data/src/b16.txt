@@ -1,0 +1,300 @@
+4800|N1|n|ドライブイン|drive-in (bank, cinema, etc.); roadside restaurant; rest stop
+4801|N1|n|ドリル|drill bit; drill; drill (practice); drill (Mandrillus leucophaeus)
+4802|N1|n|ナイター|game under lights (e.g. baseball); night game
+4803|N1|n|ナプキン|(table) napkin; serviette; sanitary napkin; sanitary pad
+4804|N1|adj|ナンセンス|nonsense
+4805|N1|n|ニュアンス|nuance
+4806|N1|n|ニュー|new; newly made or acquired
+4807|N1|n|ネガ|negative; negative (e.g. thinking)
+4808|N1|n|ノイローゼ|neurosis; nervous breakdown; mental problem; identity crisis; obsession
+4809|N1|n|ハンガー|(coat) hanger
+4810|N1|n|バッジ|badge
+4811|N1|n|バット|bat (in baseball, cricket, etc.)
+4812|N1|n|バー|A counter or bar in a pub, restaurant, or bar where drinks are served.…
+4813|N1|n|パジャマ|pajamas; pyjamas
+4814|N1|n|パチンコ|pachinko; mechanical gambling game superficially resembling pinball; slingshot; catapult; pistol
+4815|N1|n|パトカー|patrol car; police car; squad car; cruiser
+4816|N1|n|パンク|puncture; flat tyre (tire); blowout; bursting; overflowing; being jammed (e.g. phone lines)…
+4817|N1|n|ヒント|hint; clue
+4818|N1|n|ビジネス|business
+4819|N1|n|ビールス|virus
+4820|N1|n|ファイト|fight; fighting spirit; drive; motivation; match; bout (especially in boxing); go for it!; you can do it!…
+4821|N1|n|ファイル|file (for holding papers); file (collection of documents); filing; keeping on file; file
+4822|N1|n|ファン|fan; enthusiast; lover (of); (electric) fan
+4823|N1|n|フィルター|filter
+4824|N1|n|フェリー|ferry
+4825|N1|n|フォーム|form
+4826|N1|n|フロント|front (aspect, weather, war-front, etc.); reception (e.g. in a hotel); front desk; front office…
+4827|N1|n|ブザー|buzzer; personal alarm (loud buzzer to attract attention in case of attack)
+4828|N1|n|ブルー|blue; sad; down (in the dumps)
+4829|N1|n|ブーツ|boots
+4830|N1|n|ブーム|boom; craze; fad; (economic) boom; boom (of a boat); (microphone) boom
+4831|N1|adj|ベスト|best
+4832|N1|n|ベストセラー|bestseller
+4833|N1|n|ベース|base; basis; theme; basic ingredient; base (e.g. military); depot; base; base bag
+4834|N1|n|ペア|pair; set of two; pair-oared boat; pair; two of a kind
+4835|N1|n|ホース|hose
+4836|N1|n|ホール|hall (dance, concert, etc.); dining area of a restaurant
+4837|N1|n|ボイコット|boycott
+4838|N1|n|ボルト|volt
+4839|N1|n|ポイント|point; point in sports; point as a unit of measurement
+4840|N1|n|ポジション|position
+4841|N1|n|ポット|pot (esp. teapot, coffee pot); vacuum bottle; thermos flask
+4842|N1|n|ポンプ|pump
+4843|N1|n|ポーズ|pose; pose; posturing; pretence; (an) act
+4844|N1|n|マスコミ|mass communication; mass media
+4845|N1|n|マッサージ|massage; rubbing, kneading, or tapping the body with hands or special equipment as a therapeutic treatment…
+4846|N1|n|マーク|mark; sign; symbol; emblem; logo; to mark; to put a mark on; trademark; paying attention to…
+4847|N1|n|ミスプリント|misprint
+4848|N1|n|ミセス|Mrs
+4849|N1|n|ミュージック|music
+4850|N1|n|ムード|mood; atmosphere; mood
+4851|N1|n|メッセージ|A message; a note or verbal communication sent to someone…
+4852|N1|n|メディア|media
+4853|N1|n|メロディー|melody; chime
+4854|N1|n|メーカー|manufacturer (esp. a major company); producer; maker; maker (person or device that makes something)
+4855|N1|n|モニター|monitor (device, software or person); monitoring…
+4856|N1|n|モーテル|motel; drive-in love hotel
+4857|N1|adj|ヤング|young; youth; young person
+4858|N1|n|ユニフォーム|uniform
+4859|N1|adj|ユニーク|unique; individual; original; unusual
+4860|N1|n|ライス|rice (esp. when served on a plate)
+4861|N1|n|ラベル|label; (record) label
+4862|N1|n|ランプ|lamp; light
+4863|N1|adj|ルーズ|loose (e.g. belt); slovenly; careless; slack
+4864|N1|n|ルール|rule
+4865|N1|adj|レギュラー|regular; standard; regular player (on a team); regular guest (on a TV show); (a) regular; regular (gasoline)
+4866|N1|n|レッスン|lesson
+4867|N1|n|レディー|lady
+4868|N1|n|レバー|liver
+4869|N1|n|レンジ|range; stove; cooker; microwave oven
+4870|N1|n|レンタカー|rental car; rent-a-car; hire car; hired car; car rental agency; car hire agency; hire car agency
+4871|N1|n|レントゲン|roentgen (unit of radiation exposure for X-rays or gamma rays); symbol: R; X-ray; X-ray photograph…
+4872|N1|n|レース|race
+4873|N1|adj|ロマンチック|romantic
+4874|N1|n|ロープ|rope
+4875|N1|n|ワット|watt
+4876|N1|n|ヶ月【かげつ】|counter for months
+4877|N1|n|一切【いっさい】|all; everything; entirety; the whole; absolutely (not); (not) at all; (none) whatsoever; without exception
+4878|N1|n|一別【いちべつ】|parting
+4879|N1|n|一同【いちどう】|all present; all concerned; all of us
+4880|N1|adv|只管【ひたすら】|intently; single-mindedly; devotedly; solely; earnestly
+4881|N1|n|一変【いっぺん】|complete change; about-face
+4882|N1|n|一寸【いっすん】|one sun (approx. 3 cm); little bit (of time, distance, etc.)
+4883|N1|n|一帯【いったい】|whole area; whole region; stretch (of land); tract; belt; zone
+4884|N1|adj|一律【いちりつ】|uniform; even; across-the-board; equal
+4885|N1|adv|一心【いっしん】|one mind; wholeheartedness; one's whole heart
+4886|N1|n|一息【ひといき】|one breath; time of one breath; pause; break; rest; breather; (doing in) one go; doing without stopping…
+4887|N1|n|一括【いっかつ】|lumping together; summing up; bundle; lump; batch
+4888|N1|adv|一挙に【いっきょに】|at a stroke; with a single swoop
+4889|N1|adv|一概に【いちがいに】|unconditionally; as a rule
+4890|N1|adj|一様【いちよう】|uniform; equal; even; the same; identical; common; ordinary; usual
+4891|N1|n|一気【いっき】|one breath; chug!; drink!
+4892|N1|n|一目【ひとめ】|glance; look; glimpse; complete view; bird's-eye view
+4893|N1|n|一筋【ひとすじ】|one line; one stretch (e.g. of road); one strand (e.g. of hair); one beam (e.g. of light); one ray; earnest…
+4894|N1|n|一見【いっけん】|look; glimpse; glance; apparently; seemingly; at first glance; on the face of it; first meeting
+4895|N1|n|一連【いちれん】|series; chain; sequence; two reams (i.e. 1000 sheets of paper); verse; stanza
+4896|N1|n|一部【いちぶ】|one part; one portion; one section; one copy (of a book); (one) complete set (of books)
+4897|N1|n|一部分【いちぶぶん】|one part; one portion; one section
+4898|N1|n|一面【いちめん】|one face; one surface; the whole surface; one aspect; one side; (on) the other hand; one broad, flat object…
+4899|N1|n|一頃【ひところ】|once; some time ago
+4900|N1|adv|丁々【ちょうちょう】|(sound of) hitting repeatedly; pummelling; clashing; clacking; clicking (e.g. of go stones)
+4901|N1|n|丁目【ちょうめ】|district of a town; city block (of irregular size)
+4902|N1|n|万人【ばんにん】|all people; everybody
+4903|N1|adj|万能【ばんのう】|all-purpose; utility; universal; all-powerful; almighty; omnipotent; all-round (e.g. athlete)
+4904|N1|x|丈【だけ】|only; just; merely; simply; no more than; as much as; to the extent of; enough to
+4905|N1|n|三味線【しゃみせん】|shamisen; samisen; three-stringed Japanese lute
+4906|N1|n|上がり【あがり】|rise; increase; ascent; income; takings; earnings; proceeds; (crop) yield; completion; end; finish…
+4907|N1|n|上位【じょうい】|superior (in rank); top; ranking; higher order (e.g. byte); host computer (of connected device)
+4908|N1|n|上司【じょうし】|(one's) superior; (one's) boss; the higher-ups
+4909|N1|v|上回る【うわまわる】|to exceed (esp. figures: profits, unemployment rate, etc.); to surpass; to be more than; to be better than
+4910|N1|n|上昇【じょうしょう】|rising; ascending; climbing
+4911|N1|n|上演【じょうえん】|performance (of a play, opera, etc.); staging; presentation
+4912|N1|n|上空【じょうくう】|sky; the skies; high-altitude sky; upper air
+4913|N1|n|上陸【じょうりく】|landing; going ashore; disembarkation; making landfall (of a typhoon); striking land; hitting land
+4914|N1|n|下位【かい】|low rank; lower position; subordinate position; lower order (e.g. byte)
+4915|N1|n|下取り【したどり】|trade-in; part exchange
+4916|N1|n|下吏【かり】|lower official
+4917|N1|n|下地【したじ】|groundwork; foundation; inclination; aptitude; elementary knowledge (of); grounding (in); undercoat…
+4918|N1|n|下心【したごころ】|secret intention; ulterior motive; kanji "heart" radical at bottom
+4919|N1|n|下火【したび】|burning low; waning; declining
+4920|N1|n|下痢【げり】|diarrhea; diarrhoea
+4921|N1|n|下調べ【したしらべ】|preliminary investigation; preliminary inquiry; preparation (for a class)…
+4922|N1|n|不動産【ふどうさん】|real estate
+4923|N1|adj|不可欠【ふかけつ】|indispensable; essential
+4924|N1|adj|不吉【ふきつ】|ominous; sinister; unlucky; inauspicious
+4925|N1|n|不在【ふざい】|absence; disregard; indifference
+4926|N1|n|不審【ふしん】|doubt; suspicion; question; strangeness
+4927|N1|v|不山戯る【ふざける】|to romp;to gambol;to frolic;to joke;to make fun of;to flirt
+4928|N1|adj|不当【ふとう】|unfair; unjust; wrongful; improper; unreasonable
+4929|N1|adj|不意【ふい】|sudden; abrupt; unexpected; unforeseen
+4930|N1|n|不振【ふしん】|dullness; slump; stagnation; inactivity; depression
+4931|N1|adj|不明【ふめい】|unclear; obscure; indistinct; uncertain; ambiguous; unknown; unidentified; ignorance; lack of wisdom…
+4932|N1|n|不景気【ふけいき】|economic slump; hard times; depression; recession; poor (business); dull; slack; inactive; gloomy; cheerless…
+4933|N1|n|不服【ふふく】|dissatisfaction; discontent; disapproval; objection; complaint
+4934|N1|n|不況【ふきょう】|(economic) depression; recession; slump
+4935|N1|adj|不良【ふりょう】|bad; poor; inferior; defective; delinquent; hoodlum; hooligan
+4936|N1|n|不評【ふひょう】|bad reputation; poor reception; unpopularity; disrepute
+4937|N1|n|不調【ふちょう】|bad condition; poor condition; disorder; slump; being out of form; failure; rupture…
+4938|N1|adj|不順【ふじゅん】|irregular; unseasonable; changeable; unsettled; abnormal
+4939|N1|n|与党【よとう】|ruling party; government party; party in power; government
+4940|N1|x|且つ【かつ】|and; moreover; besides; as well as; and on top of that
+4941|N1|n|世【よ】|world; society; public; life; lifetime; age; era; period; epoch; generation; reign; rule; the times…
+4942|N1|n|世代【せだい】|generation
+4943|N1|n|世帯【せたい】|household; home; family; housekeeping
+4944|N1|n|世論【よろん】|public opinion; popular voice; public sentiment; consensus
+4945|N1|n|世辞【せじ】|flattery; compliment
+4946|N1|n|丘陵【きゅうりょう】|hill; hillock; rolling hills; foothills
+4947|N1|n|両極【りょうきょく】|both extremities; North and South Poles; positive and negative poles
+4948|N1|n|両立【りょうりつ】|compatibility; coexistence; standing together
+4949|N1|x|並びに【ならびに】|and (also); both ... and; as well as
+4950|N1|adj|並【なみ】|average; medium; common; ordinary; mid-grade (item); regular grade; same level as; equal to; equivalent to…
+4951|N1|n|並列【へいれつ】|arranging in a line; standing in a row; parallel (electronics, computing, etc.)
+4952|N1|n|中傷【ちゅうしょう】|slander; libel; defamation; calumny; smear
+4953|N1|n|中和【ちゅうわ】|neutralization; neutralisation; neutralization (e.g. of a poison); counteraction
+4954|N1|n|中断【ちゅうだん】|interruption; suspension; break
+4955|N1|n|中枢【ちゅうすう】|centre; center; pivot; mainstay; nucleus; central nervous system
+4956|N1|n|中毒【ちゅうどく】|poisoning; addiction
+4957|N1|n|中ほど【なかほど】|(about) middle; midway
+4958|N1|n|中立【ちゅうりつ】|neutrality
+4959|N1|n|中継【ちゅうけい】|relay; hook-up; relay broadcasting
+4960|N1|n|中腹【ちゅうふく】|halfway up (down) a mountain; mountainside
+4961|N1|adj|丸々【まるまる】|plump; rotund; chubby; entirely; completely; wholly
+4962|N1|adv|丸ごと【まるごと】|in its entirety; whole; wholly
+4963|N1|adv|丸っきり【まるっきり】|completely; absolutely; totally; (not) at all
+4964|N1|v|丸める【まるめる】|to make round; to roll up; to curl up; to seduce; to cajole; to explain away; to round off (a fraction)…
+4965|N1|n|主人公【しゅじんこう】|protagonist; main character; hero; heroine; head (of a household); proprietor (of a store)
+4966|N1|n|主任【しゅにん】|person in charge; senior staff; manager; chief; head
+4967|N1|n|主体【しゅたい】|main constituent; core; nucleus; subject
+4968|N1|n|主催【しゅさい】|sponsorship (i.e. conducting under one's auspices); promotion; organizing; organising; hosting
+4969|N1|n|主導【しゅどう】|leadership; initiative; spearhead
+4970|N1|n|主権【しゅけん】|sovereignty; supremacy; dominion
+4971|N1|n|主演【しゅえん】|starring (in a film, play, etc.); playing the leading part
+4972|N1|n|主観【しゅかん】|subjectivity; subject (philosophical); ego; one's personal opinion; one's own idea
+4973|N1|n|主題【しゅだい】|subject; theme; motif
+4974|N1|n|主食【しゅしょく】|staple food
+4975|N1|x|乃至【ないし】|from ... to; between ... and; or
+4976|N1|adj|久しい【ひさしい】|long (time that has passed); old (story)
+4977|N1|adj|乏しい【とぼしい】|meagre; meager; scarce; limited; destitute
+4978|N1|v|乗っ取る【のっとる】|to take possession of (forcibly); to take over (a company, account, etc.)…
+4979|N1|v|乗り込む【のりこめ】|To board or enter a vehicle/transportation; To enter a space or situation with determination
+4980|N1|n|乙【おつ】|(the) second (party, rank, etc.); B (grade); the latter; stylish; chic; smart; witty; tasty; strange; quaint…
+4981|N1|v|乱す【みだす】|to throw into disorder; to disarrange; to disturb (order, peace, etc.); to corrupt (public morals)…
+4982|N1|v|乱れる【みだれる】|to be disordered; to be disarranged; to be disarrayed; to be disheveled; to be dishevelled; to be discomposed…
+4983|N1|n|干し【ほし】|drying; dried
+4984|N1|n|了【りょう】|finish; completion; the end
+4985|N1|n|了承【りょうしょう】|acknowledgement; acknowledgment; understanding; approval; consent
+4986|N1|n|了解【りょうかい】|comprehension; consent; understanding; agreement; OK; roger
+4987|N1|adv|予め【あらかじめ】|beforehand; in advance; ahead of time; previously
+4988|N1|n|予想【よそう】|expectation; anticipation; prediction; forecast; conjecture
+4989|N1|n|予感【よかん】|presentiment; premonition; hunch; to have a premonition; to have a hunch
+4990|N1|n|予言【よげん】|prediction; prophecy; prognostication; foretelling; forecast; (religious) prophecy
+4991|N1|n|争い【あらそい】|fight; dispute; feud; conflict; struggle; competition; contest; rivalry
+4992|N1|x|事によると【ことによると】|possibly; maybe; perhaps
+4993|N1|adj|事前【じぜん】|prior; beforehand; in advance; before the fact; ex ante
+4994|N1|n|事柄【ことがら】|matter; thing; affair; circumstance
+4995|N1|n|事業【じぎょう】|business; enterprise; venture; (commercial) activity; (business) operation; (social) project; undertaking…
+4996|N1|n|事項【じこう】|matter; item; facts
+4997|N1|x|云々【うんぬん】|and so on; and so forth; et cetera; and such; and the like; comment; criticism
+4998|N1|n|些事【さじ】|something small; something petty; trifle
+4999|N1|n|亜科【あか】|subfamily
+5000|N1|v|交える【まじえる】|to mix, to add something to another; to cross, to intertwine; to exchange words, to have a verbal exchange
+5001|N1|v|交わす【かわす】|to exchange (messages, greetings, arguments, etc.); to intersect; to cross; to interlace…
+5002|N1|v|交わる【まじわる】|to cross; to intersect; to join; to meet; to associate with; to mingle with; to consort with…
+5003|N1|adj|交互【こうご】|alternate; alternating
+5004|N1|n|交付【こうふ】|delivery; issuance; handing over; granting
+5005|N1|n|交易【こうえき】|trade; commerce
+5006|N1|n|交渉【こうしょう】|negotiations; bargaining; discussions; talks; connection; relationship; relations; dealings
+5007|N1|n|享受【きょうじゅ】|enjoyment (of freedom, beauty, etc.); reception (of a right, privilege, rank, etc.); having
+5008|N1|n|人体【じんたい】|human body
+5009|N1|n|人情【にんじょう】|humanity; empathy; kindness; sympathy; human nature; common sense; customs and manners
+5010|N1|n|人材【じんざい】|capable person; talented person; human resources; personnel
+5011|N1|adj|人柄【ひとがら】|personality; character; personal appearance; gentility
+5012|N1|n|人格【じんかく】|personality; character; individuality; personhood
+5013|N1|n|人民【じんみん】|the people; citizens; the populace
+5014|N1|n|人目【ひとめ】|(public) notice; attention; public eye; public gaze
+5015|N1|n|人質【ひとじち】|hostage
+5016|N1|adv|今更【いまさら】|now (when it is already much too late); at this stage; afresh; anew; again
+5017|N1|n|介入【かいにゅう】|intervention
+5018|N1|n|介抱【かいほう】|nursing; looking after
+5019|N1|n|介護【かいご】|nursing; care; caregiving; caring
+5020|N1|n|仏像【ぶつぞう】|statue of Buddha; image of Buddha; Buddhist statue; Buddhist image
+5021|N1|v|仕える【つかえる】|to serve; to work for; to attend
+5022|N1|n|仕上がり【しあがり】|finish; end; completion; result
+5023|N1|n|仕上げ【しあげ】|finish; finishing; finishing touches
+5024|N1|v|仕上げる【しあげる】|to finish up; to complete; to finish off; to get through; to polish off
+5025|N1|v|仕付ける【しつける】|to be used to; to get accustomed to; to be in the habit of doing; to train; to discipline; to teach manners…
+5026|N1|v|仕入れる【しいれる】|to buy (stock, materials, etc.); to purchase; to lay in; to stock; to procure; to get; to obtain
+5027|N1|v|仕切る【しきる】|to partition; to divide; to mark off; to direct; to manage; to run; to organize; to take responsibility for…
+5028|N1|n|仕掛け【しかけ】|device; contrivance; mechanism; gadget; trick; trap; calculated manipulation; gambit; (small) scale…
+5029|N1|v|仕掛ける【しかける】|to start; to begin; to commence; to challenge; to pick (a fight); to make (war); to draw (a reaction) from…
+5030|N1|n|仕様【しよう】|way; method; means; resource; remedy; (technical) specification
+5031|N1|v|仕立てる【したてる】|to tailor; to make (clothing); to train; to bring up; to make it seem like; to pass off…
+5032|N1|n|仕組み【しくみ】|structure; construction; arrangement; contrivance; mechanism; plan; plot; contrivance
+5033|N1|n|仕舞い【しまい】|end; close; finish; termination; noh dance in plain clothes
+5034|N1|n|他動詞【たどうし】|transitive verb
+5035|N1|n|他意【たい】|other intention; hidden purpose; ulterior motive; ill will; malice
+5036|N1|n|他方【たほう】|one (esp. of two); the other; one way; the other way; one direction; on the other hand
+5037|N1|n|付き【つき】|furnished with; including; attached to; impression; appearance; luck; sociality; under…
+5038|N1|v|付け加える【つけくわえる】|to add (one thing to another); to add (a few more words, an explanation, etc.)
+5039|N1|n|付録【ふろく】|appendix; supplement; annex; extra (of a newspaper or magazine)
+5040|N1|n|仙【セント】|cent (monetary unit)
+5041|N1|n|代【まうすぱっどよ】|The cost or fee for a mouse pad; Expense incurred when purchasing a mouse pad
+5042|N1|v|代わる【かわる】|to take the place of; to substitute for; to act as a proxy; to relieve (someone)…
+5043|N1|adv|代わる代わる【かわるがわる】|alternately; by turns
+5044|N1|n|代弁【だいべん】|speaking by proxy; speaking for (someone else); acting as spokesman (for)…
+5045|N1|n|代用【だいよう】|substitution
+5046|N1|x|以て【もって】|with; by; by means of; because of; on account of; for; due to; on (a day, date); at (a time)…
+5047|N1|n|仮【け】|lacking substance and existing in name only; something without substance
+5048|N1|adv|仮令【たとえ】|even if; no matter (what); if; though; although
+5049|N1|v|仰ぐ【あおぐ】|to look up (at); to look up to; to respect; to revere; to ask for (e.g. guidance); to seek…
+5050|N1|n|仲人【なこうど】|matchmaker; go-between; intermediary; middleman; mediator; intercessor
+5051|N1|adj|件【くだん】|the aforementioned; the said; (man, incident, etc.) in question; the above-mentioned; the aforesaid; the usual
+5052|N1|v|任す【まかす】|to entrust (to someone); to leave (in someone's hands)
+5053|N1|n|任務【にんむ】|duty; function; office; mission; task
+5054|N1|n|任命【にんめい】|appointment; nomination; ordination; commission; designation
+5055|N1|n|企画【きかく】|planning; plan; project; arrangements
+5056|N1|v|休める【やすめる】|to rest; to suspend; to give relief
+5057|N1|n|休学【きゅうがく】|temporary absence from school
+5058|N1|n|休戦【きゅうせん】|cease-fire; truce; armistice
+5059|N1|n|会見【かいけん】|interview; audience; meeting; (viewing) party
+5060|N1|n|会談【かいだん】|talks (i.e. formal discussions); conference; meeting
+5061|N1|n|倅【せがれ】|son; punk; brat; penis
+5062|N1|n|伝来【でんらい】|introduction (from abroad); transmission (through successive generations)…
+5063|N1|n|伝言【でんごん】|(verbal) message; word (from someone)
+5064|N1|n|伝説【でんせつ】|legend; folklore; tradition
+5065|N1|n|伝達【でんたつ】|transmission (e.g. news, chemical signals, electricity); communication; delivery; conveyance; transfer
+5066|N1|v|伴う【ともなう】|to accompany; to go together with; to be accompanied by; to occur simultaneously; to bring about…
+5067|N1|v|似通う【にかよう】|to resemble closely
+5068|N1|n|住【じゅう】|dwelling; living
+5069|N1|n|体つき【からだつき】|body build; figure
+5070|N1|n|体力【たいりょく】|physical strength; power; stamina; endurance; vigor; strength (of a business, economy, etc.)
+5071|N1|n|体格【たいかく】|build; physique; frame; constitution
+5072|N1|n|体裁【ていさい】|(outward) appearance; (proper) format (e.g. of an essay); form; style; appearances; decency; show; display…
+5073|N1|n|体験【たいけん】|(practical) experience; personal experience; hands-on experience; first-hand experience
+5074|N1|adv|何だか【なんだか】|(a) little; somewhat; somehow
+5075|N1|adj|何て【なんて】|how ...!; what ...!; what?; what's that?
+5076|N1|adv|何と【なんと】|what; how; what (a) ...!; how ...!; surprisingly; to my amazement; believe it or not; why, ...!; oh my; wow…
+5077|N1|adv|何なり【なんなり】|anything; whatever
+5078|N1|adj|何の【どの】|which; what (way)
+5079|N1|x|何より【なにより】|above anything else; above all; more than anything; best; greatest; excellent; wonderful; most important
+5080|N1|adv|何卒【なにとぞ】|please; kindly; I beg of you; if it pleases you; by all means; without fail
+5081|N1|adj|何気ない【なにげない】|casual; unconcerned; nonchalant; indifferent; offhand; ordinary; normal; regular; everyday; unremarkable
+5082|N1|n|余地【よち】|place; room; margin; scope
+5083|N1|n|よそ見【よそみ】|looking away; looking aside; outsider's perspective; observer's view
+5084|N1|n|余暇【よか】|leisure; leisure time; spare time
+5085|N1|adv|余程【よほど】|very; greatly; much; to a large extent; quite; just about to; almost; very nearly
+5086|N1|n|余興【よきょう】|performance (at a party or banquet, etc.); side show; entertainment
+5087|N1|n|作【さく】|work (e.g. of art); piece; production; harvest; crop; yield; cultivation; tillage; technique
+5088|N1|n|作り【つくり】|making; producing; manufacturing; building; construction; appearance (attire, make-up, etc.); build; physique…
+5089|N1|n|作戦【さくせん】|tactics; strategy; military operation; naval operation
+5090|N1|n|作用【さよう】|action; operation; process; agency; effect
+5091|N1|n|佳句【かく】|beautiful passage of literature
+5092|N1|n|使い道【つかいみち】|purpose; utility; objective; way to use something
+5093|N1|n|使命【しめい】|mission; errand; task; duty; obligation
+5094|N1|n|使用人【しようにん】|employee; servant
+5095|N1|n|侍【さむらい】|warrior (esp. of military retainers of daimyos in the Edo period); samurai; person with a strong backbone…
+5096|N1|n|供【とも】|companion; follower; attendant; retinue
+5097|N1|x|因って【よって】|therefore; consequently; accordingly; for that reason
+5098|N1|n|依存【いぞん】|dependence; reliance
+5099|N1|adj|依然【いぜん】|still; as yet; as it has been

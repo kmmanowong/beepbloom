@@ -1,0 +1,118 @@
+/* ===== ไพ่แคง ===== */
+.ke-cd{display:block;width:100%;aspect-ratio:5/7;height:auto;border-radius:7%/5%;background:#fff;box-shadow:0 2px 6px -2px rgba(0,0,0,.5);user-select:none;-webkit-user-drag:none}
+.ke-cd.back{background:#261442}
+.ke-row{display:inline-flex;align-items:center;vertical-align:middle;gap:3px}.ke-row .ke-cd{width:30px}
+.ke-row.big .ke-cd{width:62px}.ke-row.big{gap:0}.ke-row.big .ke-cd+.ke-cd{margin-left:-26px}
+.ke-seats{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.ke-seat{position:relative;display:flex;flex-direction:column;gap:3px;padding:8px 10px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line);min-width:0}
+.ke-seat b{font:700 14px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ke-seat b small{font-weight:600;color:var(--text-muted)}
+.ke-seat>small{font:600 12px var(--display);color:var(--text-muted)}
+.ke-seat em{position:absolute;top:-9px;right:8px;font:700 11px var(--display);font-style:normal;padding:1px 8px;border-radius:99px;background:var(--accent-gold);color:#2a1a00}
+.ke-seat.cur{border-color:var(--accent-gold);box-shadow:0 0 0 2px var(--accent-gold) inset}
+.ke-seat.me:not(.cur){border-style:dashed}
+.ke-backs{display:flex;height:26px}.ke-backs .ke-cd{width:18px}.ke-backs .ke-cd+.ke-cd{margin-left:-8px}
+.ke-mid{display:flex;align-items:center;justify-content:center;gap:22px;padding:14px 10px;border-radius:18px;background:radial-gradient(ellipse at center,#1f5a3a,#123a26);border:2px solid #2f7a52;min-height:130px}
+.ke-deck{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;color:#e8ffe9}
+.ke-deck .ke-cd{width:58px}.ke-deck b{position:absolute;top:26px;font:700 20px var(--display);color:#fff;text-shadow:0 1px 3px #000}.ke-deck small{font:600 12px var(--display)}
+.ke-pile{display:flex;flex-direction:column;align-items:center;gap:4px;color:#e8ffe9}.ke-pile small{font:600 12px var(--display);text-align:center}
+.ke-slot{display:block;width:62px;aspect-ratio:5/7;border-radius:8px;border:2px dashed rgba(255,255,255,.35)}
+.ke-st{margin:0;text-align:center;font:700 16px var(--display)}
+.ke-ban{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:0;padding:8px 12px;border-radius:12px;background:var(--surface-2);font:700 15px var(--display);text-align:center}
+.ke-plus{color:var(--dd-ok)}
+.ke-me{display:flex;flex-direction:column;gap:10px}
+.ke-opt{cursor:pointer}.ke-opt input{width:22px;height:22px;accent-color:var(--accent-gold)}
+.ke-res{padding:10px 14px;border-radius:14px;text-align:center;font:700 17px var(--display);border:2px solid var(--dd-ok);background:#1d2e1c}.ke-res.bad{border-color:#e2483d;background:#3a1714}
+.ke-sd{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ke-sd li{display:grid;grid-template-columns:1fr auto;grid-template-areas:"nm p" "cd t" "sip sip";gap:4px 10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line)}
+.ke-sd .nm{grid-area:nm;font:700 15px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ke-sd .ke-row{grid-area:cd;flex-wrap:wrap}.ke-sd .ke-row .ke-cd{width:34px}
+.ke-sd .t{grid-area:t;font:700 13px var(--display);color:var(--text-muted);text-align:right}.ke-sd .p{grid-area:p;font:700 20px var(--display);color:var(--accent-gold);text-align:right}
+.ke-sd .sip{grid-area:sip;font:700 13px var(--display)}
+.ke-sd li.win{border-color:var(--dd-ok)}.ke-sd li.me{box-shadow:0 0 0 2px var(--accent-gold) inset}
+.ke-ra{gap:10px;align-items:center}.ke-ra b{font:700 20px var(--display)}
+/* มือถือ: ไพ่ในมือใหญ่เต็มความกว้าง ซ้อนเป็นพัดเมื่อไม่พอ (--n = จำนวนใบ) */
+.ke-row.big .ke-cd{width:clamp(62px,20vw,96px)}.ke-row.big .ke-cd+.ke-cd{margin-left:calc(clamp(62px,20vw,96px)*-.45)}
+.ke-me{display:flex;flex-direction:column;gap:10px}
+.ke-hand{--w:min(150px,34%,30dvh);display:flex;justify-content:center;align-items:flex-end;padding:22px 0 8px}
+.ke-hc{all:unset;box-sizing:border-box;position:relative;display:block;flex:none;width:var(--w);cursor:pointer;border-radius:9px;transform:rotate(var(--r,0deg)) translateY(var(--ty,0));transform-origin:50% 130%;transition:transform .14s;-webkit-tap-highlight-color:transparent}
+.ke-hc+.ke-hc{margin-left:min(8px,calc((100% - var(--n) * var(--w)) / (var(--n) - 1)))}
+.ke-hc .ke-cd{border:2px solid transparent;box-shadow:-3px 2px 8px -3px rgba(0,0,0,.55)}
+.ke-hc[aria-pressed="true"]{--ty:-14%}.ke-hc[aria-pressed="true"] .ke-cd{border-color:var(--accent-gold);box-shadow:0 0 0 3px var(--accent-gold),0 10px 20px -8px var(--accent-gold)}
+.ke-hc .ck{display:none;position:absolute;top:-9px;left:-6px;width:24px;height:24px;border-radius:50%;background:var(--accent-gold);color:#2a1a00;font:700 15px/24px var(--display);text-align:center;font-style:normal;z-index:2}
+.ke-hc[aria-pressed="true"] .ck{display:block}
+.ke-hc .tag{position:absolute;bottom:6px;left:4px;white-space:nowrap;font:700 11px var(--display);font-style:normal;padding:1px 6px;border-radius:99px;background:var(--accent-cyan);color:#022;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.ke-hc .tag.fl{background:var(--dd-ok);color:#05301f}
+.ke-hc:disabled{cursor:default}.ke-hc:focus-visible{outline:3px solid var(--accent-cyan);outline-offset:3px;z-index:3}
+.ke-hand:has(.ke-hc.fl:not(:disabled)) .ke-hc:disabled:not(.fl) .ke-cd{filter:brightness(.62)}
+.ke-hc.new .ke-cd{animation:kepop .45s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes kepop{0%{transform:scale(.5) translateY(-20px);opacity:0}100%{transform:none;opacity:1}}
+/* ปุ่มไอคอนใหญ่ (จั่ว / ไหล / แคง / ทิ้ง) */
+.ke-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ke-tiles.t3{grid-template-columns:repeat(3,minmax(0,1fr))}.ke-tiles>.ke-tile:only-child{grid-column:1/-1}
+.ke-tile{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:84px;padding:8px 6px;border-radius:16px;background:var(--surface-2);border:2px solid var(--line);color:var(--text);cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent;transition:transform .1s}
+.ke-tile:active{transform:scale(.96)}.ke-tile:focus-visible{outline:3px solid var(--accent-cyan);outline-offset:2px}
+.ke-tile .ic{font:400 30px/1 var(--emoji);height:34px;display:flex;align-items:center}.ke-tile .ic .ke-cd{width:24px}
+.ke-tile b{font:700 18px var(--display)}.ke-tile small{font:600 12px var(--display);color:var(--text-muted)}
+.ke-tile.call{background:#e2483d;border-color:#ff8a80;color:#fff}.ke-tile.call small{color:#ffe3e0}.ke-tile.call[data-arm]{background:#b81f14;box-shadow:0 0 0 3px #ffb4ad}
+.ke-tile.flow:not(:disabled){background:#14402b;border-color:var(--dd-ok)}
+.ke-tile.disc:not(:disabled){background:var(--accent-gold);border-color:var(--accent-gold);color:#2a1a00}.ke-tile.disc{flex-direction:row;gap:10px;min-height:64px}
+.ke-tile:disabled{opacity:.55;cursor:default}
+.ke-hint{text-align:center;display:block}
+@media (max-width:360px){.ke-tile b{font-size:16px}}
+@media (orientation:landscape) and (max-height:500px){.ke-hand{--w:min(130px,22%,34dvh);padding-top:16px}.ke-tile{min-height:64px}}
+/* ===== จอใหญ่: โต๊ะไพ่ (ขนาดตามความสูงจอ) ===== */
+.scr-main>.dd-stage:has(.ke-tv){gap:0}
+.ke-tv{position:relative;flex:1;min-height:0;--sh:15dvh}
+.ke-felt{position:absolute;inset:6% 7%;border-radius:50%;background:radial-gradient(ellipse at center,#24704a,#123a26 72%);border:clamp(4px,.8dvh,14px) solid #3b2a17;box-shadow:inset 0 0 6dvh rgba(0,0,0,.45),0 2dvh 5dvh -2dvh rgba(0,0,0,.6)}
+.ke-ts{position:absolute;z-index:2;display:flex;flex-direction:column;align-items:center;gap:.5dvh;width:clamp(150px,23dvh,520px);padding:1dvh 1.2dvh;border-radius:1.8dvh;background:rgba(16,12,30,.88);border:max(2px,.3dvh) solid var(--line);box-sizing:border-box}
+.ke-ts .hd{display:flex;align-items:baseline;justify-content:center;gap:1dvh;max-width:100%}
+.ke-ts .nm{font:700 clamp(14px,2.5dvh,56px) var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.ke-ts .p{font:700 clamp(15px,2.7dvh,60px) var(--display);color:var(--accent-gold)}
+.ke-ts>small{font:600 clamp(11px,1.8dvh,40px) var(--display);color:var(--text-muted);white-space:nowrap}
+.ke-ts em{position:absolute;top:calc(-1.3dvh - 4px);left:50%;transform:translateX(-50%);white-space:nowrap;font:700 clamp(11px,1.7dvh,38px) var(--display);font-style:normal;padding:.1dvh 1.2dvh;border-radius:99px;background:var(--accent-gold);color:#2a1a00}
+.ke-ts.cur{border-color:var(--accent-gold);box-shadow:0 0 0 max(2px,.3dvh) var(--accent-gold),0 0 3dvh -.5dvh var(--accent-gold)}
+.ke-ts.win{border-color:var(--dd-ok);box-shadow:0 0 0 max(2px,.3dvh) var(--dd-ok)}
+.ke-ts .stk{display:grid;place-items:center;height:6.4dvh}.ke-ts .stk>*{grid-area:1/1}
+.ke-ts .ke-backs{height:auto}.ke-ts .ke-backs .ke-cd{width:3.4dvh}.ke-ts .ke-backs .ke-cd+.ke-cd{margin-left:-1.6dvh}
+.ke-ts .ke-sh{display:flex;align-items:center;gap:.8dvh;visibility:hidden}.ke-ts .ke-sh .ke-row{gap:0}.ke-ts .ke-sh .ke-cd{width:4.4dvh}.ke-ts .ke-sh .ke-cd+.ke-cd{margin-left:-1.9dvh}
+.ke-ts .ke-sh small{font:700 clamp(11px,1.8dvh,40px) var(--display);white-space:nowrap}
+.ke-ts.op .ke-sh{visibility:visible}.ke-ts.op .ke-backs{visibility:hidden}.ke-ts.zm{border-color:var(--accent-cyan)}
+.ke-ctr{position:absolute;z-index:1;left:20%;right:20%;top:4%;bottom:calc(var(--sh) + 2dvh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6dvh;container-type:size}
+.ke-tv.tb .ke-ctr{top:calc(var(--sh) + 2dvh)}
+.ke-pl{--ch:min(36dvh,72cqh,44cqw);display:flex;align-items:center;justify-content:center;gap:4cqw;color:#e8ffe9}
+.ke-dk{position:relative;display:flex;flex-direction:column;align-items:center;gap:.6dvh}.ke-dk .ke-cd{width:calc(var(--ch)*.62*5/7)}
+.ke-dk b{position:absolute;top:calc(var(--ch)*.62*.5);transform:translateY(-50%);font:700 clamp(20px,4.4dvh,96px) var(--display);color:#fff;text-shadow:0 2px 6px #000}
+.ke-dk small,.ke-pi small{font:600 clamp(12px,2dvh,44px) var(--display);text-align:center}
+.ke-pi{display:flex;flex-direction:column;align-items:center;gap:.8dvh}
+.ke-pi .ke-row{gap:0}.ke-pi .ke-cd{width:calc(var(--ch)*5/7);box-shadow:0 1.4dvh 3dvh -1dvh rgba(0,0,0,.6)}.ke-pi .ke-cd+.ke-cd{margin-left:calc(var(--ch)*5/7*-.55)}
+.ke-pi .ke-slot{width:calc(var(--ch)*5/7);border-radius:1.4dvh;border-width:max(2px,.3dvh)}
+.ke-row.hid{visibility:hidden}
+.ke-tv .ke-ban{background:rgba(10,8,20,.72);font-size:clamp(15px,2.8dvh,64px);padding:.8dvh 2dvh;border-radius:99px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;color:#fff}
+.ke-hl{display:flex;flex-direction:column;align-items:center;gap:1dvh;text-align:center;padding:2.4dvh 3dvh;border-radius:2.4dvh;background:rgba(10,8,20,.78);border:max(2px,.35dvh) solid var(--dd-ok);max-width:100%}
+.ke-hl.bad{border-color:#e2483d}.ke-hl b{font:700 clamp(20px,4.8dvh,110px)/1.2 var(--display)}.ke-hl small{font:600 clamp(13px,2.2dvh,48px) var(--display);color:var(--text-muted)}
+.ke-zm{position:fixed;z-index:60;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:1.4dvh;pointer-events:none;transform-origin:50% 50%;will-change:transform,opacity}
+.ke-zm .ke-row{gap:0}.ke-zm .ke-cd{width:var(--zw);box-shadow:0 1.5dvh 4dvh -1dvh rgba(0,0,0,.7)}.ke-zm .ke-cd+.ke-cd{margin-left:calc(var(--zw)*-.45)}
+.ke-zm>b{font:700 4.4dvh var(--display);color:#fff;padding:.4dvh 2.4dvh;border-radius:99px;background:rgba(10,8,20,.85)}.ke-zm>small{font:700 3.4dvh var(--display);color:#2a1a00;padding:.3dvh 2dvh;border-radius:99px;background:var(--accent-gold)}
+/* จบรอบ: ไพ่ที่หงายในที่นั่งใหญ่ขึ้น หัวข้อผลกระชับ */
+.ke-tv.fin{--sh:18dvh}.ke-tv.fin .ke-ts{width:clamp(170px,26dvh,600px)}.ke-tv.fin .ke-ts .stk{height:9dvh}
+.ke-ts .ke-sh .ke-cd{width:6.2dvh}.ke-ts .ke-sh .ke-cd+.ke-cd{margin-left:-2.6dvh}.ke-ts>small .ht{color:var(--text)}
+.ke-tv.fin .ke-ctr{left:25%;right:25%}.ke-tv.fin .ke-hl{padding:1.6dvh 2.4dvh}.ke-tv.fin .ke-hl b{font-size:clamp(17px,3.4dvh,80px)}
+.ke-dk b{padding:.2dvh 1.4dvh;border-radius:99px;background:rgba(10,8,20,.8)}
+/* มือถือ: ที่นั่งกระชับ ให้ไพ่ในมือเป็นพระเอก */
+body:not(.scr) .ke-seats{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}body:not(.scr) .ke-seat{padding:6px 8px}body:not(.scr) .ke-seat b{font-size:13px}body:not(.scr) .ke-backs{height:20px}body:not(.scr) .ke-backs .ke-cd{width:14px}body:not(.scr) .ke-backs .ke-cd+.ke-cd{margin-left:-7px}body:not(.scr) .ke-mid{padding:10px;min-height:0}
+@media (prefers-reduced-motion:reduce){.ke-hc.new .ke-cd{animation:none}.ke-hc,.ke-tile{transition:none}}
+/* หน้าเล่น (UX_PLAY): กองกลางสูงคงที่ (เท่าไพ่ใหญ่ + ป้าย) · ปุ่มขนาดปกติในแถวปุ่มสูงคงที่ · แถบผู้เล่นแถวเดียว */
+body:not(.scr) .ke-mid{--kw:clamp(62px,20vw,96px);height:calc(var(--kw)*1.4 + 44px);box-sizing:border-box;flex:none;overflow:hidden}
+body:not(.scr) .ke-mid .ke-slot{width:var(--kw)}
+.ke-pile small,.ke-deck small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.ke-strip.pr-strip li small{font:700 11.5px/1.2 var(--display);color:var(--accent-gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ke-acts.on .dd-dock{display:none}
+.ke-acts .ke-tile{min-height:0;height:100%;flex-direction:row;gap:6px;padding:0 10px;border-radius:999px;border-width:2px}
+.ke-acts .ke-tile .ic{font-size:16px;height:auto}.ke-acts .ke-tile .ic .ke-cd{width:14px}.ke-acts .ke-tile b{font-size:14.5px;white-space:nowrap}.ke-acts .ke-tile small{font-size:11px}
+.ke-acts .ke-tile.disc{min-height:0}
+.ke-me{display:flex;flex-direction:column;gap:4px}
+@media (min-width:900px) and (min-height:560px){body:not(.scr) .ke-mid{--kw:clamp(62px,12dvh,96px)}body:not(.scr) .ke-row.big .ke-cd{width:var(--kw)}body:not(.scr) .ke-row.big .ke-cd+.ke-cd{margin-left:calc(var(--kw)*-.45)}}
+
+/* ไพ่ตัวอย่างในกติกา: ใหญ่ขึ้น (มีเพดาน ไม่เทอะทะบนจอใหญ่) */
+.ke-ra{flex-wrap:wrap;justify-content:center}.ke-ra .ke-row{gap:4px}.ke-ra .ke-row .ke-cd{width:clamp(48px,12.5vw,76px)}.ke-ra b{font-size:24px}
+
+/* จอกว้าง: ไพ่ในมือเล็กลง ปุ่มทำตาไม่ล้นขอบล่างจอ (11 พ.ย. 2569) */
+@media (min-width:900px) and (min-height:560px){body:not(.scr) .ke-hand{--w:min(118px,22dvh);padding-top:16px}}

@@ -1,0 +1,300 @@
+2700|N3|n|資源【しげん】|resources
+2701|N3|n|賛成【さんせい】|approval; agreement; support; favour; favor
+2702|N3|n|賞【しょう】|prize; award; reward; praise; commendation; (as suffix) ...Prize; ...Award
+2703|N3|adj|賢い【かしこい】|wise; clever; smart; well-behaved (esp. children and pets); obedient; good
+2704|N3|n|質【しつ】|quality; value; nature; inherent quality; character; logical quality
+2705|N3|n|贅沢【ぜいたく】|luxury; extravagance; to live in luxury; to indulge oneself; lavish (use of something); abundant; copious…
+2706|N3|v|贈る【おくる】|to give (as a gift); to present; to confer; to bestow; to award
+2707|N3|v|起こる【おこる】|to happen; to occur
+2708|N3|v|越える【こえる】|to cross over; to cross; to pass through; to pass over (out of); to go beyond; to exceed; to surpass…
+2709|N3|v|越す【こす】|to cross over (e.g. mountain); to go across; to get over (e.g. hardship); to pass time (e.g. a winter)…
+2710|N3|n|跡【あと】|trace; tracks; mark; sign; site; remains; ruins; scar
+2711|N3|n|身【み】|one's body; one's person; oneself; one's appearance; one's place (in society, etc.); one's position…
+2712|N3|n|身長【しんちょう】|height (of a person); stature
+2713|N3|n|軍【ぐん】|army; armed forces; troops; military authorities; team; group; troupe
+2714|N3|n|軍隊【ぐんたい】|armed forces; military; troops
+2715|N3|n|軒【のき】|eaves; narrow aisle surrounding the core of a temple building
+2716|N3|v|転ぶ【ころぶ】|to fall down; to fall over; to turn out; to play out; to abandon Christianity (and convert to Buddhism)…
+2717|N3|v|輝く【かがやく】|to shine; to sparkle; to twinkle; to glitter; to glisten; to light up (with happiness, hope, etc.); to beam…
+2718|N3|n|輪【りん】|counter for wheels and flowers
+2719|N3|v|轢く【ひく】|to run over (with a vehicle); to knock down
+2720|N3|v|辞める【やめる】|to resign; to retire; to quit; to leave (one's job, etc.)
+2721|N3|n|農家【のうか】|farmer; farming family; farmhouse; School of Agrarianism (China); School of Agronomists
+2722|N3|n|農業【のうぎょう】|agriculture; farming
+2723|N3|n|農民【のうみん】|farmer; peasant
+2724|N3|n|辺り【あたり】|(in the) neighbourhood; neighborhood; vicinity; nearby; surroundings; around; about; or thereabouts…
+2725|N3|n|迎え【むかえ】|meeting; greeting; welcome; person sent to meet a visitor
+2726|N3|n|近代【きんだい】|present day; modern times; recent times…
+2727|N3|adv|近頃【ちかごろ】|lately; recently; nowadays; terribly; awfully; extremely
+2728|N3|v|述べる【のべる】|to state; to express; to say; to tell; to mention
+2729|N3|n|迷子【まいご】|lost child; lost person; stray child; missing child
+2730|N3|n|迷惑【めいわく】|trouble; bother; annoyance; nuisance; inconvenience; to be troubled (by); to be bothered (by)…
+2731|N3|v|追い付く【おいつく】|to catch up (with); to overtake; to reach the same level (as); to equal; to be able to cope with…
+2732|N3|v|追う【おう】|to chase, to pursue, to follow; to drive away, to expel; to seek, to search for (a goal, ideal, truth)
+2733|N3|adj|退屈【たいくつ】|tedious; boring; dull; uninteresting; tiresome; to feel bored; to get bored (with); to get tired (of)
+2734|N3|adj|逆【ぎゃく】|reverse; opposite; converse (of a hypothesis, etc.); inverse (function)
+2735|N3|v|逆らう【さからう】|to go against; to oppose; to resist; to defy; to disobey; to rebel against; to swim against (a current)…
+2736|N3|n|途端【とたん】|just (now, at the moment, etc.); just as; in the act of; as soon as; at the moment that
+2737|N3|v|通じる【つうじる】|to be open (to traffic); to lead to; to communicate (with); to flow (liquid, current); to pass…
+2738|N3|v|通す【とおす】|to stick through; to force through; to spread throughout; to thoroughly diffuse…
+2739|N3|n|通り【とおり】|street; road; avenue; thoroughfare; traffic; coming and going; flow (of water, air, etc.); passage; running…
+2740|N3|v|通り過ぎる【とおりすぎる】|to go past; to pass; to pass by
+2741|N3|n|通信【つうしん】|correspondence; communication; transmission; news; signal
+2742|N3|n|通学【つうがく】|commuting to school; school commute
+2743|N3|n|通行【つうこう】|passage (of people or vehicles); passing (through); traffic; common usage; widespread use
+2744|N3|n|通過【つうか】|passing through (a tunnel, station, town, etc.); passing by (e.g. of a typhoon); transit…
+2745|N3|n|速度【そくど】|speed; velocity; pace; rate; velocity
+2746|N3|n|連れ【つれ】|companion; company; tritagonist; second supporting character
+2747|N3|n|連想【れんそう】|association (of ideas); being reminded (of something); suggestion
+2748|N3|n|連続【れんぞく】|continuation; succession; series
+2749|N3|n|逮捕【たいほ】|arrest; apprehension; capture
+2750|N3|n|週【しゅう】|week
+2751|N3|n|週間【しゅうかん】|week
+2752|N3|v|進める【すすめる】|to advance; to move forward; to put (a clock, watch) forward; to carry forward (plans, work, etc.)…
+2753|N3|n|進学【しんがく】|advancing to the next stage of education; going on to (high school, college, etc.)
+2754|N3|n|進歩【しんぽ】|progress; advance; improvement; development
+2755|N3|adv|遂に【ついに】|finally; in the end; at last; in the end; after all; never (happened)
+2756|N3|n|遅刻【ちこく】|lateness; tardiness; arriving late
+2757|N3|n|運【うん】|fortune; luck; chance
+2758|N3|v|過ごす【すごす】|to spend (time); to pass; to lead (a life); to live; to overdo (esp. alcohol consumption); to drink (alcohol)…
+2759|N3|n|過去【かこ】|the past; bygone days; one's past (that one would prefer remained secret); past (tense); preterit; preterite…
+2760|N3|n|道徳【どうとく】|morals; morality
+2761|N3|n|道路【どうろ】|road; highway
+2762|N3|v|達する【たっする】|to reach; to get to; to arrive at
+2763|N3|n|違い【ちがい】|difference; discrepancy; distinction; the state of being different
+2764|N3|x|違いない【ちがいない】|sure; no mistaking it; for certain; without doubt
+2765|N3|n|違反【いはん】|violation; offense; offence; breach; transgression
+2766|N3|v|適する【てきする】|to fit; to suit
+2767|N3|adj|適切【てきせつ】|appropriate; suitable; fitting; apt; proper
+2768|N3|adj|適度【てきど】|moderate (degree); proper (amount); temperate; suitable
+2769|N3|n|適用【てきよう】|application (of a rule, law, method, etc.)
+2770|N3|n|選手【せんしゅ】|player (of a sport); athlete; team member
+2771|N3|n|選択【せんたく】|choice; selection; option
+2772|N3|v|避ける【さける】|to avoid (physical contact with); to avoid (situation); to evade (question, subject)…
+2773|N3|n|部分【ぶぶん】|portion; section; part
+2774|N3|n|郵便【ゆうびん】|mail service; postal service; mail; post; mail; postal matter; postal items
+2775|N3|n|都会【とかい】|city; Tokyo Metropolitan Assembly
+2776|N3|n|都市【とし】|town; city; municipal; urban
+2777|N3|n|配達【はいたつ】|delivery
+2778|N3|n|酒【さけ】|alcohol; sake
+2779|N3|v|酔う【よう】|to get drunk; to become intoxicated; to feel sick (e.g. in a vehicle); to become nauseated; to be elated…
+2780|N3|n|酸素【さんそ】|oxygen (O)
+2781|N3|adj|重大【じゅうだい】|serious; important; significant; grave; weighty
+2782|N3|adj|重要【じゅうよう】|important; essential; significant; major; key
+2783|N3|n|重視【じゅうし】|regarding as important; attaching importance to; taking a serious view of; putting emphasis on
+2784|N3|n|野【の】|plain; field; hidden (structural) member; wild; lacking a political post
+2785|N3|n|量【りょう】|quantity; amount; volume; capacity; measure; portion; dose
+2786|N3|n|金【かね】|money; metal
+2787|N3|n|金属【きんぞく】|metal
+2788|N3|n|金庫【きんこ】|safe; strongbox; cashbox; vault; strongroom; depository; cash office; treasury; provider of funds
+2789|N3|n|金持ち【かねもち】|rich person; wealthy person
+2790|N3|n|金曜【きんよう】|Friday
+2791|N3|n|金融【きんゆう】|finance; financing; credit transacting; loaning of money; circulation of money; monetary; financial; credit
+2792|N3|n|金銭【きんせん】|money; cash
+2793|N3|n|金額【きんがく】|amount of money; sum
+2794|N3|n|針【はり】|needle; pin; hook; stinger; thorn; hand (e.g. clock, etc.); pointer; staple (for a stapler); needlework…
+2795|N3|n|鉄【てっ】|iron (metal); railway
+2796|N3|n|鉄道【てつどう】|railroad; railway; rail transport
+2797|N3|n|銀【ぎん】|silver (metallic element, Ag); silver color; silvery; silver medal; second place; silver general (shogi piece)
+2798|N3|n|銃【じゅう】|gun; firearm; small arms (e.g. rifle, pistol, etc)
+2799|N3|adj|鋭い【するどい】|sharp (knife, claws, etc.); pointed; sharp (pain, tone, etc.); acute; stabbing…
+2800|N3|n|鍋【なべ】|pan; pot; saucepan; stew; hot pot
+2801|N3|v|鎖【さす】|to lock, to close, to fasten; to block (a street, entrance, etc.)
+2802|N3|adj|長期【ちょうき】|long-term
+2803|N3|v|閉じる【とじる】|to close (e.g. book, eyes, meeting, etc.); to shut
+2804|N3|n|開始【かいし】|start; commencement; beginning; initiation
+2805|N3|n|間違い【まちがい】|mistake; error; blunder; accident; mishap; trouble; improper conduct (e.g. between man and woman)…
+2806|N3|v|関する【かんする】|to concern; to be related
+2807|N3|n|関心【かんしん】|concern; interest
+2808|N3|n|関連【かんれん】|relation; connection; relevance
+2809|N3|v|防ぐ【ふせぐ】|to defend against; to protect against; to prevent; to avert; to avoid
+2810|N3|v|下ろす【おろす】|to take down; to bring down; to lower (a hand, flag, shutter, etc.); to drop (an anchor, curtain, etc.)…
+2811|N3|v|限る【かぎる】|to limit, restrict, confine; to be limited to, confined to
+2812|N3|n|限界【げんかい】|limit; bound
+2813|N3|v|除く【のぞく】|to remove; to take away; to eliminate; to exclude; to leave out; to except; to get rid of; to do away with
+2814|N3|adj|碌【ろく】|satisfactory; decent; good; proper; worthy
+2815|N3|adj|陽気【ようき】|cheerful; jovial; merry; lively; weather; season; spirit of yang
+2816|N3|n|際【きわ】|edge; brink; verge; side; time; moment of
+2817|N3|n|障害【しょうがい】|obstacle; impediment; hindrance; barrier; difficulty; disorder; defect; disability; handicap; impairment…
+2818|N3|v|隠す【かくす】|to hide; to conceal
+2819|N3|v|隠れる【かくれる】|to hide; to conceal oneself; to take cover; to disappear (behind); to be hidden (by); to be covered…
+2820|N3|n|集まり【あつまり】|gathering; meeting; assembly; collection; attendance
+2821|N3|n|集中【しゅうちゅう】|concentration (on a task); focusing one's attention; concentration (of population, buildings, power, etc.)…
+2822|N3|n|集団【しゅうだん】|group; mass
+2823|N3|v|雇う【やとう】|to employ; to hire (a person); to charter; to rent exclusively (a vehicle)
+2824|N3|v|離す【はなす】|to separate; to part; to divide; to keep apart
+2825|N3|v|離れる【はなれる】|to be separated; to be apart; to be distant; to leave; to go away; to leave (a job, etc.); to quit…
+2826|N3|n|離婚【りこん】|divorce
+2827|N3|n|雰囲気【ふんいき】|atmosphere; mood; ambience; ambiance; aura; a certain air; presence; special aura; something (about someone)…
+2828|N3|n|雷【かみなり】|lightning; thunder; thunderbolt; god of thunder; god of lightning; anger; fit of anger
+2829|N3|n|電子【でんし】|electron; electronic
+2830|N3|n|需要【じゅよう】|demand; request
+2831|N3|v|震える【ふるえる】|to shiver; to shake; to quake; to tremble; to quaver
+2832|N3|n|霜【しも】|frost; white hair; grey hair; gray hair
+2833|N3|n|霧【きり】|fog; mist; spray
+2834|N3|n|青年【せいねん】|youth; young man
+2835|N3|n|非常【ひじょう】|emergency; extreme; great; extraordinary; remarkable; unusual
+2836|N3|n|面【おもて】|face; surface; mask (esp. a noh or kyogen mask)
+2837|N3|n|面倒【めんどう】|trouble; bother; trouble; difficulty; care; attention
+2838|N3|n|革【かわ】|leather
+2839|N3|n|頂上【ちょうじょう】|top; summit; peak
+2840|N3|n|頃【ころ】|(approximate) time; around; about; toward; suitable time (or condition); time of year; season
+2841|N3|n|順【じゅん】|order; turn; sorting; obedient; docile; submissive; meek
+2842|N3|n|順番【じゅんばん】|order; turn
+2843|N3|adj|順調【じゅんちょう】|favourable; favorable; doing well; OK; all right
+2844|N3|v|預ける【あずける】|to leave (in someone's keeping); to put (in someone's care); to place (in someone's custody)…
+2845|N3|n|頬【ほお】|cheek (of the face)
+2846|N3|n|頭痛【ずつう】|headache
+2847|N3|v|頼る【たよる】|to rely on; to depend on; to turn to (someone) for help; to count on; to go to (someone) seeking assistance
+2848|N3|n|題【だい】|title; subject; theme; topic; problem (on a test); question; counter for questions (on a test)
+2849|N3|n|額【がく】|(picture) frame; framed picture; amount (esp. of money); sum
+2850|N3|n|願い【ねがい】|desire; wish; hope; request; entreaty; plea; appeal; prayer; (written) application
+2851|N3|v|願う【ねがう】|to wish; to hope; to desire; to pray (to gods/Buddha) for something; to request; to ask; to beg
+2852|N3|n|風景【ふうけい】|scenery; scene; landscape; view; sight; scene (e.g. of a crime)
+2853|N3|v|飛ばす【とばす】|to let fly; to make fly; to send flying; to blow off (e.g. in the wind); to launch; to skip over…
+2854|N3|v|飛び出す【とびだす】|to jump out; to leap out; to fly out; to run out; to rush out; to appear (suddenly); to emerge; to come out…
+2855|N3|n|飛行【ひこう】|flight; flying; aviation
+2856|N3|v|喰う【くう】|to eat (often used by men or to describe animalistic eating)…
+2857|N3|n|食卓【しょくたく】|dining table
+2858|N3|n|食品【しょくひん】|food; food products; foodstuffs
+2859|N3|n|食料【しょくりょう】|food
+2860|N3|n|食欲【しょくよく】|appetite (for food)
+2861|N3|n|食物【しょくもつ】|food; foodstuff
+2862|N3|n|食糧【しょくりょう】|food (esp. staple food such as rice or wheat); provisions; rations; food supply
+2863|N3|n|飯【めし】|cooked rice; meal; food
+2864|N3|v|飼う【かう】|to keep (a pet or other animal); to have; to own; to raise; to rear
+2865|N3|v|飽きる【あきる】|to get tired of; to tire of; to lose interest in; to grow weary of; to get fed up with; to become sated…
+2866|N3|n|餌【えさ】|(animal) feed; fodder; pet food; bait; lure; enticement
+2867|N3|n|首相【しゅしょう】|prime minister; chancellor (Germany, Austria, etc.); premier
+2868|N3|n|首都【しゅと】|capital (city); metropolis
+2869|N3|n|香り【かおり】|aroma; fragrance; scent; smell
+2870|N3|n|馬【うま】|horse; horse racing; promoted bishop; knight (court card in mekuri karuta and unsun karuta)
+2871|N3|n|馬鹿【バーカ】|fool; idiot; jerk; dolt; imbecile; foolish; stupid; worthless; absurd;
+2872|N3|n|駐車【ちゅうしゃ】|parking (a vehicle)
+2873|N3|n|騒ぎ【さわぎ】|uproar; disturbance
+2874|N3|n|騒音【そうおん】|noise; din
+2875|N3|n|骨【こつ】|knack; skill; trick; secret; know-how; bone; skeleton; cremated remains (esp. the bones); ashes
+2876|N3|n|骨折【こっせつ】|bone fracture
+2877|N3|adj|高価【こうか】|highly priced; expensive; valuable; costly
+2878|N3|adj|高速【こうそく】|high-speed; rapid; express; highway; freeway; expressway; motorway
+2879|N3|x|髪の毛【かみのけ】|hair (on the head); (a) hair
+2880|N3|n|鬼【おに】|ogre; demon; oni; spirit of a deceased person; ogre-like person (i.e. fierce, relentless, merciless, etc.)…
+2881|N3|n|魅力【みりょく】|charm; fascination; glamour; glamor; attraction
+2882|N3|n|黒板【こくばん】|blackboard
+2883|N3|v|黙る【だまる】|to be silent; to say nothing; to stop talking; to remain quiet; to keep one's thoughts to oneself…
+2884|N3|n|鼠【ねずみ】|mouse; rat; dark gray; slate gray
+2885|N2|n|対立【たいりつ】|confrontation; opposition; antagonism
+2886|N2|adv|相変わらず【あいかわらず】|as usual; as always; as before; as ever; still
+2887|N2|adj|曖昧【あいまい】|vague; ambiguous; unclear; shady; disreputable; fuzzy
+2888|N2|v|呆れる【あきれる】|to be amazed; to be shocked; to be astonished; to be astounded; to be disgusted
+2889|N2|n|欠伸【あくび】|yawn; yawning; kanji "yawning" radical (radical 76)
+2890|N2|v|あげる|to do for
+2891|N2|adj|当たり前【あたりまえ】|natural; reasonable; obvious; usual; common; ordinary; commonplace; the norm
+2892|N2|v|当てはまる【あてはまる】|to apply (of a rule); to be applicable (of standards, lessons, ideas, etc.)…
+2893|N2|v|当てはめる【あてはめる】|to apply; to adapt
+2894|N2|v|溢れる【あふれる】|to overflow; to brim over; to flood
+2895|N2|v|炙る【あぶる】|to warm (e.g. one's hands over a fire); to dry; to toast; to grill; to broil; to roast; to scorch
+2896|N2|n|粗筋【あらすじ】|outline; summary; argument
+2897|N2|adv|彼是【あれこれ】|this and that; this or that; one thing or another; this way and that; around; about; round about; roughly…
+2898|N2|adj|慌ただしい【あわただしい】|busy; hectic; hurried; rushed; rapid; quick; sudden
+2899|N2|v|慌てる【あわてる】|to become confused (disconcerted, disorganized, disorganised); to be flustered; to panic; to hurry; to rush…
+2900|N2|adv|行き成り【いきなり】|abruptly; suddenly; all of a sudden; without warning
+2901|N2|n|一一【いちいち】|one by one; each and every one; individually; every single (often with nuance of annoyance or tediousness)…
+2902|N2|adv|いつの間にか【いつのまにか】|before one knows; before one becomes aware of; unnoticed; unawares
+2903|N2|adv|愈【いよいよ】|more and more; all the more; increasingly; at last; finally; beyond doubt; (at the) last moment…
+2904|N2|adv|うっかり|carelessly; thoughtlessly; inadvertently
+2905|N2|n|饂飩【うどん】|udon; thick Japanese wheat noodles
+2906|N2|adv|うろうろ|restlessly; aimlessly; without purpose; to loiter; to drift; to hang about doing nothing; to wander aimlessly…
+2907|N2|adv|うんと|a great deal; very much; a lot; with a great amount of effort
+2908|N2|x|えっと|let me see; well; errr ...; uhh ...
+2909|N2|adj|大雑把【おおざっぱ】|rough (estimate, summary, etc.); broad; general; sweeping; loose; careless (e.g. work); sloppy; crude
+2910|N2|x|お陰様で【おかげさまで】|thankfully; fortunately; luckily; by God's grace; under the gods' shadow…
+2911|N2|n|お菜【おかず】|small dish (usu. one of several accompanying rice); side dish; fill; fill-in (drumming); jack-off material…
+2912|N2|adv|お先に【おさきに】|before; previously; ahead; pardon me for leaving (before you)
+2913|N2|adj|お洒落【おしゃれ】|stylish; fashionable; trendy; chic; smartly dressed; dressing (oneself) up; dressing smartly; dressing nicely…
+2914|N2|x|お邪魔します【おじゃまします】|please excuse the intrusion; I'm coming in
+2915|N2|x|お大事に【おだいじに】|take care of yourself; get well soon
+2916|N2|adj|大人しい【おとなしい】|gentle; quiet; mild; meek; obedient; quiet (color, pattern, etc.); sober
+2917|N2|v|脅かす【おどかす】|to threaten; to menace; to intimidate; to startle; to frighten; to scare
+2918|N2|x|お願いします【おねがいします】|please
+2919|N2|x|お早う【おはよう】|good morning
+2920|N2|x|お待たせしました【おまたせしました】|thank you for waiting; sorry to have kept you waiting
+2921|N2|n|おまちください|Please wait a moment
+2922|N2|x|お待ちどおさま【おまちどおさま】|I'm sorry to have kept you waiting
+2923|N2|adj|お目出度い【おめでたい】|(matter) for congratulations; worthy of celebration; happy (occasion, ending, etc.); joyous; auspicious…
+2924|N2|n|お休み【おやすみ】|holiday; day off; absence; sleep; rest; good night
+2925|N2|n|お八つ【おやつ】|between-meal snack; mid-afternoon (around 3 o'clock) snack; afternoon refreshment; afternoon tea
+2926|N2|n|お代わり【おかわり】|another helping; second helping; seconds; refill; other paw!
+2927|N2|n|お参り【おまいり】|visit (to a shrine, grave, etc.); worship
+2928|N2|n|お帰り【おかえり】|return; welcome home
+2929|N2|n|お手伝いさん【おてつだいさん】|maid
+2930|N2|x|畏まりました【かしこまりました】|certainly!; very well; with pleasure; understood!
+2931|N2|v|齧る【かじる】|to gnaw; to nibble; to bite; to munch; to crunch; to dabble in; to know a little bit about…
+2932|N2|adj|痒い【かゆい】|itchy
+2933|N2|v|揶揄う【からかう】|to tease; to make fun of; to poke fun at; to make a crack about; to chaff
+2934|N2|n|歌留多【カルタ】|karuta; traditional Japanese playing cards, esp. hyakunin isshu karuta or iroha karuta
+2935|N2|v|可愛がる【かわいがる】|to be affectionate to; to treat tenderly; to dote on; to show one's love (for); to cherish…
+2936|N2|n|切っ掛け【きっかけ】|chance; start; cue; excuse; motive
+2937|N2|adv|ぎっしり|tightly (packed); densely; closely; crammed
+2938|N2|n|嚏【くしゃみ】|sneeze; sneezing; spoken twice in response to someone sneezing as a charm against an early death
+2939|N2|v|草臥れる【くたびれる】|to get tired; to become exhausted; to grow weary; to become worn out; to become battered (from long use)…
+2940|N2|adj|下らない【くだらない】|trivial; trifling; insignificant; not worth bothering with; worthless; stupid; nonsensical; absurd; foolish…
+2941|N2|v|くっ付く【くっつく】|to adhere to; to stick to; to cling to; to keep close to; to go along with; to get involved with…
+2942|N2|v|くっつける【くっつけ】|to attach or stick together; to connect or join (objects or people)
+2943|N2|adj|諄い【くどい】|repetitious; long-winded; tedious; wordy; verbose; heavy (taste); (overly) rich; strong; cloying…
+2944|N2|v|包む【くるむ】|to wrap up (in); to roll up (in); to tuck (up)
+2945|N2|adv|呉れ呉れも【くれぐれも】|sincerely; earnestly; wholeheartedly; repeatedly; over and over; again and again
+2946|N2|x|斯うして【こうして】|thus; in this way
+2947|N2|v|拵える【こしらえる】|to make; to manufacture
+2948|N2|x|こちらこそ|it is I who should say so
+2949|N2|adv|こっそり|stealthily; secretly; in secret
+2950|N2|n|此間【こないだ】|the other day; lately; recently
+2951|N2|v|零す【こぼす】|to spill; to drop; to shed (tears); to grumble (about); to complain (of); to let (one's feelings) show
+2952|N2|v|零れる【こぼれる】|to spill; to fall out of; to overflow; to peek through; to become visible (although normally not)…
+2953|N2|v|堪える【こらえる】|to bear; to stand; to endure; to put up with; to restrain; to control; to keep a check on; to forgive…
+2954|N2|x|今晩は【こんばんは】|good evening
+2955|N2|x|ご苦労様【ごくろうさま】|thank you (for your hard work); I appreciate your efforts
+2956|N2|x|ご馳走様【ごちそうさま】|thank you (for the meal); that was a delicious meal; thank you (for displaying lovey-dovey behaviour)
+2957|N2|x|ごめん下さい【ごめんください】|may I come in?; please forgive me; I'm sorry
+2958|N2|n|一昨昨日【いっさくさくじつ】|two days before yesterday; three days back (ago)
+2959|N2|adv|さっさと|quickly; promptly; immediately; without delay; briskly; indifferently; coldly
+2960|N2|x|左様なら【さようなら】|farewell; adieu; goodbye; so long
+2961|N2|adj|爽やか【さわやか】|fresh; refreshing; invigorating; pleasant; delightful; clear (voice); fluent (speech); eloquent
+2962|N2|n|明々後日【しあさって】|in three days' time; two days after tomorrow
+2963|N2|n|しいんと|silent (as the grave); (deathly) quiet
+2964|N2|n|尻尾【しっぽ】|tail (of an animal); tail end; tip
+2965|N2|adj|執拗い【しつこい】|insistent; obstinate; persistent; tenacious; too rich (taste, etc.); fatty; heavy; greasy
+2966|N2|v|痺れる【しびれる】|to become numb; to go to sleep (e.g. a limb); to get an electric shock; to tingle (from an electric shock)…
+2967|N2|v|萎む【しぼむ】|to wither (of flowers, dreams, etc.); to wilt; to droop; to shrivel; to fade (away)
+2968|N2|adv|沁み沁み【しみじみ】|keenly; deeply; fully; heartily; seriously; calmly; quietly; softly; fixedly (gazing, staring); intently
+2969|N2|v|しゃがむ|to squat; to crouch
+2970|N2|n|吃逆【しゃっくり】|hiccup; hiccough
+2971|N2|v|しゃぶる|to suck; to lick
+2972|N2|n|じゃん拳【じゃんけん】|rock-paper-scissors (game); janken
+2973|N2|n|絨毯【じゅうたん】|carpet; rug; runner
+2974|N2|adv|少なくとも【すくなくとも】|at least
+2975|N2|adv|すっきり|refreshingly; with a feeling of relief; pleasantly; (a weight) off one's shoulder; shapely; neatly; refinedly…
+2976|N2|adj|酸っぱい【すっぱい】|sour; acid
+2977|N2|adj|済まない【すまない】|inexcusable; unjustifiable; unpardonable; sorry; remorseful; apologetic; conscience-stricken; contrite…
+2978|N2|v|すれ違う【すれちがう】|to pass (by) each other; to brush past; to miss (meeting) each other; to fail to meet; to be at odds…
+2979|N2|adj|図々しい【ずうずうしい】|impudent; shameless; brazen; forward; audacious
+2980|N2|v|ずらす|to shift; to move; to slide; to move (an appointment, meeting, etc.); to bring forward; to put back…
+2981|N2|adv|せめて|at least; at most; (even) just
+2982|N2|adv|是非とも【ぜひとも】|by all means; at all costs; absolutely
+2983|N2|x|そう言えば【そういえば】|now that you mention it; come to think of it; that reminds me; on that subject; speaking of which
+2984|N2|x|然うして【そうして】|and; like that
+2985|N2|adj|そそっかしい|careless; thoughtless; hasty; rash
+2986|N2|x|その上【そのうえ】|in addition; furthermore; above (which); on top of (which)
+2987|N2|x|その為【そのため】|hence; for that reason
+2988|N2|x|その他【そのほか】|the rest; the others; in addition (to that); besides that; other than that; and other ...; and so forth…
+2989|N2|adv|忽ち【たちまち】|in an instant; in a moment; immediately; right away; at once; suddenly; all of a sudden; all at once
+2990|N2|v|躊躇う【ためらう】|to hesitate; to waver
+2991|N2|n|箪笥【たんす】|chest of drawers; bureau; cabinet; tansu; dresser
+2992|N2|adj|第一【だいいち】|first; foremost; number one; most important; best; greatest; most; above all; besides; in any case…
+2993|N2|v|騙す【だます】|to trick; to cheat; to deceive; to swindle; to dupe; to coax; to wheedle; to soothe; to calm
+2994|N2|adj|だらしない|slovenly; untidy; sloppy; messy (in appearance); undisciplined; lacking in self-control; weak-willed…
+2995|N2|v|契る【ちぎる】|to pledge; to vow; to promise; to swear; to have sexual intercourse (esp. between husband and wife)…
+2996|N2|adv|次いで【ついで】|next; secondly; subsequently
+2997|N2|v|躓く【つまずく】|to trip (over); to stumble; to fail; to suffer a setback
+2998|N2|n|出鱈目【でたらめ】|nonsense; irresponsible remark; codswallop; hogwash; rubbish; random; haphazard; unsystematic
+2999|N2|adv|疾っくに【とっくに】|long ago; a long time ago; already

@@ -1,0 +1,6 @@
+50787	SPELL:repellent	ที่ขับไล่; ที่กันได้ (น้ำ แมลง); น่ารังเกียจ	The jacket has a water-repellent coating.	"repellant" is a rare variant; standard spelling is "repellent"
+50788	SPELL:repellent	ยาไล่ (แมลง); สารกันน้ำ	Put on some insect repellent.	"repellant" is a rare variant; standard spelling is "repellent"
+50893	FIX	หน่อ; ต้นอ่อน; ถั่วงอก	A green sprout appeared in the pot.	most common sense (shoot) should come first; example used "bean sprouts" compound
+50958	SPELL:taste bud	ปุ่มรับรส	Spicy food can excite your taste buds.	standard dictionary form is the open compound "taste bud"
+51015	SPELL:unscathed	ไม่ได้รับบาดเจ็บ; ปลอดภัย	She walked away from the crash unscathed.	"unscathing" is not a real English word; intended headword is unscathed
+60100	EXCLUDE			"bereftly" is not attested in standard dictionaries; too odd for a quiz

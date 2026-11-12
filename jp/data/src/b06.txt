@@ -1,0 +1,300 @@
+1800|N3|n|営業【えいぎょう】|business; trade; operations; sales
+1801|N3|n|噂【うわさ】|rumor; gossip; hearsay; reputation; talk; what people say; to gossip (about)…
+1802|N3|adj|器用【きよう】|skillful; skilful; adroit; dexterous; dextrous; clever; shrewd; ingenious
+1803|N3|v|回【まわせ】|To turn, rotate, or cause to move in a circular motion (imperative form)
+1804|N3|v|回す【まわす】|to turn; to rotate; to spin; to twist; to gyrate; to pass around; to send around; to hand around…
+1805|N3|n|回り【まわり】|rotation; making the rounds; spreading; effect; efficacy; by way of; via; round; turn; size; 12-year period…
+1806|N3|n|回復【かいふく】|restoration; recovery; rehabilitation; return; improvement; recovery (from an illness); recuperation…
+1807|N3|n|団体【だんたい】|group; party; team; organization; organisation; association; group; body
+1808|N3|n|困難【こんなん】|difficulty; hardship; trouble; distress; infeasibility; inability (to carry out)
+1809|N3|v|囲む【かこむ】|to surround; to encircle; to enclose; to fence; to wall in; to besiege; to lay siege to…
+1810|N3|n|図【ず】|drawing; picture; diagram; figure; illustration; sight; scene
+1811|N3|n|図書【としょ】|books
+1812|N3|n|国会【こっかい】|National Diet; legislative assembly of Japan (1947-); Imperial Diet…
+1813|N3|n|国境【こっきょう】|border (between countries); national border
+1814|N3|n|国家【こっか】|state; country; nation
+1815|N3|n|国民【こくみん】|people (of a country); nation; citizen; national; Democratic Party for the People
+1816|N3|n|国語【こくご】|national language; Japanese language (esp. as a school subject in Japan); one's native language…
+1817|N3|n|土【つち】|earth; soil; dirt; clay; mud; the earth (historically, esp. as opposed to the heavens); the ground; the land…
+1818|N3|n|土地【とち】|plot of land; lot; soil; locality; region; place
+1819|N3|n|土曜【どよう】|Saturday
+1820|N3|n|土産【みやげ】|local specialty or souvenir bought as a gift while travelling; present brought by a visitor…
+1821|N3|n|地下【ちか】|underground; below the ground; world of the dead; the grave; underground (activities, movement, etc.); secret…
+1822|N3|n|地位【ちい】|(social) position; status; standing; position (in a company, organization, etc.); post; rank
+1823|N3|n|地区【ちく】|district; area; zone; quarter; section
+1824|N3|n|地域【ちいき】|area; region; district; locality
+1825|N3|n|地平線【ちへいせん】|horizon (related to land)
+1826|N3|n|地方【ちほう】|district; region; area; locality; the country; countryside; the provinces; rural area; civilian society
+1827|N3|n|地球【ちきゅう】|Earth; the globe
+1828|N3|n|埃【ほこり】|dust
+1829|N3|v|基づく【もとづく】|to be based (on); to be founded (on); to be grounded (on); to be in accordance (with); to be due to…
+1830|N3|n|基本【きほん】|basics; fundamentals; basis; foundation
+1831|N3|n|報告【ほうこく】|report; information
+1832|N3|n|場【ば】|place; spot; space; field; discipline; sphere; realm; occasion; situation; scene (of a play, movie, etc.)…
+1833|N3|n|場面【ばめん】|scene; setting; place (where something happens); scenario; case; scene (in a movie, play); shot…
+1834|N3|n|塀【へい】|wall; fence
+1835|N3|n|塔【とう】|tower; steeple; spire; stupa; pagoda; dagoba
+1836|N3|n|境【さかい】|border; boundary; turning point; watershed; area; region; spot; space; environment; psychological state…
+1837|N3|n|墓【はか】|grave; gravesite; tomb
+1838|N3|v|増す【ます】|to increase; to grow
+1839|N3|n|増加【ぞうか】|increase; rise; growth; addition; increment
+1840|N3|v|売れる【うれる】|to sell (well); to be well known; to be popular; to be famous
+1841|N3|n|変化【へんか】|change; variation; alteration; mutation; transition; variety; diversity; inflection; declension; conjugation…
+1842|N3|n|変更【へんこう】|change; modification; alteration; revision; amendment
+1843|N3|n|夕べ【ゆうべ】|evening; evening (of a special event); last night; yesterday evening
+1844|N3|v|外す【はずす】|to remove; to take off; to detach; to unfasten; to undo; to drop (e.g. from a team)…
+1845|N3|n|外交【がいこう】|diplomacy; selling (e.g. door-to-door); canvassing
+1846|N3|n|外出【がいしゅつ】|going out; outing; leaving (one's home, office, etc.)
+1847|N3|adv|多分【たぶん】|probably; likely; perhaps; maybe; a lot of; much; many; considerable; large (amount)
+1848|N3|adv|多少【たしょう】|a little; some; somewhat; slightly; to some degree; amount; quantity; number
+1849|N3|n|夜中【よなか】|middle of the night; dead of night
+1850|N3|n|夜明け【よあけ】|dawn; daybreak
+1851|N3|adj|夢中【むちゅう】|absorbed in; immersed in; crazy about; obsessed with; devoted to; forgetting oneself; daze; trance; ecstasy…
+1852|N3|adv|大いに【おおいに】|very; very much; greatly; considerably; highly
+1853|N3|adj|大した【たいした】|considerable; great; important; significant; a big deal
+1854|N3|n|大会【たいかい】|mass meeting; convention; rally; conference; assembly; tournament; competition; contest; meet; grand event
+1855|N3|n|大使【たいし】|ambassador
+1856|N3|n|大半【たいはん】|majority; more than half; most (of); mostly; largely; mainly; predominately; nearly
+1857|N3|n|大家【おおや】|landlord; landlady
+1858|N3|n|大戦【たいせん】|great war; great battle; world war
+1859|N3|n|大気【たいき】|atmosphere; air; magnanimity; generosity
+1860|N3|n|大統領【だいとうりょう】|president (of a country); big man; boss; buddy; mate
+1861|N3|n|大臣【だいじん】|cabinet minister
+1862|N3|n|大部分【だいぶぶん】|most part; greater part; majority
+1863|N3|n|大陸【たいりく】|continent; continental Asia (esp. mainland China); continental Europe
+1864|N3|n|天候【てんこう】|weather
+1865|N3|n|天然【てんねん】|nature; spontaneity; natural airhead
+1866|N3|n|太陽【たいよう】|Sun
+1867|N3|n|夫人【ふじん】|wife; Mrs; madam; wife of a nobleman (aristocrat, etc.); consort of the emperor
+1868|N3|n|夫婦【ふうふ】|married couple; husband and wife; man and wife
+1869|N3|v|失う【うしなう】|to lose; to miss (a chance, opportunity); to lose (a loved one); to be bereaved of…
+1870|N3|n|失望【しつぼう】|disappointment; despair
+1871|N3|n|失業【しつぎょう】|unemployment; losing one's job; becoming unemployed
+1872|N3|adj|奇妙【きみょう】|strange; odd; peculiar; queer; curious
+1873|N3|n|契約【けいやく】|contract; compact; agreement
+1874|N3|n|奥【おく】|inner part; interior; back (of a drawer, one's throat, etc.); depths (e.g. of a forest)…
+1875|N3|n|奨学金【しょうがくきん】|scholarship; stipend; bursary; grant-in-aid; student loan
+1876|N3|v|奪う【うばう】|to seize; to snatch; to take by force; to deprive; to rob; to steal; to captivate…
+1877|N3|n|女優【じょゆう】|actress; female actor
+1878|N3|n|女子【じょし】|woman; girl
+1879|N3|n|女王【じょおう】|queen; female champion
+1880|N3|n|好み【このみ】|liking; taste; fancy; fondness; wish; desire; choice; preference
+1881|N3|v|好む【このむ】|to like; to prefer
+1882|N3|adj|妙【みょう】|strange; weird; odd; curious; wonder; mystery; miracle; excellence; cleverness; adroitness; knack; skill
+1883|N3|n|始まり【はじまり】|origin; beginning; start
+1884|N3|n|委員【いいん】|committee member
+1885|N3|n|姿【すがた】|figure; form; shape; appearance; dress; guise; state; condition; picture; image; form (of a waka)…
+1886|N3|n|婚約【こんやく】|engagement; betrothal
+1887|N3|n|婦人【ふじん】|woman; lady; adult female
+1888|N3|n|嫁【よめ】|bride; (one's) daughter-in-law; wife
+1889|N3|v|嫌う【きらう】|to hate; to dislike; to loathe; to avoid; to shun; to be averse to
+1890|N3|n|存在【そんざい】|existence; being; presence
+1891|N3|n|学【がく】|learning; scholarship; study; erudition; knowledge; study of ...; -ology; -ics
+1892|N3|v|学ぶ【まなぶ】|to learn; to study; to take lessons in
+1893|N3|n|学問【がくもん】|study; scholarship; learning; education; knowledge; discipline; branch of learning; (a) science
+1894|N3|n|学期【がっき】|school term; semester
+1895|N3|n|学習【がくしゅう】|learning; study
+1896|N3|n|学者【がくしゃ】|scholar; academic; scientist; learned person; person of learning
+1897|N3|n|孫【まご】|grandchild
+1898|N3|n|宅【たく】|house; home; one's house; one's home; one's husband
+1899|N3|n|宇宙【うちゅう】|universe; cosmos; space
+1900|N3|v|守る【まもる】|to protect; to guard; to defend; to obey; to abide by; to keep (a promise, rule, etc.); to watch over…
+1901|N3|n|安定【あんてい】|stability; steadiness; consistency; equilibrium; balance; stable
+1902|N3|n|完了【かんりょう】|completion; conclusion; perfect (tense)
+1903|N3|adj|完全【かんぜん】|perfect; complete
+1904|N3|n|完成【かんせい】|completion; perfection; accomplishment
+1905|N3|n|宗教【しゅうきょう】|religion; religious affiliation; belief; faith; creed; religious activity
+1906|N3|n|定期【ていき】|fixed period; fixed term; regular; periodic; periodical; fixed-term commuter pass; fixed-term deposit…
+1907|N3|n|宝【たから】|treasure
+1908|N3|n|宝石【ほうせき】|gem; jewel; precious stone
+1909|N3|n|誠【まこと】|sincerity; true heart; honesty; integrity; truth; reality; fact
+1910|N3|adv|実に【じつに】|indeed; really; absolutely; truly; actually
+1911|N3|x|実は【じつは】|as a matter of fact; by the way; to tell you the truth; to be honest; frankly
+1912|N3|n|実施【じっし】|enforcement; implementation; putting into practice; carrying out; operation
+1913|N3|n|実現【じつげん】|implementation (e.g. of a system); materialization; materialisation; realization; realisation
+1914|N3|n|実行【じっこう】|execution (e.g. of a plan); carrying out; (putting into) practice; action; implementation…
+1915|N3|n|実際【じっさい】|reality; actuality; truth; fact; actual conditions; practice (as opposed to theory); truly; really; indeed…
+1916|N3|n|実験【じっけん】|experiment; experimentation
+1917|N3|n|害【がい】|injury; harm; evil influence; damage
+1918|N3|n|家事【かじ】|housework; domestic chores; family affairs; household matters
+1919|N3|n|家具【かぐ】|furniture
+1920|N3|n|家賃【やちん】|rent
+1921|N3|adj|容易【ようい】|easy; simple; plain
+1922|N3|n|夙【しゅく】|outcasts common around the Kyoto region from the Kamakura period to the Edo period
+1923|N3|n|宿泊【しゅくはく】|accommodation; lodging
+1924|N3|n|寄付【きふ】|contribution; donation
+1925|N3|adv|寧ろ【むしろ】|rather; better; instead; if anything
+1926|N3|n|審判【しんぱん】|judgement; judgment; decision; verdict; sentence; refereeing; umpiring; judging; judgement (of God); referee…
+1927|N3|n|対【たい】|versus; against; vs.; v.; to (e.g. score of 4 to 2, ratio of 3 to 1, vote of 320 to 180); toward ...; to ...…
+1928|N3|v|対する【たいする】|to face (each other); to be facing; to be directed toward (the future, etc.); to be in response to…
+1929|N3|n|対象【たいしょう】|target; object (of worship, study, etc.); subject (of taxation, etc.); coverage
+1930|N3|n|専攻【せんこう】|major subject; special study
+1931|N3|n|尊敬【そんけい】|respect; esteem; reverence; honour; honor
+1932|N3|n|尊重【そんちょう】|respect; esteem; regard
+1933|N3|n|小包【こづつみ】|parcel; package
+1934|N3|n|小屋【こや】|hut; cabin; shed; (animal) pen; small theatre (theater); temporary playhouse; circus tent; booth…
+1935|N3|n|小麦【こむぎ】|wheat
+1936|N3|adv|少々【しょうしょう】|just a minute; small quantity
+1937|N3|adv|少しも【すこしも】|(not) at all; (not) a bit; (not) in the least; (not) in the slightest
+1938|N3|n|少女【しょうじょ】|girl (usu. between 7 and 17); young lady; female between 17 and 20 years old (ritsuryō period)
+1939|N3|n|少年【しょうねん】|boy; juvenile; child
+1940|N3|v|就く【つく】|to take (seat, position, course, office, etc.); to assume; to be hired; to be employed…
+1941|N3|n|就職【しゅうしょく】|finding employment; getting a job
+1942|N3|n|穴【けつ】|ass; arse; buttocks; rear; end; acupuncture point; hole; notch
+1943|N3|n|局【きょく】|bureau; department; office (e.g. post, telephone); broadcasting station (e.g. television, radio); channel…
+1944|N3|n|居眠り【いねむり】|nodding off (while sitting); dozing
+1945|N3|n|居間【いま】|living room (Western style); sitting room
+1946|N3|v|届く【とどく】|to arrive; to be delivered; to reach (a destination); to reach (to); to extend to; to be able to touch…
+1947|N3|n|屋根【やね】|roof
+1948|N3|v|履く【はく】|to put on (lower-body clothing, e.g. pants, skirt, footwear); to wear; to affix (a sword to one's hip)…
+1949|N3|n|岩【いわ】|rock; boulder; crag
+1950|N3|n|岸【きし】|bank; coast; shore
+1951|N3|n|嵐【あらし】|storm; tempest; uproar; hullabaloo; storm (e.g. of protest); winds (e.g. of change)…
+1952|N3|n|州【しゅう】|state (of the US, Australia, India, Germany, etc.); province (e.g. of Canada); county (e.g. of the UK)…
+1953|N3|n|巣【す】|nest; rookery; breeding place; hive; den; haunt; (spider's) web
+1954|N3|n|左右【さゆう】|left and right; right and left; (asserting) control; influence; domination; one's attendants…
+1955|N3|adj|巨大【きょだい】|huge; gigantic; enormous
+1956|N3|n|差【さ】|difference; variation; difference
+1957|N3|n|差別【さべつ】|distinction; differentiation; discrimination; discrimination (against people)
+1958|N3|n|市場【いちば】|(town) market; (street) market; marketplace
+1959|N3|n|布【ぬの】|cloth; fabric; material; textile; bujian (spade-shaped bronze coin of ancient China)
+1960|N3|n|希望【きぼう】|hope; wish; aspiration; (bright) prospects; expectation
+1961|N3|n|帯【おび】|obi (kimono sash)…
+1962|N3|n|帰宅【きたく】|returning home; going home; coming home; getting home
+1963|N3|adv|常に【つねに】|always; constantly
+1964|N3|n|常識【じょうしき】|common sense; good sense; common knowledge; general knowledge; common practice
+1965|N3|n|幅【はば】|width; breadth; freedom (e.g. of thought); latitude; gap; difference (e.g. in price); range (e.g. of voice)
+1966|N3|n|幕【まく】|curtain; act (in a play); falling of the curtain; end (of a scene); end; close; case; occasion…
+1967|N3|adj|平ら【たいら】|flat; level; even; smooth; calm; tranquil; placid; composed; stable; relaxed (sitting posture); comfortable…
+1968|N3|n|平和【へいわ】|peace; harmony
+1969|N3|n|平均【へいきん】|average; mean; balance; equilibrium
+1970|N3|n|平等【びょうどう】|equality; impartiality; evenness
+1971|N3|n|年中【ねんじゅう】|whole year; all year round; throughout the year; always; all the time; perpetually; during an era…
+1972|N3|n|年代【ねんだい】|age; era; period; date
+1973|N3|n|年寄り【としより】|old person; elderly person; senior citizen; trustee of the Japan Sumo Association…
+1974|N3|n|年月【としつき】|months and years
+1975|N3|n|年間【ねんかん】|(period of) a year; during the era (of)
+1976|N3|n|年齢【ねんれい】|age; years
+1977|N3|adj|幸い【さいわい】|happiness; blessedness; luck; fortune; felicity; luckily; fortunately
+1978|N3|n|幸せ【しあわせ】|happiness; good fortune; luck; blessing
+1979|N3|n|幸福【こうふく】|happiness; well-being; joy; welfare; blessedness
+1980|N3|n|幸運【こううん】|good luck; fortune
+1981|N3|adj|幼い【おさない】|very young; little; childish; immature
+1982|N3|n|幾ら【いくら】|how much; something over; and something; -odd; however (much); no matter how
+1983|N3|v|広がる【ひろがる】|to spread (out); to extend; to stretch; to reach to; to get around
+1984|N3|n|広告【こうこく】|advertisement; advertising; announcement; notice
+1985|N3|n|床【とこ】|bed; bedding; sickbed; alcove; riverbed; seedbed; straw "core" of a tatami mat; floor
+1986|N3|n|底【そこ】|bottom; sole
+1987|N3|n|度【たび】|time (three times, each time, etc.); times
+1988|N3|n|座席【ざせき】|seat
+1989|N3|n|延期【えんき】|postponement; deferment; adjournment
+1990|N3|n|建築【けんちく】|construction; architecture (of buildings)
+1991|N3|n|建設【けんせつ】|construction; establishment
+1992|N3|n|弁当【べんとう】|bento; Japanese box lunch
+1993|N3|n|式【しき】|way; style; fashion; method; system; ceremony; rite; ritual; celebration; wedding (ceremony); equation…
+1994|N3|v|引っ張る【ひっぱる】|to pull, to tug, to draw; to stretch, to be stretchable
+1995|N3|n|引用【いんよう】|quotation; citation; reference
+1996|N3|n|引退【いんたい】|retirement
+1997|N3|adj|強力【きょうりょく】|powerful; strong
+1998|N3|n|強盗【ごうとう】|robber; mugger; robbery; burglary
+1999|N3|n|強調【きょうちょう】|emphasis; stress; highlighting; underlining; underscoring; accentuating (a feature or certain part)…
+2000|N3|n|玉【たま】|ball; sphere; globe; orb; bead (of sweat, dew, etc.); drop; droplet; ball (in sports)…
+2001|N3|v|当たる【あたる】|to hit; to strike; to make contact; to be correct; to hit the mark; to be right; to be unnecessary…
+2002|N3|v|当てる【あてる】|to hit; to expose; to apply (e.g. patch); to put on; to put against; to hold on; to hold against; to allot…
+2003|N3|n|当時【とうじ】|at that time; in those days
+2004|N3|n|影【かげ】|Shadow; silhouette…
+2005|N3|n|影響【えいきょう】|influence; effect; impact
+2006|N3|n|役【えき】|war; campaign; battle; unpaid work (ritsuryō system); forced labor
+2007|N3|n|役割【やくわり】|part; assigning (allotment of) parts; role; duties
+2008|N3|n|後者【こうしゃ】|the latter; the second; successor; descendant
+2009|N3|adv|徐々に【じょじょに】|gradually; steadily; slowly; little by little; step by step
+2010|N3|v|従う【したがう】|to follow; to accompany; to go along with; to obey; to comply with; to abide by (rules, orders, instructions)…
+2011|N3|n|従兄弟【いとこ】|cousin (male)
+2012|N3|v|得る【うる】|to be able to ...; can ...; to get; to acquire; to obtain; to procure; to earn
+2013|N3|n|得意【とくい】|satisfaction; pride; triumph; elation; one's strong point; one's forte; one's specialty; regular customer…
+2014|N3|x|御【ご】|honorific/polite/humble prefix; honorific suffix
+2015|N3|adj|微妙【びみょう】|subtle; delicate; fine; difficult; complex; tricky; delicate (situation, position, etc.)…
+2016|N3|v|微笑む【ほほえむ】|to smile
+2017|N3|n|徹夜【てつや】|staying up all night
+2018|N3|n|徹底【てってい】|thoroughness; completeness; consistency; thorough enforcement…
+2019|N3|n|心理【しんり】|state of mind; mentality; psychology
+2020|N3|n|心臓【しんぞう】|heart; guts; nerve; cheek; gall; spine; heart (of something); central part
+2021|N3|adv|必ずしも【かならずしも】|(not) always; (not) necessarily; (not) entirely; (not) all
+2022|N3|adj|必死【ひっし】|frantic; frenetic; desperate; inevitable death; brinkmate (inevitable checkmate)
+2023|N3|v|応じる【おうじる】|to respond; to satisfy; to accept; to comply with; to apply for
+2024|N3|adj|快適【かいてき】|pleasant; agreeable; comfortable
+2025|N3|n|思い出【おもいで】|memories; recollections; reminiscence
+2026|N3|adv|思わず【おもわず】|unconsciously; involuntarily; instinctively; reflexively; spontaneously
+2027|N3|n|思想【しそう】|thought; idea; ideology
+2028|N3|v|怠ける【なまける】|to be lazy; to be idle; to slack; to neglect (e.g. one's work); to be neglectful of; to skip (e.g. school)
+2029|N3|adj|急激【きゅうげき】|sudden; abrupt; rapid; sharp; drastic
+2030|N3|adj|急速【きゅうそく】|rapid (e.g. progress)
+2031|N3|n|性【さが】|one's nature; one's destiny; custom; tradition; habit; convention
+2032|N3|n|性格【せいかく】|character (of a person); personality; disposition; nature; characteristics; nature (of a thing, event, etc.)
+2033|N3|n|怪我【けが】|injury; wound; mistake; accident; loss
+2034|N3|n|恋【こい】|(romantic) love
+2035|N3|n|恋人【こいびと】|lover; sweetheart; boyfriend; girlfriend
+2036|N3|v|恐れる【おそれる】|to fear; to be afraid of
+2037|N3|adj|恐ろしい【おそろしい】|terrible; dreadful; terrifying; frightening; surprising; startling; tremendous; amazing
+2038|N3|n|恐怖【きょうふ】|fear; dread; dismay; terror; horror
+2039|N3|n|恩【おん】|favour; favor; obligation; debt of gratitude
+2040|N3|n|息【いき】|breath; breathing; concord; harmony; rapport; steam (coming off hot food, tea, etc.); (water) vapor; vapour
+2041|N3|n|患者【かんじゃ】|patient
+2042|N3|v|悩む【なやむ】|to be worried; to be troubled
+2043|N3|n|悪口【わるぐち】|(verbal) abuse; speaking ill of people; bad-mouthing; name-calling; slander
+2044|N3|n|悪魔【あくま】|devil; demon; fiend; Satan; the Devil; Māra; evil spirits or forces that hinder one's path to enlightenment
+2045|N3|v|悲しむ【かなしむ】|to be sad; to mourn for; to regret
+2046|N3|n|悲劇【ひげき】|tragedy; tragic drama; tragic play; tragedy; calamity; disaster
+2047|N3|n|情報【じょうほう】|information; news; report; intelligence; information (data contained in characters, signals, code, etc.)
+2048|N3|n|想像【そうぞう】|imagination; supposition; guess
+2049|N3|adj|愉快【ゆかい】|pleasant; delightful; enjoyable; joyful; cheerful
+2050|N3|adj|意外【いがい】|unexpected; surprising
+2051|N3|n|意志【いし】|will; volition; intention; intent; determination
+2052|N3|n|意思【いし】|intention; wish; purpose; mind (to do)
+2053|N3|n|意識【いしき】|consciousness; becoming aware (of); awareness; sense…
+2054|N3|n|愛【あい】|love; affection; care; attachment; craving; desire; agape; Ireland
+2055|N3|v|愛する【あいする】|to love
+2056|N3|n|愛情【あいじょう】|love; affection
+2057|N3|n|感じ【かんじ】|feeling; sense; impression
+2058|N3|v|感じる【かんじる】|to feel; to sense; to experience; to be moved (by); to be touched (by); to be impressed (by); to respond (to)…
+2059|N3|n|感動【かんどう】|being deeply moved emotionally; excitement; passion; inspiration; deep emotion
+2060|N3|n|感心【かんしん】|admiration; being impressed; admirable; praiseworthy; astonishment; being appalled
+2061|N3|n|感情【かんじょう】|emotion; feeling; feelings; sentiment
+2062|N3|n|感覚【かんかく】|sense; sensation; feeling; intuition
+2063|N3|n|感謝【かんしゃ】|thanks; gratitude; appreciation; thankfulness
+2064|N3|n|態度【たいど】|attitude; manner; behaviour; demeanour; bearing; attitude (towards an issue, etc.); position; stance; stand
+2065|N3|adj|慎重【しんちょう】|careful; cautious; prudent; discreet; deliberate
+2066|N3|n|憲法【けんぽう】|constitution; rules; regulation
+2067|N3|n|成人【せいじん】|adult; grown-up; becoming an adult; coming of age; growing up (to be a man, woman)
+2068|N3|n|成功【せいこう】|success; achievement; succeeding (in life); (worldly) success; prosperity
+2069|N3|n|成績【せいせき】|results; record; grades; marks
+2070|N3|n|成長【せいちょう】|growth; development; growing up; becoming an adult; growth (of a company, the economy, etc.)
+2071|N3|n|我々【われわれ】|we
+2072|N3|n|我慢【がまん】|endurance; patience; perseverance; bearing (with something); self-control; self-restraint
+2073|N3|adj|或る【ある】|a certain ...; some ...
+2074|N3|n|戦い【たたかい】|battle; war; fight; conflict; fight (against time, poverty, etc.); struggle (for freedom, survival, etc.)…
+2075|N3|v|戦う【たたかう】|to fight; to battle; to wage war; to compete; to contest; to contend; to struggle against…
+2076|N3|v|戻す【もどす】|to put back; to return; to give back…
+2077|N3|n|所為【しょい】|act; deed; one's doing; cause; reason
+2078|N3|n|手伝い【てつだい】|helper; assistant; help; assistance
+2079|N3|n|手品【てじな】|magic (illusion); conjuring; magic trick; conjuring trick; sleight of hand
+2080|N3|n|手段【しゅだん】|means; way; measure
+2081|N3|n|手術【しゅじゅつ】|surgery; operation; procedure; skill with one's hands; sleight of hand
+2082|N3|n|手間【てま】|time; labour; labor
+2083|N3|n|才能【さいのう】|talent; ability
+2084|N3|v|扱う【あつかう】|to handle; to operate; to use (a tool, machine, etc.); to treat (a person); to deal with; to receive (guests)…
+2085|N3|n|批判【ひはん】|criticism; judgement; judgment; comment
+2086|N3|n|批評【ひひょう】|criticism; critique; review; commentary
+2087|N3|n|承認【しょうにん】|recognition; acknowledgement; acknowledgment; approval; consent
+2088|N3|n|技師【ぎし】|engineer; technician
+2089|N3|n|投票【とうひょう】|voting; ballot; poll; vote
+2090|N3|v|抜く【ぬく】|to pull out; to draw out; to extract; to unplug; to weed; to omit; to leave out; to go without; to skip…
+2091|N3|v|抜ける【ぬける】|to come out; to fall out; to be omitted; to be missing; to escape; to fade; to discolour…
+2092|N3|v|抱える【かかえる】|to hold in one's arms; to carry in one's arms; to carry under one's arm; to hold (one's head) in one's hands…
+2093|N3|v|抱く【だく】|To hold in one's arms; to embrace; to hug (typically read 'daku').…
+2094|N3|n|抵抗【ていこう】|resistance; opposition; standing up to; reluctance; repulsion; repugnance; resistance; drag; friction…
+2095|N3|n|担当【たんとう】|being in charge (of an area of responsibility); being responsible (for a work role, etc.)
+2096|N3|n|拍手【はくしゅ】|clapping hands; applause; clapping one's hands in prayer (at a shrine)
+2097|N3|v|招く【まねく】|to invite; to ask; to beckon; to wave someone in; to gesture to; to call in; to send for; to summon…
+2098|N3|n|拡大【かくだい】|expansion; extension; magnification; enlargement; escalation; spread
+2099|N3|v|持ち上げる【もちあげる】|to elevate; to raise; to lift up; to flatter; to extol; to praise to the sky

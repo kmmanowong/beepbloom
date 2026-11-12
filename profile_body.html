@@ -1,0 +1,211 @@
+<style>
+.pf{display:flex;flex-direction:column;gap:14px;max-width:620px;margin:0 auto;padding-bottom:40px;color:#F7F7FF;font-family:Anuphan,system-ui,sans-serif}
+.pf h1{font:700 clamp(26px,6vw,34px)/1.2 Fredoka,Mitr,system-ui,sans-serif;margin:8px 0 0}
+.pf h2{font:700 19px/1.3 Fredoka,Mitr,system-ui,sans-serif;margin:0 0 10px}
+.pf .card{padding:18px;border-radius:24px;background:#11131F;border:1px solid #2A2E48;box-shadow:0 12px 32px -16px rgba(0,0,0,.8)}
+.pf .card.hero{border-color:rgba(185,166,255,.55);background:linear-gradient(180deg,rgba(185,166,255,.14),rgba(18,21,42,.4) 70%),#11131F;box-shadow:0 14px 40px -14px rgba(185,166,255,.6)}
+.pf .who{display:flex;align-items:center;gap:14px}
+.pf .av{width:76px;height:76px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:42px;background:linear-gradient(120deg,#D4FF2E,#B9A6FF 48%,#FF8FB8);border:2px solid #fff;box-shadow:0 10px 24px -10px rgba(185,166,255,.8)}
+.pf .nm{font:700 24px/1.2 Fredoka,Mitr,system-ui,sans-serif}
+.pf .rk{display:inline-flex;align-items:center;gap:6px;margin-top:4px;color:#ffd23f;font:600 14px Fredoka,Mitr,sans-serif}
+.pf .rk img{width:30px;height:30px;object-fit:contain}
+.pf .lvbar{height:8px;border-radius:99px;background:#181B2C;overflow:hidden;margin:10px 0 4px}.pf .lvbar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#D4FF2E,#B9A6FF)}
+.pf .av.star{background:radial-gradient(circle at 50% 40%,rgba(185,166,255,.35),rgba(18,21,42,.2) 70%);border-color:rgba(255,255,255,.6)}.pf .av.star img{width:64px;height:64px;object-fit:contain}
+.pf .goals{display:grid;gap:8px}.pf .goal{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 10px;padding:12px 14px;border-radius:16px;background:#181B2C;border:1px solid #2A2E48}
+.pf .goal .e{font-size:20px;line-height:1}.pf .goal span{font-size:14px;min-width:0}.pf .goal b{font:600 14px Fredoka,Mitr,sans-serif;color:#B4B6D6;font-variant-numeric:tabular-nums}.pf .goal.done{border-color:rgba(212,255,46,.45)}.pf .goal.done b{color:#D4FF2E}
+.pf .goal .lvbar{grid-column:2/4;margin:0;height:6px;background:#0B0D1A}
+.pf details.pg summary{cursor:pointer;font:700 17px/1.3 Fredoka,Mitr,system-ui,sans-serif;list-style:none;min-height:44px;display:flex;align-items:center;justify-content:space-between}.pf details.pg summary::-webkit-details-marker{display:none}.pf details.pg summary::after{content:"+";color:#D4FF2E;font-size:22px}.pf details.pg[open] summary::after{content:"–"}
+.pf details.pg .grid{margin-top:10px}.pf .gh{grid-column:1/-1;margin:8px 0 0;font:600 13px Fredoka,Mitr,sans-serif;color:#D4FF2E;letter-spacing:.04em}
+.pf .sub{font-size:13px;color:#B4B6D6}
+.pf .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pf .tile{padding:12px 6px;border-radius:16px;background:#181B2C;border:1px solid #2A2E48;text-align:center}
+.pf .tile b{display:block;font:700 21px Fredoka,Mitr,sans-serif;color:#ffd23f;font-variant-numeric:tabular-nums}
+.pf .tile small{font-size:12px;color:#B4B6D6;line-height:1.25;display:block}
+.pf .hist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.pf .hist .day{font:600 13px Fredoka,Mitr,sans-serif;color:#D4FF2E;margin-top:8px;letter-spacing:.04em}
+.pf .hist li.r{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#181B2C;border:1px solid #2A2E48}
+.pf .hist li.r b{font:700 17px Fredoka,Mitr,sans-serif;color:#ffd23f;white-space:nowrap}
+.pf .hist li.r span small{display:block;color:#858AB0;font-size:12px}
+.pf label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px;color:#B4B6D6}
+.pf .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pf input[type=text],.pf input[type=password]{flex:1;min-width:0;min-height:48px;font:600 17px Fredoka,Mitr,system-ui,sans-serif;color:#F7F7FF;background:#0B0D1A;border:1.5px solid #2A2E48;border-radius:16px;padding:10px 14px;outline:0}
+.pf input[type=text]:focus,.pf input[type=password]:focus{border-color:#B9A6FF;box-shadow:0 0 0 3px rgba(185,166,255,.25)}
+.pf input[aria-invalid="true"]{border-color:#ff5e8a}
+.pf #pwf input{width:100%;box-sizing:border-box}
+.pf .err{font-size:13px;color:#ffb3c4;margin:4px 0 0}.pf .err:empty{display:none}
+.pf .avs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.pf .avs button{all:unset;cursor:pointer;aspect-ratio:1;min-height:44px;display:grid;place-items:center;font-size:24px;border-radius:14px;background:#181B2C;border:1px solid #2A2E48}
+.pf .avs button[aria-pressed="true"]{border-color:#B9A6FF;background:rgba(185,166,255,.18);box-shadow:0 0 0 3px rgba(185,166,255,.25)}
+.pf .b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font:600 15px Fredoka,Mitr,system-ui,sans-serif;color:#F7F7FF;background:#181B2C;box-shadow:inset 0 0 0 1.5px #2A2E48;text-align:center;text-decoration:none}
+.pf .b:hover{background:#1F2338}
+.pf .b.red{background:linear-gradient(120deg,#D4FF2E,#B9A6FF 48%,#FF8FB8);color:#1b0b35;font-weight:700;box-shadow:0 5px 0 #5b33b8,0 14px 40px -14px rgba(185,166,255,.75)}
+.pf .b.g{background:#fff;color:#1f1f1f;font-family:Roboto,Anuphan,system-ui,sans-serif;font-weight:500;box-shadow:inset 0 0 0 1px #747775}
+.pf .b.g:hover{background:#f2f2f2}
+.pf .b.danger{background:rgba(255,94,138,.12);color:#ffb3c4;box-shadow:inset 0 0 0 1.5px rgba(255,94,138,.55)}
+.pf .b:focus-visible,.pf .avs button:focus-visible{outline:2px solid #D4FF2E;outline-offset:3px}
+.pf .msg{font-size:13px;color:#ffd23f;min-height:18px}
+.pf .empty{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:10px;color:#B4B6D6}
+.pf .empty img{width:120px;height:112px;background:none;border:0;border-radius:0;padding:0;box-shadow:none;filter:drop-shadow(0 10px 16px rgba(0,0,0,.45)) drop-shadow(0 0 18px rgba(185,166,255,.25));object-fit:contain;object-position:50% 100%;box-sizing:border-box;}
+.pf .muted{color:#B4B6D6}
+@media (max-width:420px){.pf .avs{grid-template-columns:repeat(6,1fr)}}
+</style>
+<div class="pf" id="pf"><div class="empty"><img src="/stars/star-01.webp" alt=""><span data-t="th">กำลังโหลดโปรไฟล์…</span><span data-t="en">Loading your profile…</span></div></div>
+<script>
+__BBLEVEL__
+</script>
+<script>
+window.addEventListener("DOMContentLoaded",()=>{
+const $=id=>document.getElementById(id),root=$("pf");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const th=()=>document.documentElement.lang!=="en";const t=(a,b)=>th()?a:b;
+const fmtB=n=>{n=Math.round(n||0);const a=Math.abs(n);return a>=1e9?"฿"+(n/1e9).toFixed(2).replace(/\.?0+$/,"")+"B":a>=1e6?"฿"+(n/1e6).toFixed(a>=1e8?0:1).replace(/\.0$/,"")+"M":a>=1e3?"฿"+Math.round(n/1e3)+"K":"฿"+n};
+// ระดับรวมทุกเกม (bb_level.js) แทนยศโจรสลัดเดิม · ไม่มี BBLevel (เช่น โหลดไม่ขึ้น) ใช้ค่าว่าง
+const LV=()=>window.BBLevel?BBLevel.summary():{pts:0,lvl:1,idx:0,next:100,need:100,pct:0,streak:0,best:0,dailies:0,todayN:0,games:0,units:0,words:0};
+const lvTitle=i=>window.BBLevel?BBLevel.title(i,th()?"th":"en"):"";
+const lvIcon=i=>window.BBLevel?BBLevel.icon(i):"/stars/star-04.webp";
+function levelCard(name,av,sub){const L=LV(),n=x=>Number(x).toLocaleString("en-US");
+  return `<div class="card hero"><div class="who">${av?`<span class="av" aria-hidden="true">${esc(av)}</span>`:`<span class="av star" aria-hidden="true"><img src="${lvIcon(L.idx)}" alt=""></span>`}<div style="min-width:0;flex:1"><div class="nm">${esc(name)}</div><div class="rk"><img src="${lvIcon(L.idx)}" alt="">${t("ระดับ","Level")} ${L.lvl} · ${esc(lvTitle(L.idx))}</div>${sub?`<div class="sub">${sub}</div>`:""}</div></div><div class="lvbar" role="progressbar" aria-label="${t("ความคืบหน้าสู่ระดับถัดไป","Progress to the next level")}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${L.pct}"><i style="width:${L.pct}%"></i></div><div class="sub">${L.next?t(`${n(L.pts)} แต้ม · อีก ${n(L.need)} แต้มถึงระดับ ${L.lvl+1} ${lvTitle(L.idx+1)}`,`${n(L.pts)} pts · ${n(L.need)} more to level ${L.lvl+1}, ${lvTitle(L.idx+1)}`):t(`${n(L.pts)} แต้ม · ระดับสูงสุดแล้ว`,`${n(L.pts)} pts · top level reached`)}</div></div>`}
+// เป้าหมาย: วันนี้ · สตรีค · ลองเกมใหม่ · ระดับถัดไป (ค่าจาก BBLevel.goals)
+function goalsCard(){const L=LV();if(!window.BBLevel)return "";const G=BBLevel.goals(L,th()?"th":"en"),n=x=>Number(x).toLocaleString("en-US");
+  return `<div class="card"><h2>🎯 ${t("เป้าหมายของฉัน","My goals")}</h2><div class="goals">${G.map(g=>{const ok=g.v>=g.n,pc=Math.min(100,Math.round(100*g.v/g.n));return `<div class="goal${ok?" done":""}"><span class="e" aria-hidden="true">${ok?"✅":g.e}</span><span>${esc(g.t)}</span><b>${ok?"✓":`${n(g.v)}/${n(g.n)}`}</b><div class="lvbar" aria-hidden="true"><i style="width:${pc}%"></i></div></div>`}).join("")}</div><p class="sub" style="margin:10px 0 0">${t("แต้มได้จากชาเลนจ์ประจำวัน (30) เกมที่ลองแล้ว (50) ด่านหรือบทเรียนที่ผ่าน (15) และคำศัพท์ที่จำได้ (2) · สตรีคนับวันที่เล่นชาเลนจ์ประจำวันเกมใดก็ได้ติดกัน","Points come from daily challenges (30), games tried (50), stages or lessons cleared (15) and words learned (2) · your streak counts days in a row with any daily challenge")}</p></div>`}
+const AVATARS=["🐙","🦊","🐼","🐯","🦁","🐸","🐧","🦉","🐳","🦈","🐢","🦜","🐻","🐨","🐰","🦀"];
+const MODE={daily:["Daily Bounty","Daily Bounty"],journey:["เดินทาง","Journey"],rush:["Bounty Rush","Bounty Rush"],room:["ท้าดวล","Pirate Battle"],weekly:["Weekly Wanted","Weekly Wanted"],classic:["ทายเพลง","Song Quiz"],speed:["ทายเพลง 60 วิ","Song Speed"]};
+const DFMODE={daily:["Daily Fruit","Daily Fruit"],journey:["Fruit Journey","Fruit Journey"],rush:["Fruit Rush","Fruit Rush"],room:["ท้าดวล","Fruit Battle"],whoate:["Who Ate It?","Who Ate It?"],power:["พลัง → ผล","Power → Fruit"],hardcore:["Hardcore","Hardcore"],practice:["ฝึกเล่น","Practice"]};
+const NJMODE={daily:["Daily Mission","Daily Mission"],path:["เส้นทางนินจา","Ninja Path"],practice:["ฝึกวิชา","Training"],rush:["ชูริเคนรัช","Shuriken Rush"],survive:["ศึกเอาตัวรอด","Survival"],review:["แก้มือ","Review"],room:["ดวลกับเพื่อน","Duel"]};
+const ENMODE={daily:["Daily English","Daily English"],unit:["บทเรียน","Unit"],classic:["ฝึกด่วน","Quick 10"],speed:["Speed Run","Speed Run"],review:["ทวนข้อที่พลาด","Review"],room:["ดวลภาษาอังกฤษ","English Duel"]};
+const GENMODE={daily:["ชาเลนจ์ประจำวัน","Daily"],unit:["บทเรียน","Unit"],classic:["ฝึกด่วน","Quick 10"],speed:["Speed Run","Speed Run"],review:["ทวนคำที่พลาด","Review"],room:["ดวลกับเพื่อน","Duel"],rush:["งอกไว","Sprout Rush"],lesson:["บทเรียน","Lesson"],proverb:["พิมพ์สุภาษิต","Proverb"],race:["แข่งพิมพ์","Typing Race"]};   // ARABIC / CANTONESE / THAI QUIZ / TYPING SPROUT
+const TKMODE={daily:["ชาเลนจ์ประจำวัน","Daily Challenge"],path:["เส้นทางคนไทยแท้","Real-Thai Path"],practice:["ฝึกเดี่ยว","Practice"],rush:["สปีดรัน","Speed Run"],review:["แก้มือ","Review"],room:["ดวลกับเพื่อน","Duel"]};
+const HSKMODE={daily:["Daily Hanzi","Daily Hanzi"],unit:["บทเรียน","Unit"],classic:["ฝึกด่วน","Quick 10"],speed:["Speed Run","Speed Run"],review:["ทวนคำที่พลาด","Review"],room:["ดวลศัพท์จีน","Chinese Duel"]};
+const JPMODE={daily:["Daily Kotoba","Daily Kotoba"],unit:["บทเรียน","Unit"],classic:["ฝึกด่วน","Quick 10"],speed:["Speed Run","Speed Run"],review:["ทวนคำที่พลาด","Review"],room:["ดวลศัพท์","Vocab Duel"]};
+function local(){const P=LS.get("glProg",{})||{};const D=LS.get("dfProg",{})||{};const JP=LS.get("jpProg",{})||{},JM=LS.get("jpMem",{})||{},NJ=LS.get("njProg",{})||{},HP=LS.get("hskProg",{})||{},HM=LS.get("hskMem",{})||{},EP=LS.get("enProg",{})||{},EM=LS.get("enMem",{})||{};let ew=0;for(const k in EM){const m=EM[k];if(+k<100000&&Array.isArray(m)&&m[7]===1&&m[1]>=2&&m[1]>m[2])ew++}let hw=0;for(const k in HM){const m=HM[k];if(Array.isArray(m)&&m[7]===1&&m[1]>=2&&m[1]>m[2])hw++}let nja=0;for(const k in NJ.arcs||{})if(NJ.arcs[k]>0)nja++;let jw=0;for(const k in JM){const m=JM[k];if(Array.isArray(m)&&m[7]===1&&m[1]>=2&&m[1]>m[2])jw++}const v=P.voyage||{};let stages=0;for(const i in P.jr||{})for(const k in P.jr[i])if(P.jr[i][k])stages++;
+  const sb=Object.values(LS.get("esq2best",{})||{}).reduce((a,b)=>Math.max(a,+b||0),0);return {life:+P.life||0,voy:+v.count||0,best:+v.best||0,coll:Object.keys(P.coll||{}).length,ach:Object.keys(P.ach||{}).length,stages,rush:(P.best||{}).rush||0,bloom:P.bloom||0,song:sb,dex:Object.keys(D.dex||{}).length,dfp:+D.pts||0,jw,jpp:+JP.pts||0,njp:+NJ.pts||0,nja,hw,hp:+HP.pts||0,ew,ep:+EP.pts||0}}
+function dayLabel(ms){const d=new Date(ms),n=new Date(),k=x=>x.toDateString();if(k(d)===k(n))return t("วันนี้","Today");const y=new Date(n-864e5);if(k(d)===k(y))return t("เมื่อวาน","Yesterday");return d.toLocaleDateString(th()?"th-TH":"en-GB",{weekday:"long",day:"numeric",month:"short"})}
+function tiles(s,me){const L=LV(),n=x=>Number(x||0).toLocaleString("en-US");return `<h2>📊 ${t("ภาพรวมทุกเกม","All games")}</h2><div class="grid">
+  <div class="tile"><b>🔥 ${L.streak}</b><small>${t("สตรีควันนี้","Current streak")}</small></div>
+  <div class="tile"><b>${L.best}</b><small>${t("สตรีคยาวสุด","Best streak")}</small></div>
+  <div class="tile"><b>${n(L.dailies)}</b><small>${t("ชาเลนจ์ประจำวันที่เล่น","Dailies played")}</small></div>
+  <div class="tile"><b>${L.games}</b><small>${t("เกมที่ลองแล้ว","Games tried")}</small></div>
+  <div class="tile"><b>${n(L.units)}</b><small>${t("ด่านและบทเรียนที่ผ่าน","Stages and lessons")}</small></div>
+  <div class="tile"><b>${n(L.words)}</b><small>${t("คำศัพท์ที่จำได้","Words learned")}</small></div>
+  <div class="tile"><b>${me?n(me.games):"—"}</b><small>${t("รอบที่เล่น (ออนไลน์)","Rounds played online")}</small></div>
+  <div class="tile"><b>${me&&(me.correct+me.wrong)?Math.round(100*me.correct/(me.correct+me.wrong))+"%":"—"}</b><small>${t("ตอบถูก (ออนไลน์)","Accuracy online")}</small></div>
+  <div class="tile"><b>${n(L.pts)}</b><small>${t("แต้มระดับรวม","Level points")}</small></div></div>
+  <details class="pg"><summary>🎮 ${t("สถิติแยกตามเกม","Stats by game")}</summary><div class="grid">
+  <p class="gh">WHO AM I? Grand Line</p>
+  <div class="tile"><b>${fmtB(Math.max(s.life,me&&me.verifiedBounty||0))}</b><small>${t("ค่าหัวสะสม","Lifetime Bounty")}</small></div>
+  <div class="tile"><b>${s.stages}</b><small>${t("ด่านที่ผ่าน","Stages cleared")}</small></div>
+  <div class="tile"><b>${s.coll}</b><small>${t("ตัวละครที่พบ","Characters")}</small></div>
+  <div class="tile"><b>${s.ach}</b><small>${t("ความสำเร็จ","Achievements")}</small></div>
+  <div class="tile"><b>${s.rush}</b><small>${t("สถิติ Bounty Rush","Rush best")}</small></div>
+  <div class="tile"><b>${s.best}</b><small>${t("เดินเรือยาวสุด","Longest voyage")}</small></div>
+  <p class="gh">${t("ทายเพลง · DEVIL FRUIT LAB","Emoji Song · DEVIL FRUIT LAB")}</p>
+  <div class="tile"><b>${s.song}</b><small>${t("คะแนนทายเพลงสูงสุด","Song quiz best")}</small></div>
+  <div class="tile"><b>${s.dex}</b><small>${t("ผลปีศาจที่ค้นพบ","Devil Fruits found")}</small></div>
+  <div class="tile"><b>${s.dfp.toLocaleString("en-US")}</b><small>${t("คะแนน Devil Fruit Lab","Devil Fruit Lab points")}</small></div>
+  <p class="gh">${t("ฝึกภาษา · NINJA QUIZ","Languages · NINJA QUIZ")}</p>
+  <div class="tile"><b>🌱 ${s.jw.toLocaleString("en-US")}</b><small>${t("ศัพท์ญี่ปุ่นที่จำได้","Japanese words learned")}</small></div>
+  <div class="tile"><b>${s.jpp.toLocaleString("en-US")}</b><small>${t("คะแนน JLPT Vocab","JLPT Vocab points")}</small></div>
+  <div class="tile"><b>🇬🇧 ${s.ew.toLocaleString("en-US")}</b><small>${t("ศัพท์อังกฤษที่จำได้","English words learned")}</small></div>
+  <div class="tile"><b>${s.ep.toLocaleString("en-US")}</b><small>${t("คะแนน ENGLISH QUIZ","ENGLISH QUIZ points")}</small></div>
+  <div class="tile"><b>🀄 ${s.hw.toLocaleString("en-US")}</b><small>${t("ศัพท์จีนที่จำได้","Chinese words learned")}</small></div>
+  <div class="tile"><b>${s.hp.toLocaleString("en-US")}</b><small>${t("คะแนน HSK Vocab","HSK Vocab points")}</small></div>
+  <div class="tile"><b>${s.njp.toLocaleString("en-US")}</b><small>${t("คะแนน NINJA QUIZ","NINJA QUIZ points")}</small></div>
+  <div class="tile"><b>📜 ${s.nja}/25</b><small>${t("ด่านเส้นทางนินจา","Ninja Path stages")}</small></div></div></details>`}
+const SAVE_CARD=()=>`<div class="card" id="save"><h2>💾 ${t("ย้ายเซฟไปเครื่องอื่น","Move your save")}</h2><p class="muted" style="margin:0 0 12px">${t("เปลี่ยนมือถือหรืออยากเล่นต่อบนคอม? สร้างรหัสบนเครื่องนี้ แล้วกรอกบนเครื่องใหม่ ความคืบหน้าทุกเกมตามไปครบ ไม่ต้องสมัคร (รหัสใช้ได้ครั้งเดียว ภายใน 7 วัน)","New phone or want to continue on a computer? Create a code here and enter it on the new device. Every game's progress comes along, no sign-up needed (codes work once, within 7 days).")}</p><div class="row"><button class="b" type="button" data-bbsave>🔑 ${t("สร้างรหัสย้ายเซฟ","Create transfer code")}</button><button class="b" type="button" data-bbsave-in>📥 ${t("ใส่รหัสจากเครื่องเก่า","Enter a code")}</button></div></div>`;
+const GL_LINKS=()=>`<div class="row" style="margin-top:12px"><a class="b" href="/#games">🎮 ${t("ดูเกมทั้งหมด","See all games")}</a><a class="b" href="/games/grand-line">❓ WHO AM I?</a><a class="b" href="/games/emoji-song-quiz">🎤 ${t("ทายเพลงจากอีโมจิ","Play Emoji Song")}</a><a class="b" href="/games/devil-fruit">🧪 ${t("ไขปริศนาใน Devil Fruit Lab","Enter Devil Fruit Lab")}</a><a class="b" href="/games/jlpt-vocab">🌱 ${t("ฝึกศัพท์ญี่ปุ่น JLPT","Practise JLPT vocab")}</a><a class="b" href="/games/ninja-quiz">🌀 ${t("ตอบควิซ NINJA QUIZ","Play NINJA QUIZ")}</a><a class="b" href="/games/hsk-vocab">🀄 ${t("ท่องศัพท์จีน HSK","Practise HSK vocab")}</a><a class="b" href="/games/english-quiz">🇬🇧 ${t("ฝึกภาษาอังกฤษ","Practise English")}</a></div>`;
+const G_SVG='<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
+let loadedOnce=false;
+const pwBusy=()=>[...document.querySelectorAll("#pwf input[data-pw],#rcf input[data-pw]")].some(i=>i.value);
+function wireRc(A,username){const f=$("rcf");if(!f)return;const p=$("rc0"),go=$("rcgo"),m=x=>{$("rcmsg").textContent=x||""};let busy=false;
+  p.addEventListener("input",()=>{$("rc0-e").textContent="";p.setAttribute("aria-invalid","false")});
+  f.addEventListener("submit",async e=>{e.preventDefault();if(busy)return;m("");
+    if(!p.value){$("rc0-e").textContent=t("กรอกรหัสผ่านปัจจุบันเพื่อยืนยัน","Enter your current password to confirm");p.setAttribute("aria-invalid","true");p.focus();return}
+    if(!confirm(t("สร้างรหัสกู้คืนชุดใหม่? รหัสชุดเดิมทั้งหมดจะใช้ไม่ได้ทันที","Create a new set of recovery codes? All your old codes stop working right away.")))return;
+    busy=true;go.disabled=true;const lbl=go.textContent;go.textContent=t("กำลังสร้าง…","Creating…");
+    try{const j=await A.api("/auth/local/recovery-codes",{method:"POST",body:JSON.stringify({current:p.value})});p.value="";await A.showRecoveryCodes(j.recoveryCodes,username);await A.refreshUser()}
+    catch(x){const c=x&&x.code;if(c==="bad_login"){$("rc0-e").textContent=t("รหัสผ่านปัจจุบันไม่ถูกต้อง","Your current password is wrong");p.setAttribute("aria-invalid","true");p.value="";p.focus()}else m(c==="rate"?t("ลองหลายครั้งเกินไป รอประมาณ 15 นาทีแล้วลองใหม่","Too many attempts. Wait about 15 minutes and try again."):t("สร้างรหัสไม่สำเร็จ ลองใหม่อีกครั้ง","Couldn't create codes. Try again."))}
+    finally{busy=false;if(go.isConnected){go.disabled=false;go.textContent=lbl}}})}
+function wirePw(A,username){const f=$("pwf");if(!f)return;const p0=$("pw0"),p1=$("pw1"),p2=$("pw2"),go=$("pwgo"),eye=$("pweye");
+  const err=(el,x)=>{$(el.id+"-e").textContent=x||"";el.setAttribute("aria-invalid",x?"true":"false")},pm=x=>{$("pwmsg").textContent=x||""};
+  const ok=p=>p.length>=8&&p.length<=72&&/\p{L}/u.test(p)&&/\d/.test(p);
+  [p0,p1,p2].forEach(i=>i.addEventListener("input",()=>{err(i,"");pm("")}));
+  eye.onclick=()=>{const sh=eye.getAttribute("aria-pressed")!=="true";[p0,p1,p2].forEach(i=>i.type=sh?"text":"password");eye.setAttribute("aria-pressed",String(sh));eye.textContent=sh?t("ซ่อนรหัสผ่าน","Hide passwords"):t("แสดงรหัสผ่าน","Show passwords")};
+  let busy=false;
+  f.addEventListener("submit",async e=>{e.preventDefault();if(busy)return;[p0,p1,p2].forEach(i=>err(i,""));pm("");let bad=null;
+    if(!p0.value){err(p0,t("กรอกรหัสผ่านปัจจุบัน","Enter your current password"));bad=bad||p0}
+    if(!ok(p1.value)){err(p1,t("รหัสผ่านต้องยาว 8–72 ตัว มีทั้งตัวอักษรและตัวเลข","Passwords are 8–72 characters with both letters and numbers"));bad=bad||p1}
+    else if(p1.value.toLowerCase()===String(username).toLowerCase()){err(p1,t("รหัสผ่านต้องไม่เหมือนชื่อผู้ใช้","Your password can't be the same as your username"));bad=bad||p1}
+    if(p2.value!==p1.value){err(p2,t("รหัสผ่านใหม่ทั้งสองช่องไม่ตรงกัน","The new passwords don't match"));bad=bad||p2}
+    if(bad){bad.focus();return}
+    busy=true;go.disabled=true;const lbl=go.textContent;go.textContent=t("กำลังบันทึก…","Saving…");
+    try{await A.api("/auth/local/password",{method:"POST",body:JSON.stringify({current:p0.value,next:p1.value})});[p0,p1,p2].forEach(i=>i.value="");pm("✓ "+t("เปลี่ยนรหัสผ่านแล้ว เครื่องอื่นถูกออกจากระบบ","Password changed. Other devices were signed out."))}
+    catch(x){const c=x&&x.code;if(c==="bad_login"){err(p0,t("รหัสผ่านปัจจุบันไม่ถูกต้อง","Your current password is wrong"));p0.value="";p0.focus()}else if(c==="password_weak")err(p1,t("รหัสผ่านใหม่ไม่ผ่านเงื่อนไข","The new password doesn't meet the rules"));else if(c==="rate")pm(t("ลองหลายครั้งเกินไป รอประมาณ 15 นาทีแล้วลองใหม่","Too many attempts. Wait about 15 minutes and try again."));else if(c==="auth"){pm(t("หมดเวลาเข้าสู่ระบบ กรุณาเข้าสู่ระบบใหม่","Your session ended. Please sign in again."))}else pm(t("เปลี่ยนรหัสผ่านไม่สำเร็จ ลองใหม่อีกครั้ง","Couldn't change your password. Try again."))}
+    finally{busy=false;go.disabled=false;go.textContent=lbl}})}
+function renderLoading(){root.innerHTML=`<div class="empty" role="status"><img src="/stars/star-01.webp" alt=""><span>${t("กำลังโหลดโปรไฟล์…","Loading your profile…")}</span></div>`}
+function renderError(){root.innerHTML=`<h1>${t("โปรไฟล์","Profile")}</h1><div class="card" role="alert"><h2>${t("โหลดข้อมูลบัญชีไม่สำเร็จ","Couldn't load your account")}</h2><p class="muted" style="margin:0 0 12px">${t("อาจเป็นเพราะเครือข่ายหรือเซิร์ฟเวอร์ชั่วคราว ความคืบหน้าในเครื่องนี้ยังอยู่ครบ ลองใหม่อีกครั้ง หรือกลับไปเล่นเกมต่อได้เลย","It may be a network or server hiccup. Progress on this device is safe. Try again, or keep playing.")}</p><button class="b red" id="retry" type="button">↻ ${t("ลองใหม่","Try again")}</button>${GL_LINKS()}</div><div class="card">${tiles(local(),null)}</div>`;
+  const r=$("retry");if(r)r.onclick=()=>{renderLoading();window.BBAuth?BBAuth.refreshUser():location.reload()}}
+async function render(){const A=window.BBAuth;if(!A){return}if(A.state==="loading"){if(!loadedOnce)renderLoading();return}
+  if(A.state==="error"){renderError();return}
+  loadedOnce=true;
+  const s=local();
+  if(A.state!=="authenticated"){
+    root.innerHTML=`<h1>${t("โปรไฟล์","Profile")}</h1>${levelCard(LS.get("esqName","")||t("ผู้เล่นทั่วไป","Guest"),"",t("กำลังเล่นแบบ Guest · ความคืบหน้าเก็บไว้ในเครื่องนี้เท่านั้น","Playing as a Guest · progress is saved on this device only"))}
+      ${goalsCard()}<div class="card">${tiles(s,null)}</div>${SAVE_CARD()}
+      ${A.state==="guest"?`<div class="card"><h2>${t("อย่าให้ผลงานหาย! เก็บไว้เล่นต่อได้ทุกเครื่อง","Don't lose your progress! Keep it on any device")}</h2><p class="muted" style="margin:0 0 12px">${(A.methods||{google:true}).google?t("Beepbloom ใช้บัญชี Google สำหรับเข้าสู่ระบบและบันทึกความคืบหน้าของเกมเท่านั้น","Beepbloom uses your Google Account only to sign you in and save your game progress."):""}${(A.methods||{}).local?((A.methods||{}).google?" "+t("หรือสมัครด้วยชื่อผู้ใช้และรหัสผ่าน ไม่ต้องใช้อีเมล","Or sign up with a username and password, no email needed."):t("สมัครด้วยชื่อผู้ใช้และรหัสผ่าน ไม่ต้องใช้อีเมล","Sign up with a username and password, no email needed.")):""}</p><div class="row">${(A.methods||{google:true}).google?`<button class="b g" id="go" type="button">${G_SVG}<span>${t("ดำเนินการต่อด้วย Google","Continue with Google")}</span></button>`:""}${(A.methods||{}).local?`<button class="b${(A.methods||{}).google?"":" red"}" id="golocal" type="button">🔑 ${t("เข้าสู่ระบบ / สมัครสมาชิก","Sign in / Sign up")}</button>`:""}</div>${GL_LINKS()}</div>`
+        :`<div class="card"><p class="muted" style="margin:0">${t("ระบบบัญชียังไม่เปิดใช้งาน เล่นแบบ Guest ได้ตามปกติ","Accounts aren't switched on yet. You can keep playing as a Guest.")}</p>${GL_LINKS()}</div>`}`;
+    const g=$("go");if(g)g.onclick=()=>A.promptSave("profile",true);
+    const gl=$("golocal");if(gl)gl.onclick=()=>{A.promptSave("profile",true);setTimeout(()=>{const u=document.getElementById("bbl-u");if(u)u.focus()},60)};return}
+  if(pwBusy())return;   // กำลังพิมพ์รหัสผ่านใหม่อยู่: ไม่วาดหน้าใหม่ทับ (เช่น ตอนซิงก์เบื้องหลังเสร็จ)
+  const u=A.user.user,acc=A.user.account||{},isLocal=acc.type==="local"&&!!acc.username;
+  root.innerHTML=`<h1>${t("โปรไฟล์ของฉัน","My profile")}</h1>
+  ${levelCard(u.nickname,u.avatar,"")}
+  ${goalsCard()}<div class="card">${tiles(s,u)}</div>${SAVE_CARD()}
+  <div class="card"><h2>${t("ประวัติการเล่น","My history")}</h2><ul class="hist" id="hist"><li class="muted">…</li></ul></div>
+  <div class="card"><h2>${t("ตั้งค่าโปรไฟล์","Profile settings")}</h2>
+    <label for="nick">${t("ชื่อเล่นที่แสดงในเกม","Nickname shown in games")}</label><div class="row"><input type="text" id="nick" maxlength="20" value="${esc(u.nickname)}" autocomplete="off"><button class="b" id="nsave" type="button">${t("บันทึก","Save")}</button></div>
+    <label>${t("อวาตาร์","Avatar")}</label><div class="avs" role="radiogroup">${AVATARS.map(a=>`<button type="button" role="radio" aria-checked="${a===u.avatar}" aria-pressed="${a===u.avatar}" data-a="${a}">${a}</button>`).join("")}</div>
+    <label>${t("ภาษาและเสียง","Language and sound")}</label><div class="row"><button class="b" id="lth" type="button" aria-pressed="${th()}">ไทย</button><button class="b" id="len" type="button" aria-pressed="${!th()}">EN</button><button class="b" id="snd" type="button">${LS.get("esqSound",true)!==false?"🔊 "+t("เปิดเสียง","Sound on"):"🔇 "+t("ปิดเสียง","Sound off")}</button></div>
+    <div class="msg" id="pmsg" role="status"></div>
+    <p class="sub" style="margin:4px 0 0">${t("การตั้งค่าสปอยล์และโหมด Hardcore อยู่ในหน้าตั้งค่าของแต่ละเกม","Spoiler and Hardcore settings live in each game's settings.")}</p></div>
+  ${isLocal?`<form class="card" id="rcf" novalidate><h2 id="recovery">🔑 ${t("รหัสกู้คืน","Recovery codes")}: ${t(`เหลือ ${+acc.recoveryLeft||0} ชุด`,`${+acc.recoveryLeft||0} left`)}</h2>
+    <p class="sub" style="margin:0">${t("ถ้าลืมรหัสผ่าน ใช้ชื่อผู้ใช้กับรหัสกู้คืน 1 ชุดตั้งรหัสผ่านใหม่ได้ที่หน้าเข้าสู่ระบบ (“ลืมรหัสผ่าน?”) แต่ละชุดใช้ได้ครั้งเดียว","If you forget your password, use your username and one recovery code on the sign-in screen (“Forgot password?”). Each code works once.")}${(+acc.recoveryLeft||0)<=2?` <b style="color:#ffd23f">${t("ใกล้หมดแล้ว แนะนำให้สร้างชุดใหม่","Running low. We recommend creating a new set.")}</b>`:""}</p>
+    <input type="text" autocomplete="username" value="${esc(acc.username)}" readonly hidden>
+    <label for="rc0">${t("รหัสผ่านปัจจุบัน (เพื่อยืนยัน)","Current password (to confirm)")}</label><input type="password" id="rc0" data-pw autocomplete="current-password" maxlength="72" spellcheck="false" aria-describedby="rc0-e"><p class="err" id="rc0-e" aria-live="polite"></p>
+    <div class="row" style="margin-top:12px"><button class="b" type="submit" id="rcgo">🔄 ${t("สร้างรหัสกู้คืนใหม่","Create new recovery codes")}</button></div>
+    <div class="msg" id="rcmsg" role="status"></div></form>
+  <form class="card" id="pwf" novalidate><h2>🔒 ${t("เปลี่ยนรหัสผ่าน","Change password")}</h2>
+    <input type="text" autocomplete="username" value="${esc(acc.username)}" readonly hidden>
+    <label for="pw0">${t("รหัสผ่านปัจจุบัน","Current password")}</label><input type="password" id="pw0" data-pw autocomplete="current-password" maxlength="72" spellcheck="false" aria-describedby="pw0-e"><p class="err" id="pw0-e" aria-live="polite"></p>
+    <label for="pw1">${t("รหัสผ่านใหม่","New password")}</label><input type="password" id="pw1" data-pw autocomplete="new-password" maxlength="72" spellcheck="false" aria-describedby="pw1-h pw1-e"><p class="sub" id="pw1-h" style="margin:4px 0 0">${t("8–72 ตัว มีตัวอักษรและตัวเลขอย่างน้อยอย่างละ 1 ตัว และไม่เหมือนชื่อผู้ใช้","8–72 characters with at least one letter and one number, and not the same as your username")}</p><p class="err" id="pw1-e" aria-live="polite"></p>
+    <label for="pw2">${t("ยืนยันรหัสผ่านใหม่","Confirm new password")}</label><input type="password" id="pw2" data-pw autocomplete="new-password" maxlength="72" spellcheck="false" aria-describedby="pw2-e"><p class="err" id="pw2-e" aria-live="polite"></p>
+    <div class="row" style="margin-top:12px"><button class="b" type="button" id="pweye" aria-pressed="false">${t("แสดงรหัสผ่าน","Show passwords")}</button><button class="b red" type="submit" id="pwgo">${t("เปลี่ยนรหัสผ่าน","Change password")}</button></div>
+    <div class="msg" id="pwmsg" role="status"></div>
+    <p class="sub" style="margin:4px 0 0">${t("เปลี่ยนแล้ว เครื่องอื่นที่เข้าสู่ระบบไว้จะถูกออกจากระบบ · ถ้าลืม ใช้รหัสกู้คืนตั้งรหัสใหม่ได้","After changing, other signed-in devices are signed out · If you forget it, use a recovery code.")}</p></form>`:""}
+  <div class="card"><h2>${t("บัญชีและข้อมูล","Account and data")}</h2><p class="sub" style="margin:0 0 10px">${isLocal?`${t("บัญชีชื่อผู้ใช้","Username account")}: @${esc(acc.username)}`:`${t("เข้าสู่ระบบด้วย Google","Signed in with Google")}: ${esc(acc.email||"")}`}</p>
+    <div class="row"><a class="b" href="/api/export" download>${t("ดาวน์โหลดข้อมูลของฉัน","Download my data")}</a><button class="b" id="out" type="button">${t("ออกจากระบบ","Sign out")}</button><button class="b danger" id="del" type="button">${t("ลบบัญชี","Delete account")}</button></div>
+    <p class="sub" style="margin:10px 0 0">${t("ออกจากระบบไม่ลบความคืบหน้าในเครื่องนี้","Signing out keeps the progress on this device.")} · <a href="/privacy" style="color:#A7D8FF">${t("ความเป็นส่วนตัว","Privacy")}</a></p></div>`;
+  const msg=x=>{$("pmsg").textContent=x};
+  if(isLocal){wirePw(A,acc.username);wireRc(A,acc.username);if(location.hash==="#recovery"&&!window.__rcJump){window.__rcJump=1;setTimeout(()=>{const r=$("rcf");if(r)r.scrollIntoView({block:"start"})},80)}}
+  $("nsave").onclick=async()=>{try{const j=await A.api("/api/profile",{method:"POST",body:JSON.stringify({nickname:$("nick").value})});LS.set("esqName",j.nickname);msg("✓ "+t("บันทึกแล้ว","Saved"));A.refreshUser()}catch(e){msg(e.code==="name_bad"?t("ชื่อนี้ใช้ไม่ได้ ลองชื่ออื่น (2–20 ตัวอักษร)","That name can't be used. Try another (2–20 characters)."):t("บันทึกไม่สำเร็จ ลองใหม่อีกครั้ง","Couldn't save. Try again."))}};
+  root.querySelectorAll(".avs button").forEach(b=>b.onclick=async()=>{try{await A.api("/api/profile",{method:"POST",body:JSON.stringify({avatar:b.dataset.a})});msg("✓ "+t("บันทึกแล้ว","Saved"));await A.refreshUser()}catch(e){msg(t("บันทึกไม่สำเร็จ","Couldn't save"))}});
+  const setLang=lg=>{LS.set("esqLang",lg);const btn=document.querySelector(`.lang button[data-lg="${lg}"]`);if(btn)btn.click();A.api("/api/profile",{method:"POST",body:JSON.stringify({prefs:{lang:lg}})}).catch(()=>{});setTimeout(render,0)};
+  $("lth").onclick=()=>setLang("th");$("len").onclick=()=>setLang("en");
+  $("snd").onclick=()=>{const on=!(LS.get("esqSound",true)!==false);LS.set("esqSound",on);A.api("/api/profile",{method:"POST",body:JSON.stringify({prefs:{sound:on}})}).catch(()=>{});render()};
+  $("out").onclick=async()=>{await A.signOut();render()};
+  $("del").onclick=()=>delDialog(A);if(location.hash==="#delete-account"&&!window.__delOpened){window.__delOpened=1;setTimeout(()=>delDialog(A),50)}
+  try{const h=await A.api("/api/history");const el=$("hist");if(!h.list.length){el.innerHTML=`<li class="muted">${t("ยังไม่มีประวัติ เล่นเกมขณะเข้าสู่ระบบแล้วจะแสดงที่นี่","No games yet. Games you play while signed in show up here.")}</li>`;return}
+    let last="";el.innerHTML=h.list.map(r=>{const dl=dayLabel(r.at),head=dl!==last?`<li class="day">${esc(dl)}</li>`:"";last=dl;const m=(r.game==="df"?DFMODE[r.mode]:r.game==="jp"?JPMODE[r.mode]:r.game==="nj"?NJMODE[r.mode]:r.game==="tk"?TKMODE[r.mode]:r.game==="hsk"?HSKMODE[r.mode]:r.game==="en"?ENMODE[r.mode]:r.game==="ar"||r.game==="yue"||r.game==="tq"||r.game==="ty"?GENMODE[r.mode]:MODE[r.mode])||[r.mode,r.mode];const name=(r.game==="gl"?"WHO AM I? · ":r.game==="df"?"Devil Fruit Lab · ":r.game==="jp"?"JLPT Vocab · ":r.game==="nj"?"NINJA QUIZ · ":r.game==="hsk"?"HSK Vocab · ":r.game==="en"?"ENGLISH QUIZ · ":r.game==="ar"?"ARABIC QUIZ · ":r.game==="yue"?"CANTONESE QUIZ · ":r.game==="tq"?"THAI QUIZ · ":r.game==="tk"?t("คนไทยแท้ต้องตอบได้ · ","THAI KNOW-IT-ALL · "):r.game==="ty"?"TYPING SPROUT · ":"Emoji Song · ")+(th()?m[0]:m[1]);
+      return head+`<li class="r"><span>${esc(name)}${r.official?" ✓":""}<small>${r.ok}/${r.n} ${t("ถูก","correct")}${r.best_streak>2?" · 🔥"+r.best_streak:""}</small></span><b>${r.game==="gl"?fmtB(r.score):r.score}</b></li>`}).join("")}catch(e){$("hist").innerHTML=`<li class="muted">${t("โหลดประวัติไม่ได้","Couldn't load history")}</li>`}}
+function delDialog(A){const o=document.createElement("div");o.className="bbx-ovl";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");
+  o.innerHTML=`<div class="bbx-sheet"><h2>${t("ลบบัญชี Beepbloom?","Delete your Beepbloom account?")}</h2><p>${t("จะลบถาวร: โปรไฟล์ ความคืบหน้าที่บันทึกไว้ คอลเลกชัน ความสำเร็จ และประวัติ ย้อนกลับไม่ได้ ความคืบหน้าในเครื่องนี้ยังอยู่","This permanently removes your profile, saved progress, collection, achievements and history. This can't be undone. Progress on this device stays.")}</p>
+    <label for="dc" style="font-weight:600">${t("พิมพ์ DELETE เพื่อยืนยัน","Type DELETE to confirm")}</label><input id="dc" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" style="font:600 17px Fredoka,Mitr,sans-serif;min-height:48px;padding:10px 14px;border-radius:16px;border:1.5px solid #2A2E48;background:#0B0D1A;color:#F7F7FF">
+    <button class="bbx-btn red" id="dgo" type="button" disabled>${t("ลบบัญชีถาวร","Delete account permanently")}</button><button class="bbx-btn link" id="dx" type="button">${t("ยกเลิก","Cancel")}</button><p class="bbx-note" id="dm"></p></div>`;
+  document.body.appendChild(o);const dc=o.querySelector("#dc"),go=o.querySelector("#dgo");dc.focus();dc.oninput=()=>{go.disabled=dc.value.trim()!=="DELETE"};o.querySelector("#dx").onclick=()=>o.remove();
+  go.onclick=async()=>{go.disabled=true;try{await A.api("/api/account",{method:"POST",body:JSON.stringify({action:"delete",confirm:"DELETE"})});try{window.dispatchEvent(new CustomEvent("beepbloom:analytics",{detail:{game:"account",name:"account_deleted",t:Date.now()}}))}catch(e){}LS.set("bbSync",null);o.remove();await A.refreshUser();render()}catch(e){o.querySelector("#dm").textContent=t("ลบไม่สำเร็จ ลองใหม่อีกครั้ง","Couldn't delete. Try again.");go.disabled=false}}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setTimeout(render,0)));
+const t0=Date.now();const wait=()=>{if(window.BBAuth){BBAuth.subscribe(render);render()}else if(Date.now()-t0>8000)renderError();else setTimeout(wait,50)};wait();
+// กันค้าง: ถ้าสถานะยัง loading นานเกิน 12 วินาที แสดง error + ปุ่มลองใหม่
+setTimeout(()=>{const A=window.BBAuth;if(!loadedOnce&&(!A||A.state==="loading"))renderError()},12000);
+});
+</script>

@@ -1,0 +1,300 @@
+3300|N2|adj|偉い【えらい】|great; excellent; admirable; commendable; laudable; distinguished; important; high-ranking; powerful; eminent…
+3301|N2|n|停止【ていし】|stoppage; coming to a stop; halt; standstill; ceasing (movement, activity, etc.); suspension (of operations)…
+3302|N2|n|停車【ていしゃ】|stopping (of a train, car, etc.); stop
+3303|N2|n|停電【ていでん】|power outage; electricity outage; blackout; failure of electricity supply
+3304|N2|n|偶数【ぐうすう】|even number
+3305|N2|n|傑作【けっさく】|masterpiece; masterwork; chef d'oeuvre; fine piece of work; (unintentionally) hilarious…
+3306|N2|n|催し【もよおし】|event; festivities; function; social gathering; auspices
+3307|N2|n|催促【さいそく】|pressing; urging; demanding; demand
+3308|N2|v|傾く【かたむく】|to incline toward; to slant; to lurch; to heel over; to be disposed to; to go down (sun, moon); to sink…
+3309|N2|n|儀式【ぎしき】|ceremony; rite; ritual; service
+3310|N2|v|儲かる【もうかる】|to make money; to make a profit; to be lucrative; to be profitable; to pay well
+3311|N2|v|儲ける【もうける】|to profit; to get; to earn; to gain; to have (bear, beget) a child; to have a stroke of luck
+3312|N2|adv|元々【もともと】|originally; from the start; from the beginning; from the outset; by nature; none the worse (for)…
+3313|N2|n|先々月【せんせんげつ】|month before last
+3314|N2|n|先祖【せんぞ】|ancestor; forefather; foremother
+3315|N2|n|先ほど【さきほど】|a short while ago; a moment ago; just now; some time ago
+3316|N2|n|先端【せんたん】|pointed end; tip; point; cusp (of a leaf, crescent moon, etc.); apex (of a curve); forefront; vanguard…
+3317|N2|n|先頭【せんとう】|head (of a line, group, etc.); front; lead; forefront; vanguard
+3318|N2|n|光線【こうせん】|beam; light ray
+3319|N2|n|免税【めんぜい】|tax exemption; duty exemption
+3320|N2|n|児童【じどう】|children; juvenile
+3321|N2|n|入れ物【いれもの】|container; case; receptacle; coffin; casket
+3322|N2|n|入社【にゅうしゃ】|joining a company; getting a job with a company; starting work at a company
+3323|N2|n|全般【ぜんぱん】|(the) whole; as a whole; in general; at large
+3324|N2|n|全身【ぜんしん】|whole (body); full-length (e.g. portrait); systemic
+3325|N2|n|全集【ぜんしゅう】|complete works; complete collection; complete series
+3326|N2|adj|公共【こうきょう】|public (facilities, service, etc.); communal
+3327|N2|n|公務【こうむ】|official business; public business
+3328|N2|n|公害【こうがい】|pollution; public nuisance; contamination
+3329|N2|adj|公式【こうしき】|official; formal; formula (e.g. mathematical)…
+3330|N2|n|公正【こうせい】|justice; fairness; impartiality
+3331|N2|n|公衆【こうしゅう】|the public; general public
+3332|N2|n|公表【こうひょう】|official announcement; proclamation
+3333|N2|n|兵隊【へいたい】|soldier; sailor
+3334|N2|x|兼ねる【かねる】|to be unable to; to find difficult (unpleasant, awkward, painful) to do…
+3335|N2|n|内科【ないか】|internal medicine; department of internal medicine
+3336|N2|n|内線【ないせん】|phone extension; indoor wiring; inner line
+3337|N2|n|円周【えんしゅう】|circumference
+3338|N2|adv|再三【さいさん】|again and again; repeatedly
+3339|N2|v|写る【うつる】|to be photographed; to be projected
+3340|N2|n|写生【しゃせい】|sketching; drawing from nature; portrayal; description
+3341|N2|n|冠【かんむり】|traditional cap worn by Shinto clergy and courtiers; crown; diadem; coronet; top kanji radical…
+3342|N2|v|冷ます【さます】|to cool (e.g. from a high temperature to room temperature); to let cool; to dampen; to throw a damper on…
+3343|N2|v|冷める【さめる】|to cool down; to get cold; to cool off (excitement, temper, etc.); to subside; to dampen; to fade; to wane…
+3344|N2|v|冷やす【ひやす】|to cool (from room temperature); to chill; to refrigerate; to calm down; to cool off…
+3345|N2|n|冷凍【れいとう】|freezing; cold storage; refrigeration
+3346|N2|v|凍える【こごえる】|to freeze (of one's body); to be frozen; to become numb (with cold); to be chilled
+3347|N2|n|凸凹【でこぼこ】|unevenness; roughness; ruggedness; bumpiness; inequality; imbalance; unevenness; difference
+3348|N2|v|凹む【へこむ】|to be dented; to be indented; to yield; to give; to sink; to be beaten; to be overwhelmed; to yield…
+3349|N2|n|出入り【でいり】|going in and out; entering and exiting; visiting regularly; frequenting; having regular dealings with…
+3350|N2|n|出入り口【でいりぐち】|exit and entrance
+3351|N2|n|出勤【しゅっきん】|going to work; leaving for work; attendance (at work); being at work; presence (in the office)
+3352|N2|n|出張【しゅっちょう】|business trip; official trip
+3353|N2|n|出来上がり【できあがり】|completion; finish; workmanship; result; outcome
+3354|N2|v|出来上がる【できあがる】|to be completed; to be finished; to be ready (e.g. to serve or eat); to be very drunk; to get plastered
+3355|N2|n|出迎え【でむかえ】|meeting; reception
+3356|N2|v|出迎える【でむかえる】|to meet; to greet
+3357|N2|v|分かれる【わかれる】|to branch; to fork; to diverge; to separate; to split; to divide; to disperse; to scatter
+3358|N2|v|分かる【わかる】|to understand; to comprehend; to grasp; to see; to get; to become clear; to be known; to be discovered…
+3359|N2|n|分布【ぶんぷ】|distribution
+3360|N2|n|分数【ぶんすう】|fraction
+3361|N2|n|分解【ぶんかい】|disassembly; dismantling; disaggregating; taking apart; breaking up; decomposition; resolution…
+3362|N2|n|分量【ぶんりょう】|amount; quantity; measuring; weighing
+3363|N2|n|分類【ぶんるい】|classification; categorization; sorting
+3364|N2|n|列島【れっとう】|archipelago; chain of islands
+3365|N2|adv|初旬【しょじゅん】|first 10 days of the month
+3366|N2|n|初級【しょきゅう】|elementary level; beginner level
+3367|N2|n|判事【はんじ】|judge; judiciary
+3368|N2|n|判子【はんこ】|seal (used in lieu of a signature); stamp; chop
+3369|N2|adj|別々【べつべつ】|separate; respective; different
+3370|N2|n|別荘【べっそう】|holiday house; vacation home; villa; prison; jail
+3371|N2|n|利害【りがい】|advantages and disadvantages; interests (of parties)
+3372|N2|n|制作【せいさく】|work (film, book); production; creation; turning (something) out; development
+3373|N2|v|刷る【する】|to print; to color or pattern fabric using a wooden mold
+3374|N2|v|刺さる【ささる】|to stick into; to be stuck; to pierce; to prick; to resonate deeply; to hit home…
+3375|N2|v|刺す【さす】|to pierce; to stab; to prick; to stick; to thrust; to sting; to bite; to sew; to stitch; to embroider…
+3376|N2|n|刺身【さしみ】|sashimi (raw sliced fish, shellfish or crustaceans)
+3377|N2|v|刻む【きざむ】|to mince; to cut fine; to chop up; to hash; to shred; to carve; to engrave; to chisel; to notch…
+3378|N2|v|剃る【そる】|to shave
+3379|N2|n|剃刀【かみそり】|razor
+3380|N2|v|削る【けずる】|to shave; to scrape; to plane; to sharpen (e.g. a pencil); to cut down; to reduce…
+3381|N2|n|削除【さくじょ】|deletion; elimination; erasure; striking out
+3382|N2|n|前後【ぜんご】|front and rear; front and back; before and behind; back and forth; before and after; around; about…
+3383|N2|v|剥く【むく】|to peel; to skin; to pare; to hull; to strip; to bare (teeth, fangs); to open wide (eyes)
+3384|N2|v|剥がす【はがす】|to tear off; to peel off; to rip off; to strip off; to skin
+3385|N2|n|副詞【ふくし】|adverb
+3386|N2|adv|割と【わりと】|comparatively; relatively; fairly; rather; pretty
+3387|N2|n|割引【わりびき】|discount; reduction; rebate; tenths discounted; tenths reduced
+3388|N2|n|割り算【わりざん】|division
+3389|N2|n|創作【そうさく】|creation; production; creative work (novel, film, etc.); original work; (creative) writing; fabrication…
+3390|N2|adj|力強い【ちからづよい】|powerful; strong; forceful; vigorous; reassuring; encouraging
+3391|N2|n|功績【こうせき】|achievement; meritorious deed; distinguished service; contribution
+3392|N2|n|加熱【かねつ】|heating; application of heat
+3393|N2|n|加速【かそく】|acceleration; speeding up
+3394|N2|n|加速度【かそくど】|acceleration
+3395|N2|v|助かる【たすかる】|to be saved; to be rescued; to escape danger or death; to be helped; to be spared trouble; to be a great help
+3396|N2|n|助教授【じょきょうじゅ】|assistant professor; associate professor
+3397|N2|v|努める【つとめる】|to endeavor (to do); to endeavour; to try hard; to work hard; to strive
+3398|N2|n|効力【こうりょく】|effect; efficacy; validity; potency
+3399|N2|adj|勇ましい【いさましい】|brave; valiant; gallant; courageous; stirring; vigorous; rousing
+3400|N2|n|動作【どうさ】|movement (of the body); action; motion; gesture; bearing; carriage; behaviour; behavior; demeanour…
+3401|N2|n|勘違い【かんちがい】|misunderstanding; mistaken idea; wrong guess
+3402|N2|n|勝敗【しょうはい】|victory or defeat; outcome (of a game, battle, etc.)
+3403|N2|n|勝負【しょうぶ】|victory or defeat; match; contest; game; bout
+3404|N2|n|募集【ぼしゅう】|recruitment; invitation; selection; advertisement; taking applications; raising (funds, donations, etc.)…
+3405|N2|v|匂う【におう】|to be fragrant; to smell (good); to stink; to smell (bad); to glow; to be bright; to smack of…
+3406|N2|n|包帯【ほうたい】|bandage; dressing
+3407|N2|n|包装【ほうそう】|packing; wrapping
+3408|N2|n|北極【ほっきょく】|North Pole; the Arctic
+3409|N2|n|匙【さじ】|spoon
+3410|N2|n|区分【くぶん】|division; section; demarcation; partition; segmentation; classification; sorting; grouping; segmentation…
+3411|N2|v|区切る【くぎる】|to divide; to separate; to partition; to demarcate; to delimit; to punctuate; to mark off (with a comma)…
+3412|N2|n|区域【くいき】|area; zone; district; quarter; section
+3413|N2|n|半島【はんとう】|peninsula; Korea
+3414|N2|n|半径【はんけい】|radius
+3415|N2|adj|卑怯【ひきょう】|cowardly; craven; unfair; mean; sneaky; dirty; dastardly
+3416|N2|adj|率直【そっちょく】|frank; candid; straightforward; openhearted; direct
+3417|N2|n|南北【なんぼく】|north and south; north to south; South Korea and North Korea
+3418|N2|n|南極【なんきょく】|South Pole; the Antarctic; Antarctica
+3419|N2|n|南米【なんべい】|South America
+3420|N2|adj|単数【たんすう】|single; one; singular (number)
+3421|N2|v|占う【うらなう】|to tell someone's fortune; to divine (the future); to predict; to forecast
+3422|N2|adj|危うい【あやうい】|dangerous; in danger; facing imminent danger; precarious (situation); perilous (state, balance, etc.)…
+3423|N2|adv|却って【かえって】|on the contrary; rather; instead; all the more
+3424|N2|v|卸す【おろす】|to sell wholesale; to grate (e.g. vegetables); to cut up fish
+3425|N2|adj|厚かましい【あつかましい】|impudent; shameless; brazen; cheeky; presumptuous
+3426|N2|n|原始【げんし】|origin; beginning; genesis; primeval; primordial; primitive
+3427|N2|n|原料【げんりょう】|raw materials; ingredient
+3428|N2|n|原理【げんり】|principle; theory; fundamental truth
+3429|N2|n|原産【げんさん】|place of origin; habitat
+3430|N2|n|原稿【げんこう】|manuscript; copy; draft; notes; contribution
+3431|N2|adj|厳重【げんじゅう】|strict; severe; stringent; rigorous; rigid
+3432|N2|n|友好【ゆうこう】|friendship
+3433|N2|v|反る【そる】|to warp; to curve; to arch; to bend; to bend backward (body or body part, e.g. fingers)
+3434|N2|n|反映【はんえい】|reflection (of light); reflection (of society, attitudes, etc.); application (of an update, changes, etc.)…
+3435|N2|n|反省【はんせい】|reflection; reconsideration; introspection; meditation; contemplation; regret; repentance; remorse…
+3436|N2|v|取り入れる【とりいれる】|to take in; to gather in; to adopt (e.g. an idea); to accept (e.g. advice); to introduce (e.g. technology)…
+3437|N2|v|取り出す【とりだす】|to take out; to produce; to pick out; to fetch; to retrieve
+3438|N2|v|取り消す【とりけす】|to cancel; to withdraw; to retract; to take back (words, etc.); to revoke
+3439|N2|v|受け持つ【うけもつ】|to be in charge of; to take charge of; to be responsible for; to have under one's care; to teach (a class)…
+3440|N2|n|受け取り【うけとり】|receiving; receipt
+3441|N2|n|受話器【じゅわき】|(telephone) receiver
+3442|N2|n|受験【じゅけん】|taking an examination (esp. for entrance to a school or university)
+3443|N2|n|口実【こうじつ】|excuse; pretext
+3444|N2|n|口紅【くちべに】|lipstick
+3445|N2|n|古典【こてん】|classic (work, esp. book); the classics
+3446|N2|n|句読点【くとうてん】|punctuation mark
+3447|N2|n|可決【かけつ】|approval; adoption (of a motion, bill, etc.); passage
+3448|N2|n|司会【しかい】|leading a meeting; presiding over a meeting; officiating at a ceremony; chairmanship; chairman; presenter…
+3449|N2|n|各々【おのおの】|each; you (plural)
+3450|N2|n|各地【かくち】|each place; every place; various places; all parts (of the country, world, etc.)
+3451|N2|n|各自【かくじ】|each (person); everyone; individual; respective
+3452|N2|n|合同【ごうどう】|combination; union; joining; incorporation; amalgamation; combined; joint; united; shared; congruence
+3453|N2|n|合流【ごうりゅう】|confluence (of rivers); flowing together; joining; joining (of people, groups, parties, etc.); union…
+3454|N2|n|合理【ごうり】|rationality
+3455|N2|v|吊るす【つるす】|to hang; to hang up
+3456|N2|v|吊る【つる】|to hang; to suspend; to sling; to wear (e.g. a sword); to put up (e.g. a shelf); to hang oneself…
+3457|N2|n|同格【どうかく】|the same rank; equality; apposition
+3458|N2|n|名作【めいさく】|masterpiece; masterwork
+3459|N2|n|名刺【めいし】|business card
+3460|N2|n|苗字【みょうじ】|surname; family name; last name
+3461|N2|n|名所【めいしょ】|famous place; noted place; place of (scenic or historical) interest; sights (to see)
+3462|N2|n|名物【めいぶつ】|famous product; special product; speciality; specialty
+3463|N2|n|名詞【めいし】|noun
+3464|N2|n|吐き気【はきけ】|nausea; feeling like throwing up; feeling sick
+3465|N2|v|含める【ふくめる】|to include; to incorporate; to count in; to instruct; to reason with…
+3466|N2|n|吹雪【ふぶき】|snow storm; blizzard
+3467|N2|adj|呑気【のんき】|easy; easygoing; carefree; happy-go-lucky; optimistic
+3468|N2|n|周辺【しゅうへん】|circumference; outskirts; environs; around; in the area of; (computer) peripheral
+3469|N2|v|味わう【あじわう】|to taste; to savor; to savour; to relish; to appreciate; to enjoy; to relish; to digest; to experience…
+3470|N2|v|呼び出す【よびだす】|to call (someone) to (the door, phone, etc.); to tell (someone) to come; to call up (on the phone); to summon…
+3471|N2|v|呼びかける【よびかける】|to call out to; to hail; to address; to appeal (e.g. to the public); to urge; to exhort; to advise
+3472|N2|v|命ずる【めいずる】|to order; to command; to appoint
+3473|N2|n|和服【わふく】|Japanese clothes
+3474|N2|n|和英【わえい】|Japanese-English; Japanese-English dictionary
+3475|N2|n|唇【くちびる】|lip; lips
+3476|N2|n|商店【しょうてん】|shop; store; firm
+3477|N2|n|商業【しょうぎょう】|commerce; trade; business
+3478|N2|n|商社【しょうしゃ】|trading company
+3479|N2|n|問い合わせ【といあわせ】|inquiry; query; enquiry
+3480|N2|n|問答【もんどう】|questions and answers; dialogue
+3481|N2|v|嗅ぐ【かぐ】|to sniff; to smell
+3482|N2|n|器具【きぐ】|utensil; implement; tool; instrument; appliance
+3483|N2|n|噴水【ふんすい】|water fountain
+3484|N2|n|噴火【ふんか】|eruption; volcanic eruption
+3485|N2|v|囁く【ささやく】|to whisper; to murmur; to rumor; to rumour
+3486|N2|n|四つ角【よつかど】|four corners; crossroads; intersecting street; street corner
+3487|N2|n|四季【しき】|the four seasons
+3488|N2|n|四捨五入【ししゃごにゅう】|rounding (off; a number); rounding half away from zero; rounding off (views); converging to a common opinion
+3489|N2|adj|四角【しかく】|quadrilateral; square
+3490|N2|adj|四角い【しかくい】|square; rectangular
+3491|N2|n|回り道【まわりみち】|detour; circuitous route; diversion
+3492|N2|n|回数【かいすう】|number of times; frequency; count
+3493|N2|n|回数券【かいすうけん】|coupon tickets; discount tickets; book of tickets
+3494|N2|n|回答【かいとう】|reply; answer
+3495|N2|n|回転【かいてん】|rotation; revolution; turn; spin; working (e.g. of one's mind); function; turnover (of goods, funds, etc.)…
+3496|N2|v|依る【よる】|to be due to; to be caused by; to depend on; to turn on; to be based on; to come from…
+3497|N2|n|団地【だんち】|multi-unit apartments; apartment complex
+3498|N2|n|図形【ずけい】|figure; shape; graphic
+3499|N2|n|図表【ずひょう】|chart; diagram; graph; figure
+3500|N2|n|図鑑【ずかん】|pictorial book; picture book; illustrated reference book; identification manual; field guide
+3501|N2|v|固まる【かたまる】|to harden; to solidify; to become firm; to become certain; to gather (together); to assemble…
+3502|N2|n|国王【こくおう】|king; queen; monarch; sovereign; the Crown (as a focus of authority in the UK, etc.); the throne
+3503|N2|adj|国立【こくりつ】|national; founded and run by the central government
+3504|N2|n|国籍【こくせき】|nationality; citizenship; nationality (ship, airplane, etc.); registration; flag
+3505|N2|n|園芸【えんげい】|horticulture; gardening
+3506|N2|n|圧縮【あっしゅく】|compression; condensing; shortening; summarizing; compression (of data)
+3507|N2|n|在学【ざいがく】|attending (school, college, etc.); being enrolled; being a student
+3508|N2|n|地下水【ちかすい】|underground water
+3509|N2|n|地名【ちめい】|place name; toponym
+3510|N2|adj|地味【じみ】|plain; simple; subdued; sober; reserved (behaviour, attitude, etc.); modest; quiet; unobtrusive; quite…
+3511|N2|n|地帯【ちたい】|zone; area; belt; region
+3512|N2|n|地点【ちてん】|spot; point; place; position
+3513|N2|n|地盤【じばん】|ground; crust (earth); bed (gravel, river, etc.); foundation (building, etc.); base; constituency; power base…
+3514|N2|n|地質【ちしつ】|geological features
+3515|N2|n|坊さん【ぼうさん】|Buddhist priest; monk; boy
+3516|N2|n|坊ちゃん【ぼっちゃん】|(another's) son; boy; young master; green young man from a well-to-do family…
+3517|N2|n|坊や【ぼうや】|boy; son; child; mere boy; stripling; greenhorn
+3518|N2|adj|垂直【すいちょく】|vertical; perpendicular
+3519|N2|n|垣根【かきね】|hedge; fence; border; limit
+3520|N2|v|埋める【うずめる】|to cover; to bury (e.g. one's face in hands); to submerge; to fill (completely); to stuff; to pack; to cram…
+3521|N2|n|執筆【しっぴつ】|writing; authoring
+3522|N2|n|基地【きち】|base (military, expedition, etc.)
+3523|N2|n|基準【きじゅん】|standard; criterion; norm; benchmark; measure
+3524|N2|n|基板【きばん】|(circuit) board; substrate
+3525|N2|n|基礎【きそ】|foundation; basis
+3526|N2|n|塊【かたまり】|lump; mass; bundle; clump; clod; group; crowd; embodiment (of an idea, quality, feeling etc.); personification
+3527|N2|v|塞がる【ふさがる】|to be closed; to be blocked; to be healed (e.g. wound); to be shut up; to be clogged; to be plugged up…
+3528|N2|v|塞ぐ【ふさぐ】|to stop up; to close up; to block (up); to plug up; to shut up; to stand in the way; to obstruct; to occupy…
+3529|N2|adj|塩辛い【しおからい】|salty (taste); briny
+3530|N2|n|ちり紙【ちりがみ】|tissue paper; toilet paper
+3531|N2|n|塵芥【じんかい】|rubbish; trash; garbage; refuse; worthless thing
+3532|N2|n|境界【きょうかい】|boundary; border; limit; bounds; frontier
+3533|N2|v|増やす【ふやす】|to increase; to add to; to augment
+3534|N2|n|増大【ぞうだい】|enlargement; increase
+3535|N2|n|増減【ぞうげん】|increase and decrease; fluctuation
+3536|N2|n|墨【すみ】|sumi; India ink; Chinese ink; ink stick; ink-cake; squid ink; octopus ink; carpenter's inking string
+3537|N2|adj|売り切れ【うりきれ】|sold-out
+3538|N2|v|売り切れる【うりきれる】|to be sold out
+3539|N2|n|売り上げ【うりあげ】|amount sold; sales; proceeds; takings; turnover
+3540|N2|n|売店【ばいてん】|stand; stall; booth; kiosk; store
+3541|N2|n|売れ行き【うれゆき】|sales; demand
+3542|N2|n|売買【ばいばい】|trade; buying and selling; trafficking (e.g. of humans, arms, drugs); dealing
+3543|N2|n|夕刊【ゆうかん】|evening edition (of a daily newspaper); evening paper
+3544|N2|n|夕日【ゆうひ】|evening sun; setting sun
+3545|N2|n|夕立【ゆうだち】|(sudden, heavy) shower (on a summer afternoon or evening); evening shower
+3546|N2|v|外れる【はずれる】|to be disconnected; to get out of place; to be off; to be out (e.g. of gear); to miss the mark…
+3547|N2|n|外科【げか】|surgery (branch of medicine); department of surgery
+3548|N2|n|外部【がいぶ】|outside (e.g. of a building); exterior; outside (of a group, company, etc.); outside world
+3549|N2|n|や行【やぎょう】|the "ya" column of the Japanese syllabary table (ya, yu, yo)
+3550|N2|n|夜間【やかん】|night; nighttime
+3551|N2|adv|大して【たいして】|(not) very; (not) so; (not) very much; (not) particularly; (not) especially
+3552|N2|adv|大凡【おおよそ】|about; roughly; approximately; generally; on the whole; as a rule; completely; quite; entirely; altogether…
+3553|N2|n|大学院【だいがくいん】|graduate school
+3554|N2|n|大小【だいしょう】|size; large and small (sizes); various sizes; daishō (matched pair of long and short swords)…
+3555|N2|adv|大層【たいそう】|very; extremely; exceedingly; greatly; terribly; extreme; excessive; great many; large number of; splendid…
+3556|N2|n|大工【だいく】|carpenter
+3557|N2|n|大木【たいぼく】|large tree
+3558|N2|n|大通り【おおどおり】|main street; avenue; boulevard
+3559|N2|n|天皇【てんのう】|Emperor of Japan
+3560|N2|n|太鼓【たいこ】|drum
+3561|N2|n|夫妻【ふさい】|husband and wife; married couple
+3562|N2|n|失恋【しつれん】|disappointed love; broken heart; unrequited love; being lovelorn
+3563|N2|x|女の人【おんなのひと】|woman
+3564|N2|n|女房【にょうぼう】|wife (esp. one's own wife); court lady; female court attache; woman who served at the imperial palace…
+3565|N2|n|好き好き【すきずき】|matter of taste
+3566|N2|n|好き嫌い【すききらい】|likes and dislikes; tastes; preferences; pickiness (esp. about food); choosiness
+3567|N2|adj|妥当【だとう】|valid; proper; right; appropriate; reasonable
+3568|N2|v|妨げる【さまたげる】|to disturb; to prevent; to obstruct; to hinder
+3569|N2|x|初めに【はじめに】|first; firstly; first of all; to begin with; in the beginning; Introduction; Preface
+3570|N2|adv|始終【しじゅう】|continuously; from beginning to end; from first to last
+3571|N2|n|姓【せい】|surname; family name; hereditary title (used in ancient Japan to denote rank and political standing)
+3572|N2|n|姪【めい】|niece
+3573|N2|n|姿勢【しせい】|posture; pose; position; stance; carriage (of the body); attitude; approach; stance
+3574|N2|v|威張る【いばる】|to put on airs; to act big; to throw one's weight about; to be overbearing; to be domineering
+3575|N2|n|娯楽【ごらく】|amusement; entertainment; recreation; pleasure; pastime
+3576|N2|v|嫌がる【いやがる】|to appear uncomfortable (with); to seem to hate; to express dislike
+3577|N2|n|子孫【しそん】|descendant; progeny; offspring
+3578|N2|v|存じる【ぞんじる】|to know; to be aware (of); to be acquainted (with); to think; to consider; to believe; to feel
+3579|N2|n|孝行【こうこう】|filial piety; showing devotion (to someone)
+3580|N2|n|学会【がっかい】|learned society; scientific society; academy; academic meeting; academic conference
+3581|N2|n|学力【がくりょく】|scholarly ability; scholarship; knowledge; literary ability
+3582|N2|n|学年【がくねん】|academic year; school year; year in school; grade in school
+3583|N2|n|学科【がっか】|subject (of study); course of study; department (of a university)
+3584|N2|n|学級【がっきゅう】|(school) class
+3585|N2|n|学術【がくじゅつ】|science; learning; scholarship; arts and sciences; academic pursuits
+3586|N2|n|学部【がくぶ】|department (of a university); faculty; school; college
+3587|N2|adj|安易【あんい】|easy; simple; easygoing; lighthearted; simplistic; irresponsible; careless
+3588|N2|n|官庁【かんちょう】|government office; government agency; authorities
+3589|N2|n|定休日【ていきゅうび】|regular holiday; fixed day off; regular closing day
+3590|N2|n|定価【ていか】|list price; regular price; established price
+3591|N2|n|定員【ていいん】|fixed number (of people); prescribed number (of regular personnel, students, etc.); quota; numerical limit…
+3592|N2|n|定期券【ていきけん】|commuter pass; season ticket
+3593|N2|n|定規【じょうぎ】|(measuring) ruler
+3594|N2|n|宛名【あてな】|name and address (on an envelope, etc.); (addressee's) name; addressee
+3595|N2|v|実る【みのる】|to bear fruit; to ripen; to produce (good) results; to show results; to bear fruit
+3596|N2|n|実例【じつれい】|example; illustration; precedent
+3597|N2|n|実力【じつりょく】|(real) ability; true strength; merit; efficiency; competency; arms; force
+3598|N2|n|実感【じっかん】|real feeling; actual feeling; to actually feel; to have a real feeling (that ...); to experience personally
+3599|N2|n|実物【じつぶつ】|real thing; original; actual

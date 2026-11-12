@@ -1,0 +1,193 @@
+greetings	สวัสดี	sà-wàt-dii	int	hello; goodbye	你好；再见	こんにちは	안녕하세요	สวัสดีค่ะ ยินดีที่ได้รู้จัก	sà-wàt-dii kâ yin-dii tîi dâai rúu-jàk.	Hello, nice to meet you.	你好，很高兴认识你。	こんにちは、はじめまして。	안녕하세요, 만나서 반가워요.
+greetings	สวัสดีครับ	sà-wàt-dii kráp	phr	hello (male speaker)	你好（男性用）	こんにちは（男性）	안녕하세요 (남성)	สวัสดีครับ ผมชื่อต้น	sà-wàt-dii kráp pǒm chʉ̂ʉ dtôn.	Hello, my name is Ton.	你好，我叫Ton。	こんにちは、トンです。	안녕하세요, 저는 똔이에요.
+greetings	สวัสดีค่ะ	sà-wàt-dii kâ	phr	hello (female speaker)	你好（女性用）	こんにちは（女性）	안녕하세요 (여성)	สวัสดีค่ะ ดิฉันชื่อมาลี	sà-wàt-dii kâ dì-chǎn chʉ̂ʉ maa-lii.	Hello, my name is Malee.	你好，我叫玛莉。	こんにちは、マリーです。	안녕하세요, 저는 말리예요.
+greetings	ยินดีที่ได้รู้จัก	yin-dii tîi dâai rúu-jàk	phr	nice to meet you	很高兴认识你	はじめまして	만나서 반갑습니다	ยินดีที่ได้รู้จักครับ	yin-dii tîi dâai rúu-jàk kráp.	Nice to meet you.	很高兴认识你。	お会いできてうれしいです。	만나서 반갑습니다.
+greetings	สบายดีไหม	sà-baai-dii mǎi	phr	how are you?	你好吗？	お元気ですか	잘 지내요?	คุณสบายดีไหมครับ	kun sà-baai-dii mǎi kráp?	How are you?	你好吗？	お元気ですか。	잘 지내세요?
+greetings	สบายดี	sà-baai-dii	phr	I'm fine	我很好	元気です	잘 지내요	ผมสบายดีครับ ขอบคุณ	pǒm sà-baai-dii kráp kɔ̀ɔp-kun.	I'm fine, thank you.	我很好，谢谢。	元気です、ありがとう。	잘 지내요, 고마워요.
+greetings	ลาก่อน	laa-gɔ̀ɔn	phr	goodbye	再见	さようなら	안녕히 가세요	ลาก่อนนะ เจอกันใหม่	laa-gɔ̀ɔn ná jəə gan mài.	Goodbye, see you again.	再见，下次见。	さようなら、また会いましょう。	안녕, 또 만나요.
+greetings	เจอกันใหม่	jəə gan mài	phr	see you again	下次见	また会いましょう	또 만나요	แล้วเจอกันใหม่นะครับ	lɛ́ɛo jəə gan mài ná kráp.	See you again then.	那下次见。	ではまた会いましょう。	그럼 또 만나요.
+greetings	แล้วเจอกัน	lɛ́ɛo jəə gan	phr	see you later	回头见	またね	나중에 봐요	แล้วเจอกันพรุ่งนี้	lɛ́ɛo jəə gan prûng-níi.	See you tomorrow.	明天见。	また明日。	내일 봐요.
+greetings	ไปก่อนนะ	bpai gɔ̀ɔn ná	phr	I'm off; bye	我先走了	お先に	먼저 갈게요	ผมไปก่อนนะครับ	pǒm bpai gɔ̀ɔn ná kráp.	I'm leaving now.	我先走了。	お先に失礼します。	저 먼저 갈게요.
+greetings	อรุณสวัสดิ์	à-run sà-wàt	phr	good morning	早上好	おはようございます	좋은 아침이에요	อรุณสวัสดิ์ครับ คุณครู	à-run sà-wàt kráp kun kruu.	Good morning, teacher.	老师早上好。	先生、おはようございます。	선생님, 좋은 아침이에요.
+greetings	ราตรีสวัสดิ์	raa-dtrii sà-wàt	phr	good night	晚安	おやすみなさい	안녕히 주무세요	ราตรีสวัสดิ์ ฝันดีนะ	raa-dtrii sà-wàt fǎn dii ná.	Good night, sweet dreams.	晚安，做个好梦。	おやすみ、いい夢を。	잘 자요, 좋은 꿈 꿔요.
+greetings	ฝันดี	fǎn dii	phr	sweet dreams	做个好梦	いい夢を	좋은 꿈 꿔요	ฝันดีนะลูก	fǎn dii ná lûuk.	Sweet dreams, my child.	孩子，做个好梦。	いい夢をね。	잘 자라, 우리 아가.
+greetings	ไปไหนมา	bpai nǎi maa	phr	where have you been?	去哪儿了？	どこ行ってたの	어디 갔다 와요?	ไปไหนมาครับ	bpai nǎi maa kráp?	Where have you been?	您去哪儿了？	どこに行ってきたんですか。	어디 다녀오세요?
+greetings	กินข้าวหรือยัง	gin kâao rʉ̌ʉ yang	phr	have you eaten?	吃饭了吗？	ご飯食べた？	밥 먹었어요?	กินข้าวหรือยังครับ	gin kâao rʉ̌ʉ yang kráp?	Have you eaten yet?	你吃饭了吗？	ご飯食べましたか。	밥 먹었어요?
+greetings	ยินดีต้อนรับ	yin-dii dtɔ̂ɔn-ráp	phr	welcome	欢迎	ようこそ	환영합니다	ยินดีต้อนรับสู่ประเทศไทย	yin-dii dtɔ̂ɔn-ráp sùu bprà-têet tai.	Welcome to Thailand.	欢迎来到泰国。	タイへようこそ。	태국에 오신 것을 환영합니다.
+greetings	เป็นยังไงบ้าง	bpen yang-ngai bâang	phr	how's it going?	最近怎么样？	調子はどう？	어떻게 지내요?	ช่วงนี้เป็นยังไงบ้าง	chûang níi bpen yang-ngai bâang?	How have you been lately?	最近怎么样？	最近どうですか。	요즘 어떻게 지내요?
+greetings	ไม่ได้เจอกันนาน	mâi dâai jəə gan naan	phr	long time no see	好久不见	久しぶり	오랜만이에요	ไม่ได้เจอกันนานเลยนะ	mâi dâai jəə gan naan ləəi ná.	Long time no see!	好久不见啊！	本当に久しぶりだね。	정말 오랜만이네요!
+greetings	คิดถึง	kít-tʉ̌ng	v	miss (someone)	想念	恋しい	보고 싶다	ฉันคิดถึงคุณมาก	chǎn kít-tʉ̌ng kun mâak.	I miss you a lot.	我很想你。	あなたがとても恋しいです。	당신이 많이 보고 싶어요.
+greetings	โชคดี	chôok dii	phr	good luck	祝你好运	幸運を	행운을 빌어요	โชคดีนะครับ	chôok dii ná kráp.	Good luck!	祝你好运！	頑張ってね。	행운을 빌어요!
+greetings	เดินทางปลอดภัย	dəən-taang bplɔ̀ɔt-pai	phr	have a safe trip	一路平安	道中ご無事で	안전한 여행 되세요	เดินทางปลอดภัยนะคะ	dəən-taang bplɔ̀ɔt-pai ná ká.	Have a safe trip.	一路平安。	気をつけて行ってらっしゃい。	조심히 다녀오세요.
+greetings	ยินดี	yin-dii	adj	glad; pleased	乐意; 高兴	喜んで	기쁘다	ผมยินดีช่วยครับ	pǒm yin-dii chûay kráp.	I'm glad to help.	我很乐意帮忙。	喜んでお手伝いします。	기꺼이 도와드릴게요.
+greetings	ยินดีด้วย	yin-dii dûay	phr	congratulations	恭喜	おめでとう	축하해요	ยินดีด้วยนะครับ	yin-dii dûay ná kráp.	Congratulations!	恭喜你！	おめでとうございます。	축하해요!
+greetings	หวัดดี	wàt-dii	int	hi (casual)	嗨	やあ	안녕	หวัดดี เป็นไงบ้าง	wàt-dii bpen ngai bâang?	Hi, how's it going?	嗨，怎么样？	やあ、元気？	안녕, 잘 지내?
+politeness	ขอบคุณ	kɔ̀ɔp-kun	v	thank you	谢谢	ありがとう	감사합니다	ขอบคุณมากครับ	kɔ̀ɔp-kun mâak kráp.	Thank you very much.	非常感谢。	どうもありがとうございます。	정말 감사합니다.
+politeness	ขอบคุณมาก	kɔ̀ɔp-kun mâak	phr	thank you very much	非常感谢	どうもありがとう	정말 고마워요	ขอบคุณมากนะคะ	kɔ̀ɔp-kun mâak ná ká.	Thank you so much.	太感谢了。	本当にありがとう。	정말 고마워요.
+politeness	ขอบใจ	kɔ̀ɔp-jai	v	thanks (to a younger person)	谢啦	ありがとね	고마워	ขอบใจนะน้อง	kɔ̀ɔp-jai ná nɔ́ɔng.	Thanks, kiddo.	谢谢你啊，小弟。	ありがとね。	고마워, 동생.
+politeness	ขอโทษ	kɔ̌ɔ-tôot	v	sorry; excuse me	对不起; 劳驾	すみません	죄송합니다	ขอโทษครับ ห้องน้ำอยู่ที่ไหน	kɔ̌ɔ-tôot kráp hɔ̂ng-náam yùu tîi-nǎi?	Excuse me, where is the toilet?	请问，洗手间在哪里？	すみません、トイレはどこですか。	실례지만 화장실이 어디예요?
+politeness	ไม่เป็นไร	mâi bpen rai	phr	never mind; you're welcome	没关系	大丈夫です	괜찮아요	ไม่เป็นไรครับ ไม่ต้องห่วง	mâi bpen rai kráp mâi dtɔ̂ng hùang.	It's okay, don't worry.	没关系，别担心。	大丈夫です、心配しないで。	괜찮아요, 걱정 마세요.
+politeness	ครับ	kráp	part	polite particle (male)	（男性礼貌语气词）	（男性の丁寧語尾）	(남성 존댓말 어미)	ผมเข้าใจแล้วครับ	pǒm kâo-jai lɛ́ɛo kráp.	I understand now.	我明白了。	わかりました。	이제 알겠습니다.
+politeness	ค่ะ	kâ	part	polite particle (female, statement)	（女性礼貌语气词）	（女性の丁寧語尾）	(여성 존댓말 어미)	ดิฉันไม่รู้ค่ะ	dì-chǎn mâi rúu kâ.	I don't know.	我不知道。	わかりません。	저는 몰라요.
+politeness	คะ	ká	part	polite particle (female, question)	（女性疑问礼貌词）	（女性の疑問語尾）	(여성 의문 어미)	คุณชื่ออะไรคะ	kun chʉ̂ʉ à-rai ká?	What is your name?	您叫什么名字？	お名前は何ですか。	성함이 어떻게 되세요?
+politeness	นะ	ná	part	softening particle	（缓和语气词）	〜ね	~요 (부드러운 어미)	ช่วยหน่อยนะ	chûay nɔ̀i ná.	Help me out, okay?	帮个忙吧。	ちょっと手伝ってね。	좀 도와줘요.
+politeness	ขอ	kɔ̌ɔ	v	ask for; may I have	请给; 要	ください	주세요	ขอน้ำหนึ่งแก้วครับ	kɔ̌ɔ náam nʉ̀ng gɛ̂ɛo kráp.	A glass of water, please.	请给我一杯水。	水を一杯ください。	물 한 잔 주세요.
+politeness	กรุณา	gà-rú-naa	adv	please (formal)	请	どうぞ〜ください	～해 주십시오	กรุณารอสักครู่	gà-rú-naa rɔɔ sàk krûu.	Please wait a moment.	请稍等。	少々お待ちください。	잠시만 기다려 주십시오.
+politeness	ช่วย	chûay	v	help; please (do)	帮; 请	手伝う; 〜してください	돕다; ~해 주세요	ช่วยพูดช้าๆ หน่อยครับ	chûay pûut cháa-cháa nɔ̀i kráp.	Please speak slowly.	请说慢一点。	ゆっくり話してください。	천천히 말해 주세요.
+politeness	หน่อย	nɔ̀i	part	a little; please (softener)	一下	ちょっと	좀	รอหน่อยนะครับ	rɔɔ nɔ̀i ná kráp.	Please wait a bit.	请等一下。	ちょっと待ってください。	좀 기다려 주세요.
+politeness	ไม่ต้องเกรงใจ	mâi dtɔ̂ng greeng-jai	phr	make yourself at home	别客气	遠慮しないで	사양하지 마세요	ไม่ต้องเกรงใจนะ กินเลย	mâi dtɔ̂ng greeng-jai ná gin ləəi.	Don't be shy, go ahead and eat.	别客气，吃吧。	遠慮しないで食べて。	사양 말고 드세요.
+politeness	เกรงใจ	greeng-jai	adj	considerate; not wanting to impose	不好意思; 客气	遠慮する	미안해하다	ผมเกรงใจคุณครับ	pǒm greeng-jai kun kráp.	I don't want to trouble you.	我不好意思麻烦你。	あなたに遠慮しています。	폐를 끼치기 미안해요.
+politeness	ด้วยความยินดี	dûay kwaam yin-dii	phr	my pleasure	乐意效劳	どういたしまして	천만에요	ด้วยความยินดีครับ	dûay kwaam yin-dii kráp.	It's my pleasure.	乐意效劳。	どういたしまして。	천만에요.
+politeness	เชิญ	chəən	v	please (invite); go ahead	请	どうぞ	어서 ~하세요	เชิญนั่งครับ	chəən nâng kráp.	Please have a seat.	请坐。	どうぞお座りください。	앉으세요.
+politeness	ได้	dâai	v	can; okay	可以; 能	できる; いいです	할 수 있다; 돼요	ได้ครับ ไม่มีปัญหา	dâai kráp mâi mii bpan-hǎa.	Sure, no problem.	可以，没问题。	いいですよ、問題ありません。	네, 문제없어요.
+politeness	ไม่ได้	mâi dâai	phr	cannot; not okay	不行; 不能	できない	안 돼요	วันนี้ผมไปไม่ได้	wan-níi pǒm bpai mâi dâai.	I can't go today.	我今天去不了。	今日は行けません。	오늘은 못 가요.
+politeness	ใช่	châi	v	yes; that's right	是; 对	はい; そうです	네; 맞아요	ใช่ครับ ผมเป็นคนไทย	châi kráp pǒm bpen kon tai.	Yes, I'm Thai.	是的，我是泰国人。	はい、私はタイ人です。	네, 저는 태국 사람이에요.
+politeness	ไม่ใช่	mâi châi	phr	no; that's not it	不是	いいえ; 違います	아니에요	ไม่ใช่ครับ ผมเป็นคนจีน	mâi châi kráp pǒm bpen kon jiin.	No, I'm Chinese.	不是，我是中国人。	いいえ、私は中国人です。	아니요, 저는 중국 사람이에요.
+politeness	ไม่	mâi	adv	not; no	不	〜ない	안; 아니	ผมไม่หิวครับ	pǒm mâi hǐu kráp.	I'm not hungry.	我不饿。	お腹は空いていません。	배 안 고파요.
+politeness	เข้าใจ	kâo-jai	v	understand	明白; 理解	わかる	이해하다	คุณเข้าใจไหมครับ	kun kâo-jai mǎi kráp?	Do you understand?	你明白吗？	わかりますか。	이해하세요?
+politeness	ไม่เข้าใจ	mâi kâo-jai	phr	I don't understand	不明白	わかりません	이해 못 해요	ขอโทษครับ ผมไม่เข้าใจ	kɔ̌ɔ-tôot kráp pǒm mâi kâo-jai.	Sorry, I don't understand.	对不起，我不明白。	すみません、わかりません。	죄송해요, 이해 못 했어요.
+politeness	พูดอีกทีได้ไหม	pûut ìik tii dâai mǎi	phr	can you say it again?	能再说一遍吗？	もう一度言って	다시 말해 줄래요?	ขอโทษค่ะ พูดอีกทีได้ไหมคะ	kɔ̌ɔ-tôot kâ pûut ìik tii dâai mǎi ká?	Sorry, could you say that again?	对不起，能再说一遍吗？	すみません、もう一度言ってもらえますか。	죄송한데 다시 말해 주실래요?
+politeness	ไหว้	wâi	v	wai (greet with palms)	合十行礼	合掌して挨拶する	합장하여 인사하다	เด็กไหว้คุณครู	dèk wâi kun kruu.	The child wais the teacher.	孩子向老师合十行礼。	子供が先生に合掌する。	아이가 선생님께 합장해요.
+pronouns	ผม	pǒm	pron	I (male)	我（男性）	僕; 私（男性）	저 (남성)	ผมชื่อเจมส์ครับ	pǒm chʉ̂ʉ jeem kráp.	My name is James.	我叫詹姆斯。	僕はジェームスです。	제 이름은 제임스예요.
+pronouns	ฉัน	chǎn	pron	I	我	私	나	ฉันเป็นนักเรียน	chǎn bpen nák-rian.	I am a student.	我是学生。	私は学生です。	나는 학생이에요.
+pronouns	ดิฉัน	dì-chǎn	pron	I (female, formal)	我（女性正式）	わたくし（女性）	저 (여성, 격식)	ดิฉันมาจากญี่ปุ่นค่ะ	dì-chǎn maa jàak yîi-bpùn kâ.	I come from Japan.	我来自日本。	私は日本から来ました。	저는 일본에서 왔어요.
+pronouns	คุณ	kun	pron	you	你; 您	あなた	당신	คุณมาจากไหนครับ	kun maa jàak nǎi kráp?	Where are you from?	你从哪里来？	どちらから来ましたか。	어디에서 오셨어요?
+pronouns	เขา	kǎo	pron	he; she; they	他; 她	彼; 彼女	그; 그녀	เขาเป็นเพื่อนผม	kǎo bpen pʉ̂an pǒm.	He is my friend.	他是我的朋友。	彼は僕の友達です。	그는 제 친구예요.
+pronouns	เรา	rao	pron	we; I (casual)	我们	私たち	우리	เราไปกินข้าวกันเถอะ	rao bpai gin kâao gan tə̀.	Let's go eat.	我们去吃饭吧。	ご飯を食べに行こう。	우리 밥 먹으러 가자.
+pronouns	พวกเรา	pûak-rao	pron	we (group)	我们大家	私たち	우리들	พวกเราเป็นนักท่องเที่ยว	pûak-rao bpen nák-tɔ̂ng-tîao.	We are tourists.	我们是游客。	私たちは観光客です。	우리는 관광객이에요.
+pronouns	พวกเขา	pûak-kǎo	pron	they	他们	彼ら	그들	พวกเขามาจากเกาหลี	pûak-kǎo maa jàak gao-lǐi.	They come from Korea.	他们来自韩国。	彼らは韓国から来ました。	그들은 한국에서 왔어요.
+pronouns	พวกคุณ	pûak-kun	pron	you (plural)	你们	あなたたち	여러분	พวกคุณหิวไหม	pûak-kun hǐu mǎi?	Are you all hungry?	你们饿吗？	皆さんお腹空いた？	여러분 배고파요?
+pronouns	เธอ	təə	pron	she; you (intimate)	她; 你	彼女; 君	그녀; 너	เธอสวยมาก	təə sǔay mâak.	She is very beautiful.	她很漂亮。	彼女はとてもきれいだ。	그녀는 아주 예뻐요.
+pronouns	มัน	man	pron	it	它	それ	그것	มันอร่อยมาก	man à-rɔ̀i mâak.	It's very tasty.	它很好吃。	それはとてもおいしい。	그거 정말 맛있어요.
+pronouns	หนู	nǔu	pron	I (child; young woman)	我（小孩/女生）	私（子供・若い女性）	저 (아이·젊은 여성)	หนูชื่อแก้วค่ะ	nǔu chʉ̂ʉ gɛ̂ɛo kâ.	My name is Kaew.	我叫小玉。	私はケーウです。	제 이름은 깨우예요.
+pronouns	นี่	nîi	pron	this	这	これ	이것	นี่คืออะไรครับ	nîi kʉʉ à-rai kráp?	What is this?	这是什么？	これは何ですか。	이건 뭐예요?
+pronouns	นั่น	nân	pron	that	那	それ; あれ	저것	นั่นบ้านของฉัน	nân bâan kɔ̌ɔng chǎn.	That is my house.	那是我的家。	あれは私の家です。	저게 우리 집이에요.
+pronouns	โน่น	nôon	pron	that over there	那边那个	あそこ; あれ	저기 저것	โน่นคือวัดพระแก้ว	nôon kʉʉ wát prá-gɛ̂ɛo.	Over there is Wat Phra Kaew.	那边是玉佛寺。	あそこがエメラルド寺院です。	저기가 왓프라깨우예요.
+pronouns	นี้	níi	pron	this (after noun)	这（个）	この	이	อันนี้เท่าไหร่	an níi tâo-rài?	How much is this one?	这个多少钱？	これはいくらですか。	이거 얼마예요?
+pronouns	นั้น	nán	pron	that (after noun)	那（个）	その; あの	그; 저	คนนั้นเป็นใคร	kon nán bpen krai?	Who is that person?	那个人是谁？	あの人は誰ですか。	저 사람은 누구예요?
+pronouns	ของ	kɔ̌ɔng	prep	of; belonging to	的	〜の	~의	นี่ของคุณใช่ไหม	nîi kɔ̌ɔng kun châi mǎi?	This is yours, right?	这是你的吧？	これはあなたのですよね。	이거 당신 거죠?
+pronouns	ทุกคน	túk kon	pron	everyone	大家	皆さん	모두	สวัสดีทุกคน	sà-wàt-dii túk kon.	Hello, everyone.	大家好。	皆さん、こんにちは。	여러분 안녕하세요.
+people	คน	kon	n	person; people	人	人	사람	ที่นี่มีคนเยอะ	tîi-nîi mii kon yə́.	There are many people here.	这里人很多。	ここは人が多い。	여기는 사람이 많아요.
+people	ชื่อ	chʉ̂ʉ	n	name	名字	名前	이름	คุณชื่ออะไรครับ	kun chʉ̂ʉ à-rai kráp?	What is your name?	你叫什么名字？	お名前は何ですか。	이름이 뭐예요?
+people	นามสกุล	naam-sà-gun	n	surname	姓	名字; 姓	성	นามสกุลของคุณคืออะไร	naam-sà-gun kɔ̌ɔng kun kʉʉ à-rai?	What is your surname?	你姓什么？	あなたの名字は何ですか。	성이 뭐예요?
+people	ชื่อเล่น	chʉ̂ʉ-lên	n	nickname	小名; 昵称	ニックネーム	별명	ชื่อเล่นของผมคือบีม	chʉ̂ʉ-lên kɔ̌ɔng pǒm kʉʉ biim.	My nickname is Beam.	我的小名叫Beam。	僕のニックネームはビームです。	제 별명은 빔이에요.
+people	เพื่อน	pʉ̂an	n	friend	朋友	友達	친구	เขาเป็นเพื่อนสนิทของฉัน	kǎo bpen pʉ̂an sà-nìt kɔ̌ɔng chǎn.	She is my close friend.	她是我的好朋友。	彼女は私の親友です。	그녀는 제 절친이에요.
+people	ผู้ชาย	pûu-chaai	n	man	男人	男性	남자	ผู้ชายคนนั้นสูงมาก	pûu-chaai kon nán sǔung mâak.	That man is very tall.	那个男人很高。	あの男の人はとても背が高い。	저 남자는 키가 아주 커요.
+people	ผู้หญิง	pûu-yǐng	n	woman	女人	女性	여자	ผู้หญิงคนนี้เป็นหมอ	pûu-yǐng kon níi bpen mɔ̌ɔ.	This woman is a doctor.	这位女士是医生。	この女性は医者です。	이 여자는 의사예요.
+people	เด็ก	dèk	n	child	孩子	子供	아이	เด็กๆ เล่นอยู่ข้างนอก	dèk-dèk lên yùu kâang-nɔ̂ɔk.	The kids are playing outside.	孩子们在外面玩。	子供たちが外で遊んでいる。	아이들이 밖에서 놀고 있어요.
+people	ผู้ใหญ่	pûu-yài	n	adult	大人	大人	어른	ตั๋วผู้ใหญ่ราคาเท่าไหร่	dtǔa pûu-yài raa-kaa tâo-rài?	How much is an adult ticket?	成人票多少钱？	大人のチケットはいくらですか。	어른 표는 얼마예요?
+people	พ่อ	pɔ̂ɔ	n	father	爸爸	父	아버지	พ่อของฉันเป็นครู	pɔ̂ɔ kɔ̌ɔng chǎn bpen kruu.	My father is a teacher.	我爸爸是老师。	私の父は先生です。	우리 아버지는 선생님이에요.
+people	แม่	mɛ̂ɛ	n	mother	妈妈	母	어머니	แม่ทำอาหารอร่อยมาก	mɛ̂ɛ tam aa-hǎan à-rɔ̀i mâak.	Mom cooks very well.	妈妈做饭很好吃。	母の料理はとてもおいしい。	엄마는 요리를 정말 잘해요.
+people	พี่	pîi	n	older sibling; you (to elder)	哥哥; 姐姐	兄; 姉	형; 언니; 오빠	พี่ครับ ขอน้ำหน่อย	pîi kráp kɔ̌ɔ náam nɔ̀i.	Excuse me, some water please.	大哥，请给点水。	すみません、お水ください。	저기요, 물 좀 주세요.
+people	น้อง	nɔ́ɔng	n	younger sibling	弟弟; 妹妹	弟; 妹	동생	น้องครับ เช็กบิลด้วย	nɔ́ɔng kráp chék-bin dûay.	Excuse me, the bill please.	服务员，买单。	すみません、お会計を。	저기요, 계산해 주세요.
+people	พี่ชาย	pîi-chaai	n	older brother	哥哥	兄	형; 오빠	ผมมีพี่ชายสองคน	pǒm mii pîi-chaai sɔ̌ɔng kon.	I have two older brothers.	我有两个哥哥。	僕には兄が二人います。	저는 형이 두 명 있어요.
+people	พี่สาว	pîi-sǎao	n	older sister	姐姐	姉	누나; 언니	พี่สาวทำงานที่ธนาคาร	pîi-sǎao tam-ngaan tîi tá-naa-kaan.	My older sister works at a bank.	姐姐在银行工作。	姉は銀行で働いています。	언니는 은행에서 일해요.
+people	น้องชาย	nɔ́ɔng-chaai	n	younger brother	弟弟	弟	남동생	น้องชายผมเรียนหนังสือ	nɔ́ɔng-chaai pǒm rian nǎng-sʉ̌ʉ.	My younger brother is in school.	我弟弟在上学。	弟は学生です。	제 남동생은 학교에 다녀요.
+people	น้องสาว	nɔ́ɔng-sǎao	n	younger sister	妹妹	妹	여동생	น้องสาวของฉันน่ารัก	nɔ́ɔng-sǎao kɔ̌ɔng chǎn nâa-rák.	My younger sister is cute.	我妹妹很可爱。	私の妹はかわいい。	제 여동생은 귀여워요.
+people	ลูก	lûuk	n	child (offspring)	孩子; 子女	子供（実子）	자녀	เขามีลูกสามคน	kǎo mii lûuk sǎam kon.	He has three children.	他有三个孩子。	彼には子供が三人います。	그는 아이가 세 명 있어요.
+people	สามี	sǎa-mii	n	husband	丈夫	夫	남편	สามีของฉันเป็นคนไทย	sǎa-mii kɔ̌ɔng chǎn bpen kon tai.	My husband is Thai.	我丈夫是泰国人。	私の夫はタイ人です。	제 남편은 태국 사람이에요.
+people	ภรรยา	pan-rá-yaa	n	wife	妻子	妻	아내	นี่คือภรรยาของผม	nîi kʉʉ pan-rá-yaa kɔ̌ɔng pǒm.	This is my wife.	这是我的妻子。	こちらは私の妻です。	이쪽은 제 아내예요.
+people	แฟน	fɛɛn	n	boyfriend; girlfriend	男朋友; 女朋友	恋人	애인	คุณมีแฟนหรือยัง	kun mii fɛɛn rʉ̌ʉ yang?	Do you have a partner yet?	你有对象了吗？	恋人はいますか。	애인 있어요?
+people	ครอบครัว	krɔ̂ɔp-krua	n	family	家庭; 家人	家族	가족	ครอบครัวผมมีสี่คน	krɔ̂ɔp-krua pǒm mii sìi kon.	There are four people in my family.	我家有四口人。	僕の家族は四人です。	우리 가족은 네 명이에요.
+people	ครู	kruu	n	teacher	老师	先生	선생님	ครูใจดีมาก	kruu jai-dii mâak.	The teacher is very kind.	老师很和蔼。	先生はとても優しい。	선생님은 아주 친절해요.
+people	นักเรียน	nák-rian	n	student	学生	学生	학생	ผมเป็นนักเรียนครับ	pǒm bpen nák-rian kráp.	I am a student.	我是学生。	僕は学生です。	저는 학생이에요.
+people	หมอ	mɔ̌ɔ	n	doctor	医生	医者	의사	ผมอยากไปหาหมอ	pǒm yàak bpai hǎa mɔ̌ɔ.	I want to see a doctor.	我想去看医生。	医者に行きたいです。	병원에 가고 싶어요.
+people	นักท่องเที่ยว	nák-tɔ̂ng-tîao	n	tourist	游客	観光客	관광객	ที่นี่มีนักท่องเที่ยวเยอะ	tîi-nîi mii nák-tɔ̂ng-tîao yə́.	There are many tourists here.	这里游客很多。	ここは観光客が多い。	여기는 관광객이 많아요.
+people	ฝรั่ง	fà-ràng	n	Westerner	西方人	西洋人	서양인	ฝรั่งคนนั้นพูดไทยเก่ง	fà-ràng kon nán pûut tai gèng.	That Westerner speaks Thai well.	那个外国人泰语说得很好。	あの西洋人はタイ語が上手だ。	저 서양인은 태국어를 잘해요.
+people	คนไทย	kon tai	n	Thai person	泰国人	タイ人	태국 사람	คนไทยชอบกินเผ็ด	kon tai chɔ̂ɔp gin pèt.	Thai people like spicy food.	泰国人喜欢吃辣。	タイ人は辛い物が好きだ。	태국 사람은 매운 걸 좋아해요.
+people	ต่างชาติ	dtàang-châat	n	foreigner; foreign	外国; 外国人	外国（人）	외국(인)	เขาเป็นคนต่างชาติ	kǎo bpen kon dtàang-châat.	He is a foreigner.	他是外国人。	彼は外国人です。	그는 외국인이에요.
+people	อายุ	aa-yú	n	age	年龄	年齢	나이	คุณอายุเท่าไหร่ครับ	kun aa-yú tâo-rài kráp?	How old are you?	你多大了？	おいくつですか。	나이가 어떻게 되세요?
+people	ลุง	lung	n	uncle; older man	伯伯; 大叔	おじさん	아저씨	ลุงครับ ไปสนามบินไหม	lung kráp bpai sà-nǎam-bin mǎi?	Sir, will you go to the airport?	大叔，去机场吗？	おじさん、空港まで行きますか。	아저씨, 공항 가요?
+people	ป้า	bpâa	n	aunt; older woman	阿姨; 大妈	おばさん	아주머니	ป้าขายผลไม้ที่ตลาด	bpâa kǎai pǒn-lá-mái tîi dtà-làat.	Auntie sells fruit at the market.	阿姨在市场卖水果。	おばさんは市場で果物を売っている。	아주머니가 시장에서 과일을 팔아요.
+questions	อะไร	à-rai	q	what	什么	何	무엇	คุณกินอะไรครับ	kun gin à-rai kráp?	What are you eating?	你吃什么？	何を食べますか。	뭐 드세요?
+questions	ที่ไหน	tîi-nǎi	q	where	哪里	どこ	어디	บ้านคุณอยู่ที่ไหน	bâan kun yùu tîi-nǎi?	Where is your house?	你家在哪里？	あなたの家はどこですか。	집이 어디예요?
+questions	ไหน	nǎi	q	which; where	哪	どこ; どれ	어디; 어느	คุณจะไปไหน	kun jà bpai nǎi?	Where are you going?	你要去哪儿？	どこへ行きますか。	어디 가요?
+questions	เมื่อไหร่	mʉ̂a-rài	q	when	什么时候	いつ	언제	คุณจะกลับเมื่อไหร่	kun jà glàp mʉ̂a-rài?	When will you go back?	你什么时候回去？	いつ帰りますか。	언제 돌아가요?
+questions	ทำไม	tam-mai	q	why	为什么	なぜ	왜	ทำไมคุณมาสาย	tam-mai kun maa sǎai?	Why are you late?	你为什么迟到？	どうして遅れたの。	왜 늦었어요?
+questions	อย่างไร	yàang-rai	q	how (formal)	怎样	どのように	어떻게	ไปสถานีอย่างไรครับ	bpai sà-tǎa-nii yàang-rai kráp?	How do I get to the station?	去车站怎么走？	駅へはどう行きますか。	역에 어떻게 가요?
+questions	ยังไง	yang-ngai	q	how (spoken)	怎么	どうやって	어떻게	อันนี้ใช้ยังไง	an níi chái yang-ngai?	How do you use this?	这个怎么用？	これはどうやって使うの。	이거 어떻게 써요?
+questions	เท่าไหร่	tâo-rài	q	how much; how many	多少	いくら	얼마	อันนี้ราคาเท่าไหร่	an níi raa-kaa tâo-rài?	How much does this cost?	这个多少钱？	これはいくらですか。	이거 가격이 얼마예요?
+questions	ใคร	krai	q	who	谁	誰	누구	คนนั้นคือใคร	kon nán kʉʉ krai?	Who is that?	那是谁？	あれは誰ですか。	저 사람은 누구예요?
+questions	ไหม	mǎi	part	yes/no question particle	吗	〜か	~요? (의문)	คุณพูดไทยได้ไหม	kun pûut tai dâai mǎi?	Can you speak Thai?	你会说泰语吗？	タイ語を話せますか。	태국어 할 수 있어요?
+questions	หรือ	rʉ̌ʉ	conj	or	还是; 或者	または	아니면	กาแฟหรือชา	gaa-fɛɛ rʉ̌ʉ chaa?	Coffee or tea?	咖啡还是茶？	コーヒーか紅茶か。	커피 아니면 차?
+questions	หรือเปล่า	rʉ̌ʉ bplàao	part	...or not?	是不是; 吗	〜かどうか	~인지 아닌지	คุณว่างหรือเปล่า	kun wâang rʉ̌ʉ bplàao?	Are you free or not?	你有空吗？	暇ですか。	시간 있어요?
+questions	ใช่ไหม	châi mǎi	phr	right?; isn't it?	对吧？	〜ですよね	맞죠?	คุณเป็นคนญี่ปุ่นใช่ไหม	kun bpen kon yîi-bpùn châi mǎi?	You're Japanese, right?	你是日本人，对吧？	日本人ですよね。	일본 사람이죠?
+questions	กี่	gìi	q	how many	几	いくつ	몇	คุณมีพี่น้องกี่คน	kun mii pîi-nɔ́ɔng gìi kon?	How many siblings do you have?	你有几个兄弟姐妹？	兄弟は何人いますか。	형제가 몇 명이에요?
+questions	กี่โมง	gìi moong	q	what time	几点	何時	몇 시	ตอนนี้กี่โมงแล้ว	dtɔɔn-níi gìi moong lɛ́ɛo?	What time is it now?	现在几点了？	今何時ですか。	지금 몇 시예요?
+questions	อันไหน	an nǎi	q	which one	哪个	どれ	어느 것	คุณชอบอันไหน	kun chɔ̂ɔp an nǎi?	Which one do you like?	你喜欢哪个？	どれが好きですか。	어느 게 좋아요?
+questions	ได้ไหม	dâai mǎi	phr	can I?; is it okay?	可以吗？	いいですか	돼요?	ขอดูหน่อยได้ไหม	kɔ̌ɔ duu nɔ̀i dâai mǎi?	May I have a look?	可以看一下吗？	ちょっと見てもいいですか。	좀 봐도 돼요?
+questions	มีไหม	mii mǎi	phr	do you have?	有吗？	ありますか	있어요?	ห้องว่างมีไหมครับ	hɔ̂ng wâang mii mǎi kráp?	Do you have a free room?	有空房吗？	空いている部屋はありますか。	빈 방 있어요?
+questions	อยู่ที่ไหน	yùu tîi-nǎi	phr	where is...?	在哪里	どこにありますか	어디에 있어요	สถานีรถไฟอยู่ที่ไหน	sà-tǎa-nii rót-fai yùu tîi-nǎi?	Where is the train station?	火车站在哪里？	駅はどこですか。	기차역이 어디에 있어요?
+questions	แปลว่าอะไร	bplɛɛ wâa à-rai	phr	what does it mean?	是什么意思？	どういう意味	무슨 뜻이에요	คำนี้แปลว่าอะไร	kam níi bplɛɛ wâa à-rai?	What does this word mean?	这个词是什么意思？	この言葉はどういう意味ですか。	이 단어는 무슨 뜻이에요?
+questions	ภาษาไทยเรียกว่าอะไร	paa-sǎa tai rîak wâa à-rai	phr	what is it called in Thai?	泰语叫什么？	タイ語で何と言う	태국어로 뭐라고 해요	อันนี้ภาษาไทยเรียกว่าอะไร	an níi paa-sǎa tai rîak wâa à-rai?	What is this called in Thai?	这个用泰语怎么说？	これはタイ語で何と言いますか。	이건 태국어로 뭐라고 해요?
+questions	หรือยัง	rʉ̌ʉ yang	part	...yet?	了吗？	もう〜した？	벌써 ~했어요?	เสร็จหรือยังครับ	sèt rʉ̌ʉ yang kráp?	Are you done yet?	做完了吗？	もう終わりましたか。	다 끝났어요?
+questions	นานเท่าไหร่	naan tâo-rài	phr	how long	多久	どのくらい（時間）	얼마나 오래	ไปเชียงใหม่ใช้เวลานานเท่าไหร่	bpai chiang-mài chái wee-laa naan tâo-rài?	How long does it take to get to Chiang Mai?	去清迈要多久？	チェンマイまでどのくらいかかりますか。	치앙마이까지 얼마나 걸려요?
+questions	ไกลไหม	glai mǎi	phr	is it far?	远吗？	遠いですか	멀어요?	สนามบินไกลไหมครับ	sà-nǎam-bin glai mǎi kráp?	Is the airport far?	机场远吗？	空港は遠いですか。	공항이 멀어요?
+numbers	ศูนย์	sǔun	num	zero	零	ゼロ	영	เบอร์โทรขึ้นต้นด้วยศูนย์	bəə too kʉ̂n-dtôn dûay sǔun.	Phone numbers start with zero.	电话号码以零开头。	電話番号はゼロで始まる。	전화번호는 0으로 시작해요.
+numbers	หนึ่ง	nʉ̀ng	num	one	一	一	일; 하나	ขอกาแฟหนึ่งแก้ว	kɔ̌ɔ gaa-fɛɛ nʉ̀ng gɛ̂ɛo.	One coffee, please.	请给我一杯咖啡。	コーヒーを一杯ください。	커피 한 잔 주세요.
+numbers	สอง	sɔ̌ɔng	num	two	二	二	이; 둘	ผมมีแมวสองตัว	pǒm mii mɛɛo sɔ̌ɔng dtua.	I have two cats.	我有两只猫。	猫を二匹飼っています。	고양이가 두 마리 있어요.
+numbers	สาม	sǎam	num	three	三	三	삼; 셋	เราอยู่ที่นี่สามวัน	rao yùu tîi-nîi sǎam wan.	We are staying here three days.	我们在这里住三天。	ここに三日間います。	우리는 여기 3일 있어요.
+numbers	สี่	sìi	num	four	四	四	사; 넷	ขอตั๋วสี่ใบ	kɔ̌ɔ dtǔa sìi bai.	Four tickets, please.	请给我四张票。	チケットを四枚ください。	표 네 장 주세요.
+numbers	ห้า	hâa	num	five	五	五	오; 다섯	รอห้านาที	rɔɔ hâa naa-tii.	Wait five minutes.	等五分钟。	五分待って。	5분 기다려요.
+numbers	หก	hòk	num	six	六	六	육; 여섯	ฉันตื่นตอนหกโมง	chǎn dtʉ̀ʉn dtɔɔn hòk moong.	I wake up at six.	我六点起床。	私は六時に起きる。	저는 여섯 시에 일어나요.
+numbers	เจ็ด	jèt	num	seven	七	七	칠; 일곱	หนึ่งสัปดาห์มีเจ็ดวัน	nʉ̀ng sàp-daa mii jèt wan.	A week has seven days.	一周有七天。	一週間は七日です。	일주일은 7일이에요.
+numbers	แปด	bpɛ̀ɛt	num	eight	八	八	팔; 여덟	ร้านเปิดแปดโมงเช้า	ráan bpə̀ət bpɛ̀ɛt moong cháao.	The shop opens at 8 a.m.	商店早上八点开门。	店は朝八時に開く。	가게는 아침 8시에 열어요.
+numbers	เก้า	gâao	num	nine	九	九	구; 아홉	ลูกสาวผมอายุเก้าขวบ	lûuk-sǎao pǒm aa-yú gâao kùap.	My daughter is nine.	我女儿九岁。	娘は九歳です。	제 딸은 아홉 살이에요.
+numbers	สิบ	sìp	num	ten	十	十	십; 열	ไข่ไก่สิบฟอง	kài gài sìp fɔɔng.	Ten chicken eggs.	十个鸡蛋。	卵十個。	달걀 열 개.
+numbers	สิบเอ็ด	sìp-èt	num	eleven	十一	十一	십일	วันนี้วันที่สิบเอ็ด	wan-níi wan tîi sìp-èt.	Today is the eleventh.	今天是十一号。	今日は十一日です。	오늘은 11일이에요.
+numbers	สิบสอง	sìp-sɔ̌ɔng	num	twelve	十二	十二	십이	หนึ่งปีมีสิบสองเดือน	nʉ̀ng bpii mii sìp-sɔ̌ɔng dʉan.	A year has twelve months.	一年有十二个月。	一年は十二か月です。	1년은 12개월이에요.
+numbers	ยี่สิบ	yîi-sìp	num	twenty	二十	二十	이십	ค่ารถยี่สิบบาท	kâa rót yîi-sìp bàat.	The fare is twenty baht.	车费二十泰铢。	運賃は二十バーツです。	차비는 20바트예요.
+numbers	ยี่สิบเอ็ด	yîi-sìp-èt	num	twenty-one	二十一	二十一	이십일	เขาอายุยี่สิบเอ็ดปี	kǎo aa-yú yîi-sìp-èt bpii.	He is twenty-one years old.	他二十一岁。	彼は二十一歳です。	그는 스물한 살이에요.
+numbers	สามสิบ	sǎam-sìp	num	thirty	三十	三十	삼십	เดือนนี้มีสามสิบวัน	dʉan níi mii sǎam-sìp wan.	This month has thirty days.	这个月有三十天。	今月は三十日あります。	이번 달은 30일이에요.
+numbers	สี่สิบ	sìi-sìp	num	forty	四十	四十	사십	รอประมาณสี่สิบนาที	rɔɔ bprà-maan sìi-sìp naa-tii.	Wait about forty minutes.	大约等四十分钟。	四十分くらい待つ。	40분쯤 기다려요.
+numbers	ห้าสิบ	hâa-sìp	num	fifty	五十	五十	오십	อันนี้ห้าสิบบาท	an níi hâa-sìp bàat.	This one is fifty baht.	这个五十泰铢。	これは五十バーツです。	이건 50바트예요.
+numbers	ร้อย	rɔ́ɔi	num	hundred	百	百	백	ร้อยบาทพอไหม	rɔ́ɔi bàat pɔɔ mǎi?	Is a hundred baht enough?	一百泰铢够吗？	百バーツで足りますか。	100바트면 충분해요?
+numbers	ห้าร้อย	hâa-rɔ́ɔi	num	five hundred	五百	五百	오백	แบงก์ห้าร้อยสีม่วง	bɛ́ng hâa-rɔ́ɔi sǐi mûang.	The 500 note is purple.	五百元钞票是紫色的。	五百バーツ札は紫色です。	500바트 지폐는 보라색이에요.
+numbers	พัน	pan	num	thousand	千	千	천	ตั๋วเครื่องบินราคาสามพันบาท	dtǔa krʉ̂ang-bin raa-kaa sǎam-pan bàat.	The plane ticket costs 3,000 baht.	机票三千泰铢。	航空券は三千バーツです。	비행기 표는 3,000바트예요.
+numbers	หมื่น	mʉ̀ʉn	num	ten thousand	万	一万	만	เงินเดือนสองหมื่นบาท	ngən-dʉan sɔ̌ɔng-mʉ̀ʉn bàat.	The salary is 20,000 baht.	月薪两万泰铢。	月給は二万バーツです。	월급은 2만 바트예요.
+numbers	แสน	sɛ̌ɛn	num	hundred thousand	十万	十万	십만	รถคันนี้ราคาห้าแสน	rót kan níi raa-kaa hâa-sɛ̌ɛn.	This car costs 500,000.	这辆车五十万。	この車は五十万です。	이 차는 50만이에요.
+numbers	ล้าน	láan	num	million	百万	百万	백만	กรุงเทพมีคนหลายล้านคน	grung-têep mii kon lǎai láan kon.	Bangkok has millions of people.	曼谷有几百万人。	バンコクには数百万人がいる。	방콕에는 수백만 명이 살아요.
+numbers	ครึ่ง	krʉ̂ng	num	half	一半	半分	반	ขอครึ่งกิโลครับ	kɔ̌ɔ krʉ̂ng gì-loo kráp.	Half a kilo, please.	请给我半公斤。	半キロください。	반 킬로 주세요.
+numbers	เลข	lêek	n	number; digit	数字; 号	番号; 数字	번호; 숫자	เลขห้องของคุณคืออะไร	lêek hɔ̂ng kɔ̌ɔng kun kʉʉ à-rai?	What is your room number?	你的房间号是多少？	部屋番号は何番ですか。	방 번호가 뭐예요?
+numbers	เบอร์	bəə	n	phone number; size	号码	番号	번호	ขอเบอร์โทรหน่อยได้ไหม	kɔ̌ɔ bəə too nɔ̀i dâai mǎi?	Can I have your phone number?	可以给我电话号码吗？	電話番号を教えてもらえますか。	전화번호 좀 알려 줄래요?
+numbers	แรก	rɛ̂ɛk	adj	first	第一; 首次	最初の	처음	นี่เป็นครั้งแรกที่ผมมาไทย	nîi bpen kráng rɛ̂ɛk tîi pǒm maa tai.	This is my first time in Thailand.	这是我第一次来泰国。	タイは今回が初めてです。	태국은 이번이 처음이에요.
+numbers	เยอะ	yə́	adj	a lot; many	很多	たくさん	많다	วันนี้รถติดเยอะ	wan-níi rót dtìt yə́.	Traffic is heavy today.	今天堵车很厉害。	今日は渋滞がひどい。	오늘 차가 많이 막혀요.
+numbers	นิดหน่อย	nít-nɔ̀i	adv	a little	一点点	少し	조금	ผมพูดไทยได้นิดหน่อย	pǒm pûut tai dâai nít-nɔ̀i.	I can speak a little Thai.	我会说一点泰语。	タイ語が少し話せます。	태국어를 조금 할 수 있어요.
+numbers	ทุก	túk	adj	every	每	毎〜; すべての	매; 모든	ผมกินกาแฟทุกวัน	pǒm gin gaa-fɛɛ túk wan.	I drink coffee every day.	我每天喝咖啡。	毎日コーヒーを飲む。	저는 매일 커피를 마셔요.
+numbers	ตัว	dtua	cl	classifier (animals; clothes)	只; 件	匹; 着	마리; 벌	เสื้อตัวนี้สวย	sʉ̂a dtua níi sǔay.	This shirt is pretty.	这件衣服很好看。	このシャツはきれいだ。	이 옷 예뻐요.
+numbers	อัน	an	cl	classifier (general things)	个	個	개	ขออันนี้สองอัน	kɔ̌ɔ an níi sɔ̌ɔng an.	Two of these, please.	这个要两个。	これを二つください。	이거 두 개 주세요.
+numbers	ใบ	bai	cl	classifier (tickets; cards; bags)	张	枚	장	ขอตั๋วสองใบ	kɔ̌ɔ dtǔa sɔ̌ɔng bai.	Two tickets, please.	请给我两张票。	チケットを二枚ください。	표 두 장 주세요.
+numbers	แก้ว	gɛ̂ɛo	cl	glass; cup	杯	杯; グラス	잔	ขอน้ำแข็งหนึ่งแก้ว	kɔ̌ɔ nám-kɛ̌ng nʉ̀ng gɛ̂ɛo.	One glass of ice, please.	请给我一杯冰。	氷を一杯ください。	얼음 한 잔 주세요.
+numbers	คู่	kûu	cl	pair	双; 对	足; 組	켤레; 쌍	รองเท้าคู่นี้เท่าไหร่	rɔɔng-táao kûu níi tâo-rài?	How much is this pair of shoes?	这双鞋多少钱？	この靴はいくらですか。	이 신발 얼마예요?
+numbers	ครั้ง	kráng	cl	time (occasion)	次	回	번	ผมมาไทยสามครั้งแล้ว	pǒm maa tai sǎam kráng lɛ́ɛo.	I've been to Thailand three times.	我来过泰国三次了。	タイに来るのは三回目です。	태국에 세 번 왔어요.
+money	บาท	bàat	n	baht	泰铢	バーツ	바트	ข้าวผัดจานละห้าสิบบาท	kâao-pàt jaan lá hâa-sìp bàat.	Fried rice is fifty baht a plate.	炒饭一盘五十泰铢。	チャーハンは一皿五十バーツ。	볶음밥은 한 접시에 50바트예요.
+money	สตางค์	sà-dtaang	n	satang	萨当（泰币分）	サタン	사땅	เหรียญห้าสิบสตางค์	rǐan hâa-sìp sà-dtaang.	A fifty-satang coin.	五十萨当的硬币。	五十サタン硬貨。	50사땅 동전.
+money	เงิน	ngən	n	money; silver	钱; 银	お金; 銀	돈; 은	ผมลืมเงินไว้ที่บ้าน	pǒm lʉʉm ngən wái tîi bâan.	I left my money at home.	我把钱忘在家里了。	お金を家に忘れた。	돈을 집에 두고 왔어요.
+money	เงินสด	ngən-sòt	n	cash	现金	現金	현금	จ่ายเงินสดได้ไหม	jàai ngən-sòt dâai mǎi?	Can I pay cash?	可以付现金吗？	現金で払えますか。	현금으로 내도 돼요?
+money	ราคา	raa-kaa	n	price	价格	値段	가격	ราคานี้รวมภาษีไหม	raa-kaa níi ruam paa-sǐi mǎi?	Does this price include tax?	这个价格含税吗？	この値段は税込みですか。	이 가격 세금 포함이에요?
+money	แพง	pɛɛng	adj	expensive	贵	高い	비싸다	อันนี้แพงไปหน่อย	an níi pɛɛng bpai nɔ̀i.	This is a bit too expensive.	这个有点太贵了。	これはちょっと高すぎる。	이건 좀 비싸요.
+money	ถูก	tùuk	adj	cheap; correct	便宜; 对	安い; 正しい	싸다; 맞다	ที่นี่อาหารถูกมาก	tîi-nîi aa-hǎan tùuk mâak.	Food here is very cheap.	这里的饭很便宜。	ここは料理がとても安い。	여기는 음식이 아주 싸요.
+money	ลด	lót	v	reduce; lower (price)	减; 降价	下げる	깎다; 줄이다	ลดหน่อยได้ไหมครับ	lót nɔ̀i dâai mǎi kráp?	Can you lower the price a bit?	能便宜点吗？	少しまけてもらえますか。	좀 깎아 줄 수 있어요?
+money	ลดราคา	lót raa-kaa	phr	discount; on sale	打折	値引き; セール	할인하다	วันนี้ร้านลดราคา	wan-níi ráan lót raa-kaa.	The shop has a sale today.	今天商店打折。	今日は店がセールです。	오늘 가게가 할인해요.
+money	ส่วนลด	sùan-lót	n	discount	折扣	割引	할인	มีส่วนลดไหมคะ	mii sùan-lót mǎi ká?	Is there a discount?	有折扣吗？	割引はありますか。	할인 있어요?
+money	แพงไป	pɛɛng bpai	phr	too expensive	太贵了	高すぎる	너무 비싸요	แพงไปครับ ลดได้ไหม	pɛɛng bpai kráp lót dâai mǎi?	Too expensive, can you discount?	太贵了，能便宜点吗？	高すぎます、まけてくれますか。	너무 비싸요, 깎아 줄래요?
+money	จ่าย	jàai	v	pay	付; 支付	払う	지불하다	ผมจ่ายเอง	pǒm jàai eeng.	I'll pay myself.	我自己付。	私が払います。	제가 낼게요.
+money	ซื้อ	sʉ́ʉ	v	buy	买	買う	사다	ฉันอยากซื้อเสื้อ	chǎn yàak sʉ́ʉ sʉ̂a.	I want to buy a shirt.	我想买衣服。	服を買いたい。	옷을 사고 싶어요.
+money	ขาย	kǎai	v	sell	卖	売る	팔다	ร้านนี้ขายอะไร	ráan níi kǎai à-rai?	What does this shop sell?	这家店卖什么？	この店は何を売っていますか。	이 가게는 뭘 팔아요?
+money	ทอน	tɔɔn	v	give change	找钱	お釣りを渡す	거스름돈을 주다	ทอนเงินด้วยครับ	tɔɔn ngən dûay kráp.	Change, please.	请找钱。	お釣りをお願いします。	거스름돈 주세요.
+money	เงินทอน	ngən-tɔɔn	n	change (money)	找的零钱	お釣り	거스름돈	นี่เงินทอนของคุณ	nîi ngən-tɔɔn kɔ̌ɔng kun.	Here is your change.	这是您的找零。	こちらがお釣りです。	여기 거스름돈이요.
+money	แบงก์	bɛ́ng	n	banknote	纸币	お札	지폐	มีแบงก์ร้อยไหม	mii bɛ́ng rɔ́ɔi mǎi?	Do you have a 100 note?	有一百的纸币吗？	百バーツ札はありますか。	100바트 지폐 있어요?
+money	เหรียญ	rǐan	n	coin	硬币	硬貨	동전	ผมมีเหรียญสิบบาท	pǒm mii rǐan sìp bàat.	I have a ten-baht coin.	我有一枚十泰铢硬币。	十バーツ硬貨があります。	10바트 동전이 있어요.
+money	บัตรเครดิต	bàt-kree-dìt	n	credit card	信用卡	クレジットカード	신용카드	รับบัตรเครดิตไหมครับ	ráp bàt-kree-dìt mǎi kráp?	Do you accept credit cards?	可以刷信用卡吗？	クレジットカードは使えますか。	신용카드 돼요?
+money	ใบเสร็จ	bai-sèt	n	receipt	收据	領収書	영수증	ขอใบเสร็จด้วยค่ะ	kɔ̌ɔ bai-sèt dûay kâ.	A receipt, please.	请给我收据。	領収書をください。	영수증 주세요.
+money	เช็กบิล	chék-bin	phr	check, please	买单	お会計	계산해 주세요	เช็กบิลด้วยครับ	chék-bin dûay kráp.	The bill, please.	买单。	お会計お願いします。	계산해 주세요.
+money	ค่า	kâa	n	fee; cost	费用	料金	요금	ค่าแท็กซี่เท่าไหร่	kâa tɛ́k-sîi tâo-rài?	How much is the taxi fare?	出租车费多少？	タクシー代はいくらですか。	택시비가 얼마예요?
+money	ฟรี	frii	adj	free (of charge)	免费	無料	무료	น้ำเปล่าฟรีครับ	náam-bplàao frii kráp.	The water is free.	白开水免费。	お水は無料です。	물은 무료예요.
+money	แลกเงิน	lɛ̂ɛk ngən	phr	exchange money	换钱	両替する	환전하다	แลกเงินได้ที่ไหน	lɛ̂ɛk ngən dâai tîi-nǎi?	Where can I exchange money?	在哪里可以换钱？	どこで両替できますか。	어디서 환전할 수 있어요?
+money	ธนาคาร	tá-naa-kaan	n	bank	银行	銀行	은행	ธนาคารเปิดกี่โมง	tá-naa-kaan bpə̀ət gìi moong?	What time does the bank open?	银行几点开门？	銀行は何時に開きますか。	은행은 몇 시에 열어요?
+money	ตู้เอทีเอ็ม	dtûu ee-tii-em	n	ATM	自动取款机	ATM（現金自動預払機）	현금인출기	แถวนี้มีตู้เอทีเอ็มไหม	tɛ̌ɛo níi mii dtûu ee-tii-em mǎi?	Is there an ATM around here?	这附近有取款机吗？	この辺にATMはありますか。	이 근처에 ATM 있어요?
+money	โอนเงิน	oon ngən	phr	transfer money	转账	送金する	송금하다	ผมโอนเงินให้แล้ว	pǒm oon ngən hâi lɛ́ɛo.	I've already transferred the money.	我已经转账了。	もう振り込みました。	이미 송금했어요.
+money	พอ	pɔɔ	adj	enough	够	足りる	충분하다	เงินพอไหม	ngən pɔɔ mǎi?	Is there enough money?	钱够吗？	お金は足りますか。	돈 충분해요?
+money	ละ	lá	part	per; each	每	〜につき	~당	ส้มกิโลละสี่สิบบาท	sôm gì-loo lá sìi-sìp bàat.	Oranges are forty baht a kilo.	橙子每公斤四十泰铢。	みかんは一キロ四十バーツ。	귤은 1킬로에 40바트예요.
+money	ตังค์	dtang	n	money (casual)	钱（口语）	お金（口語）	돈 (구어)	วันนี้ไม่มีตังค์เลย	wan-níi mâi mii dtang ləəi.	I have no money today.	今天一点钱都没有。	今日はお金が全然ない。	오늘 돈이 하나도 없어요.
+money	ร้าน	ráan	n	shop	商店	店	가게	ร้านนี้เปิดทุกวัน	ráan níi bpə̀ət túk wan.	This shop is open every day.	这家店每天营业。	この店は毎日開いている。	이 가게는 매일 열어요.

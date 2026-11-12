@@ -1,0 +1,144 @@
+/* ===== โป๊กเกอร์ ===== */
+.pk-c{display:inline-block;width:40px;aspect-ratio:5/7;border-radius:5px;overflow:hidden;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);flex:none;vertical-align:middle}
+.pk-c img{display:block;width:100%;height:100%;object-fit:cover}
+.pk-c.xs{width:18px;border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.4)}.pk-c.xs+.pk-c.xs{margin-left:-8px}
+.pk-c.slot{background:transparent;border:2px dashed rgba(217,245,227,.35);box-shadow:none}
+.pk-c.big{width:min(26vw,104px);border-radius:9px}
+.pk-c.hi{box-shadow:0 0 0 3px var(--accent-gold),0 4px 10px rgba(0,0,0,.45)}
+.pk-c.dim{filter:brightness(.7)}
+.pk-c.bd{animation:pkin .45s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes pkin{0%{transform:translateY(-20px) rotateY(80deg);opacity:0}100%{transform:none;opacity:1}}
+/* โต๊ะ: ไพ่กลาง + กอง */
+.pk-felt{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 10px;border-radius:22px;background:radial-gradient(ellipse at center,#1f5a3a 0%,#123824 75%);border:2px solid #2f7a52}
+.pk-board{display:flex;gap:5px;justify-content:center}.pk-board .pk-c{width:min(15vw,60px)}
+.pk-pots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.pk-pot{font:700 13px var(--display);color:#d9f5e3;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.28);border:1px solid rgba(217,245,227,.25)}
+.pk-pot b{color:var(--accent-gold)}.pk-pot.side{border-style:dashed}.pk-pot.bets{opacity:.8}
+.pk-st2{font:600 12px var(--display);color:#cfe9da;text-align:center}
+.pk-note{margin:0;text-align:center;font:600 14px var(--display)}
+/* ที่นั่ง */
+.pk-seats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:6px}
+.pk-seats li{display:grid;grid-template-columns:1fr auto;grid-template-areas:"nm nm" "cp bk" "bt bt" "tg tg";gap:1px 6px;align-items:center;padding:6px 8px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line);min-width:0}
+.pk-seats .nm{grid-area:nm;display:flex;align-items:center;gap:3px;min-width:0}.pk-seats .nm b{font:700 13px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+.pk-bd{font:800 10px/1 var(--display);font-style:normal;padding:3px 5px;border-radius:999px;background:var(--line);color:var(--text)}.pk-bd.d{background:#fff;color:#111}
+.pk-seats .cp{grid-area:cp;font:700 13px var(--display);color:var(--accent-gold)}.pk-seats .pk-bk{grid-area:bk;display:inline-flex}
+.pk-seats .bt{grid-area:bt;font:700 12px var(--display);color:var(--accent-cyan)}
+.pk-seats em{grid-area:tg;font-style:normal;font:700 11px var(--display);color:var(--text-muted);min-height:1em}
+.pk-seats .tn{color:var(--accent-cyan)}.pk-seats .ai{color:var(--accent-gold)}.pk-seats .out{color:var(--dd-no)}
+.pk-seats li.turn{border-color:var(--accent-cyan);box-shadow:0 0 0 2px var(--accent-cyan)}
+.pk-seats li.fold,.pk-seats li.out{opacity:.55}.pk-seats li.me{border-style:dashed}
+/* มือของเรา */
+.pk-mine{display:flex;flex-direction:column;gap:8px}.pk-mine.fd .pk-hole{opacity:.5}
+.pk-hole{display:flex;gap:8px;justify-content:center}.pk-hole.sm{gap:3px}.pk-hole.sm .pk-c{width:34px}
+.pk-hn{font:700 13px var(--display);color:var(--accent-gold)}
+.pk-spec{text-align:center}
+/* ปุ่มเดิมพัน */
+.pk-ask{margin:0;text-align:center;font:700 15px var(--display)}
+.pk-row{display:flex;gap:8px}.pk-row .btn{flex:1;min-height:52px;font-size:17px}
+.pk-a.f{border-color:var(--dd-no);color:var(--dd-no)}
+.pk-raise{display:flex;flex-direction:column;gap:8px;padding-top:8px;border-top:1px solid var(--line)}
+.pk-pre{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.pk-pre button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:1px;min-height:48px;padding:6px 2px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;text-align:center}
+.pk-pre b{font:700 13px var(--display)}.pk-pre small{font:600 11px var(--display);color:var(--text-muted)}
+.pk-pre button[aria-pressed="true"]{border-color:var(--accent-gold);background:rgba(255,210,63,.16)}
+.pk-pre button:focus-visible,.pk-st:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.pk-sl{display:flex;align-items:center;gap:8px}
+.pk-sl input{flex:1;min-width:0;height:36px;accent-color:var(--accent-gold);touch-action:manipulation}
+.pk-st{all:unset;box-sizing:border-box;width:44px;height:44px;border-radius:12px;background:var(--surface-2);border:2px solid var(--line);font:800 22px/40px var(--display);text-align:center;cursor:pointer;touch-action:manipulation}
+.pk-go{min-height:56px}
+/* โชว์ดาวน์ */
+.pk-big{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px;border-radius:18px;text-align:center;border:2px solid var(--line);background:var(--surface-2)}
+.pk-big b{font:700 24px var(--display)}.pk-big span{font:700 17px var(--display)}.pk-big small{font:700 14px var(--display)}
+.pk-big.win{background:rgba(62,224,161,.12);border-color:rgba(62,224,161,.5)}.pk-big.win b{color:var(--dd-ok)}
+.pk-big.lose{background:rgba(255,94,138,.12);border-color:rgba(255,94,138,.5)}.pk-big.lose b{color:var(--dd-no)}
+.pk-sd{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px}
+.pk-sd li{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"cs nm dt" "cs hn hn" "cs b5 b5" "cs sp sp";gap:1px 10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);animation:ddin .4s var(--ease) both}
+.pk-sd .pk-hole{grid-area:cs}.pk-sd .nm{grid-area:nm;font:700 15px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-sd .hn{grid-area:hn;font:700 13px var(--display);color:var(--accent-gold)}.pk-sd .b5{grid-area:b5;font:600 11px var(--display);color:var(--text-muted)}
+.pk-sd .dt{grid-area:dt;font:700 18px var(--display)}.pk-sd .sp{grid-area:sp;font:700 12px var(--display)}
+.pk-sd li.win{border:2px solid var(--accent-gold);background:#2d2a10}.pk-sd li.win .dt{color:var(--dd-ok)}.pk-sd li.me{box-shadow:0 0 0 2px var(--accent-cyan)}
+.pk-potres{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.pk-potres li{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:600 13px var(--display);padding:6px 10px;border-radius:10px;background:var(--surface-2)}.pk-potres b{color:var(--accent-gold)}
+.pk-mid{margin:0;text-align:center}.pk-bust{font:700 14px var(--display);color:var(--dd-no)}
+.pk-seg{display:inline-flex;flex-wrap:wrap;border-radius:12px;overflow:hidden;border:2px solid var(--line)}
+.pk-seg button{all:unset;cursor:pointer;padding:6px 10px;font:700 13px var(--display)}.pk-seg button[aria-checked="true"]{background:var(--accent-gold);color:#1a1405}
+.pk-seg button:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:-2px}
+.pk-sips ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}.pk-sips li{display:flex;justify-content:space-between;font:700 15px var(--display)}
+.pk-ra{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.pk-ra>div{display:flex;flex-direction:column;align-items:center;gap:4px}.pk-ra small{font:700 12px var(--display)}.pk-ra .pk-c{width:26px}
+/* ช่องเดิมพันใหญ่ (มือถือ): ไอคอน + ป้ายสั้น + ยอด */
+.pk-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.pk-tiles.n1{grid-template-columns:1fr}.pk-tiles.n2{grid-template-columns:1fr 1fr}
+.pk-tl{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:96px;padding:8px 4px;border-radius:18px;background:var(--surface-2);border:3px solid var(--line);cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .12s}
+.pk-tl i{font:400 34px/1 var(--emoji);font-style:normal}.pk-tl b{font:800 18px var(--display)}.pk-tl small{font:700 14px var(--display);color:var(--accent-gold)}
+.pk-tl:active{transform:scale(.96)}.pk-tl:focus-visible{outline:3px solid var(--accent-cyan);outline-offset:2px}
+.pk-tl.f{border-color:var(--dd-no)}.pk-tl.f b{color:var(--dd-no)}.pk-tl.k,.pk-tl.c{border-color:var(--dd-ok);background:rgba(62,224,161,.1)}.pk-tl.r{border-color:var(--accent-gold);background:rgba(255,210,63,.12)}
+/* มือถือ: ไพ่ในมือใหญ่เต็มความกว้าง */
+/* หน้าเล่น (UX_PLAY): แถบผู้เล่น → โต๊ะ (สูงคงที่) → ไพ่ของเรา (สูงคงที่ ไม่หดตอนถึงตา) → สถานะ → แถวปุ่ม → แถบเรส (จองที่เสมอ) */
+.pk-ph{display:flex;flex-direction:column;gap:8px}
+.pk-ph .pk-hole .pk-c.big{width:min(25vw,15dvh,150px);border-radius:min(2.4vw,12px)}
+.pk-ph .pk-hole{gap:min(3vw,14px)}
+.pk-ph .pk-c.big.slot{aspect-ratio:5/7;border:2px dashed rgba(255,255,255,.2);background:none;box-shadow:none}
+.pk-mine{position:relative;flex:none}.pk-mine .pk-hn{position:absolute;right:0;top:0;z-index:1;font-size:13px}
+.pk-felt{flex:none;gap:4px;padding:8px 10px}
+.pk-felt .pk-pots{flex-wrap:nowrap;overflow:hidden;max-width:100%;height:24px}
+.pk-felt .pk-note{height:1.5em;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;font-size:13.5px}
+.pk-seats.pr-strip{display:flex;grid-template-columns:none}.pk-seats.pr-strip>li{display:flex;padding:2px 10px;gap:0;grid-template-areas:none}
+.pk-seats.pr-strip b small{font:700 10px var(--display);color:var(--accent-gold)}.pk-seats.pr-strip .cp{font:700 11.5px/1.2 var(--display);color:var(--accent-gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-seats.pr-strip li.ai .cp{color:var(--accent-cyan)}
+.pk-acts.on .dd-dock{display:none}
+.pk-acts .pk-tl{min-height:0;height:100%;flex-direction:row;gap:5px;padding:0 8px;border-radius:999px;border-width:2px}
+.pk-acts .pk-tl i{font-size:16px}.pk-acts .pk-tl b{font-size:14.5px;white-space:nowrap}.pk-acts .pk-tl small{font-size:12px}
+.pk-raise{flex:none;height:94px;box-sizing:border-box;padding:0;border:0;gap:6px}
+.pk-raise .pk-pre button{min-height:44px;padding:3px 2px}
+.pk-raise .pk-sl{height:44px}.pk-raise .pk-sl input{height:44px}
+@media (min-width:640px){.pk-raise{height:44px;flex-direction:row;align-items:center;max-width:720px;width:100%;margin:0 auto}.pk-raise .pk-pre{flex:1.3}.pk-raise .pk-sl{flex:1}}
+@media (min-width:900px) and (min-height:560px){body:not(.scr) .pk-felt .pk-board .pk-c{width:clamp(56px,10dvh,92px)}.pk-raise{height:40px}.pk-raise .pk-pre button,.pk-raise .pk-sl,.pk-raise .pk-sl input{min-height:40px;height:40px}}
+@media (orientation:landscape) and (max-height:520px){
+  .pk-ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:start}.pk-ph>.pr-strip{grid-column:1/-1}
+  .pk-ph>.pk-felt{grid-column:1;grid-row:2/span 4}.pk-ph>.pk-mine{grid-column:2;grid-row:2}.pk-ph>.pr-status{grid-column:2;grid-row:3}.pk-ph>.pk-acts{grid-column:2;grid-row:4}.pk-ph>.pk-raise{grid-column:2;grid-row:5}
+  .pk-ph .pk-hole .pk-c.big{width:min(14vw,22dvh,120px)}}
+/* จอใหญ่: โต๊ะวงรีเต็มจอ ขนาดตามความสูงจอ */
+.scr-focus .dd-stage:has(.pk-scr){padding:0;gap:0}
+.scr-focus .pk-tb{margin-block:calc(var(--sh)*.5)}   /* ที่นั่งบน/ล่างยื่นออกนอกกล่องโต๊ะครึ่งหนึ่ง: เว้นที่ให้ไม่ชิดขอบจอ */
+.pk-scr{flex:1;min-height:0;display:flex;flex-direction:column}
+.pk-tb{position:relative;flex:1;min-height:clamp(320px,62dvh,2000px);--sw:clamp(120px,21dvh,500px);--sh:clamp(64px,10.5dvh,250px)}.pk-tb.end{--sw:clamp(130px,24dvh,570px);--sh:clamp(72px,12dvh,290px)}
+.pk-tb::before{content:"";position:absolute;inset:7% 6%;border-radius:50%;background:radial-gradient(ellipse at center,#22673f 0%,#154a2c 60%,#0f3520 100%);border:clamp(6px,1.4dvh,30px) solid #5b3a1f;box-shadow:inset 0 0 0 clamp(2px,.4dvh,8px) rgba(255,210,63,.35),0 1dvh 4dvh rgba(0,0,0,.5)}
+.pk-ring{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.pk-mid2{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:clamp(4px,1dvh,24px);max-width:62%;text-align:center}
+.pk-tb .pk-board{gap:clamp(6px,1.1dvh,26px)}.pk-tb .pk-board .pk-c{width:clamp(56px,12.5dvh,300px);border-radius:clamp(5px,1dvh,22px)}
+.pk-tb .pk-board .pk-c.slot{border-width:clamp(2px,.35dvh,8px)}.pk-tb .pk-c.bd{animation:none}
+.pk-str{font:700 clamp(12px,2dvh,46px) var(--display);color:#d9f5e3;padding:.3em 1em;border-radius:999px;background:rgba(0,0,0,.3)}
+.pk-pt{margin:0;font:800 clamp(18px,3.6dvh,84px) var(--display);color:#fff;line-height:1.1}.pk-pt span{font-size:.62em;color:#cfe9da}.pk-pt b{color:var(--accent-gold)}
+.pk-mid2 .sd{font:700 clamp(11px,1.7dvh,40px) var(--display);color:#cfe9da}
+.pk-tb .pk-note{font:700 clamp(14px,2.6dvh,60px) var(--display);min-height:1.3em;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pk-tb .pk-note.sm{font-size:clamp(11px,1.7dvh,40px);color:#cfe9da}
+/* ที่นั่ง: ป้ายชื่อเล็ก + หลังไพ่ + ชิป */
+.pk-seat{position:absolute;transform:translate(-50%,-50%);display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"cs nf" "tg tg";align-items:center;gap:clamp(1px,.3dvh,8px) clamp(4px,.8dvh,18px);width:var(--sw);padding:clamp(4px,.8dvh,18px) clamp(6px,1dvh,22px);border-radius:clamp(10px,1.8dvh,40px);background:rgba(12,16,24,.92);border:clamp(2px,.35dvh,8px) solid var(--line);box-shadow:0 .5dvh 1.6dvh rgba(0,0,0,.45);box-sizing:border-box;transition:opacity .3s}
+.pk-seat .cs{grid-area:cs;display:flex}.pk-seat .nf{grid-area:nf;display:flex;flex-direction:column;min-width:0}
+.pk-seat .nm{display:flex;align-items:center;gap:.25em;font:800 clamp(13px,2.3dvh,54px) var(--display);min-width:0}.pk-seat .nm>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pk-seat .nm>i{flex:none}
+.pk-seat .pk-bd{font-size:clamp(9px,1.3dvh,30px);padding:.25em .45em}
+.pk-seat .cp{font:700 clamp(12px,2.1dvh,50px) var(--display);color:var(--accent-gold);white-space:nowrap}
+.pk-seat em{grid-area:tg;font:700 clamp(11px,1.75dvh,42px) var(--display);font-style:normal;color:#cfe9da;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-seat .pk-c.xs{width:clamp(18px,3.6dvh,86px);border-radius:clamp(3px,.5dvh,12px)}.pk-seat .pk-c.xs+.pk-c.xs{margin-left:calc(clamp(18px,3.6dvh,86px)*-.45)}
+.pk-seat.turn{border-color:var(--accent-cyan);box-shadow:0 0 0 clamp(2px,.4dvh,10px) var(--accent-cyan),0 0 3dvh rgba(56,214,255,.5)}.pk-seat.turn em{color:var(--accent-cyan)}
+.pk-seat.act{border-color:#fff}.pk-seat.ai em{color:var(--accent-gold)}
+.pk-seat.fold,.pk-seat.out{opacity:.5}.pk-seat.out em{color:var(--dd-no)}
+.pk-bp{position:absolute;transform:translate(-50%,-50%);font:800 clamp(11px,1.9dvh,46px) var(--display);color:#1a1405;background:var(--accent-gold);padding:.15em .6em;border-radius:999px;box-shadow:0 .3dvh .8dvh rgba(0,0,0,.4);white-space:nowrap}
+/* จบมือ: ไพ่ที่เปิดในที่นั่ง (ซ้อนบนหลังไพ่จนถึงตาซูม) */
+.pk-two{display:grid}.pk-two>*{grid-area:1/1}.pk-fh{display:flex;gap:clamp(2px,.3dvh,6px)}.pk-fh.hid{visibility:hidden}.pk-two:has(.pk-fh:not(.hid)) .pk-bk{visibility:hidden}
+.pk-seat.sd .pk-fh .pk-c{width:clamp(24px,4.6dvh,110px);border-radius:clamp(3px,.6dvh,14px)}.pk-seat.sd .pk-bk .pk-c.xs{width:clamp(24px,4.6dvh,110px)}.pk-seat.sd .pk-bk .pk-c.xs+.pk-c.xs{margin-left:clamp(2px,.3dvh,6px)}
+.pk-seat .pk-c.hi{box-shadow:0 0 0 clamp(2px,.35dvh,8px) var(--accent-gold)}.pk-seat.sd em{color:var(--accent-gold)}
+.pk-seat .wn{display:none;font:800 .9em var(--display);color:#06281a;background:var(--dd-ok);padding:0 .45em;border-radius:999px}
+.pk-tb.done .pk-seat.won{border-color:var(--accent-gold);box-shadow:0 0 0 clamp(2px,.4dvh,10px) var(--accent-gold),0 0 4dvh rgba(255,210,63,.6)}.pk-tb.done .pk-seat .wn{display:inline-block}
+.pk-tb.end .pk-res{white-space:normal;font-size:clamp(14px,2.8dvh,64px)}.pk-res b{color:var(--accent-gold)}.pk-tb.end:not(.done) .pk-res{visibility:hidden}
+/* ซูมมือเข้ากลางจอ: ไพ่สูงราวครึ่งจอ */
+.pk-zm{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;gap:2dvh;z-index:5;pointer-events:none;border-radius:2dvh}
+.pk-zm .pk-c{width:calc(48dvh*5/7);border-radius:2.4dvh;box-shadow:0 2dvh 6dvh rgba(0,0,0,.6)}.pk-zm .pk-c.hi{box-shadow:0 0 0 1dvh var(--accent-gold),0 2dvh 6dvh rgba(0,0,0,.6)}
+.pk-zm p{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin:1.6dvh 0 0;white-space:nowrap;font:800 3.4dvh var(--display);color:#fff;background:rgba(12,16,24,.9);padding:.2em .9em;border-radius:999px}.pk-zm p b{color:var(--accent-gold)}
+/* จอเล็ก (มือถือเปิด ?screen=1) */
+@media (max-width:700px){.pk-tb,.pk-tb.end{--sw:clamp(96px,24vw,200px)}.pk-tb .pk-board .pk-c{width:min(12.5dvh,15vw)}.pk-mid2{max-width:80%}}
+@media (prefers-reduced-motion:reduce){.pk-c.bd,.pk-sd li,.pk-tl{animation:none;transition:none}}
+
+/* ไพ่ตัวอย่างในกติกา: ใหญ่ขึ้น (มีเพดาน ไม่เทอะทะบนจอใหญ่) */
+.pk-ra{gap:16px}.pk-ra .pk-c,.pk-ra .pk-hole.sm .pk-c{width:clamp(44px,11vw,60px)}.pk-ra small{font-size:14px}
+
+/* จอกว้าง: ไพ่ในมือเล็กลง ปุ่มหมอบ/ตาม/เพิ่ม + ปุ่มจำนวนเงินอยู่ในจอเดียว (11 พ.ย. 2569) */
+@media (min-width:900px) and (min-height:560px){body:not(.scr) .pk-ph .pk-hole .pk-c.big{width:min(15dvh,120px)}}

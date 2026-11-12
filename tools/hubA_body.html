@@ -1,0 +1,128 @@
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="__LINK_HOME__" aria-label="Beepbloom"><img src="__MARK96__" alt="" width="38" height="38"><b>Beep<span>bloom</span></b></a>
+    <nav class="topnav" data-t-aria="navAria"><a href="#top" aria-current="page" data-i="navHome"></a><a href="#games" data-i="navGames"></a><a href="#board" data-i="navBoard"></a></nav>
+    <span class="tstreak" id="top-st" hidden><span class="e" aria-hidden="true">🔥</span><span id="top-st-n"></span></span>
+    <span id="acct"></span><a class="iconbtn" id="prof-ic" href="/profile" data-t-aria="profile"><span aria-hidden="true">👤</span></a>
+    <button type="button" class="iconbtn" id="snd" aria-pressed="true"><span aria-hidden="true" id="snd-i">🔊</span></button>
+    <div class="lang" role="group" aria-label="Language / ภาษา">
+      <button type="button" id="lg-th" data-lg="th" aria-pressed="true">ไทย</button>
+      <button type="button" id="lg-en" data-lg="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <!-- 1) ชาเลนจ์เด่นวันนี้ (หมุนวันละเกม) + ภารกิจวันนี้ + ชาเลนจ์ที่ปักหมุด -->
+  <section class="hub-hero" aria-labelledby="h1">
+    <div class="spot-col">
+      <p class="hello" id="hello"><span data-i="eyebrow"></span></p>
+      <h1 id="h1" data-i="h1"></h1>
+      <article class="spot" id="spot" aria-labelledby="spot-t">
+        <a class="spot-art" id="spot-art" href="__LINK_EN__#/daily" tabindex="-1" aria-hidden="true"><img id="spot-img" alt="" width="800" height="450" fetchpriority="high" decoding="async"></a>
+        <div class="spot-body">
+          <div class="spot-tx">
+            <span class="spot-chip" id="spot-chip"></span>
+            <h2 id="spot-t"></h2>
+            <p id="spot-s"></p>
+          </div>
+          <a class="btn xl yel spot-cta" id="cta-main" href="__LINK_EN__#/daily"><span class="e" aria-hidden="true">▶️</span><span id="cta-main-t" data-i="ctaPlay"></span></a>
+        </div>
+      </article>
+    </div>
+    <aside class="side" data-t-aria="sideAria">
+      <section class="card mis" id="mission" aria-labelledby="mis-h">
+        <div class="mis-h"><h2 id="mis-h" data-i="misH"></h2><b id="mis-n">0 / 3</b></div>
+        <p id="mis-p"></p>
+        <div class="segs" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="today-foot"><span id="t-streak"></span><span id="t-next"></span></div>
+      </section>
+      <section class="card pins" id="today" aria-labelledby="today-h">
+        <div class="pins-h"><h2 id="today-h" data-i="pinH"></h2><span class="date" id="t-date"></span><button class="link" type="button" id="pin-edit" aria-haspopup="dialog" aria-controls="psheet" data-i="pinEdit"></button></div>
+        <ul class="dlist" id="dlist">
+          <li data-k="gl"><a class="drow" id="row-gl" href="__LINK_GL__#/daily"><span class="dic" aria-hidden="true">__DIC_bounty__</span><span style="min-width:0"><b>Daily Bounty</b><small id="gl-sub" data-i="glSub0"></small></span><span class="dst" id="gl-st" data-i="notYet"></span></a></li>
+          <li data-k="df"><a class="drow" id="row-df" href="__LINK_DF__#/daily"><span class="dic" aria-hidden="true">__DIC_fruit__</span><span style="min-width:0"><b>Daily Fruit</b><small id="df-sub" data-i="dfSub0"></small></span><span class="dst" id="df-st" data-i="notYet"></span></a></li>
+          <li data-k="jp"><a class="drow" id="row-jp" href="__LINK_JP__#/daily"><span class="dic" aria-hidden="true">__DIC_kotoba__</span><span style="min-width:0"><b>Daily Kotoba</b><small id="jp-sub" data-i="jpSub0"></small></span><span class="dst" id="jp-st" data-i="notYet"></span></a></li>
+          <li data-k="en"><a class="drow" id="row-en" href="__LINK_EN__#/daily"><span class="dic" aria-hidden="true">__DIC_english__</span><span style="min-width:0"><b>Daily English</b><small id="en-sub" data-i="enSub0"></small></span><span class="dst" id="en-st" data-i="notYet"></span></a></li>
+          <li data-k="hsk"><a class="drow" id="row-hsk" href="__LINK_HSK__#/daily"><span class="dic" aria-hidden="true">__DIC_hsk__</span><span style="min-width:0"><b>Daily Hanzi</b><small id="hsk-sub" data-i="hskSub0"></small></span><span class="dst" id="hsk-st" data-i="notYet"></span></a></li>
+          <li data-k="nj"><a class="drow" id="row-nj" href="__LINK_NJ__#/daily"><span class="dic" aria-hidden="true">__DIC_ninja__</span><span style="min-width:0"><b>Daily Mission</b><small id="nj-sub" data-i="njSub0"></small></span><span class="dst" id="nj-st" data-i="notYet"></span></a></li>
+          <li data-k="song"><a class="drow" id="row-song" href="__LINK_GAME__?mode=daily"><span class="dic" aria-hidden="true">__DIC_bloom__</span><span style="min-width:0"><b>Daily Bloom</b><small id="song-sub" data-i="songSub0"></small></span><span class="dst" id="song-st" data-i="notYet"></span></a></li>
+        </ul>
+        <button class="more" type="button" id="d-more" aria-expanded="false" aria-controls="dlist"></button>
+      </section>
+    </aside>
+  </section>
+
+  <!-- 2) เล่นต่อจากครั้งก่อน (แสดงเฉพาะคนที่มีความคืบหน้า) -->
+  <section class="sec" id="cont-sec" aria-labelledby="cont-h" hidden>
+    <div class="sec-h"><h2 id="cont-h" data-i="contH"></h2></div>
+    <div class="conts" id="conts"></div>
+  </section>
+
+  <!-- 3) เกมทั้งหมด แยกชั้นตามหมวด -->
+  <section class="sec" id="games" aria-labelledby="games-h">
+    <div class="sec-h"><h2 id="games-h" data-i="gamesH"></h2><button class="link" type="button" id="lib-tg" aria-expanded="false" aria-controls="lib"><span data-i="allGames"></span> ›</button></div>
+    <div class="shelves" id="shelves"></div>
+    <div class="lib" id="lib" hidden>
+      <h3 class="sr-only" data-i="libH"></h3>
+      <div class="chips" id="filters" role="group" data-t-aria="catAria"></div>
+      <div class="grid" id="carts" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 4) ผลงานของฉัน -->
+  <section class="sec" id="prog-sec" aria-labelledby="prog-h" hidden>
+    <div class="sec-h"><h2 id="prog-h" data-i="progH"></h2><a class="link" href="/profile"><span data-i="profileLink"></span> ›</a></div>
+    <div class="card prog"><div class="stats" id="stats"></div><div class="rankln" id="rankln"></div></div>
+  </section>
+
+  <div class="duo">
+  <!-- 5) ใครท็อปวันนี้ (เลือกเกมจากรายการ) -->
+  <section class="sec" id="board" aria-labelledby="bd-h">
+    <div class="sec-h"><h2 id="bd-h" data-i="bdH"></h2></div>
+    <div class="card board">
+      <div class="bd-top"><label class="sr-only" for="bd-sel" data-i="bdPick"></label><span class="selw"><select class="bd-sel" id="bd-sel">
+        <option value="gl">Daily Bounty · WHO AM I?</option>
+        <option value="df">Daily Fruit · DEVIL FRUIT LAB</option>
+        <option value="jp">Daily Kotoba · JLPT</option>
+        <option value="en">Daily English · ENGLISH QUIZ</option>
+        <option value="hsk">Daily Hanzi · HSK</option>
+        <option value="nj">Daily Mission · NINJA QUIZ</option>
+        <option value="song">Daily Bloom · Emoji Song</option>
+      </select></span></div>
+      <div id="rows-wrap" aria-labelledby="bd-h"><ol class="rows" id="rows" aria-live="polite"></ol></div>
+      <div class="bfoot"><span id="mine"></span><a class="link" id="bd-all" href="__LINK_GL__#/board"><span data-i="bdAll"></span> ›</a></div>
+    </div>
+  </section>
+  <!-- 6) ดวลกับเพื่อน -->
+  <section class="sec" id="duel" aria-labelledby="duel-h">
+    <div class="sec-h"><h2 id="duel-h" data-i="frH"></h2></div>
+    <div class="card friends"><span class="ic" aria-hidden="true">⚔️</span><b data-i="frT" style="font:700 17px/1.3 var(--display)"></b><p data-i="frS"></p>
+      <button class="btn ghost" type="button" id="fr-open" aria-haspopup="dialog" aria-controls="fsheet"><span class="e" aria-hidden="true">⚔️</span><span data-i="frCta"></span></button></div>
+  </section>
+  </div>
+
+  <section class="sec faq" id="faq" aria-labelledby="faq-h">
+    <div class="sec-h"><h2 id="faq-h" data-i="faqH"></h2></div>
+    <div id="faqlist"></div>
+  </section>
+</main>
+
+<nav class="bnav" data-t-aria="navAria">
+  <a href="#top" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="navHome"></span></a>
+  <a href="#games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></svg><span data-i="navGames"></span></a>
+  <a href="#board"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg><span data-i="navBoard"></span></a>
+  <a href="/profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span data-i="navMe"></span></a>
+</nav>
+
+<div class="sticky" id="sticky" aria-hidden="true"><a class="btn yel" id="sticky-a" href="__LINK_GL__#/daily" tabindex="-1"><span class="e" aria-hidden="true">▶️</span><span id="sticky-t" data-i="ctaToday"></span></a></div>
+
+<div class="ovl" id="psheet" hidden role="dialog" aria-modal="true" aria-labelledby="ps-h">
+  <div class="sheet" role="document">
+    <span class="grab" aria-hidden="true"></span>
+    <div class="sh-h"><h2 id="ps-h" data-i="pinSheetH"></h2><button class="x" type="button" id="ps-x" data-t-aria="close">✕</button></div>
+    <p class="hint" id="ps-p" data-i="pinSheetP"></p>
+    <div class="picks" id="picks" role="group" aria-labelledby="ps-h"></div>
+    <button class="btn block" type="button" id="ps-ok" data-i="pinDone"></button>
+  </div>
+</div>

@@ -1,0 +1,3 @@
+10905	EXCLUDE			"smith" (blacksmith) is obscure, not A1; likely an artifact of the surname Smith
+11073	FIX	เส้นใต้; การขีดเส้นใต้	The new words have an underline.	"Put an underline under the new words" is redundant and unnatural
+11091	EXCLUDE			Noun "wake" (boat wake / funeral wake) is obscure for A1; list error for verb "wake"

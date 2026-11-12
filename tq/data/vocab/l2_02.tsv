@@ -1,0 +1,233 @@
+restaurant	สั่งอาหาร	sàng aa-hǎan	v	order food	点餐	料理を注文する	음식을 주문하다	ขอสั่งอาหารหน่อยครับ	kɔ̌ɔ sàng aa-hǎan nɔ̀i kráp.	I'd like to order food, please.	我想点餐。	料理を注文したいです。	음식 주문할게요.
+restaurant	จองโต๊ะ	jɔɔng dtó	v	reserve a table	订桌	席を予約する	테이블을 예약하다	ฉันอยากจองโต๊ะสำหรับสี่คน	chǎn yàak jɔɔng dtó sǎm-ràp sìi kon.	I want to reserve a table for four.	我想订一张四人桌。	四人で席を予約したいです。	네 명 테이블을 예약하고 싶어요.
+restaurant	ใส่ถุง	sài tǔng	v	put in a bag	装袋	袋に入れる	봉지에 넣다	ใส่ถุงให้หน่อยได้ไหม	sài tǔng hâi nɔ̀i dâi mǎi?	Can you put it in a bag?	可以帮我装袋吗？	袋に入れてもらえますか？	봉지에 넣어 줄 수 있어요?
+restaurant	ไม่ใส่ผงชูรส	mâi sài pǒng-chuu-rót	phr	no MSG	不加味精	化学調味料なし	MSG 빼고	ไม่ใส่ผงชูรสนะครับ	mâi sài pǒng-chuu-rót ná kráp.	No MSG, please.	请不要加味精。	化学調味料は入れないでください。	MSG는 넣지 마세요.
+restaurant	ทิป	típ	n	tip	小费	チップ	팁	ฉันให้ทิปพนักงาน	chǎn hâi típ pá-nák-ngaan.	I gave the staff a tip.	我给了服务员小费。	店員にチップをあげました。	직원에게 팁을 줬어요.
+restaurant	เผ็ดน้อย	pèt nɔ́ɔi	phr	a little spicy	微辣	少し辛め	조금 맵게	ส้มตำเผ็ดน้อยหนึ่งจาน	sôm-dtam pèt nɔ́ɔi nʉ̀ng jaan.	One mildly spicy papaya salad.	一份微辣的青木瓜沙拉。	少し辛めのソムタムを一つ。	조금 맵게 쏨땀 하나요.
+restaurant	จานเดียว	jaan diao	n	one-plate meal	单盘饭	一皿料理	한 그릇 요리	ผัดกะเพราเป็นอาหารจานเดียว	pàt-gà-prao bpen aa-hǎan jaan diao.	Basil stir-fry is a one-plate meal.	打抛炒是单盘饭。	ガパオは一皿料理です。	팟끄라파오는 한 그릇 요리예요.
+restaurant	แนะนำ	nɛ́-nam	v	recommend	推荐	おすすめする	추천하다	แนะนำเมนูหน่อยได้ไหม	nɛ́-nam mee-nuu nɔ̀i dâi mǎi?	Can you recommend a dish?	能推荐一道菜吗？	おすすめを教えてもらえますか？	메뉴 좀 추천해 줄래요?
+restaurant	อาหารมังสวิรัติ	aa-hǎan mang-sà-wí-rát	n	vegetarian food	素食	ベジタリアン料理	채식 요리	ร้านนี้มีอาหารมังสวิรัติไหม	ráan níi mii aa-hǎan mang-sà-wí-rát mǎi?	Does this shop have vegetarian food?	这家店有素食吗？	この店にベジタリアン料理はありますか？	이 가게에 채식 요리 있어요?
+restaurant	อาหารเจ	aa-hǎan jee	n	vegan food	斋菜	精進料理	비건 음식	เดือนนี้ฉันกินอาหารเจ	dʉan níi chǎn gin aa-hǎan jee.	This month I'm eating vegan food.	这个月我吃斋。	今月は精進料理を食べています。	이번 달에 저는 비건 음식을 먹어요.
+restaurant	ช้อนส้อม	chɔ́ɔn-sɔ̂ɔm	n	spoon and fork	勺子和叉子	スプーンとフォーク	숟가락과 포크	ขอช้อนส้อมเพิ่มหน่อย	kɔ̌ɔ chɔ́ɔn-sɔ̂ɔm pə̂əm nɔ̀i.	Another spoon and fork, please.	请再给一副勺叉。	スプーンとフォークをもう一組ください。	숟가락이랑 포크 하나 더 주세요.
+restaurant	อาหารตามสั่ง	aa-hǎan dtaam sàng	n	made-to-order food	现点现做的菜	注文料理	주문 요리	ร้านอาหารตามสั่งอยู่ใกล้บ้าน	ráan aa-hǎan dtaam sàng yùu glâi bâan.	The made-to-order food shop is near home.	现做菜馆离家很近。	注文料理の店は家の近くです。	주문 요리 가게가 집 근처에 있어요.
+restaurant	ร้านข้างทาง	ráan kâang taang	n	street stall	路边摊	屋台	길거리 가게	ฉันชอบกินร้านข้างทาง	chǎn chɔ̂ɔp gin ráan kâang taang.	I like eating at street stalls.	我喜欢吃路边摊。	屋台で食べるのが好きです。	저는 길거리 가게에서 먹는 걸 좋아해요.
+restaurant	ของหวาน	kɔ̌ɔng-wǎan	n	dessert	甜点	デザート	디저트	ของหวานวันนี้มีอะไรบ้าง	kɔ̌ɔng-wǎan wan-níi mii à-rai bâang?	What desserts are there today?	今天有什么甜点？	今日のデザートは何がありますか？	오늘 디저트는 뭐가 있어요?
+restaurant	คิว	kiu	n	queue; line	排队	順番; 列	줄; 대기	ต้องรอคิวนานไหม	dtɔ̂ng rɔɔ kiu naan mǎi?	Do we have to wait long in line?	要排很久吗？	長く並ばないといけませんか？	오래 기다려야 해요?
+restaurant	ที่นั่ง	tîi-nâng	n	seat	座位	席	자리; 좌석	มีที่นั่งว่างไหมคะ	mii tîi-nâng wâang mǎi ká?	Are there any free seats?	有空位吗？	空いている席はありますか？	빈자리 있어요?
+restaurant	เครื่องปรุง	krʉ̂ang-bprung	n	condiments	调料	調味料	양념	เครื่องปรุงอยู่บนโต๊ะ	krʉ̂ang-bprung yùu bon dtó.	The condiments are on the table.	调料在桌子上。	調味料はテーブルの上にあります。	양념은 테이블 위에 있어요.
+restaurant	จ่ายแยก	jàai yɛ̂ɛk	v	pay separately	分开付	別々に払う	따로 계산하다	เราขอจ่ายแยกได้ไหม	rao kɔ̌ɔ jàai yɛ̂ɛk dâi mǎi?	Can we pay separately?	我们可以分开付吗？	別々に払えますか？	따로 계산해도 돼요?
+restaurant	เลี้ยง	líang	v	treat (pay for)	请客	おごる	한턱내다	วันนี้ฉันเลี้ยงเอง	wan-níi chǎn líang eeng.	Today it's my treat.	今天我请客。	今日は私がおごります。	오늘은 제가 살게요.
+restaurant	พนักงานเสิร์ฟ	pá-nák-ngaan sə̀əp	n	waiter; server	服务员	ウェイター	서빙 직원	พนักงานเสิร์ฟเอาน้ำมาให้	pá-nák-ngaan sə̀əp ao náam maa hâi.	The waiter brought us water.	服务员给我们端来了水。	ウェイターが水を持ってきてくれました。	서빙 직원이 물을 가져다줬어요.
+restaurant	ไม่ใส่ผัก	mâi sài pàk	phr	no vegetables	不加菜	野菜抜き	채소 빼고	ขอข้าวผัดไม่ใส่ผักครับ	kɔ̌ɔ kâao-pàt mâi sài pàk kráp.	Fried rice with no vegetables, please.	炒饭不要放菜。	野菜抜きのチャーハンをください。	채소 빼고 볶음밥 주세요.
+restaurant	ไม่ใส่น้ำแข็ง	mâi sài náam-kɛ̌ng	phr	no ice	不加冰	氷なし	얼음 빼고	ชาเย็นไม่ใส่น้ำแข็งได้ไหม	chaa-yen mâi sài náam-kɛ̌ng dâi mǎi?	Can I have Thai iced tea with no ice?	泰式奶茶可以不加冰吗？	タイティーを氷なしでできますか？	타이 밀크티 얼음 빼고 돼요?
+restaurant	พิเศษ	pí-sèet	adj	extra; large portion	加大; 特别	大盛り; 特別	곱빼기; 특별	ขอกะเพราไก่พิเศษหนึ่งจาน	kɔ̌ɔ gà-prao gài pí-sèet nʉ̀ng jaan.	One large chicken basil stir-fry, please.	来一份加大的打抛鸡。	鶏肉のガパオ大盛りを一つください。	닭고기 팟끄라파오 곱빼기 하나 주세요.
+restaurant	เพิ่ม	pə̂əm	v	add more	加; 再要	追加する	추가하다	ขอเพิ่มข้าวอีกจาน	kɔ̌ɔ pə̂əm kâao ìik jaan.	Another plate of rice, please.	再加一盘饭。	ご飯をもう一皿追加でお願いします。	밥 한 그릇 추가해 주세요.
+restaurant	ทิชชู่	tít-chûu	n	tissue; napkin	纸巾	ティッシュ; 紙ナプキン	휴지; 냅킨	ขอทิชชู่หน่อยค่ะ	kɔ̌ɔ tít-chûu nɔ̀i kâ.	Some tissues, please.	请给我纸巾。	ティッシュをください。	휴지 좀 주세요.
+restaurant	หลอด	lɔ̀ɔt	n	straw	吸管	ストロー	빨대	ไม่เอาหลอดนะครับ	mâi ao lɔ̀ɔt ná kráp.	No straw, please.	不要吸管。	ストローはいりません。	빨대는 필요 없어요.
+restaurant	ค่าบริการ	kâa bɔɔ-rí-gaan	n	service charge	服务费	サービス料	봉사료	ราคานี้รวมค่าบริการแล้ว	raa-kaa níi ruam kâa bɔɔ-rí-gaan lɛ́ɛo.	This price includes the service charge.	这个价格已含服务费。	この値段はサービス料込みです。	이 가격은 봉사료 포함이에요.
+restaurant	เหลือ	lʉ̌a	v	be left over	剩下	残る	남다	ถ้าอาหารเหลือห่อกลับบ้านได้	tâa aa-hǎan lʉ̌a hɔ̀ɔ glàp bâan dâi.	If there's food left, you can take it home.	饭菜剩下可以打包。	料理が残ったら持ち帰れます。	음식이 남으면 포장해 갈 수 있어요.
+restaurant	ร้านกาแฟ	ráan gaa-fɛɛ	place	café	咖啡店	カフェ	카페	เราเจอกันที่ร้านกาแฟนะ	rao jəə gan tîi ráan gaa-fɛɛ ná.	Let's meet at the café.	我们在咖啡店见吧。	カフェで会いましょう。	카페에서 만나요.
+restaurant	ปิ้งย่าง	bpîng-yâang	n	grill; Thai BBQ	烤肉	焼肉	바비큐; 고기구이	คืนนี้ไปกินปิ้งย่างกัน	kʉʉn-níi bpai gin bpîng-yâang gan.	Let's go have BBQ tonight.	今晚去吃烤肉吧。	今夜焼肉を食べに行こう。	오늘 밤에 고기 구워 먹으러 가요.
+restaurant	ชาบู	chaa-buu	n	shabu; hot pot	涮锅	しゃぶしゃぶ	샤부샤부	ร้านชาบูนี้คนเยอะมาก	ráan chaa-buu níi kon yə́ mâak.	This hot pot place is very crowded.	这家涮锅店人很多。	このしゃぶしゃぶ店はとても混んでいます。	이 샤부샤부 가게는 사람이 정말 많아요.
+restaurant	ห่อกลับบ้าน	hɔ̀ɔ glàp bâan	phr	to go; takeaway	打包带走	持ち帰り	포장해 가다	ขอห่อกลับบ้านนะคะ	kɔ̌ɔ hɔ̀ɔ glàp bâan ná ká.	To go, please.	请帮我打包带走。	持ち帰りでお願いします。	포장해 주세요.
+restaurant	เจ้าของร้าน	jâo-kɔ̌ɔng ráan	n	shop owner	店主; 老板	店主	가게 주인	เจ้าของร้านทำอาหารเอง	jâo-kɔ̌ɔng ráan tam aa-hǎan eeng.	The owner cooks the food herself.	店主亲自做菜。	店主が自分で料理を作ります。	가게 주인이 직접 요리해요.
+health	เป็นไข้	bpen kâi	v	have a fever	发烧	熱がある	열이 나다	ลูกเป็นไข้ตั้งแต่เมื่อวาน	lûuk bpen kâi dtâng-dtɛ̀ɛ mʉ̂a-waan.	My child has had a fever since yesterday.	孩子从昨天开始发烧。	子どもが昨日から熱を出しています。	아이가 어제부터 열이 나요.
+health	เจ็บคอ	jèp kɔɔ	v	have a sore throat	嗓子疼	喉が痛い	목이 아프다	ฉันเจ็บคอมาก	chǎn jèp kɔɔ mâak.	My throat really hurts.	我嗓子很疼。	喉がとても痛いです。	목이 많이 아파요.
+health	ฉีดยา	chìit-yaa	v	get an injection	打针	注射する	주사를 맞다	เด็กกลัวฉีดยา	dèk glua chìit-yaa.	Children are afraid of injections.	小孩怕打针。	子どもは注射が怖いです。	아이들은 주사 맞는 걸 무서워해요.
+health	ปวดหัว	bpùat-hǔa	v	have a headache	头疼	頭が痛い	머리가 아프다	ฉันปวดหัวนิดหน่อย	chǎn bpùat-hǔa nít-nɔ̀i.	I have a slight headache.	我有点头疼。	少し頭が痛いです。	머리가 좀 아파요.
+health	ปวดท้อง	bpùat-tɔ́ɔng	v	have a stomachache	肚子疼	お腹が痛い	배가 아프다	กินเผ็ดมากเลยปวดท้อง	gin pèt mâak ləəi bpùat-tɔ́ɔng.	I ate very spicy food so my stomach hurts.	吃太辣所以肚子疼。	辛いものを食べすぎてお腹が痛いです。	너무 맵게 먹어서 배가 아파요.
+health	ท้องเสีย	tɔ́ɔng-sǐa	v	have diarrhea	拉肚子	お腹を壊す	설사하다	เขาท้องเสียตั้งแต่เช้า	kǎo tɔ́ɔng-sǐa dtâng-dtɛ̀ɛ cháao.	He's had diarrhea since this morning.	他从早上开始拉肚子。	彼は朝からお腹を壊しています。	그는 아침부터 설사를 해요.
+health	เป็นหวัด	bpen wàt	v	catch a cold	感冒	風邪をひく	감기에 걸리다	ช่วงนี้คนเป็นหวัดเยอะ	chûang-níi kon bpen wàt yə́.	Lots of people have colds these days.	最近很多人感冒。	最近風邪をひく人が多いです。	요즘 감기 걸린 사람이 많아요.
+health	น้ำมูก	náam-mûuk	n	runny nose; mucus	鼻涕	鼻水	콧물	ฉันมีน้ำมูกไหล	chǎn mii náam-mûuk lǎi.	I have a runny nose.	我流鼻涕。	鼻水が出ます。	콧물이 나요.
+health	เวียนหัว	wian-hǔa	v	feel dizzy	头晕	めまいがする	어지럽다	ฉันรู้สึกเวียนหัว	chǎn rúu-sʉ̀k wian-hǔa.	I feel dizzy.	我觉得头晕。	めまいがします。	어지러워요.
+health	คลื่นไส้	klʉ̂ʉn-sâi	v	feel nauseous	恶心	吐き気がする	메스껍다	ฉันคลื่นไส้หลังกินข้าว	chǎn klʉ̂ʉn-sâi lǎng gin kâao.	I feel sick after eating.	我吃完饭后恶心。	食後に吐き気がします。	밥 먹고 나서 속이 메스꺼워요.
+health	พยาบาล	pá-yaa-baan	n	nurse	护士	看護師	간호사	พยาบาลวัดไข้ให้ฉัน	pá-yaa-baan wát kâi hâi chǎn.	The nurse took my temperature.	护士给我量体温。	看護師が熱を測ってくれました。	간호사가 열을 재 줬어요.
+health	หาย	hǎai	v	recover; get better	痊愈	治る	낫다	ฉันหายป่วยแล้ว	chǎn hǎai bpùay lɛ́ɛo.	I've recovered now.	我病好了。	もう治りました。	이제 다 나았어요.
+health	แผล	plɛ̌ɛ	n	wound	伤口	傷	상처	แผลนี้ต้องล้างทุกวัน	plɛ̌ɛ níi dtɔ̂ng láang túk wan.	This wound must be cleaned every day.	这个伤口每天都要清洗。	この傷は毎日洗わないといけません。	이 상처는 매일 씻어야 해요.
+health	อุบัติเหตุ	ù-bàt-dtì-hèet	n	accident	事故	事故	사고	เขาเกิดอุบัติเหตุบนถนน	kǎo gə̀ət ù-bàt-dtì-hèet bon tà-nǒn.	He had an accident on the road.	他在路上出了事故。	彼は道路で事故に遭いました。	그는 길에서 사고가 났어요.
+health	สุขภาพ	sùk-kà-pâap	n	health	健康	健康	건강	ออกกำลังกายดีต่อสุขภาพ	ɔ̀ɔk-gam-lang-gaai dii dtɔ̀ɔ sùk-kà-pâap.	Exercise is good for your health.	运动对健康好。	運動は健康にいいです。	운동은 건강에 좋아요.
+health	ประกันสุขภาพ	bprà-gan sùk-kà-pâap	n	health insurance	医疗保险	健康保険	건강 보험	คุณมีประกันสุขภาพไหม	kun mii bprà-gan sùk-kà-pâap mǎi?	Do you have health insurance?	你有医疗保险吗？	健康保険に入っていますか？	건강 보험 있어요?
+health	นอนไม่หลับ	nɔɔn mâi làp	phr	can't sleep	睡不着	眠れない	잠을 못 자다	เมื่อคืนฉันนอนไม่หลับ	mʉ̂a-kʉʉn chǎn nɔɔn mâi làp.	I couldn't sleep last night.	昨晚我睡不着。	昨夜は眠れませんでした。	어젯밤에 잠을 못 잤어요.
+health	ความดัน	kwaam-dan	n	blood pressure	血压	血圧	혈압	หมอวัดความดันให้ฉัน	mɔ̌ɔ wát kwaam-dan hâi chǎn.	The doctor checked my blood pressure.	医生给我量血压。	医者が血圧を測ってくれました。	의사가 혈압을 재 줬어요.
+health	หมอฟัน	mɔ̌ɔ-fan	n	dentist	牙医	歯医者	치과 의사	พรุ่งนี้ฉันไปหาหมอฟัน	prûng-níi chǎn bpai hǎa mɔ̌ɔ-fan.	Tomorrow I'm going to the dentist.	明天我去看牙医。	明日歯医者に行きます。	내일 치과에 가요.
+health	ปวดฟัน	bpùat-fan	v	have a toothache	牙疼	歯が痛い	이가 아프다	เขาปวดฟันจนกินข้าวไม่ได้	kǎo bpùat-fan jon gin kâao mâi dâi.	His toothache is so bad he can't eat.	他牙疼得吃不了饭。	彼は歯が痛くてご飯が食べられません。	그는 이가 아파서 밥을 못 먹어요.
+health	ยาแก้ปวด	yaa gɛ̂ɛ bpùat	n	painkiller	止痛药	痛み止め	진통제	ขอยาแก้ปวดหน่อยครับ	kɔ̌ɔ yaa gɛ̂ɛ bpùat nɔ̀i kráp.	Some painkillers, please.	请给我止痛药。	痛み止めをください。	진통제 좀 주세요.
+health	ผื่น	pʉ̀ʉn	n	rash	疹子	発疹	발진	มีผื่นขึ้นที่แขน	mii pʉ̀ʉn kʉ̂n tîi kɛ̌ɛn.	A rash came up on my arm.	手臂上起了疹子。	腕に発疹が出ました。	팔에 발진이 났어요.
+health	อาการ	aa-gaan	n	symptom	症状	症状	증상	มีอาการอะไรบ้างคะ	mii aa-gaan à-rai bâang ká?	What symptoms do you have?	有什么症状？	どんな症状がありますか？	어떤 증상이 있어요?
+health	แพ้ยา	pɛ́ɛ yaa	v	be allergic to medicine	药物过敏	薬アレルギーがある	약물 알레르기가 있다	คุณแพ้ยาอะไรไหม	kun pɛ́ɛ yaa à-rai mǎi?	Are you allergic to any medicine?	你对什么药过敏吗？	何か薬のアレルギーはありますか？	약물 알레르기 있어요?
+health	กินยา	gin yaa	v	take medicine	吃药	薬を飲む	약을 먹다	อย่าลืมกินยานะ	yàa lʉʉm gin yaa ná.	Don't forget to take your medicine.	别忘了吃药。	薬を飲むのを忘れないでね。	약 먹는 거 잊지 마세요.
+health	ไข้หวัดใหญ่	kâi-wàt-yài	n	flu	流感	インフルエンザ	독감	ปีนี้ไข้หวัดใหญ่ระบาด	bpii níi kâi-wàt-yài rá-bàat.	The flu is spreading this year.	今年流感爆发。	今年はインフルエンザが流行しています。	올해 독감이 유행이에요.
+health	ใบรับรองแพทย์	bai-ráp-rɔɔng-pɛ̂ɛt	n	medical certificate	医生证明	診断書	진단서	บริษัทต้องการใบรับรองแพทย์	bɔɔ-rí-sàt dtɔ̂ng-gaan bai-ráp-rɔɔng-pɛ̂ɛt.	The company needs a medical certificate.	公司需要医生证明。	会社は診断書が必要です。	회사에서 진단서가 필요해요.
+health	เป็นลม	bpen lom	v	faint	晕倒	気を失う	기절하다	เขาเป็นลมเพราะอากาศร้อน	kǎo bpen lom prɔ́ aa-gàat rɔ́ɔn.	He fainted because of the heat.	他因为天热晕倒了。	彼は暑さで倒れました。	그는 더위 때문에 기절했어요.
+health	ปวดหลัง	bpùat-lǎng	v	have a backache	腰疼	腰が痛い	허리가 아프다	นั่งนานจนปวดหลัง	nâng naan jon bpùat-lǎng.	I sat so long my back hurts.	坐太久腰都疼了。	長く座りすぎて腰が痛いです。	오래 앉아 있어서 허리가 아파요.
+health	ยาดม	yaa-dom	n	nasal inhaler	鼻通; 嗅药	嗅ぎ薬	코 흡입제	คนไทยพกยาดมติดตัว	kon tai pók yaa-dom dtìt dtua.	Thai people carry an inhaler with them.	泰国人随身带鼻通。	タイ人は嗅ぎ薬を持ち歩きます。	태국 사람들은 흡입제를 들고 다녀요.
+health	ห้องฉุกเฉิน	hɔ̂ng chùk-chə̌ən	n	emergency room	急诊室	救急室	응급실	พาเขาไปห้องฉุกเฉินเร็ว	paa kǎo bpai hɔ̂ng chùk-chə̌ən reo.	Take him to the emergency room, quick.	快带他去急诊室。	早く彼を救急室に連れて行って。	빨리 그를 응급실로 데려가요.
+health	ตรวจ	dtrùat	v	examine; check	检查	診察する; 検査する	검사하다; 진찰하다	หมอตรวจร่างกายฉัน	mɔ̌ɔ dtrùat râang-gaai chǎn.	The doctor examined me.	医生给我做了检查。	医者が私を診察しました。	의사가 저를 진찰했어요.
+health	แข็งแรง	kɛ̌ng-rɛɛng	adj	strong; healthy	健壮; 健康	丈夫な; 元気な	튼튼하다	คุณตาอายุเก้าสิบแต่ยังแข็งแรง	kun dtaa aa-yú gâo-sìp dtɛ̀ɛ yang kɛ̌ng-rɛɛng.	Grandpa is ninety but still strong.	外公九十岁了但还很健壮。	祖父は九十歳ですがまだ元気です。	할아버지는 아흔이신데 아직 튼튼하세요.
+health	นอนโรงพยาบาล	nɔɔn roong-pá-yaa-baan	v	be hospitalized	住院	入院する	입원하다	ยายนอนโรงพยาบาลสามวัน	yaai nɔɔn roong-pá-yaa-baan sǎam wan.	Grandma was in hospital for three days.	外婆住院三天。	祖母は三日間入院しました。	할머니는 3일 동안 입원하셨어요.
+health	ผ่าตัด	pàa-dtàt	v	have surgery; operate	做手术	手術する	수술하다	พ่อต้องผ่าตัดหัวใจ	pɔ̂ɔ dtɔ̂ng pàa-dtàt hǔa-jai.	Dad needs heart surgery.	爸爸需要做心脏手术。	父は心臓の手術が必要です。	아빠는 심장 수술을 받아야 해요.
+emotions	ดีใจ	dii-jai	adj	glad; happy	高兴	嬉しい	기쁘다	ฉันดีใจที่ได้เจอคุณ	chǎn dii-jai tîi dâi jəə kun.	I'm glad to meet you.	很高兴见到你。	お会いできて嬉しいです。	만나서 기뻐요.
+emotions	เสียใจ	sǐa-jai	adj	sad; sorry	难过; 遗憾	悲しい; 残念	슬프다; 유감이다	ฉันเสียใจด้วยนะ	chǎn sǐa-jai dûay ná.	I'm sorry to hear that.	我很遗憾。	お気の毒に。	정말 유감이에요.
+emotions	โกรธ	gròot	adj	angry	生气	怒る	화나다	อย่าโกรธฉันนะ	yàa gròot chǎn ná.	Don't be angry with me.	别生我的气。	怒らないでね。	저한테 화내지 마세요.
+emotions	เบื่อ	bʉ̀a	adj	bored; fed up	无聊; 厌烦	退屈; うんざり	지루하다; 지겹다	ฉันเบื่อรถติดมาก	chǎn bʉ̀a rót-dtìt mâak.	I'm so fed up with traffic jams.	我很烦堵车。	渋滞にうんざりです。	차 막히는 게 너무 지겨워요.
+emotions	กลัว	glua	v	be afraid	害怕	怖い	무서워하다	น้องกลัวผี	nɔ́ɔng glua pǐi.	My little sibling is afraid of ghosts.	弟弟怕鬼。	弟はお化けが怖いです。	동생은 귀신을 무서워해요.
+emotions	ตื่นเต้น	dtʉ̀ʉn-dtên	adj	excited	兴奋	ワクワクする	설레다	ฉันตื่นเต้นมากที่จะไปญี่ปุ่น	chǎn dtʉ̀ʉn-dtên mâak tîi jà bpai yîi-bpùn.	I'm so excited to go to Japan.	要去日本我很兴奋。	日本に行くのでとてもワクワクしています。	일본에 가게 돼서 너무 설레요.
+emotions	เครียด	krîat	adj	stressed	紧张; 有压力	ストレスがたまる	스트레스 받다	งานเยอะจนเครียด	ngaan yə́ jon krîat.	So much work that I'm stressed.	工作多得让人有压力。	仕事が多くてストレスがたまります。	일이 많아서 스트레스 받아요.
+emotions	มีความสุข	mii kwaam-sùk	adj	happy	幸福	幸せな	행복하다	ครอบครัวนี้มีความสุข	krɔ̂ɔp-krua níi mii kwaam-sùk.	This family is happy.	这个家庭很幸福。	この家族は幸せです。	이 가족은 행복해요.
+emotions	เหงา	ngǎo	adj	lonely	寂寞	寂しい	외롭다	อยู่คนเดียวบางทีก็เหงา	yùu kon diao baang-tii gɔ̂ɔ ngǎo.	Living alone is lonely sometimes.	一个人住有时会寂寞。	一人暮らしは時々寂しいです。	혼자 살면 가끔 외로워요.
+emotions	อิจฉา	ìt-chǎa	adj	jealous; envious	嫉妒; 羡慕	うらやましい	질투하다; 부럽다	เขาอิจฉาเพื่อน	kǎo ìt-chǎa pʉ̂an.	He is jealous of his friend.	他嫉妒朋友。	彼は友達をうらやんでいます。	그는 친구를 질투해요.
+emotions	ภูมิใจ	puum-jai	adj	proud	自豪	誇りに思う	자랑스럽다	แม่ภูมิใจในตัวลูก	mɛ̂ɛ puum-jai nai dtua lûuk.	Mom is proud of her child.	妈妈为孩子感到自豪。	母は子どもを誇りに思っています。	엄마는 아이를 자랑스러워해요.
+emotions	อาย	aai	adj	shy; embarrassed	害羞; 不好意思	恥ずかしい	부끄럽다	เด็กคนนี้อายคนแปลกหน้า	dèk kon níi aai kon bplɛ̀ɛk-nâa.	This child is shy with strangers.	这个孩子怕生。	この子は知らない人に恥ずかしがります。	이 아이는 낯선 사람을 부끄러워해요.
+emotions	ผิดหวัง	pìt-wǎng	adj	disappointed	失望	がっかりする	실망하다	ฉันผิดหวังกับผลสอบ	chǎn pìt-wǎng gàp pǒn-sɔ̀ɔp.	I'm disappointed with my exam results.	我对考试成绩很失望。	試験の結果にがっかりしました。	시험 결과에 실망했어요.
+emotions	กังวล	gang-won	adj	worried; anxious	担心	心配な	걱정하다	ไม่ต้องกังวลนะ	mâi dtɔ̂ng gang-won ná.	Don't worry.	不用担心。	心配しないで。	걱정하지 마세요.
+emotions	ห่วง	hùang	v	worry about; care for	挂念; 担心	心配する	걱정하다	แม่ห่วงลูกเสมอ	mɛ̂ɛ hùang lûuk sà-mə̌ə.	Mom always worries about her kids.	妈妈总是挂念孩子。	母はいつも子どもを心配しています。	엄마는 항상 아이를 걱정해요.
+emotions	สบายใจ	sà-baai-jai	adj	at ease; relaxed	安心; 舒心	気が楽な	마음이 편하다	คุยกับเธอแล้วสบายใจ	kui gàp təə lɛ́ɛo sà-baai-jai.	Talking with her puts me at ease.	和她聊天很舒心。	彼女と話すと気が楽になります。	그녀와 이야기하면 마음이 편해요.
+emotions	ตกใจ	dtòk-jai	adj	startled; shocked	吓一跳	びっくりする	놀라다	ฉันตกใจเสียงฟ้าร้อง	chǎn dtòk-jai sǐang fáa-rɔ́ɔng.	The thunder startled me.	我被雷声吓了一跳。	雷の音にびっくりしました。	천둥소리에 깜짝 놀랐어요.
+emotions	แปลกใจ	bplɛ̀ɛk-jai	adj	surprised	惊讶	意外に思う	의외다; 놀라다	ฉันแปลกใจที่เขามา	chǎn bplɛ̀ɛk-jai tîi kǎo maa.	I'm surprised he came.	他来了我很惊讶。	彼が来て意外でした。	그가 와서 놀랐어요.
+emotions	รำคาญ	ram-kaan	adj	annoyed	烦	うるさい; イライラする	짜증나다	เสียงดังทำให้ฉันรำคาญ	sǐang dang tam-hâi chǎn ram-kaan.	The loud noise annoys me.	噪音让我很烦。	大きな音にイライラします。	시끄러운 소리 때문에 짜증나요.
+emotions	เกลียด	glìat	v	hate	讨厌; 恨	嫌う	싫어하다	ฉันเกลียดแมลงสาบ	chǎn glìat má-lɛɛng-sàap.	I hate cockroaches.	我讨厌蟑螂。	ゴキブリが大嫌いです。	저는 바퀴벌레가 싫어요.
+emotions	ประทับใจ	bprà-táp-jai	adj	impressed	印象深刻	感動する	감동하다; 인상 깊다	ฉันประทับใจคนไทยมาก	chǎn bprà-táp-jai kon tai mâak.	I'm very impressed by Thai people.	泰国人让我印象深刻。	タイの人にとても感動しました。	태국 사람들에게 깊은 인상을 받았어요.
+emotions	หงุดหงิด	ngùt-ngìt	adj	grumpy; irritable	烦躁	イライラする	짜증 내다	เขาหงุดหงิดตอนหิว	kǎo ngùt-ngìt dtɔɔn hǐu.	He gets grumpy when he's hungry.	他饿的时候很烦躁。	彼はお腹が空くとイライラします。	그는 배고플 때 짜증을 내요.
+emotions	ร้องไห้	rɔ́ɔng-hâi	v	cry	哭	泣く	울다	เด็กร้องไห้เสียงดัง	dèk rɔ́ɔng-hâi sǐang dang.	The child is crying loudly.	孩子大声哭。	子どもが大声で泣いています。	아이가 크게 울어요.
+emotions	หัวเราะ	hǔa-rɔ́	v	laugh	笑	笑う	웃다	ทุกคนหัวเราะเสียงดัง	túk kon hǔa-rɔ́ sǐang dang.	Everyone laughed loudly.	大家都大声笑了。	みんな大声で笑いました。	모두 크게 웃었어요.
+emotions	ยิ้ม	yím	v	smile	微笑	微笑む	미소 짓다	เธอยิ้มสวยมาก	təə yím sǔay mâak.	She has a beautiful smile.	她笑得很美。	彼女の笑顔はとてもきれいです。	그녀는 미소가 정말 예뻐요.
+emotions	รู้สึก	rúu-sʉ̀k	v	feel	感觉	感じる	느끼다	ตอนนี้คุณรู้สึกยังไง	dtɔɔn-níi kun rúu-sʉ̀k yang-ngai?	How do you feel now?	你现在感觉怎么样？	今どんな気分ですか？	지금 기분이 어때요?
+emotions	โล่งใจ	lôong-jai	adj	relieved	松了口气	ほっとする	안심하다	สอบผ่านแล้วโล่งใจมาก	sɔ̀ɔp pàan lɛ́ɛo lôong-jai mâak.	I passed the exam and feel so relieved.	考试通过了，松了一口气。	試験に合格してほっとしました。	시험에 붙어서 정말 안심했어요.
+emotions	อารมณ์ดี	aa-rom dii	adj	in a good mood	心情好	機嫌がいい	기분이 좋다	วันนี้หัวหน้าอารมณ์ดี	wan-níi hǔa-nâa aa-rom dii.	The boss is in a good mood today.	今天老板心情好。	今日は上司の機嫌がいいです。	오늘 팀장님 기분이 좋아요.
+emotions	อารมณ์เสีย	aa-rom sǐa	adj	in a bad mood	心情不好	機嫌が悪い	기분이 나쁘다	รถติดทำให้เขาอารมณ์เสีย	rót-dtìt tam-hâi kǎo aa-rom sǐa.	The traffic put him in a bad mood.	堵车让他心情不好。	渋滞で彼は機嫌が悪くなりました。	차가 막혀서 그는 기분이 나빠졌어요.
+emotions	ท้อ	tɔ́ɔ	adj	discouraged	灰心	くじける	낙담하다	อย่าท้อนะ	yàa tɔ́ɔ ná.	Don't lose heart.	别灰心。	くじけないでね。	낙담하지 마세요.
+emotions	สนใจ	sǒn-jai	v	be interested	感兴趣	興味がある	관심이 있다	ฉันสนใจวัฒนธรรมไทย	chǎn sǒn-jai wát-tá-ná-tam tai.	I'm interested in Thai culture.	我对泰国文化感兴趣。	タイの文化に興味があります。	저는 태국 문화에 관심이 있어요.
+emotions	เศร้า	sâo	adj	sad	悲伤	悲しい	슬프다	หนังเรื่องนี้เศร้ามาก	nǎng rʉ̂ang níi sâo mâak.	This movie is very sad.	这部电影很悲伤。	この映画はとても悲しいです。	이 영화는 너무 슬퍼요.
+personality	ใจดี	jai-dii	adj	kind	善良; 和蔼	優しい	친절하다; 착하다	คุณยายใจดีมาก	kun yaai jai-dii mâak.	Grandma is very kind.	外婆很和蔼。	おばあさんはとても優しいです。	할머니는 아주 다정하세요.
+personality	ขี้เกียจ	kîi-gìat	adj	lazy	懒	怠け者の	게으르다	วันหยุดฉันขี้เกียจมาก	wan-yùt chǎn kîi-gìat mâak.	I'm very lazy on holidays.	放假时我很懒。	休みの日はとても怠けます。	쉬는 날엔 너무 게을러요.
+personality	ขยัน	kà-yǎn	adj	hardworking	勤奋	勤勉な	부지런하다	น้องชายขยันเรียนมาก	nɔ́ɔng-chaai kà-yǎn rian mâak.	My younger brother studies very hard.	弟弟学习很勤奋。	弟はとても勉強熱心です。	남동생은 공부를 아주 열심히 해요.
+personality	ตลก	dtà-lòk	adj	funny	搞笑; 有趣	面白い	웃기다	เพื่อนฉันตลกมาก	pʉ̂an chǎn dtà-lòk mâak.	My friend is really funny.	我朋友很搞笑。	友達はとても面白いです。	제 친구는 정말 웃겨요.
+personality	ใจเย็น	jai-yen	adj	calm; patient	冷静; 有耐心	落ち着いた	침착하다	เขาเป็นคนใจเย็น	kǎo bpen kon jai-yen.	He is a calm person.	他是个冷静的人。	彼は落ち着いた人です。	그는 침착한 사람이에요.
+personality	ใจร้อน	jai-rɔ́ɔn	adj	impatient; hot-headed	急躁	せっかちな	성급하다	อย่าใจร้อนนะ	yàa jai-rɔ́ɔn ná.	Don't be so impatient.	别急躁。	焦らないでね。	너무 서두르지 마세요.
+personality	ใจกว้าง	jai-gwâang	adj	generous; open-minded	大方; 心胸宽广	心が広い	마음이 넓다	เจ้านายใจกว้างมาก	jâo-naai jai-gwâang mâak.	The boss is very generous.	老板很大方。	上司はとても心が広いです。	사장님은 마음이 아주 넓어요.
+personality	ขี้อาย	kîi-aai	adj	shy	害羞	恥ずかしがり屋の	수줍음이 많다	ลูกสาวฉันขี้อาย	lûuk-sǎao chǎn kîi-aai.	My daughter is shy.	我女儿很害羞。	娘は恥ずかしがり屋です。	제 딸은 수줍음이 많아요.
+personality	ขี้งก	kîi-ngók	adj	stingy	小气	ケチな	인색하다	เขาขี้งกไม่เคยเลี้ยงใคร	kǎo kîi-ngók mâi kəəi líang krai.	He's stingy and never treats anyone.	他很小气，从不请客。	彼はケチで誰にもおごりません。	그는 인색해서 한 번도 안 사요.
+personality	ขี้โมโห	kîi-moo-hǒo	adj	short-tempered	爱发脾气	怒りっぽい	화를 잘 내다	พ่อขี้โมโหตอนเหนื่อย	pɔ̂ɔ kîi-moo-hǒo dtɔɔn nʉ̀ay.	Dad gets angry easily when he's tired.	爸爸累的时候爱发脾气。	父は疲れると怒りっぽいです。	아빠는 피곤하면 화를 잘 내요.
+personality	ขี้บ่น	kîi-bòn	adj	always complaining	爱抱怨	愚痴っぽい	불평이 많다	ยายขี้บ่นแต่ใจดี	yaai kîi-bòn dtɛ̀ɛ jai-dii.	Grandma complains a lot but she's kind.	外婆爱唠叨但很善良。	祖母は愚痴っぽいけど優しいです。	할머니는 잔소리가 많지만 착하세요.
+personality	ขี้ลืม	kîi-lʉʉm	adj	forgetful	健忘	忘れっぽい	잘 잊어버리다	ฉันขี้ลืมมาก	chǎn kîi-lʉʉm mâak.	I'm very forgetful.	我很健忘。	私はとても忘れっぽいです。	저는 건망증이 심해요.
+personality	เก่ง	gèng	adj	skilled; good at	厉害; 擅长	上手な; 優秀な	잘하다	เธอเก่งภาษาอังกฤษ	təə gèng paa-sǎa ang-grìt.	She is good at English.	她英语很好。	彼女は英語が上手です。	그녀는 영어를 잘해요.
+personality	ฉลาด	chà-làat	adj	clever; smart	聪明	賢い	똑똑하다	สุนัขตัวนี้ฉลาดมาก	sù-nák dtua níi chà-làat mâak.	This dog is very smart.	这只狗很聪明。	この犬はとても賢いです。	이 개는 아주 똑똑해요.
+personality	ซื่อสัตย์	sʉ̂ʉ-sàt	adj	honest	诚实	正直な	정직하다	เขาเป็นคนซื่อสัตย์	kǎo bpen kon sʉ̂ʉ-sàt.	He is an honest person.	他是个诚实的人。	彼は正直な人です。	그는 정직한 사람이에요.
+personality	สุภาพ	sù-pâap	adj	polite	有礼貌	礼儀正しい	예의 바르다	เด็กคนนี้สุภาพมาก	dèk kon níi sù-pâap mâak.	This child is very polite.	这个孩子很有礼貌。	この子はとても礼儀正しいです。	이 아이는 아주 예의 발라요.
+personality	หยาบคาย	yàap-kaai	adj	rude	粗鲁	失礼な; 下品な	무례하다	อย่าพูดหยาบคาย	yàa pûut yàap-kaai.	Don't speak rudely.	别说粗话。	乱暴な言葉を使わないで。	무례하게 말하지 마세요.
+personality	เห็นแก่ตัว	hěn-gɛ̀ɛ-dtua	adj	selfish	自私	自分勝手な	이기적이다	เขาเห็นแก่ตัวมาก	kǎo hěn-gɛ̀ɛ-dtua mâak.	He is very selfish.	他很自私。	彼はとても自分勝手です。	그는 아주 이기적이에요.
+personality	ร่าเริง	râa-rəəng	adj	cheerful	开朗	明るい; 陽気な	명랑하다	เธอเป็นคนร่าเริง	təə bpen kon râa-rəəng.	She is a cheerful person.	她是个开朗的人。	彼女は明るい人です。	그녀는 명랑한 사람이에요.
+personality	ขี้เล่น	kîi-lên	adj	playful	爱玩; 调皮	遊び好きな	장난기 많다	แมวตัวนี้ขี้เล่น	mɛɛo dtua níi kîi-lên.	This cat is playful.	这只猫很爱玩。	この猫は遊び好きです。	이 고양이는 장난기가 많아요.
+personality	จริงจัง	jing-jang	adj	serious; earnest	认真	真面目な	진지하다	เขาจริงจังกับงานมาก	kǎo jing-jang gàp ngaan mâak.	He takes his work very seriously.	他对工作很认真。	彼は仕事にとても真剣です。	그는 일에 아주 진지해요.
+personality	นิสัย	ní-sǎi	n	personality; habit	性格; 习惯	性格; 癖	성격; 습관	เขานิสัยดี	kǎo ní-sǎi dii.	He has a good personality.	他性格很好。	彼は性格がいいです。	그는 성격이 좋아요.
+personality	มีน้ำใจ	mii náam-jai	adj	kind-hearted; helpful	热心; 有爱心	思いやりがある	인정이 많다	คนไทยมีน้ำใจ	kon tai mii náam-jai.	Thai people are kind-hearted.	泰国人很热心。	タイ人は思いやりがあります。	태국 사람들은 인정이 많아요.
+personality	ขี้กลัว	kîi-glua	adj	timid; fearful	胆小	怖がりな	겁이 많다	หมาตัวนี้ขี้กลัว	mǎa dtua níi kîi-glua.	This dog is timid.	这只狗很胆小。	この犬は怖がりです。	이 강아지는 겁이 많아요.
+personality	มั่นใจ	mân-jai	adj	confident	自信	自信がある	자신 있다	เธอมั่นใจในตัวเอง	təə mân-jai nai dtua-eeng.	She is confident in herself.	她对自己很有自信。	彼女は自分に自信があります。	그녀는 자신감이 있어요.
+personality	ตรงต่อเวลา	dtrong dtɔ̀ɔ wee-laa	adj	punctual	守时	時間を守る	시간을 잘 지키다	เขาตรงต่อเวลาเสมอ	kǎo dtrong dtɔ̀ɔ wee-laa sà-mə̌ə.	He is always punctual.	他总是很守时。	彼はいつも時間を守ります。	그는 항상 시간을 잘 지켜요.
+personality	อดทน	òt-ton	adj	patient; enduring	有耐心	我慢強い	참을성 있다	ครูต้องอดทนมาก	kruu dtɔ̂ng òt-ton mâak.	Teachers must be very patient.	老师必须很有耐心。	先生はとても我慢強くないといけません。	선생님은 인내심이 많아야 해요.
+personality	เจ้าชู้	jâo-chúu	adj	flirtatious	花心	浮気っぽい	바람둥이다	ผู้ชายคนนั้นเจ้าชู้	pûu-chaai kon nán jâo-chúu.	That guy is a flirt.	那个男人很花心。	あの男性は浮気っぽいです。	그 남자는 바람둥이예요.
+personality	เรียบร้อย	rîap-rɔ́ɔi	adj	neat; well-behaved	乖巧; 整齐	きちんとした; 大人しい	얌전하다; 단정하다	นักเรียนห้องนี้เรียบร้อย	nák-rian hɔ̂ng níi rîap-rɔ́ɔi.	The students in this class are well-behaved.	这个班的学生很乖。	このクラスの生徒は大人しいです。	이 반 학생들은 얌전해요.
+personality	ขี้หึง	kîi-hʉ̌ng	adj	jealous (in love)	爱吃醋	やきもち焼きの	질투가 심하다	แฟนฉันขี้หึงมาก	fɛɛn chǎn kîi-hʉ̌ng mâak.	My partner gets very jealous.	我对象很爱吃醋。	恋人はとてもやきもち焼きです。	제 애인은 질투가 아주 심해요.
+personality	ช่างพูด	châang-pûut	adj	talkative	话多; 健谈	おしゃべりな	수다스럽다	น้องสาวฉันช่างพูดมาก	nɔ́ɔng-sǎao chǎn châang-pûut mâak.	My younger sister is very talkative.	我妹妹话很多。	妹はとてもおしゃべりです。	제 여동생은 아주 수다스러워요.
+hobbies	งานอดิเรก	ngaan à-dì-rèek	n	hobby	爱好	趣味	취미	งานอดิเรกของคุณคืออะไร	ngaan à-dì-rèek kɔ̌ɔng kun kʉʉ à-rai?	What is your hobby?	你的爱好是什么？	あなたの趣味は何ですか？	취미가 뭐예요?
+hobbies	ร้องเพลง	rɔ́ɔng-pleeng	v	sing	唱歌	歌う	노래하다	ฉันชอบร้องเพลงคาราโอเกะ	chǎn chɔ̂ɔp rɔ́ɔng-pleeng kaa-raa-oo-gè.	I like singing karaoke.	我喜欢唱卡拉OK。	カラオケで歌うのが好きです。	저는 노래방에서 노래하는 걸 좋아해요.
+hobbies	เล่นกีฬา	lên gii-laa	v	play sports	做运动	スポーツをする	운동하다	เขาเล่นกีฬาทุกเย็น	kǎo lên gii-laa túk yen.	He plays sports every evening.	他每天傍晚做运动。	彼は毎晩スポーツをします。	그는 매일 저녁 운동해요.
+hobbies	ว่ายน้ำ	wâai-náam	v	swim	游泳	泳ぐ	수영하다	ฉันว่ายน้ำไม่เป็น	chǎn wâai-náam mâi bpen.	I can't swim.	我不会游泳。	私は泳げません。	저는 수영을 못 해요.
+hobbies	ดูหนัง	duu nǎng	v	watch a movie	看电影	映画を見る	영화를 보다	คืนนี้ไปดูหนังกันไหม	kʉʉn-níi bpai duu nǎng gan mǎi?	Shall we go see a movie tonight?	今晚去看电影吗？	今夜映画を見に行きませんか？	오늘 밤에 영화 보러 갈래요?
+hobbies	อ่านหนังสือ	àan nǎng-sʉ̌ʉ	v	read books	看书	読書する	책을 읽다	ฉันอ่านหนังสือก่อนนอน	chǎn àan nǎng-sʉ̌ʉ gɔ̀ɔn nɔɔn.	I read before bed.	我睡前看书。	寝る前に本を読みます。	저는 자기 전에 책을 읽어요.
+hobbies	ฟังเพลง	fang pleeng	v	listen to music	听音乐	音楽を聴く	음악을 듣다	เขาฟังเพลงตอนทำงาน	kǎo fang pleeng dtɔɔn tam-ngaan.	He listens to music while working.	他工作时听音乐。	彼は仕事中に音楽を聴きます。	그는 일할 때 음악을 들어요.
+hobbies	วาดรูป	wâat-rûup	v	draw; paint	画画	絵を描く	그림을 그리다	ลูกชอบวาดรูปแมว	lûuk chɔ̂ɔp wâat-rûup mɛɛo.	My child likes drawing cats.	孩子喜欢画猫。	子どもは猫の絵を描くのが好きです。	아이는 고양이 그리는 걸 좋아해요.
+hobbies	เล่นเกม	lên geem	v	play games	玩游戏	ゲームをする	게임하다	น้องเล่นเกมทั้งวัน	nɔ́ɔng lên geem táng wan.	My little brother plays games all day.	弟弟整天玩游戏。	弟は一日中ゲームをしています。	동생은 하루 종일 게임해요.
+hobbies	เต้น	dtên	v	dance	跳舞	踊る	춤추다	เธอเต้นเก่งมาก	təə dtên gèng mâak.	She dances really well.	她舞跳得很好。	彼女はダンスがとても上手です。	그녀는 춤을 아주 잘 춰요.
+hobbies	ปลูกต้นไม้	bplùuk dtôn-máai	v	plant trees; garden	种树; 园艺	植物を育てる	나무를 심다	พ่อชอบปลูกต้นไม้	pɔ̂ɔ chɔ̂ɔp bplùuk dtôn-máai.	Dad likes gardening.	爸爸喜欢种花草。	父は植物を育てるのが好きです。	아빠는 나무 심는 걸 좋아해요.
+hobbies	ตกปลา	dtòk bplaa	v	go fishing	钓鱼	釣りをする	낚시하다	ปู่ไปตกปลาที่แม่น้ำ	bpùu bpai dtòk bplaa tîi mɛ̂ɛ-náam.	Grandpa went fishing at the river.	爷爷去河边钓鱼。	祖父は川へ釣りに行きました。	할아버지는 강에 낚시하러 가셨어요.
+hobbies	วิ่ง	wîng	v	run; jog	跑步	走る	달리다	ฉันวิ่งที่สวนทุกเช้า	chǎn wîng tîi sǔan túk cháao.	I run in the park every morning.	我每天早上在公园跑步。	毎朝公園で走ります。	저는 매일 아침 공원에서 달려요.
+hobbies	ปั่นจักรยาน	bpàn jàk-grà-yaan	v	ride a bicycle	骑自行车	自転車に乗る	자전거를 타다	เราปั่นจักรยานรอบเมือง	rao bpàn jàk-grà-yaan rɔ̂ɔp mʉang.	We rode bikes around the town.	我们骑自行车绕城。	私たちは自転車で町を一周しました。	우리는 자전거로 시내를 돌았어요.
+hobbies	เล่นดนตรี	lên don-dtrii	v	play music	演奏音乐	楽器を演奏する	악기를 연주하다	เขาเล่นดนตรีเป็นงานอดิเรก	kǎo lên don-dtrii bpen ngaan à-dì-rèek.	He plays music as a hobby.	他把玩音乐当爱好。	彼は趣味で音楽を演奏します。	그는 취미로 악기를 연주해요.
+hobbies	กีตาร์	gii-dtâa	n	guitar	吉他	ギター	기타	ฉันกำลังหัดเล่นกีตาร์	chǎn gam-lang hàt lên gii-dtâa.	I'm learning to play the guitar.	我正在学弹吉他。	ギターを練習中です。	저는 기타를 배우고 있어요.
+hobbies	เปียโน	bpia-noo	n	piano	钢琴	ピアノ	피아노	น้องสาวเรียนเปียโน	nɔ́ɔng-sǎao rian bpia-noo.	My younger sister takes piano lessons.	妹妹学钢琴。	妹はピアノを習っています。	여동생은 피아노를 배워요.
+hobbies	ฟุตบอล	fút-bɔn	n	football; soccer	足球	サッカー	축구	ผู้ชายไทยชอบดูฟุตบอล	pûu-chaai tai chɔ̂ɔp duu fút-bɔn.	Thai men like watching football.	泰国男人喜欢看足球。	タイの男性はサッカー観戦が好きです。	태국 남자들은 축구 보는 걸 좋아해요.
+hobbies	โยคะ	yoo-ká	n	yoga	瑜伽	ヨガ	요가	แม่เล่นโยคะทุกเช้า	mɛ̂ɛ lên yoo-ká túk cháao.	Mom does yoga every morning.	妈妈每天早上做瑜伽。	母は毎朝ヨガをします。	엄마는 매일 아침 요가를 해요.
+hobbies	ช้อปปิ้ง	chɔ́p-bpîng	v	go shopping	购物	ショッピングする	쇼핑하다	วันเสาร์ไปช้อปปิ้งกัน	wan sǎo bpai chɔ́p-bpîng gan.	Let's go shopping on Saturday.	星期六去购物吧。	土曜日にショッピングに行こう。	토요일에 쇼핑하러 가요.
+hobbies	เดินป่า	dəən bpàa	v	hike; trek	徒步; 登山	ハイキングする	등산하다; 트레킹하다	เราไปเดินป่าที่เชียงใหม่	rao bpai dəən bpàa tîi chiang-mài.	We went trekking in Chiang Mai.	我们去清迈徒步。	私たちはチェンマイでトレッキングしました。	우리는 치앙마이에서 트레킹했어요.
+hobbies	ดำน้ำ	dam-náam	v	dive; snorkel	潜水	ダイビングする	다이빙하다	ที่เกาะเต่าดำน้ำสวยมาก	tîi gɔ̀ dtào dam-náam sǔay mâak.	Diving at Koh Tao is beautiful.	在龟岛潜水很美。	タオ島のダイビングはとてもきれいです。	꼬따오는 다이빙하기에 아주 아름다워요.
+hobbies	สะสม	sà-sǒm	v	collect	收藏	集める	수집하다	เขาสะสมรถของเล่น	kǎo sà-sǒm rót kɔ̌ɔng-lên.	He collects toy cars.	他收藏玩具车。	彼はおもちゃの車を集めています。	그는 장난감 자동차를 수집해요.
+hobbies	ยิม	yim	n	gym	健身房	ジム	헬스장	ฉันไปยิมสัปดาห์ละสามครั้ง	chǎn bpai yim sàp-daa lá sǎam kráng.	I go to the gym three times a week.	我每周去三次健身房。	週に三回ジムに行きます。	저는 일주일에 세 번 헬스장에 가요.
+hobbies	เวลาว่าง	wee-laa wâang	n	free time	空闲时间	暇な時間	여가 시간	เวลาว่างคุณทำอะไร	wee-laa wâang kun tam à-rai?	What do you do in your free time?	你空闲时做什么？	暇なとき何をしますか？	여가 시간에 뭐 해요?
+hobbies	มวยไทย	muay-tai	n	Muay Thai	泰拳	ムエタイ	무에타이	ฝรั่งหลายคนมาเรียนมวยไทย	fà-ràng lǎai kon maa rian muay-tai.	Many Westerners come to learn Muay Thai.	很多外国人来学泰拳。	多くの西洋人がムエタイを習いに来ます。	많은 서양인들이 무에타이를 배우러 와요.
+hobbies	ทำขนม	tam kà-nǒm	v	bake; make desserts	做甜点	お菓子を作る	디저트를 만들다	วันหยุดแม่ชอบทำขนม	wan-yùt mɛ̂ɛ chɔ̂ɔp tam kà-nǒm.	On days off Mom likes to bake.	放假时妈妈喜欢做甜点。	休みの日、母はお菓子作りが好きです。	쉬는 날 엄마는 디저트 만드는 걸 좋아해요.
+hobbies	ถ่ายวิดีโอ	tàai wii-dii-oo	v	film videos	拍视频	動画を撮る	영상을 찍다	เขาชอบถ่ายวิดีโอตอนเที่ยว	kǎo chɔ̂ɔp tàai wii-dii-oo dtɔɔn tîao.	He likes filming videos when he travels.	他旅行时喜欢拍视频。	彼は旅行中に動画を撮るのが好きです。	그는 여행할 때 영상 찍는 걸 좋아해요.
+hobbies	เล่นเซิร์ฟ	lên sə̀əp	v	surf	冲浪	サーフィンする	서핑하다	ที่ภูเก็ตเล่นเซิร์ฟได้	tîi puu-gèt lên sə̀əp dâi.	You can surf in Phuket.	在普吉岛可以冲浪。	プーケットではサーフィンができます。	푸껫에서는 서핑할 수 있어요.
+travel	จอง	jɔɔng	v	book; reserve	预订	予約する	예약하다	ฉันจองโรงแรมไว้แล้ว	chǎn jɔɔng roong-rɛɛm wái lɛ́ɛo.	I've already booked the hotel.	我已经订好酒店了。	もうホテルを予約しました。	호텔은 이미 예약했어요.
+travel	หนังสือเดินทาง	nǎng-sʉ̌ʉ dəən-taang	n	passport	护照	パスポート	여권	อย่าลืมหนังสือเดินทางนะ	yàa lʉʉm nǎng-sʉ̌ʉ dəən-taang ná.	Don't forget your passport.	别忘了护照。	パスポートを忘れないでね。	여권 잊지 마세요.
+travel	วีซ่า	wii-sâa	n	visa	签证	ビザ	비자	ต้องทำวีซ่าไหม	dtɔ̂ng tam wii-sâa mǎi?	Do I need to get a visa?	需要办签证吗？	ビザは必要ですか？	비자를 받아야 해요?
+travel	เที่ยวบิน	tîao-bin	n	flight	航班	フライト; 便	항공편	เที่ยวบินของเราออกตอนเช้า	tîao-bin kɔ̌ɔng rao ɔ̀ɔk dtɔɔn cháao.	Our flight leaves in the morning.	我们的航班早上起飞。	私たちの便は朝に出発します。	우리 항공편은 아침에 출발해요.
+travel	ไกด์	gái	n	tour guide	导游	ガイド	가이드	ไกด์พูดภาษาจีนได้	gái pûut paa-sǎa jiin dâi.	The guide can speak Chinese.	导游会说中文。	ガイドは中国語が話せます。	가이드는 중국어를 할 수 있어요.
+travel	ทัวร์	tua	n	tour	旅游团; 行程	ツアー	투어	เราไปทัวร์ครึ่งวัน	rao bpai tua krʉ̂ng wan.	We went on a half-day tour.	我们参加了半日游。	半日ツアーに行きました。	우리는 반나절 투어를 갔어요.
+travel	เช็คอิน	chék-in	v	check in	办理入住	チェックインする	체크인하다	เช็คอินได้กี่โมง	chék-in dâi gìi moong?	What time can I check in?	几点可以办理入住？	何時にチェックインできますか？	몇 시에 체크인할 수 있어요?
+travel	ห้องว่าง	hɔ̂ng wâang	n	vacant room	空房	空室	빈방	คืนนี้มีห้องว่างไหมครับ	kʉʉn-níi mii hɔ̂ng wâang mǎi kráp?	Do you have a room available tonight?	今晚有空房吗？	今夜空室はありますか？	오늘 밤 빈방 있어요?
+travel	ห้องเดี่ยว	hɔ̂ng dìao	n	single room	单人间	シングルルーム	싱글룸	ขอห้องเดี่ยวหนึ่งคืน	kɔ̌ɔ hɔ̂ng dìao nʉ̀ng kʉʉn.	A single room for one night, please.	要一间单人房住一晚。	シングルルームを一泊お願いします。	싱글룸 하룻밤 주세요.
+travel	เตียงคู่	dtiang kûu	n	twin beds	双床	ツインベッド	트윈 침대	ห้องนี้เป็นเตียงคู่	hɔ̂ng níi bpen dtiang kûu.	This room has twin beds.	这间房是双床的。	この部屋はツインベッドです。	이 방은 트윈 침대예요.
+travel	ของที่ระลึก	kɔ̌ɔng-tîi-rá-lʉ́k	n	souvenir	纪念品	お土産	기념품	ฉันซื้อของที่ระลึกให้แม่	chǎn sʉ́ʉ kɔ̌ɔng-tîi-rá-lʉ́k hâi mɛ̂ɛ.	I bought a souvenir for my mom.	我给妈妈买了纪念品。	母にお土産を買いました。	엄마 드릴 기념품을 샀어요.
+travel	รถทัวร์	rót tua	n	tour bus; coach	长途大巴	長距離バス	관광버스	เรานั่งรถทัวร์ไปเชียงใหม่	rao nâng rót tua bpai chiang-mài.	We took a coach to Chiang Mai.	我们坐大巴去清迈。	長距離バスでチェンマイに行きました。	우리는 버스를 타고 치앙마이에 갔어요.
+travel	สถานีรถไฟ	sà-tǎa-nii rót-fai	place	train station	火车站	駅	기차역	สถานีรถไฟอยู่ตรงไหน	sà-tǎa-nii rót-fai yùu dtrong-nǎi?	Where is the train station?	火车站在哪里？	駅はどこですか？	기차역이 어디에 있어요?
+travel	ล่าช้า	lâa-cháa	adj	delayed	延误	遅れる	지연되다	รถไฟล่าช้าสามสิบนาที	rót-fai lâa-cháa sǎam-sìp naa-tii.	The train is thirty minutes late.	火车晚点三十分钟。	電車が三十分遅れています。	기차가 30분 지연됐어요.
+travel	ต่างประเทศ	dtàang-bprà-têet	n	abroad; foreign country	国外	外国; 海外	외국; 해외	ปีหน้าฉันจะไปต่างประเทศ	bpii nâa chǎn jà bpai dtàang-bprà-têet.	Next year I'll go abroad.	明年我要出国。	来年海外に行きます。	내년에 해외에 갈 거예요.
+travel	ชาวต่างชาติ	chaao-dtàang-châat	n	foreigner	外国人	外国人	외국인	ชาวต่างชาติชอบอาหารไทย	chaao-dtàang-châat chɔ̂ɔp aa-hǎan tai.	Foreigners like Thai food.	外国人喜欢泰国菜。	外国人はタイ料理が好きです。	외국인들은 태국 음식을 좋아해요.
+travel	นวด	nûat	v	massage	按摩	マッサージする	마사지하다	หลังเดินทั้งวันไปนวดกัน	lǎng dəən táng wan bpai nûat gan.	After walking all day, let's get a massage.	走了一天，去按摩吧。	一日歩いたらマッサージに行こう。	하루 종일 걸었으니 마사지 받으러 가요.
+travel	เก็บกระเป๋า	gèp grà-bpǎo	v	pack bags	收拾行李	荷造りする	짐을 싸다	คืนนี้ต้องเก็บกระเป๋า	kʉʉn-níi dtɔ̂ng gèp grà-bpǎo.	Tonight I have to pack my bags.	今晚得收拾行李。	今夜荷造りしないといけません。	오늘 밤에 짐을 싸야 해요.
+travel	วันหยุดยาว	wan-yùt yaao	n	long holiday	长假	連休	연휴	วันหยุดยาวนี้ไปไหนดี	wan-yùt yaao níi bpai nǎi dii?	Where should we go this long weekend?	这个长假去哪里好？	この連休はどこに行こうか？	이번 연휴에 어디 갈까요?
+travel	รีสอร์ท	rii-sɔ̀ɔt	n	resort	度假村	リゾート	리조트	เราพักที่รีสอร์ทริมทะเล	rao pák tîi rii-sɔ̀ɔt rim tá-lee.	We stayed at a beachside resort.	我们住在海边度假村。	海辺のリゾートに泊まりました。	우리는 바닷가 리조트에 묵었어요.
+travel	พัก	pák	v	stay; rest	住; 休息	泊まる	묵다; 쉬다	คุณพักที่โรงแรมไหน	kun pák tîi roong-rɛɛm nǎi?	Which hotel are you staying at?	你住哪家酒店？	どのホテルに泊まっていますか？	어느 호텔에 묵어요?
+travel	ไปเที่ยว	bpai tîao	v	go on a trip	去旅游	旅行に行く	여행 가다	ปีนี้อยากไปเที่ยวภูเก็ต	bpii níi yàak bpai tîao puu-gèt.	This year I want to go on a trip to Phuket.	今年想去普吉岛旅游。	今年はプーケットに旅行に行きたいです。	올해는 푸껫으로 여행 가고 싶어요.
+travel	กระเป๋าเดินทาง	grà-bpǎo dəən-taang	n	suitcase	行李箱	スーツケース	여행 가방	กระเป๋าเดินทางของฉันหนักมาก	grà-bpǎo dəən-taang kɔ̌ɔng chǎn nàk mâak.	My suitcase is very heavy.	我的行李箱很重。	私のスーツケースはとても重いです。	제 여행 가방은 아주 무거워요.
+travel	ท่องเที่ยว	tɔ̂ng-tîao	v	tour; sightsee	旅游; 观光	観光する	관광하다	เชียงใหม่เป็นเมืองท่องเที่ยว	chiang-mài bpen mʉang tɔ̂ng-tîao.	Chiang Mai is a tourist city.	清迈是旅游城市。	チェンマイは観光都市です。	치앙마이는 관광 도시예요.
+travel	ตั๋วเครื่องบิน	dtǔa krʉ̂ang-bin	n	plane ticket	机票	航空券	비행기표	ตั๋วเครื่องบินช่วงปีใหม่แพงมาก	dtǔa krʉ̂ang-bin chûang bpii-mài pɛɛng mâak.	Plane tickets around New Year are very expensive.	新年期间机票很贵。	年末年始の航空券はとても高いです。	새해 기간 비행기표는 아주 비싸요.
+travel	ขึ้นเครื่อง	kʉ̂n krʉ̂ang	v	board a plane	登机	搭乗する	탑승하다	เราต้องขึ้นเครื่องตอนแปดโมง	rao dtɔ̂ng kʉ̂n krʉ̂ang dtɔɔn bpɛ̀ɛt moong.	We have to board at eight o'clock.	我们八点要登机。	八時に搭乗しなければなりません。	우리는 8시에 탑승해야 해요.
+travel	ผู้โดยสาร	pûu-dooi-sǎan	n	passenger	乘客	乗客	승객	ผู้โดยสารเยอะมากวันนี้	pûu-dooi-sǎan yə́ mâak wan-níi.	There are lots of passengers today.	今天乘客很多。	今日は乗客がとても多いです。	오늘 승객이 정말 많아요.
+travel	สถานทูต	sà-tǎan-tûut	place	embassy	大使馆	大使館	대사관	ฉันต้องไปสถานทูตพรุ่งนี้	chǎn dtɔ̂ng bpai sà-tǎan-tûut prûng-níi.	I have to go to the embassy tomorrow.	我明天得去大使馆。	明日大使館に行かなければなりません。	내일 대사관에 가야 해요.
+travel	วิว	wiu	n	view	景色	景色; 眺め	경치; 뷰	ห้องนี้วิวสวยมาก	hɔ̂ng níi wiu sǔay mâak.	This room has a beautiful view.	这个房间景色很美。	この部屋は眺めがとてもいいです。	이 방은 경치가 정말 좋아요.
+travel	จุดชมวิว	jùt chom wiu	n	viewpoint	观景台	展望台	전망대	จุดชมวิวอยู่บนเขา	jùt chom wiu yùu bon kǎo.	The viewpoint is up on the hill.	观景台在山上。	展望台は山の上にあります。	전망대는 산 위에 있어요.
+travel	เรือข้ามฟาก	rʉa kâam-fâak	n	ferry	渡轮	フェリー	페리; 나룻배	เรานั่งเรือข้ามฟากไปเกาะสมุย	rao nâng rʉa kâam-fâak bpai gɔ̀ sà-mǔi.	We took a ferry to Koh Samui.	我们坐渡轮去苏梅岛。	フェリーでサムイ島に行きました。	우리는 페리를 타고 꼬사무이에 갔어요.
+travel	ที่พัก	tîi-pák	n	accommodation	住处	宿泊先	숙소	ที่พักแถวนี้ราคาไม่แพง	tîi-pák tɛ̌ɛo níi raa-kaa mâi pɛɛng.	Places to stay around here aren't expensive.	这附近的住处不贵。	この辺りの宿は高くありません。	이 근처 숙소는 비싸지 않아요.
+travel	ต่อวีซ่า	dtɔ̀ɔ wii-sâa	v	extend a visa	续签证	ビザを延長する	비자를 연장하다	ฉันต้องไปต่อวีซ่า	chǎn dtɔ̂ng bpai dtɔ̀ɔ wii-sâa.	I have to go extend my visa.	我得去续签证。	ビザを延長しに行かなければなりません。	비자를 연장하러 가야 해요.
+travel	สถานที่ท่องเที่ยว	sà-tǎan-tîi tɔ̂ng-tîao	n	tourist attraction	旅游景点	観光地	관광지	ที่นี่เป็นสถานที่ท่องเที่ยวที่ดัง	tîi-nîi bpen sà-tǎan-tîi tɔ̂ng-tîao tîi dang.	This is a famous tourist attraction.	这里是有名的旅游景点。	ここは有名な観光地です。	여기는 유명한 관광지예요.
+travel	ค่าเข้า	kâa kâo	n	entrance fee	门票费	入場料	입장료	ค่าเข้าคนละร้อยบาท	kâa kâo kon lá rɔ́ɔi bàat.	The entrance fee is 100 baht per person.	门票每人一百泰铢。	入場料は一人百バーツです。	입장료는 1인당 100바트예요.
+travel	ฝากกระเป๋า	fàak grà-bpǎo	v	leave luggage	寄存行李	荷物を預ける	짐을 맡기다	ฝากกระเป๋าที่นี่ได้ไหม	fàak grà-bpǎo tîi-nîi dâi mǎi?	Can I leave my luggage here?	可以在这里寄存行李吗？	ここに荷物を預けられますか？	여기에 짐을 맡겨도 돼요?
+nature	ต้นไม้	dtôn-máai	n	tree	树	木	나무	หน้าบ้านมีต้นไม้ใหญ่	nâa bâan mii dtôn-máai yài.	There's a big tree in front of the house.	房子前面有一棵大树。	家の前に大きな木があります。	집 앞에 큰 나무가 있어요.
+nature	ดอกไม้	dɔ̀ɔk-máai	n	flower	花	花	꽃	ดอกไม้ในสวนสวยมาก	dɔ̀ɔk-máai nai sǔan sǔay mâak.	The flowers in the garden are beautiful.	花园里的花很美。	庭の花はとてもきれいです。	정원의 꽃이 정말 예뻐요.
+nature	แมว	mɛɛo	n	cat	猫	猫	고양이	แมวของฉันชอบนอน	mɛɛo kɔ̌ɔng chǎn chɔ̂ɔp nɔɔn.	My cat loves sleeping.	我的猫喜欢睡觉。	うちの猫は寝るのが好きです。	제 고양이는 자는 걸 좋아해요.
+nature	หมา	mǎa	n	dog	狗	犬	개	หมาตัวนี้ไม่กัด	mǎa dtua níi mâi gàt.	This dog doesn't bite.	这只狗不咬人。	この犬は噛みません。	이 개는 안 물어요.
+nature	สุนัข	sù-nák	n	dog (formal)	犬; 狗	犬	개; 견	ห้ามนำสุนัขเข้ามา	hâam nam sù-nák kâo maa.	No dogs allowed.	禁止带狗入内。	犬の連れ込み禁止。	개 출입 금지.
+nature	ช้าง	cháang	n	elephant	大象	象	코끼리	ช้างเป็นสัตว์ประจำชาติไทย	cháang bpen sàt bprà-jam châat tai.	The elephant is Thailand's national animal.	大象是泰国的国兽。	象はタイの国の動物です。	코끼리는 태국의 국가 동물이에요.
+nature	สัตว์	sàt	n	animal	动物	動物	동물	เด็กชอบไปดูสัตว์ที่สวนสัตว์	dèk chɔ̂ɔp bpai duu sàt tîi sǔan-sàt.	Kids love seeing animals at the zoo.	孩子喜欢去动物园看动物。	子どもは動物園で動物を見るのが好きです。	아이들은 동물원에서 동물 보는 걸 좋아해요.
+nature	น้ำตก	náam-dtòk	n	waterfall	瀑布	滝	폭포	น้ำตกนี้สูงมาก	náam-dtòk níi sǔung mâak.	This waterfall is very high.	这个瀑布很高。	この滝はとても高いです。	이 폭포는 아주 높아요.
+nature	ป่า	bpàa	n	forest; jungle	森林	森; ジャングル	숲; 정글	ในป่ามีสัตว์เยอะ	nai bpàa mii sàt yə́.	There are many animals in the forest.	森林里有很多动物。	森にはたくさんの動物がいます。	숲에는 동물이 많아요.
+nature	ทะเลสาบ	tá-lee-sàap	n	lake	湖	湖	호수	เราพายเรือในทะเลสาบ	rao paai rʉa nai tá-lee-sàap.	We paddled a boat on the lake.	我们在湖上划船。	湖でボートを漕ぎました。	우리는 호수에서 노를 저었어요.
+nature	ถ้ำ	tâm	n	cave	山洞	洞窟	동굴	ถ้ำนี้มืดมาก	tâm níi mʉ̂ʉt mâak.	This cave is very dark.	这个山洞很黑。	この洞窟はとても暗いです。	이 동굴은 아주 어두워요.
+nature	ทราย	saai	n	sand	沙子	砂	모래	ทรายที่ชายหาดขาวมาก	saai tîi chaai-hàat kǎao mâak.	The sand on the beach is very white.	海滩上的沙子很白。	ビーチの砂はとても白いです。	해변의 모래가 아주 하얘요.
+nature	ท้องฟ้า	tɔ́ɔng-fáa	n	sky	天空	空	하늘	ท้องฟ้าวันนี้สดใส	tɔ́ɔng-fáa wan-níi sòt-sǎi.	The sky is clear today.	今天天空很晴朗。	今日の空は澄んでいます。	오늘 하늘이 맑아요.
+nature	ดาว	daao	n	star	星星	星	별	คืนนี้เห็นดาวเยอะ	kʉʉn-níi hěn daao yə́.	You can see lots of stars tonight.	今晚能看到很多星星。	今夜は星がたくさん見えます。	오늘 밤엔 별이 많이 보여요.
+nature	พระจันทร์	prá-jan	n	moon	月亮	月	달	พระจันทร์คืนนี้สวยมาก	prá-jan kʉʉn-níi sǔay mâak.	The moon is beautiful tonight.	今晚的月亮很美。	今夜の月はとてもきれいです。	오늘 밤 달이 정말 예뻐요.
+nature	พระอาทิตย์	prá-aa-tít	n	sun	太阳	太陽	해; 태양	พระอาทิตย์ตกตอนหกโมงเย็น	prá-aa-tít dtòk dtɔɔn hòk moong yen.	The sun sets at six p.m.	太阳傍晚六点落山。	太陽は夕方六時に沈みます。	해는 저녁 6시에 져요.
+nature	นก	nók	n	bird	鸟	鳥	새	นกร้องเพลงตอนเช้า	nók rɔ́ɔng-pleeng dtɔɔn cháao.	Birds sing in the morning.	鸟儿早上唱歌。	鳥が朝に歌います。	새들이 아침에 노래해요.
+nature	ลิง	ling	n	monkey	猴子	猿	원숭이	ลิงที่นี่ชอบขโมยของ	ling tîi-nîi chɔ̂ɔp kà-mooi kɔ̌ɔng.	The monkeys here like to steal things.	这里的猴子爱偷东西。	ここの猿は物を盗むのが好きです。	여기 원숭이들은 물건을 잘 훔쳐요.
+nature	งู	nguu	n	snake	蛇	蛇	뱀	ระวังงูในป่านะ	rá-wang nguu nai bpàa ná.	Watch out for snakes in the forest.	小心森林里的蛇。	森の蛇に気をつけてね。	숲에서 뱀 조심하세요.
+nature	ยุง	yung	n	mosquito	蚊子	蚊	모기	ที่นี่ยุงเยอะมาก	tîi-nîi yung yə́ mâak.	There are lots of mosquitoes here.	这里蚊子很多。	ここは蚊がとても多いです。	여기는 모기가 정말 많아요.
+nature	ผีเสื้อ	pǐi-sʉ̂a	n	butterfly	蝴蝶	蝶	나비	มีผีเสื้อในสวนเยอะ	mii pǐi-sʉ̂a nai sǔan yə́.	There are many butterflies in the garden.	花园里有很多蝴蝶。	庭に蝶がたくさんいます。	정원에 나비가 많아요.
+nature	หญ้า	yâa	n	grass	草	草	풀	อย่าเดินบนหญ้า	yàa dəən bon yâa.	Don't walk on the grass.	请勿践踏草地。	芝生に入らないでください。	잔디밭에 들어가지 마세요.
+nature	ใบไม้	bai-máai	n	leaf	树叶	葉っぱ	나뭇잎	ใบไม้เปลี่ยนสี	bai-máai bplìan sǐi.	The leaves are changing colour.	树叶变色了。	葉っぱの色が変わります。	나뭇잎 색이 변해요.
+nature	ก้อนหิน	gɔ̂ɔn-hǐn	n	rock; stone	石头	石	돌	ระวังก้อนหินบนถนน	rá-wang gɔ̂ɔn-hǐn bon tà-nǒn.	Watch out for rocks on the road.	小心路上的石头。	道の石に気をつけて。	길 위의 돌 조심하세요.
+nature	เต่า	dtào	n	turtle	乌龟	亀	거북	เต่าทะเลมาวางไข่ที่ชายหาด	dtào tá-lee maa waang kài tîi chaai-hàat.	Sea turtles come to lay eggs on the beach.	海龟来海滩产卵。	ウミガメが浜辺に卵を産みに来ます。	바다거북이 해변에 알을 낳으러 와요.
+nature	ปลาวาฬ	bplaa-waan	n	whale	鲸鱼	クジラ	고래	เราเห็นปลาวาฬกลางทะเล	rao hěn bplaa-waan glaang tá-lee.	We saw a whale out at sea.	我们在海上看到了鲸鱼。	海の真ん中でクジラを見ました。	우리는 바다 한가운데서 고래를 봤어요.
+nature	สิ่งแวดล้อม	sìng-wɛ̂ɛt-lɔ́ɔm	n	environment	环境	環境	환경	เราต้องช่วยกันรักษาสิ่งแวดล้อม	rao dtɔ̂ng chûay gan rák-sǎa sìng-wɛ̂ɛt-lɔ́ɔm.	We must protect the environment together.	我们要一起保护环境。	みんなで環境を守らなければなりません。	우리는 함께 환경을 지켜야 해요.
+nature	ธรรมชาติ	tam-má-châat	n	nature	大自然	自然	자연	ฉันชอบธรรมชาติมากกว่าเมือง	chǎn chɔ̂ɔp tam-má-châat mâak gwàa mʉang.	I prefer nature to the city.	比起城市我更喜欢大自然。	都会より自然が好きです。	저는 도시보다 자연이 더 좋아요.
+nature	วัว	wua	n	cow	牛	牛	소	วัวกินหญ้าในทุ่ง	wua gin yâa nai tûng.	The cows eat grass in the field.	牛在田野里吃草。	牛が野原で草を食べています。	소가 들판에서 풀을 먹어요.
+nature	ทุ่งนา	tûng-naa	n	rice field	稻田	田んぼ	논	บ้านยายอยู่ใกล้ทุ่งนา	bâan yaai yùu glâi tûng-naa.	Grandma's house is near the rice fields.	外婆家在稻田附近。	祖母の家は田んぼの近くです。	할머니 댁은 논 근처에 있어요.
+nature	หมี	mǐi	n	bear	熊	熊	곰	ในสวนสัตว์มีหมีสองตัว	nai sǔan-sàt mii mǐi sɔ̌ɔng dtua.	There are two bears in the zoo.	动物园里有两只熊。	動物園に熊が二頭います。	동물원에 곰이 두 마리 있어요.
+nature	สวนสัตว์	sǔan-sàt	place	zoo	动物园	動物園	동물원	วันเสาร์พาลูกไปสวนสัตว์	wan sǎo paa lûuk bpai sǔan-sàt.	On Saturday I'm taking my kids to the zoo.	星期六带孩子去动物园。	土曜日に子どもを動物園に連れて行きます。	토요일에 아이를 데리고 동물원에 가요.
+nature	แมลง	má-lɛɛng	n	insect	昆虫	虫	곤충	แมลงตัวนี้ไม่กัด	má-lɛɛng dtua níi mâi gàt.	This insect doesn't bite.	这只虫子不咬人。	この虫は刺しません。	이 벌레는 안 물어요.
+nature	ยอดเขา	yɔ̂ɔt-kǎo	n	mountaintop; peak	山顶	山頂	산꼭대기	เราเดินขึ้นยอดเขาตอนเช้า	rao dəən kʉ̂n yɔ̂ɔt-kǎo dtɔɔn cháao.	We hiked up to the peak in the morning.	我们早上走上了山顶。	朝、山頂まで登りました。	우리는 아침에 산꼭대기까지 걸어 올라갔어요.
+nature	คลอง	klɔɔng	n	canal	运河	運河	운하	บ้านนี้อยู่ริมคลอง	bâan níi yùu rim klɔɔng.	This house is by the canal.	这房子在运河边。	この家は運河沿いにあります。	이 집은 운하 옆에 있어요.
+nature	ปะการัง	bpà-gaa-rang	n	coral	珊瑚	サンゴ	산호	ปะการังที่นี่สวยมาก	bpà-gaa-rang tîi-nîi sǔay mâak.	The coral here is beautiful.	这里的珊瑚很美。	ここのサンゴはとてもきれいです。	여기 산호는 정말 예뻐요.
+nature	คลื่น	klʉ̂ʉn	n	wave	海浪	波	파도	วันนี้คลื่นแรงมาก	wan-níi klʉ̂ʉn rɛɛng mâak.	The waves are very strong today.	今天浪很大。	今日は波がとても高いです。	오늘 파도가 아주 세요.

@@ -1,0 +1,37 @@
+/* ===== ตึกสูงแข่งกัน ===== */
+:root{--tw0:#86e3ff;--tw1:#6fdc8c;--tw2:#ffd36b;--tw3:#b9c3d6}
+.tw-piles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tw-pile{all:unset;box-sizing:border-box;position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 8px 12px;border-radius:18px;background:var(--surface-2);border:2px solid var(--line);cursor:default;text-align:center;-webkit-tap-highlight-color:transparent;transition:transform .12s,border-color .15s}
+button.tw-pile{cursor:pointer}button.tw-pile:active:not(:disabled){transform:scale(.97)}
+button.tw-pile[aria-checked="true"]{border-color:var(--accent-gold);background:rgba(255,210,63,.14);box-shadow:0 10px 24px -14px var(--accent-gold)}
+button.tw-pile:disabled{cursor:default}button.tw-pile:disabled:not([aria-checked="true"]){opacity:.6}
+button.tw-pile:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.tw-pile .k{position:absolute;top:8px;left:10px;font:700 14px var(--display);color:var(--text-muted)}
+.tw-pile .fl{font-size:14px;letter-spacing:-2px;color:#c9a2ff;line-height:1}
+.tw-pile>b{font:700 34px var(--display);line-height:1}.tw-pile>small{font:600 12px var(--display);color:var(--text-muted)}
+.tw-pile.e0{border-top:4px solid var(--tw0)}.tw-pile.e1{border-top:4px solid var(--tw1)}.tw-pile.e2{border-top:4px solid var(--tw2)}.tw-pile.e3{border-top:4px solid var(--tw3)}
+.tw-pile .who{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.tw-pile .who i{font-style:normal;font:600 12px var(--display);padding:2px 8px;border-radius:99px;background:rgba(255,255,255,.08)}.tw-pile .who i.me{color:var(--accent-gold);outline:1px solid var(--accent-gold)}.tw-pile .who i.none{opacity:.5}
+.tw-pile .each{font:700 13px var(--display);color:var(--dd-ok)}
+.tw-pile.mine{border-color:var(--accent-gold)}
+.tw-el{display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:99px;background:rgba(255,255,255,.06)}
+.tw-el i{font-style:normal;font-family:var(--emoji);font-size:20px;line-height:1}.tw-el b{font:700 14px var(--display)}
+.tw-me{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px}
+.tw-els{display:flex;gap:6px}
+.tw-quake{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px;border-radius:16px;background:rgba(255,94,138,.12);border:2px solid rgba(255,94,138,.5);text-align:center}
+.tw-quake b{font:700 20px var(--display);color:var(--dd-no)}.tw-quake small{color:var(--text-muted)}
+.tw-quake.on{animation:twshake .5s 2}
+.tw-next{text-align:center;margin:0}
+.tw-sky{display:flex;align-items:flex-end;gap:6px;height:210px;padding:30px 8px 0;overflow-y:hidden;box-sizing:border-box;border-radius:18px;background:linear-gradient(180deg,#1b2350,#0b1020);overflow-x:auto}
+.tw-bld{flex:1 0 42px;max-width:80px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px}
+.tw-bld .h{position:relative;width:100%;height:var(--h);min-height:6px;border-radius:8px 8px 0 0;background:repeating-linear-gradient(0deg,#6d6890 0 10px,#7f7aa6 10px 12px);transition:height .8s cubic-bezier(.2,.8,.2,1)}
+.tw-bld .h b{position:absolute;top:-20px;left:50%;transform:translateX(-50%);font:700 13px var(--display)}
+.tw-bld.me .h{background:repeating-linear-gradient(0deg,#e0b23a 0 10px,#ffd36b 10px 12px)}
+.tw-bld.shake .h{animation:twshake .5s 2}
+.tw-bld small{font:600 11px var(--display);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tw-bld .els{font-family:var(--emoji);font-size:11px;min-height:14px}
+.tw-ra .tw-pile{min-width:96px}
+body.scr .tw-pile>b{font-size:clamp(34px,6dvh,80px)}body.scr .tw-pile .fl{font-size:clamp(14px,2.2dvh,28px)}body.scr .tw-el i{font-size:clamp(20px,3.6dvh,44px)}
+body.scr .tw-sky{height:min(400px,40dvh);padding-top:40px}body.scr .tw-bld small{font-size:clamp(12px,1.8dvh,22px)}body.scr .tw-bld .h b{font-size:clamp(13px,2dvh,24px);top:-26px}
+@media (prefers-reduced-motion:reduce){.tw-quake.on,.tw-bld.shake .h{animation:none!important}.tw-bld .h{transition:none}}
+@keyframes twshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}

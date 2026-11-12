@@ -1,0 +1,167 @@
+{
+ "bad_facts": [
+  {
+   "g": "NKF-100",
+   "why": "Gamabunta does not 'summon a sword'; he carries a short sword (dosu) at his side. EN text is false (TH 'ผู้ใช้ดาบ' is fine), and 'recognizes Jiraiya and Naruto' is vague. Rewrite e.g. 'The chief toad, who carries a short sword and smokes a pipe, was summoned by Jiraiya and later Naruto.'"
+  },
+  {
+   "g": "NKF-130",
+   "why": "Crystal Release is anime-original (fact text itself says so) but Canon_Status is 'Canon / Main Story' (propagates to question canon/spoiler filters); also near-duplicate of NKF-204 Guren's Crystal Release and overlaps NKF-192 Guren. Relabel Anime Original or merge with NKF-204."
+  },
+  {
+   "g": "NKF-198",
+   "why": "Menma (Part I filler, Menma Memory Search arc) plays an OCARINA, not a flute; the flute belongs to his antagonist Shiin, so 'played a flute' points at the wrong character. Rewrite as 'used an ocarina' (TH 'เป่าโอคาริน่า')."
+  }
+ ],
+ "rename": [
+  {
+   "g": "NKF-221",
+   "en": "The Last: Naruto the Movie",
+   "th": "เดอะ ลาสต์: นารูโตะ เดอะ มูฟวี่"
+  },
+  {
+   "g": "NKF-080",
+   "en": "Land of Iron",
+   "th": null
+  },
+  {
+   "g": "NKF-159",
+   "en": "Chakra Receivers (Pain's black rods)",
+   "th": "แท่งรับจักระสีดำของเพน"
+  },
+  {
+   "g": "NKF-030",
+   "en": "Raidō Namiashi",
+   "th": null
+  },
+  {
+   "g": "NKF-036",
+   "en": "Blaze Release: Kagutsuchi",
+   "th": "คาถาเพลิงทมิฬ: คางุตสึจิ"
+  },
+  {
+   "g": "NKF-168",
+   "en": "Itachi's Izanami on Kabuto",
+   "th": "อิซานามิของอิทาจิที่ใช้กับคาบูโตะ"
+  },
+  {
+   "g": "NKF-196",
+   "en": "Raiga Kurosuki",
+   "th": "คุโรซึกิ ไรกะ"
+  },
+  {
+   "g": "NKF-148",
+   "en": "Bashōsen",
+   "th": "พัดใบกล้วย (บาโชเซ็น)"
+  },
+  {
+   "g": "NKF-152",
+   "en": "Kohaku no Jōhei",
+   "th": "ไหอำพันบริสุทธิ์ (โคฮาคุ โนะ โจเฮ)"
+  },
+  {
+   "g": "NKF-006",
+   "en": "Third Raikage (A)",
+   "th": "ไรคาเงะรุ่นที่สาม (เอ)"
+  }
+ ],
+ "drop": [
+  {
+   "id": "NRT-2031",
+   "why": "distractor also true: Kinkaku description (one of two brothers, treasured tools, Nine-Tails chakra) also fits Ginkaku"
+  },
+  {
+   "id": "NRT-2221",
+   "why": "distractor also true: Flying Thunder God also makes the user appear to vanish and reappear (Body Flicker description fits)"
+  },
+  {
+   "id": "NRT-2223",
+   "why": "marked 'wrong' pair is defensible: Flying Thunder God also makes the user appear to vanish and reappear (Body Flicker description fits)"
+  },
+  {
+   "id": "NRT-2545",
+   "why": "distractor also true: Yuki-clan statement ('known for Ice Release') is also a true statement about Ice Release"
+  },
+  {
+   "id": "NRT-2582",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2583",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2584",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2585",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2586",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2587",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2588",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2589",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2590",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2591",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2592",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2593",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2594",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2595",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2596",
+   "why": "canon mislabel: movie-only (The Will of Fire) Hiruko kekkei genkai tagged Canon / Main Story; restore if fact relabeled Movie"
+  },
+  {
+   "id": "NRT-2680",
+   "why": "distractor also true: each treasured tool was used by the Gold and Silver Brothers"
+  },
+  {
+   "id": "NRT-2733",
+   "why": "two defensible answers: Kōkinjō also fits (each treasured tool was used by the Gold and Silver Brothers)"
+  },
+  {
+   "id": "NRT-2734",
+   "why": "distractor also true: an individual treasured tool description is also true of the Treasured Tools as a group"
+  },
+  {
+   "id": "NRT-2735",
+   "why": "two defensible answers: Kōkinjō also fits (each treasured tool was used by the Gold and Silver Brothers)"
+  },
+  {
+   "id": "NRT-2984",
+   "why": "distractor also true: 'The moon-based antagonist was central to The Last' is also a true statement about the film"
+  }
+ ],
+ "notes": "Structure check: all 1000 questions parse cleanly against master3 (correct index, EN/TH choice alignment, ODD_ONE_OUT has exactly one mismatched pair, hint first letters, spoiler/canon copied from fact). No cross-category distractors exist. All 224 facts reviewed; web-checked Benihisago/Kohaku no Jōhei/Ginkaku sealing, Flying Thunder God Formation users (Raidō/Genma/Iwashi, war), Allied division specialties, Hotaru's 'Fury' (Dohatsuten), Menma's instrument. Drops = questions where a distractor is also defensibly true: Kinkaku/Ginkaku, Treasured Tools vs individual tools, Body Flicker vs Flying Thunder God, Yuki Clan vs Ice Release, Toneri vs The Last; plus Hiruko's Steel/Swift/Dark Release questions (NKF-131..133) because canon='Canon / Main Story' though movie-only - restore if relabeled Movie. Latent confusable pairs that do not co-occur now (watch if distractors are regenerated): NKF-054 Eight Trigrams Sealing vs NKF-055 Dead Demon Consuming Seal (both used to seal Kurama in Naruto), NKF-051 FTG vs NKF-052 FTG Formation, NKF-123 Lava vs NKF-124 Boil (both corrosive), NKF-178 HQ vs NKF-179 Sensory Division, NKF-116 Sharingan desc vs Mangekyo/EMS, NKF-204 Guren's Crystal Release vs NKF-192 Guren. Canon labels: NKF-120 Tenseigan (The Last) tagged 'Canon / Main Story' - should be 'Canon Film' like NKF-220/221. Wording fixes recommended but kept: NKF-023 Inoichi 'led sensory' (Ao led the Sensor Division; Inoichi ran HQ telepathic communications) - suggest 'ran telepathic communications at Allied HQ'; NKF-170 Guy opened the Gate of Death 'at the cost of life' but survived - suggest 'at the risk of his life'; NKF-190 Sora was a Fire Temple trainee, 'monk' is loose but acceptable. Thai: NKF-196 title 'ไรงาน' is a typo (fact text already uses 'ไรกะ'); NKF-148 'พัดกล้วยใบ' word order wrong; NKF-152 'หม้อชาด' (vermilion pot) mistranslates Amber Purified Jar. Thai name order (family-first vs given-first) is inconsistent across characters but not wrong."
+}

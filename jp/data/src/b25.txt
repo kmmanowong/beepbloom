@@ -1,0 +1,48 @@
+7500|N1|n|顔つき【かおつき】|(outward) looks; features; face; countenance; expression
+7501|N1|n|願書【がんしょ】|(written) application; written request; petition; written prayer for a shrine or Buddhist temple
+7502|N1|n|類【るい】|kind; sort; type; class; genus; similar example; parallel; the like
+7503|N1|n|類似【るいじ】|resemblance; similarity; likeness; analogy
+7504|N1|n|類推【るいすい】|analogy; analogical reasoning; analogical inference; analogy
+7505|N1|v|顧みる【かえりみる】|to look back on (the past); to reflect on; to reminisce about; to look behind (at); to turn round (and look)…
+7506|N1|n|風俗【ふうぞく】|manners; customs; public morals; sex service; sex industry; sex-oriented entertainment
+7507|N1|n|風土【ふうど】|natural features; topography; climate; spiritual features
+7508|N1|n|風習【ふうしゅう】|custom
+7509|N1|n|風車【ふうしゃ】|windmill; wind turbine; pinwheel (toy); windmill (toy); Clematis patens (species of climbing plant)
+7510|N1|v|食い違う【くいちがう】|to not match well (e.g. at the seams); to not mesh properly (of gears); to differ (e.g. of opinions)…
+7511|N1|v|飲み込む【のみこむ】|to swallow; to gulp down; to understand; to grasp; to take in; to catch on; to learn; to engulf…
+7512|N1|n|飼育【しいく】|breeding; raising; rearing; keeping
+7513|N1|n|飽和【ほうわ】|saturation; satiation
+7514|N1|v|養う【やしなう】|to support (a family); to provide for; to feed; to cultivate; to develop…
+7515|N1|n|養成【ようせい】|training; education; development; cultivation
+7516|N1|n|養護【ようご】|nursing; (protective) care
+7517|N1|n|雲呑【ワンタン】|wonton (Chinese dumpling); won ton; wantan; wanton; wuntun
+7518|N1|n|首脳【しゅのう】|head; leader; top; important part
+7519|N1|n|首輪【くびわ】|(animal) collar; necklace; choker
+7520|N1|n|首飾り【くびかざり】|necklace; choker
+7521|N1|n|香辛料【こうしんりょう】|spice; spices; condiment
+7522|N1|adj|馬鹿馬鹿しい【ばかばかしい】|absurd; ridiculous; silly; ludicrous; nonsensical
+7523|N1|adj|馴れ馴れしい【なれなれしい】|overly familiar; overfamiliar; too friendly; too free; cheeky
+7524|N1|n|駄作【ださく】|poor piece of work; rubbish; trash
+7525|N1|n|駆けっこ【かけっこ】|(foot) race; sprint
+7526|N1|v|駆ける【かける】|to run; to dash; to race; to gallop (on horseback); to canter; to advance (against one's enemy)…
+7527|N1|n|駆け足【かけあし】|running fast; double time; cantering; doing things in a hurry
+7528|N1|n|騒動【そうどう】|riot; rebellion; turmoil; strife; (media) uproar; brouhaha; (public) outcry; scandal; controversy; feud…
+7529|N1|n|驚き【おどろき】|surprise; astonishment; wonder; amazement
+7530|N1|n|驚異【きょうい】|wonder; miracle; amazement; prodigy
+7531|N1|n|骨董品【こっとうひん】|curio; antique
+7532|N1|n|高【たか】|quantity; amount; volume; number; amount of money
+7533|N1|v|高まる【たかまる】|to rise; to swell; to be promoted
+7534|N1|n|高原【こうげん】|tableland; plateau
+7535|N1|adj|高尚【こうしょう】|high; noble; refined; advanced
+7536|N1|adj|鬱陶しい【うっとうしい】|gloomy (e.g. mood); depressing; irritating; troublesome; heavy (weather); cloudy
+7537|N1|n|魂【たましい】|soul; spirit; mind; willpower; vitality; something as important as one's own life; something invaluable…
+7538|N1|adj|鮮やか【あざやか】|vivid; bright; brilliant; clear; fresh; skillful; skilful; adroit; brilliant (performance, goal, etc.)…
+7539|N1|n|鳥居【とりい】|torii (Shinto shrine archway)
+7540|N1|n|麻【あさ】|cannabis (Cannabis sativa); hemp (plant); hemp (fiber); linen; flax; jute
+7541|N1|n|麻痺【まひ】|paralysis; palsy; stupor; numbness; loss of sensation; standstill; state of paralysis…
+7542|N1|n|麻酔【ますい】|anaesthesia; anesthesia
+7543|N1|n|黄金【おうごん】|gold (Au); golden; prosperous; excellent; superb; money (esp. ōban coin); cash
+7544|N1|n|黒字【くろじ】|(being in) the black; surplus; black letter
+7545|N1|n|ばい菌【ばいきん】|germ; germs; bacteria; bug; something dirty or harmful; vermin
+7546|N1|n|鼾【いびき】|snoring; snore
+7547|N1|v|齎す【もたらす】|to bring (news, knowledge, etc.); to introduce; to bring about; to cause; to produce (e.g. results)

@@ -1,0 +1,1181 @@
+{
+ "pages": {
+  "hub": {
+   "th": {
+    "title": "Beepbloom · เกมฝึกภาษา ควิซ เกมปาร์ตี้ เล่นฟรีบนเว็บ",
+    "desc": "รวมกว่า 30 เกมสั้นเล่นฟรีบนเว็บ ฝึกภาษาอังกฤษ ญี่ปุ่น จีน กวางตุ้ง อาหรับ ไทย ฝึกพิมพ์ดีด ควิซคนไทยแท้ ทายเพลงจากอีโมจิ และเกมปาร์ตี้กับเพื่อน เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์ของ Beepbloom: มาสคอตดาวสีมุกขยิบตา กับข้อความ เกมสั้นสนุก ฝึกภาษา ท้าเพื่อน เล่นฟรีบนเว็บ ไม่ต้องโหลดแอป",
+    "about": {
+     "h": "Beepbloom คืออะไร",
+     "p": [
+      "Beepbloom รวมกว่า 30 เกมสั้นบนเว็บให้เล่นฟรี ทั้งฝึกภาษาอังกฤษ ญี่ปุ่น จีนกลาง จีนกวางตุ้ง อาหรับ ฝึกพิมพ์ดีดไทย-อังกฤษ ควิซความรู้รอบตัวไทย ควิซอนิเมะแฟนเมด และทายเพลงจากอีโมจิ ยังมีบอร์ดเกม 9 เกม (เกมไพ่ บิงโก WHO LIED? และเกมวางแผน ทุกคนเล่นพร้อมกันบนมือถือ) กับเกมปาร์ตี้ 5 เกม ตั้งแต่ DESK DUEL ไปจนถึงวงล้อสุ่มและ ROUND PAW PARTY ที่เล่นบนมือถือเครื่องเดียว เล่นฟรี ไม่ต้องสมัคร ไม่ต้องโหลดแอป",
+      "หน้าแรกมีชาเลนจ์รายวัน 9 อย่าง ทุกคนได้โจทย์ชุดเดียวกัน รอบแรกนับเข้าอันดับ ชุดใหม่มาทุกเที่ยงคืนเวลาไทย อยากเก็บความคืบหน้าข้ามเครื่อง เข้าสู่ระบบด้วย Google หรือชื่อผู้ใช้ก็ได้",
+      "อยากรู้ว่าไทยแท้แค่ไหน ลอง คนไทยแท้ต้องตอบได้ ควิซคนไทยเกือบ 900 ข้อ มีที่มาทุกข้อ ส่วน THAI QUIZ เป็นเกมฝึกภาษาไทยสำหรับชาวต่างชาติ เล่นเป็นภาษาอังกฤษ จีน ญี่ปุ่น หรือเกาหลีได้ ส่งให้เพื่อนต่างชาติลองเลย"
+     ],
+     "points": [
+      "กว่า 30 เกม เล่นฟรี ไม่ต้องสมัคร",
+      "ชาเลนจ์รายวัน 9 อย่าง ชุดใหม่ทุกเที่ยงคืน",
+      "ดวลควิซหรือเปิดห้องปาร์ตี้ด้วยรหัสห้อง 6 ตัว ลิงก์ หรือ QR"
+     ]
+    }
+   },
+   "en": {
+    "title": "Beepbloom · Free Language Games, Quizzes & Party Games",
+    "desc": "30+ quick, free web games: learn English, Japanese, Chinese, Cantonese, Arabic or Thai, practise typing, try trivia quizzes or play party games. No sign-up.",
+    "alt": "Beepbloom share card: a winking pearly star mascot with language tiles, Languages · Quizzes · Games, play free on the web",
+    "about": {
+     "h": "What is Beepbloom?",
+     "p": [
+      "Beepbloom is a free hub of 30+ quick web games: English, Japanese, Mandarin, Cantonese and Arabic practice, Thai and English typing, a Thai trivia quiz, fan-made anime quizzes and an emoji song quiz. There are also 9 board games (card games, bingo, WHO LIED? and strategy games everyone plays on their own phone) and 5 party games, from DESK DUEL to SPIN THE WHEEL and ROUND PAW PARTY on a single phone. No sign-up, no app.",
+      "Nine daily challenges on the home page reset at midnight Thai time, with the same set for everyone. Your first round counts for the leaderboard, and optional sign-in (Google or a username) syncs progress across devices.",
+      "Learning Thai? THAI QUIZ teaches the alphabet, tones and everyday words, with the game and meanings in English, Chinese, Japanese or Korean. Native speakers can test themselves with THAI KNOW-IT-ALL: nearly 900 sourced trivia questions in Thai."
+     ],
+     "points": [
+      "30+ free games, no sign-up",
+      "9 daily challenges, same set for everyone",
+      "Quiz duels or live party rooms with a 6-character room code, link or QR"
+     ]
+    }
+   }
+  },
+  "song": {
+   "th": {
+    "title": "ทายเพลงจากอีโมจิ · เกมทายเพลงไทยและสากล | Beepbloom",
+    "desc": "ดูอีโมจิไม่กี่ตัวแล้วทายชื่อเพลง คลังกว่า 7,900 เพลงทั้งไทยและสากล เลือกยุคและแนวเพลงได้ มีโหมด Speed 60 วินาที และดวลกับเพื่อน เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์เกมทายเพลงจากอีโมจิของ Beepbloom มีอีโมจิเรียงกันเป็นคำใบ้ชื่อเพลง",
+    "about": {
+     "h": "เกี่ยวกับเกมทายเพลงจากอีโมจิ",
+     "p": [
+      "แต่ละข้อมีอีโมจิไม่กี่ตัวเป็นคำใบ้ ทายให้ได้ว่าเป็นเพลงอะไร คลังมีกว่า 7,900 เพลงทั้งไทยและสากล เลือกยุคและแนวเพลงที่ชอบได้",
+      "เล่น Daily Bloom ชุดเดียวกับทุกคนในวันนั้น ท้าเวลาในโหมด Speed ทายให้ได้มากที่สุดใน 60 วินาที หรือเปิดห้องดวลให้เพื่อนทายเพลงชุดเดียวกัน"
+     ],
+     "points": [
+      "กว่า 7,900 เพลง ทั้งไทยและสากล",
+      "เลือกยุคและแนวเพลงได้ตามใจ",
+      "Daily Bloom, Speed 60 วินาที และห้องดวล"
+     ]
+    }
+   },
+   "en": {
+    "title": "Emoji Song Quiz: Guess Thai & Global Songs | Beepbloom",
+    "desc": "Guess the song from a few emoji. 7,900+ Thai and international songs, pick your era and genre, race the 60-second Speed mode or duel friends. Free, no sign-up.",
+    "alt": "Beepbloom Emoji Song Quiz share card with a row of emoji hinting at a song title.",
+    "about": {
+     "h": "About Emoji Song Quiz",
+     "p": [
+      "Each question shows a few emoji, and you name the song they hint at. The library covers 7,900+ Thai and international songs, filtered by the era and genre you choose.",
+      "Play the Daily Bloom alongside everyone else, race the clock in 60-second Speed mode, or open a duel room so friends guess the same songs."
+     ],
+     "points": [
+      "7,900+ Thai and international songs",
+      "Pick your era and genre",
+      "Daily Bloom, 60-second Speed mode and duels"
+     ]
+    }
+   }
+  },
+  "gl": {
+   "th": {
+    "title": "WHO AM I? Grand Line ทายตัวละครโจรสลัด แฟนเมด | Beepbloom",
+    "desc": "เกมแฟนเมดทายตัวละครในโลกโจรสลัด คำใบ้เปิดทีละขั้น ยิ่งใช้คำใบ้น้อย ค่าหัวยิ่งสูง ออกเดินทาง 17 เกาะ เล่น Daily Bounty หรือดวลกับเพื่อน เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์เกม WHO AM I? Grand Line ของ Beepbloom เกมทายตัวละครโจรสลัดแบบแฟนเมด",
+    "about": {
+     "h": "เกี่ยวกับ WHO AM I? Grand Line",
+     "p": [
+      "เกมทายตัวละครในโลกอนิเมะโจรสลัด คำใบ้จะค่อย ๆ เปิดทีละขั้น ยิ่งทายถูกโดยใช้คำใบ้น้อย ค่าหัว (Bounty) ก็ยิ่งสูง",
+      "เป็นเกมแฟนเมดที่ไม่เป็นทางการ ไม่มีส่วนเกี่ยวข้องกับเจ้าของลิขสิทธิ์ ออกเดินทาง Journey 17 เกาะ เล่น Daily Bounty ทุกวัน หรือเปิดห้องดวลกับเพื่อน"
+     ],
+     "points": [
+      "คำใบ้น้อย ค่าหัวยิ่งสูง",
+      "Journey 17 เกาะ และ Daily Bounty ทุกวัน",
+      "เกมแฟนเมด ไม่เป็นทางการ"
+     ]
+    }
+   },
+   "en": {
+    "title": "WHO AM I? Grand Line: Fan-made Pirate Quiz | Beepbloom",
+    "desc": "A fan-made, unofficial pirate-anime character quiz. Clues unlock step by step; fewer clues mean a bigger Bounty. Sail 17 islands or duel friends. Free.",
+    "alt": "Beepbloom share card for WHO AM I? Grand Line, a fan-made pirate character guessing game.",
+    "about": {
+     "h": "About WHO AM I? Grand Line",
+     "p": [
+      "Guess characters from a pirate-anime world as clues are revealed one by one. The fewer clues you need, the bigger your Bounty.",
+      "This is an unofficial fan-made game, not affiliated with the rights holders. Sail the 17-island Journey, play the Daily Bounty or duel your friends."
+     ],
+     "points": [
+      "Fewer clues, bigger Bounty",
+      "17-island Journey plus a Daily Bounty",
+      "Fan-made and unofficial"
+     ]
+    }
+   }
+  },
+  "df": {
+   "th": {
+    "title": "DEVIL FRUIT LAB ไขปริศนาผลปีศาจ (แฟนเมด) | Beepbloom",
+    "desc": "เกมแฟนเมดไขปริศนาผลปีศาจจากคำใบ้ มี Fruit Dex กว่า 200 ผล เล่น Daily Fruit ทุกวัน ท้าเวลาในโหมด Fruit Rush หรือดวลกับเพื่อน เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์เกม DEVIL FRUIT LAB ของ Beepbloom เกมแฟนเมดไขปริศนาผลปีศาจจากคำใบ้",
+    "about": {
+     "h": "เกี่ยวกับ DEVIL FRUIT LAB",
+     "p": [
+      "อ่านคำใบ้แล้วไขให้ได้ว่าเป็นผลปีศาจผลไหน พร้อม Fruit Dex ที่รวบรวมผลปีศาจไว้กว่า 200 ผล",
+      "เป็นเกมแฟนเมดที่ไม่เป็นทางการ ไม่มีส่วนเกี่ยวข้องกับเจ้าของลิขสิทธิ์ เล่น Daily Fruit ทุกวัน ท้าเวลาในโหมด Fruit Rush หรือเปิดห้องดวลกับเพื่อน"
+     ],
+     "points": [
+      "Fruit Dex รวมกว่า 200 ผล",
+      "Daily Fruit และโหมดจับเวลา Fruit Rush",
+      "เกมแฟนเมด ไม่เป็นทางการ"
+     ]
+    }
+   },
+   "en": {
+    "title": "DEVIL FRUIT LAB: Fan-made Devil Fruit Quiz | Beepbloom",
+    "desc": "A fan-made, unofficial puzzle game: name the Devil Fruit from its clues, browse a Fruit Dex of 200+ fruits, race Fruit Rush or play the Daily Fruit. Free.",
+    "alt": "Beepbloom share card for DEVIL FRUIT LAB, a fan-made game about solving Devil Fruit mysteries from clues.",
+    "about": {
+     "h": "About DEVIL FRUIT LAB",
+     "p": [
+      "Read the clues and work out which Devil Fruit is behind them. The Fruit Dex gathers more than 200 fruits in one place.",
+      "This is an unofficial fan-made game, not affiliated with the rights holders. Play the Daily Fruit, beat the timer in Fruit Rush or duel your friends."
+     ],
+     "points": [
+      "Fruit Dex with 200+ fruits",
+      "Daily Fruit and timed Fruit Rush",
+      "Fan-made and unofficial"
+     ]
+    }
+   }
+  },
+  "jp": {
+   "th": {
+    "title": "JLPT JAPANESE QUIZ ฝึกคานะและศัพท์ญี่ปุ่น N5–N1 | Beepbloom",
+    "desc": "ฝึกภาษาญี่ปุ่นตั้งแต่ฮิรางานะ คาตาคานะ ไปจนถึงศัพท์ JLPT N5–N1 กว่า 7,400 คำ มีคำแปลไทย เสียงอ่าน และประโยคตัวอย่าง คำที่ตอบผิดวนกลับมาให้ทวน เล่นฟรี",
+    "alt": "การ์ดแชร์ JLPT JAPANESE QUIZ ของ Beepbloom เกมฝึกตัวอักษรคานะและคำศัพท์ภาษาญี่ปุ่นระดับ N5 ถึง N1",
+    "about": {
+     "h": "เกี่ยวกับ JLPT JAPANESE QUIZ",
+     "p": [
+      "ควิซฝึกภาษาญี่ปุ่นตั้งแต่ตัวอักษร ด่านคานะสอนอ่านฮิรางานะ คาตาคานะ เสียงขุ่น เสียงควบ และคำแรกที่อ่านเองได้ แล้วต่อด้วยคำศัพท์ตามระดับ JLPT ตั้งแต่ N5 ถึง N1 รวมกว่า 7,400 คำ พร้อมคำแปลไทย เสียงอ่าน และประโยคตัวอย่าง",
+      "เดินตามเส้นทางทีละยูนิต เล่น Daily Kotoba ทุกวัน หรือท้าความเร็วใน Speed Run คำที่ตอบผิดจะวนกลับมาให้ทวน และดูคำทั้งหมดได้ในสมุดศัพท์"
+     ],
+     "points": [
+      "ด่านคานะ 20 บท: ฮิรางานะ คาตาคานะ ตัวหลอกหน้าตาคล้าย",
+      "กว่า 7,400 คำ ระดับ N5–N1",
+      "คำแปลไทย เสียงอ่าน และประโยคตัวอย่าง",
+      "Daily Kotoba, Speed Run และห้องดวล"
+     ]
+    }
+   },
+   "en": {
+    "title": "JLPT Japanese Quiz: Hiragana, Katakana & Vocab | Beepbloom",
+    "desc": "Learn to read hiragana and katakana, then practise 7,400+ JLPT N5–N1 words with Thai meanings, audio and example sentences. Missed words come back for review.",
+    "alt": "Beepbloom share card for JLPT JAPANESE QUIZ, a Japanese kana and vocabulary game covering levels N5 to N1.",
+    "about": {
+     "h": "About JLPT JAPANESE QUIZ",
+     "p": [
+      "A Japanese quiz that starts from the alphabet. The Kana stage teaches hiragana, katakana, voiced sounds, combos and your first readable words. Then come 7,400+ words by JLPT level, N5 to N1, with Thai meanings, audio and example sentences.",
+      "Work through the unit path, play Daily Kotoba or push your pace in Speed Run. Missed words come back for review, and the Word Book keeps every word in one place."
+     ],
+     "points": [
+      "Kana stage: 20 units of hiragana and katakana with look-alike traps",
+      "7,400+ words, JLPT N5–N1",
+      "Thai meanings, audio and example sentences",
+      "Daily Kotoba, Speed Run and duels"
+     ]
+    }
+   }
+  },
+  "nj": {
+   "th": {
+    "title": "NINJA QUIZ ควิซนารูโตะกว่า 2,300 ข้อ (แฟนเมด) | Beepbloom",
+    "desc": "ควิซแฟนเมดโลกนินจานารูโตะกว่า 2,300 ข้อ ทั้งเนื้อเรื่อง ตัวละคร ตระกูล คาถา และสัตว์หาง ตั้งกันสปอยล์ตามตอนที่ดูถึงได้ เล่นฟรี มารับภารกิจแรกกัน",
+    "alt": "การ์ดแชร์ NINJA QUIZ ของ Beepbloom ควิซแฟนเมดเกี่ยวกับโลกนินจาของนารูโตะ",
+    "about": {
+     "h": "เกี่ยวกับ NINJA QUIZ",
+     "p": [
+      "ควิซโลกนินจาของนารูโตะกว่า 2,300 ข้อ ครอบคลุมเนื้อเรื่อง ตัวละคร ตระกูล คาถา สัตว์หาง ฟิลเลอร์ และมูฟวี่ ภารกิจไล่ระดับจาก D ถึง A",
+      "เป็นเกมแฟนเมดที่ไม่เป็นทางการ ตั้งกันสปอยล์ตามตอนที่ดูถึงได้ ข้อฟิลเลอร์และมูฟวี่เลือกเปิดเอง มีเส้นทางนินจา 25 ด่าน Daily Mission ชูริเคนรัช และศึกเอาตัวรอด"
+     ],
+     "points": [
+      "กว่า 2,300 ข้อ ภารกิจระดับ D ถึง A",
+      "กันสปอยล์ตามตอนที่ดูถึง",
+      "เกมแฟนเมด ไม่เป็นทางการ"
+     ]
+    }
+   },
+   "en": {
+    "title": "NINJA QUIZ: 2,300+ Fan-made Naruto Questions | Beepbloom",
+    "desc": "An unofficial, fan-made Naruto quiz: 2,300+ questions on story, characters, clans, jutsu and tailed beasts, with a spoiler guard. Free. Take your first mission.",
+    "alt": "Beepbloom share card for NINJA QUIZ, a fan-made quiz about the Naruto ninja world.",
+    "about": {
+     "h": "About NINJA QUIZ",
+     "p": [
+      "Over 2,300 questions on the Naruto world: story, characters, clans, jutsu, tailed beasts, fillers and movies. Missions are ranked from D to A.",
+      "This is an unofficial fan-made quiz. Set the spoiler guard to how far you've watched, opt in to filler and movie questions, and try the 25-stage Ninja Path, Shuriken Rush or Survival."
+     ],
+     "points": [
+      "2,300+ questions, missions ranked D to A",
+      "Spoiler guard set to how far you've watched",
+      "Fan-made and unofficial"
+     ]
+    }
+   }
+  },
+  "hsk": {
+   "th": {
+    "title": "NEW HSK VOCAB QUIZ ศัพท์จีน HSK 1–9 เล่นฟรี | Beepbloom",
+    "desc": "ฝึกศัพท์จีนตามมาตรฐาน NEW HSK (HSK 3.0) ระดับ 1–9 กว่า 11,000 คำ มีคำแปลไทย พินอิน เสียงอ่าน และข้อฟังเสียง คำที่พลาดวนกลับมาให้ทวน เล่นฟรี",
+    "alt": "การ์ดแชร์ NEW HSK VOCAB QUIZ ของ Beepbloom เกมฝึกคำศัพท์ภาษาจีนระดับ HSK 1 ถึง 9",
+    "about": {
+     "h": "เกี่ยวกับ NEW HSK VOCAB QUIZ",
+     "p": [
+      "ควิซฝึกคำศัพท์ภาษาจีนตามมาตรฐาน NEW HSK (HSK 3.0) ระดับ 1 ถึง 9 รวมกว่า 11,000 คำ พร้อมคำแปลไทย พินอิน และเสียงอ่าน",
+      "มีทั้งข้อทายความหมายและข้อฟังเสียง เดินตามเส้นทางทีละยูนิต เล่น Daily Hanzi ทุกวัน ท้าความเร็วใน Speed Run หรือดวลกับเพื่อน แล้วเก็บคำไว้ทวนในสมุดศัพท์"
+     ],
+     "points": [
+      "กว่า 11,000 คำ NEW HSK ระดับ 1–9",
+      "คำแปลไทย พินอิน เสียงอ่าน และข้อฟังเสียง",
+      "Daily Hanzi, Speed Run และสมุดศัพท์"
+     ]
+    }
+   },
+   "en": {
+    "title": "NEW HSK Vocab Quiz 1–9: Learn Chinese Words | Beepbloom",
+    "desc": "Learn 11,000+ Chinese words from NEW HSK (HSK 3.0) levels 1–9 with Thai meanings, pinyin, audio and listening questions. Free, no sign-up. Pick a level.",
+    "alt": "Beepbloom share card for NEW HSK VOCAB QUIZ, a Chinese vocabulary game covering HSK levels 1 to 9.",
+    "about": {
+     "h": "About NEW HSK VOCAB QUIZ",
+     "p": [
+      "A Chinese vocabulary quiz built on the NEW HSK (HSK 3.0) standard, levels 1 to 9. It covers 11,000+ words with Thai meanings, pinyin and audio.",
+      "Mix meaning and listening questions, follow the unit path, play Daily Hanzi or race through Speed Run. Save words to your Word Book and duel friends when you're ready."
+     ],
+     "points": [
+      "11,000+ words, NEW HSK levels 1–9",
+      "Thai meanings, pinyin, audio and listening",
+      "Daily Hanzi, Speed Run and Word Book"
+     ]
+    }
+   }
+  },
+  "en": {
+   "th": {
+    "title": "ENGLISH QUIZ ฝึกศัพท์และไวยากรณ์อังกฤษ A1–C2 | Beepbloom",
+    "desc": "ฝึกภาษาอังกฤษระดับ CEFR A1–C2 ศัพท์กว่า 9,700 คำพร้อมคำแปลไทยและประโยคตัวอย่าง อีกกว่า 2,500 ข้อไวยากรณ์และบทสนทนา อธิบายเป็นภาษาไทย เล่นฟรี",
+    "alt": "การ์ดแชร์ ENGLISH QUIZ ของ Beepbloom เกมฝึกคำศัพท์และไวยากรณ์ภาษาอังกฤษระดับ A1 ถึง C2",
+    "about": {
+     "h": "เกี่ยวกับ ENGLISH QUIZ",
+     "p": [
+      "ฝึกภาษาอังกฤษตามระดับ CEFR ตั้งแต่ A1 ถึง C2 มีคำศัพท์กว่า 9,700 คำพร้อมคำแปลไทยและประโยคตัวอย่าง อ้างอิงระดับคำจาก CEFR-J",
+      "อีกกว่า 2,500 ข้อเป็นไวยากรณ์ เลือกประโยคที่ถูก และบทสนทนา ทุกข้อมีคำอธิบายภาษาไทย พร้อมข้อฟังเสียง Daily English, Speed Run และเส้นทางทีละยูนิต"
+     ],
+     "points": [
+      "ศัพท์กว่า 9,700 คำ ระดับ A1–C2",
+      "กว่า 2,500 ข้อ อธิบายเป็นภาษาไทย",
+      "Daily English, Speed Run และห้องดวล"
+     ]
+    }
+   },
+   "en": {
+    "title": "English Quiz A1–C2: Vocab & Grammar with Thai | Beepbloom",
+    "desc": "Practise English from CEFR A1 to C2: 9,700+ words with Thai meanings and example sentences, plus 2,500+ grammar and dialogue questions explained in Thai. Free.",
+    "alt": "Beepbloom share card for ENGLISH QUIZ, an English vocabulary and grammar game from A1 to C2.",
+    "about": {
+     "h": "About ENGLISH QUIZ",
+     "p": [
+      "Practise English by CEFR level, A1 to C2, with 9,700+ words that come with Thai meanings and example sentences. Word levels draw on CEFR-J and Octanove.",
+      "Another 2,500+ grammar, correct-sentence and dialogue questions are each explained in Thai. There are listening questions too, plus Daily English, Speed Run and a unit path."
+     ],
+     "points": [
+      "9,700+ words, CEFR A1–C2",
+      "2,500+ questions explained in Thai",
+      "Daily English, Speed Run and duels"
+     ]
+    }
+   }
+  },
+  "privacy": {
+   "th": {
+    "title": "นโยบายความเป็นส่วนตัว | Beepbloom",
+    "desc": "Beepbloom เก็บข้อมูลอะไรบ้าง ทั้งความคืบหน้าในเกม โค้ดย้ายข้อมูล และการเข้าสู่ระบบด้วย Google ที่ขอแค่ openid อีเมล และโปรไฟล์ พร้อมวิธีลบข้อมูลของคุณ",
+    "alt": "การ์ดแชร์หน้านโยบายความเป็นส่วนตัวของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับหน้านี้",
+     "p": [
+      "หน้านี้อธิบายว่า Beepbloom เก็บข้อมูลอะไรบ้าง ได้แก่ความคืบหน้าในเกมและโค้ดย้ายข้อมูล ส่วนการเข้าสู่ระบบด้วย Google ใช้แค่ openid อีเมล และโปรไฟล์",
+      "อีเมลของคุณถูกเก็บเป็นความลับ หากต้องการลบข้อมูล ดูขั้นตอนได้ที่หัวข้อ “ลบข้อมูลของฉัน” ในหน้านี้"
+     ],
+     "points": [
+      "เข้าสู่ระบบ Google ขอแค่ openid อีเมล โปรไฟล์",
+      "อีเมลของคุณถูกเก็บเป็นความลับ",
+      "ลบข้อมูลได้ที่หัวข้อ “ลบข้อมูลของฉัน”"
+     ]
+    }
+   },
+   "en": {
+    "title": "Privacy Policy | Beepbloom",
+    "desc": "What Beepbloom collects: game progress, transfer codes and, with Google sign-in, only openid, email and profile. Emails stay private. Here's how to delete data.",
+    "alt": "Share card for the Beepbloom privacy policy page.",
+    "about": {
+     "h": "About this page",
+     "p": [
+      "This page explains what Beepbloom collects: your game progress and transfer codes. Google sign-in requests only openid, email and profile.",
+      "Your email is kept private. To remove your data, follow the steps in the data deletion section on this page."
+     ],
+     "points": [
+      "Google sign-in: openid, email and profile only",
+      "Your email is kept private",
+      "Delete your data from this page"
+     ]
+    }
+   }
+  },
+  "terms": {
+   "th": {
+    "title": "ข้อตกลงการใช้งาน | Beepbloom",
+    "desc": "ข้อตกลงการใช้งาน Beepbloom ศูนย์รวมเกมสั้นเล่นฟรี รวมถึงเกมแฟนเมดที่ไม่เป็นทางการและไม่เกี่ยวข้องกับเจ้าของลิขสิทธิ์ อ่านก่อนเล่นเพื่อความสบายใจของทุกคน",
+    "alt": "การ์ดแชร์หน้าข้อตกลงการใช้งานของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับหน้านี้",
+     "p": [
+      "หน้านี้รวมข้อตกลงการใช้งาน Beepbloom ที่ผู้เล่นควรรู้ก่อนเล่น เพื่อให้ทุกคนใช้งานได้อย่างสบายใจ",
+      "เกมแฟนเมดบน Beepbloom เป็นผลงานของแฟน ไม่เป็นทางการ และไม่มีส่วนเกี่ยวข้องกับเจ้าของลิขสิทธิ์ของต้นฉบับ"
+     ],
+     "points": [
+      "ข้อตกลงการใช้งานเว็บไซต์และเกม",
+      "เกมแฟนเมด ไม่เป็นทางการ",
+      "ไม่เกี่ยวข้องกับเจ้าของลิขสิทธิ์"
+     ]
+    }
+   },
+   "en": {
+    "title": "Terms of Use | Beepbloom",
+    "desc": "Terms of use for Beepbloom, a free hub of quick web games. Our fan-made games are unofficial and not affiliated with any rights holder. Read before you play.",
+    "alt": "Share card for the Beepbloom terms of use page.",
+    "about": {
+     "h": "About this page",
+     "p": [
+      "This page sets out the terms for using Beepbloom, so everyone knows what to expect before they play.",
+      "Fan-made games on Beepbloom are made by fans. They are unofficial and not affiliated with the original rights holders."
+     ],
+     "points": [
+      "Terms for the site and its games",
+      "Fan-made games are unofficial",
+      "Not affiliated with rights holders"
+     ]
+    }
+   }
+  },
+  "profile": {
+   "th": {
+    "title": "โปรไฟล์ผู้เล่น ความคืบหน้าทุกเกม | Beepbloom",
+    "desc": "โปรไฟล์ผู้เล่น Beepbloom ตั้งชื่อเล่น ดูความคืบหน้าทุกเกมในที่เดียว เชื่อมบัญชี Google เพื่อซิงก์ข้ามเครื่อง หรือส่งออกและย้ายข้อมูลไปเครื่องอื่นได้",
+    "alt": "การ์ดแชร์หน้าโปรไฟล์ผู้เล่นของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับหน้าโปรไฟล์",
+     "p": [
+      "หน้านี้รวมข้อมูลผู้เล่นของคุณไว้ในที่เดียว ตั้งชื่อเล่น และดูความคืบหน้าของทุกเกมได้ทันที",
+      "เชื่อมบัญชี Google เพื่อซิงก์ความคืบหน้าข้ามเครื่อง หรือส่งออกและย้ายข้อมูลไปเครื่องอื่น หากต้องการลบข้อมูล ดูหัวข้อ “ลบข้อมูลของฉัน” ในนโยบายความเป็นส่วนตัว"
+     ],
+     "points": [
+      "ตั้งชื่อเล่นและดูความคืบหน้าทุกเกม",
+      "ซิงก์ข้ามเครื่องด้วยบัญชี Google",
+      "ส่งออกและย้ายข้อมูลได้"
+     ]
+    }
+   },
+   "en": {
+    "title": "Player Profile: Progress Across Games | Beepbloom",
+    "desc": "Your Beepbloom player profile: set a nickname, see progress across every game, link Google to sync devices, or export and transfer your data. Take a look.",
+    "alt": "Share card for the Beepbloom player profile page.",
+    "about": {
+     "h": "About your profile",
+     "p": [
+      "This page brings your player info together: set a nickname and see your progress across every game at a glance.",
+      "Link a Google account to sync progress between devices, or export and transfer your data. To delete your data, see the privacy policy."
+     ],
+     "points": [
+      "Nickname and progress across all games",
+      "Sync between devices with Google",
+      "Export and transfer your data"
+     ]
+    }
+   }
+  },
+  "ty": {
+   "th": {
+    "title": "TYPING SPROUT ฝึกพิมพ์ดีดไทย-อังกฤษ เล่นฟรี | Beepbloom",
+    "desc": "ฝึกพิมพ์สัมผัสไทย (เกษมณี) และอังกฤษ (QWERTY) ทีละปุ่ม มีแป้นพิมพ์บอกนิ้ว บทเรียนเก็บดาว และเกมงอกไวแข่งอันดับทุกวัน เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์ TYPING SPROUT เกมฝึกพิมพ์ดีดไทยและอังกฤษของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ TYPING SPROUT",
+     "p": [
+      "เกมฝึกพิมพ์สัมผัสที่ค่อย ๆ ปลดล็อกปุ่มทีละแถว เริ่มจากแถวเหย้า ฟ ห ก ด ่ า ส ว หรือ a s d f j k l ; มีแป้นพิมพ์บนจอบอกปุ่มถัดไปและนิ้วที่ต้องใช้ ปุ่มที่พลาดบ่อยจะถูกเพิ่มในดริลให้อัตโนมัติ",
+      "เล่นงอกไวเพื่อฝึกความไว คำจะร่วงลงมาเป็นเมล็ด ต้องพิมพ์ให้ทันก่อนตกดิน มี Daily 60 วินาทีที่ทุกคนได้ชุดเดียวกัน บนคอมพิวเตอร์ไม่ต้องสลับภาษาแป้นพิมพ์ เกมแปลงปุ่มให้เอง"
+     ],
+     "points": [
+      "คอร์สไทย (เกษมณี) และอังกฤษ (QWERTY) แยกกัน",
+      "แป้นพิมพ์บอกนิ้ว ดริลปุ่มที่อ่อนให้อัตโนมัติ",
+      "Daily งอกไว 60 วินาที แข่งอันดับทุกวัน"
+     ]
+    }
+   },
+   "en": {
+    "title": "TYPING SPROUT: Thai & English Typing Practice | Beepbloom",
+    "desc": "Learn touch typing in Thai (Kedmanee) and English (QWERTY) key by key, with a finger guide, star-rated lessons and a daily Sprout Rush leaderboard. Free.",
+    "alt": "Beepbloom share card for TYPING SPROUT, a Thai and English typing game.",
+    "about": {
+     "h": "About TYPING SPROUT",
+     "p": [
+      "A touch-typing course that unlocks keys row by row, starting from the home row (ฟ ห ก ด ่ า ส ว or a s d f j k l ;). An on-screen keyboard shows the next key and which finger to use, and keys you miss often are drilled automatically.",
+      "Build speed in Sprout Rush: words fall as seeds and you type them before they land. The 60-second Daily is the same for everyone. On a computer there's no need to switch your keyboard language; the game maps the keys for you."
+     ],
+     "points": [
+      "Separate Thai (Kedmanee) and English (QWERTY) courses",
+      "Finger guide and automatic weak-key drills",
+      "60-second Daily Rush with a daily leaderboard"
+     ]
+    }
+   }
+  },
+  "pc": {
+   "th": {
+    "title": "ROUND PAW PARTY เกมวงเพื่อน จริงหรือกล้า 10 โหมด | Beepbloom",
+    "desc": "เกมปาร์ตี้วงเพื่อนบนมือถือเครื่องเดียว 10 โหมด ทั้งจริงหรือกล้า ไพ่เคยไม่เคย ไพ่มือกลม เกม King และลูกเต๋าวงเหล้า เลือกบทลงโทษเป็นจิบ ภารกิจ หรือแต้มโทษ เล่นฟรี",
+    "alt": "การ์ดแชร์ ROUND PAW PARTY เกมปาร์ตี้วงเพื่อนของ Beepbloom 10 โหมด",
+    "about": {
+     "h": "เกี่ยวกับ ROUND PAW PARTY",
+     "p": [
+      "เกมวงเพื่อนที่เล่นด้วยกันบนมือถือเครื่องเดียว วางไว้กลางวงแล้วผลัดกันแตะ ไม่ต้องสมัคร ไม่ต้องต่อเน็ตระหว่างเล่น มี 10 โหมดให้เลือก ทั้งการ์ดปาร์ตี้ เกมไพ่ และเกมปาร์ตี้",
+      "🃏 ไพ่มือกลม: เปิดไพ่ทีละใบแล้วทำตามคำสั่งของแต้มนั้น แอปช่วยนับว่าใครโดนกี่ครั้ง จำบัดดี้ ราชินีเงียบ และภารกิจราชาให้ มีกติกาพิเศษห้ามชี้นิ้ว เลือกบทลงโทษเป็นจิบ ภารกิจ หรือแต้มโทษ และแก้กติกาบ้านได้",
+      "👑 เกม King: แอปสุ่ม King 1 คน ที่เหลือได้เลขลับที่ไม่มีใครรู้ King สั่งด้วยปากว่าเลขอะไรต้องทำอะไร แตะเลือกไพ่เลขนั้น แล้วเปิดไพ่ลุ้นว่าใครโดน",
+      "🃏 สูงหรือต่ำ: ทายว่าไพ่ใบต่อไปสูงหรือต่ำกว่า ทายถูกกองโตขึ้น ทายผิดโดนตามจำนวนไพ่ในกอง ถูกครบ 3 ใบส่งต่อได้",
+      "💣 เลขระเบิด: ผลัดกันทายเลขในช่วงที่แคบลงเรื่อย ๆ ใครทายโดนเลขระเบิดโดน",
+      "🎲 ลูกเต๋าวงเหล้า: ทอยลูกเต๋า 2 ลูก แต้มรวมหรือเลขเบิ้ลบอกว่าใครโดน มีตารางกติกาให้ดูบนจอ",
+      "⏱️ ระเบิดเวลาส่งต่อ: จอสุ่มหมวด ตอบ 1 คำแล้วรีบส่งมือถือต่อ ระเบิดตั้งเวลาสุ่มไว้ ระเบิดในมือใครคนนั้นโดน"
+     ],
+     "points": [
+      "10 โหมด: ไพ่สั่งทำ จริงหรือกล้า ไพ่ท้าทาย ไพ่เคยไม่เคย (หมวดฮาบ้าบอ เพื่อน โรงเรียน แฟน และ 18+) ไพ่มือกลม (2–12 คน) เกม King (3–12 คน) สูงหรือต่ำ เลขระเบิด ลูกเต๋าวงเหล้า และระเบิดเวลาส่งต่อ",
+      "มือถือเครื่องเดียว เล่นออฟไลน์ได้ ไม่ต้องสมัคร",
+      "บทลงโทษเลือกได้ จิบ ภารกิจ หรือแต้มโทษ มีหมวดเพื่อน โรงเรียน คู่รัก และ 18+ (ยืนยันอายุก่อน)"
+     ]
+    }
+   },
+   "en": {
+    "title": "ROUND PAW PARTY: Truth or Dare Party Game | Beepbloom",
+    "desc": "A one-phone party game with 10 modes, including Truth or Dare, Never Have I Ever, King's Game, High or Low and Party Dice. Choose sips, dares or points. Free.",
+    "alt": "ROUND PAW PARTY share card, a Beepbloom party game with 10 modes.",
+    "about": {
+     "h": "About ROUND PAW PARTY",
+     "p": [
+      "A party game your group plays together on one phone. Put it in the middle and take turns tapping. No sign-up, and no connection needed while you play. Pick one of 10 modes, split into party decks, card games and party games.",
+      "🃏 Round Paw cards: flip one card at a time and follow its rule. The app keeps count of who got hit and remembers buddies, the Silent Queen and the King's quest. Special rule: no pointing. Choose sips, dares or points as penalties, and write your own house rules.",
+      "👑 King's Game: the app picks a random King and deals everyone else a secret number nobody knows. The King says out loud what a number must do, taps those cards, then flips to reveal who has to do it.",
+      "🃏 High or Low: guess if the next card is higher or lower. Right answers grow the pile; a miss costs the whole pile. After 3 in a row you may pass.",
+      "💣 Number Bomb: take turns guessing in a shrinking range until someone hits the bomb number.",
+      "🎲 Party Dice: roll 2 dice; the total or a double decides who's it. The rule table is on screen.",
+      "⏱️ Hot Bomb: a random category appears; say one answer and pass the phone fast. Whoever holds it when the hidden timer runs out is it."
+     ],
+     "points": [
+      "10 modes: Action Cards, Truth or Dare, Challenge Cards and Never Have I Ever (Silly, Friends, School, Couple and 18+ categories), Round Paw cards (2–12 players), King's Game (3–12 players), High or Low, Number Bomb, Party Dice and Hot Bomb",
+      "One phone, works offline, no sign-up",
+      "Choose sips, dares or points, with friends, school, couple and 18+ (age check) themes"
+     ]
+    }
+   }
+  },
+  "ar": {
+   "th": {
+    "title": "ARABIC QUIZ ฝึกภาษาอาหรับ อักษร คำศัพท์ ไวยากรณ์ | Beepbloom",
+    "desc": "ฝึกภาษาอาหรับตั้งแต่ศูนย์ อักษร 28 ตัว สระ และการอ่าน แล้วต่อด้วยศัพท์กว่า 1,400 คำและไวยากรณ์ A1–A2 มีคำอ่านไทย คำแปล และเสียงอ่าน เล่นฟรี",
+    "alt": "การ์ดแชร์ ARABIC QUIZ ของ Beepbloom เกมฝึกภาษาอาหรับตั้งแต่ตัวอักษรถึงคำศัพท์และไวยากรณ์ พร้อมคำอ่านไทย",
+    "about": {
+     "h": "เกี่ยวกับ ARABIC QUIZ",
+     "p": [
+      "ควิซฝึกภาษาอาหรับมาตรฐาน (ฟุศฮา) ตั้งแต่ศูนย์ ด่านตัวอักษรสอนอักษร 28 ตัว รูปต้น กลาง ท้ายคำ สระฮะเราะกาต อัล- และการอ่านคำสั้น ก่อนต่อด้วยคำศัพท์และไวยากรณ์ระดับ A1–A2",
+      "คำศัพท์กว่า 1,400 คำมีคำอ่านไทย (ซ่อนได้) คำแปล ประโยคตัวอย่าง และเสียงอ่าน ข้อไวยากรณ์มีคำอธิบายทุกข้อ เล่น Daily ทุกวัน ท้าความเร็วใน Speed Run หรือส่งลิงก์ดวลกับเพื่อน"
+     ],
+     "points": [
+      "ด่านตัวอักษร: อักษร 28 ตัว สระ และการอ่าน",
+      "ศัพท์กว่า 1,400 คำ และไวยากรณ์ A1–A2",
+      "คำอ่านไทย คำแปล และเสียงอ่าน"
+     ]
+    }
+   },
+   "en": {
+    "title": "Arabic Quiz: Learn the Alphabet, Words & Grammar | Beepbloom",
+    "desc": "Learn Arabic from zero: the 28 letters, vowel marks and reading, then 1,400+ words and A1–A2 grammar with transliteration, meanings and audio. Free to play.",
+    "alt": "Beepbloom share card for ARABIC QUIZ, an Arabic game from the alphabet to vocabulary and grammar.",
+    "about": {
+     "h": "About ARABIC QUIZ",
+     "p": [
+      "A Modern Standard Arabic quiz that starts from zero. The alphabet stage covers the 28 letters and their joined forms, vowel marks (harakat), al- and reading short words. Then come A1–A2 words and grammar.",
+      "The 1,400+ words come with a reading guide you can hide, meanings, example sentences and audio, and every grammar question is explained. Play the Daily, race through Speed Run or send a friend a duel link."
+     ],
+     "points": [
+      "Alphabet stage: 28 letters, vowel marks and reading",
+      "1,400+ words plus A1–A2 grammar",
+      "Reading guide, meanings and audio"
+     ]
+    }
+   }
+  },
+  "yue": {
+   "th": {
+    "title": "CANTONESE QUIZ ฝึกกวางตุ้ง Jyutping 6 เสียง | Beepbloom",
+    "desc": "เกมฝึกภาษาจีนกวางตุ้งแบบฮ่องกง เริ่มจาก Jyutping และวรรณยุกต์ 6 เสียง ต่อด้วยศัพท์กว่า 1,100 คำ อักษรจีนตัวเต็ม มีคำอ่านไทย คำแปล และเสียงอ่าน เล่นฟรี",
+    "alt": "การ์ดแชร์ CANTONESE QUIZ ของ Beepbloom เกมฝึกภาษาจีนกวางตุ้งแบบฮ่องกง อักษรจีนตัวเต็มและ Jyutping",
+    "about": {
+     "h": "เกี่ยวกับ CANTONESE QUIZ",
+     "p": [
+      "ควิซฝึกภาษาจีนกวางตุ้งแบบที่ใช้ในฮ่องกง เขียนด้วยอักษรจีนตัวเต็ม กำกับเสียงด้วย Jyutping (粵拼) เริ่มจากด่านเสียง ฝึกพยัญชนะต้น สระ และแยกวรรณยุกต์ 6 เสียงให้ออกก่อน",
+      "ระดับ 1 เอาตัวรอด (ทักทาย ตัวเลข ติ่มซำ ซื้อของ ขึ้น MTR) และระดับ 2 ชีวิตประจำวัน (บ้าน งาน คำลักษณนาม คำลงท้าย) รวมกว่า 1,100 คำ ทุกคำมีคำอ่านไทยช่วยออกเสียง ความหมายไทยและอังกฤษ ประโยคตัวอย่าง และเสียงอ่าน",
+      "เล่นชุดประจำวัน Speed Run 60 วินาที ทวนคำที่พลาด เปิดสมุดศัพท์ หรือส่งลิงก์ท้าเพื่อน คำอ่านไทยเป็นตัวช่วยโดยประมาณ ฟังเสียงจริงประกอบด้วยนะ"
+     ],
+     "points": [
+      "ด่านเสียง Jyutping และวรรณยุกต์ 6 เสียง",
+      "กว่า 1,100 คำ ระดับ 1–2 อักษรจีนตัวเต็มแบบฮ่องกง",
+      "คำอ่านไทย ความหมายไทย-อังกฤษ และเสียงอ่าน"
+     ]
+    }
+   },
+   "en": {
+    "title": "Cantonese Quiz: Jyutping, the 6 Tones & HK Words | Beepbloom",
+    "desc": "Learn Hong Kong Cantonese as a game: Jyutping and the six tones first, then 1,100+ words in traditional characters with meanings, examples and audio. Free.",
+    "alt": "Beepbloom share card for CANTONESE QUIZ, a Hong Kong Cantonese game with traditional characters and Jyutping.",
+    "about": {
+     "h": "About CANTONESE QUIZ",
+     "p": [
+      "A quiz for Hong Kong Cantonese, written in traditional characters with Jyutping (粵拼). The sounds stage trains your ear first: initials, finals and telling the six tones apart.",
+      "Level 1 (Survival: greetings, numbers, dim sum, shopping, the MTR) and Level 2 (Daily life: home, work, measure words, sentence particles) add 1,100+ words, each with Thai and English meanings, an example sentence and audio. Thai-speaking learners also get a Thai reading aid.",
+      "Play the Daily set, a 60-second Speed Run, review your mistakes, browse the Word Book or send a friend a duel link."
+     ],
+     "points": [
+      "Sounds stage: Jyutping and the six tones",
+      "1,100+ words, Levels 1–2, traditional characters",
+      "Thai and English meanings, examples and audio"
+     ]
+    }
+   }
+  },
+  "tq": {
+   "th": {
+    "title": "THAI QUIZ เกมฝึกภาษาไทยสำหรับชาวต่างชาติ | Beepbloom",
+    "desc": "เกมฝึกภาษาไทยสำหรับชาวต่างชาติ เริ่มจากพยัญชนะ 44 ตัว สระ และวรรณยุกต์ ต่อด้วยคำศัพท์กว่า 1,150 คำ มีคำอ่านแบบโรมัน เสียงอ่าน และความหมาย 4 ภาษา เล่นฟรี",
+    "alt": "การ์ดแชร์ THAI QUIZ ของ Beepbloom เกมฝึกภาษาไทยสำหรับชาวต่างชาติ ตัวอักษร วรรณยุกต์ และคำศัพท์",
+    "about": {
+     "h": "เกี่ยวกับ THAI QUIZ",
+     "p": [
+      "เกมฝึกภาษาไทยสำหรับชาวต่างชาติ หน้าเกมและความหมายมีให้เลือก 4 ภาษา: อังกฤษ จีน ญี่ปุ่น และเกาหลี เริ่มจากด่านตัวอักษร พยัญชนะ 44 ตัวกับอักษรกลาง สูง ต่ำ สระ รูปวรรณยุกต์ และกฎการผันเสียง",
+      "ระดับ 1 ภาษาไทยเอาตัวรอด และระดับ 2 ภาษาไทยในชีวิตประจำวัน รวมกว่า 1,150 คำ ทุกคำมีคำอ่านแบบโรมันที่กำกับวรรณยุกต์ (ซ่อนได้) เสียงอ่านภาษาไทย และประโยคตัวอย่าง เล่นชุดประจำวัน Speed Run ทวนคำที่พลาด หรือดวลกับเพื่อนได้"
+     ],
+     "points": [
+      "ด่านตัวอักษร: พยัญชนะ สระ และกฎวรรณยุกต์",
+      "กว่า 1,150 คำ พร้อมคำอ่านโรมันกำกับวรรณยุกต์",
+      "เล่นเป็นภาษาอังกฤษ จีน ญี่ปุ่น หรือเกาหลี"
+     ]
+    }
+   },
+   "en": {
+    "title": "THAI QUIZ: Learn Thai Alphabet, Tones & Words | Beepbloom",
+    "desc": "Learn Thai for beginners: the alphabet, tone rules and 1,150+ everyday words with tone-marked romanization and audio. Play in English, 中文, 日本語 or 한국어.",
+    "alt": "Beepbloom share card for THAI QUIZ, a game for learning the Thai alphabet, tones and everyday vocabulary.",
+    "about": {
+     "h": "About THAI QUIZ",
+     "p": [
+      "A Thai course for learners from abroad, played as a quiz. The alphabet stage covers the 44 consonants and their classes, vowels, tone marks and the rules that decide each tone, then your first readable words.",
+      "Level 1 (Survival Thai) and Level 2 (Everyday Thai) add 1,150+ words and phrases: greetings, polite words, numbers, food, getting around, work, feelings, classifiers and particles. Each one has learner romanization with tone marks (you can hide it), audio from your device's Thai voice and an example sentence.",
+      "The game and every meaning are available in English, Chinese, Japanese and Korean. Play the Daily set, a 60-second Speed Run, fix your mistakes, browse the Word Book or send a friend a duel link."
+     ],
+     "points": [
+      "Thai alphabet stage: consonants, vowels and tone rules",
+      "1,150+ words with tone-marked romanization and audio",
+      "Play in English, Chinese, Japanese or Korean"
+     ]
+    }
+   }
+  },
+  "tk": {
+   "th": {
+    "title": "คนไทยแท้ต้องตอบได้ · ควิซความรู้รอบตัวไทย | Beepbloom",
+    "desc": "ควิซคนไทยสุดหินเกือบ 900 ข้อ ทั้งภาษา อาหาร ประเพณี ภูมิศาสตร์ ประวัติศาสตร์ วรรณคดี และตำนานพื้นบ้าน ทุกข้อมีเฉลยและที่มา ดูว่าคุณไทยแท้กี่เปอร์เซ็นต์ เล่นฟรี",
+    "alt": "การ์ดแชร์ คนไทยแท้ต้องตอบได้ ควิซความรู้รอบตัวไทยของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ คนไทยแท้ต้องตอบได้",
+     "p": [
+      "ควิซคนไทยที่ยากจริงและฮาจริง คำถามความรู้รอบตัวไทยเกือบ 900 ข้อ 5 หมวด ได้แก่ ภาษา อาหารและขนม ประเพณี ความเชื่อ และชีวิตประจำวัน ภูมิศาสตร์และประวัติศาสตร์ และวรรณคดีกับตำนานพื้นบ้าน ตั้งแต่พระอภัยมณี ขุนช้างขุนแผน สุนทรภู่ ไปจนถึงปลาบู่ทอง ไกรทอง และนิทานประจำภาค เส้นทาง 113 ด่านไล่ระดับจากคนไทยฝึกหัดจนถึงปราชญ์ไทย ตอนละ 7–9 ข้อไม่ซ้ำกัน",
+      "ตอบเสร็จทุกข้อมีคำอธิบายและที่มาให้กดอ่านต่อ จบรอบแล้วได้มาตรวัดว่าคุณเป็นคนไทยแท้กี่เปอร์เซ็นต์ มีชาเลนจ์ประจำวันที่ทุกคนได้ชุดเดียวกัน สปีดรัน 60 วินาที แก้มือข้อที่พลาด และดวลกับเพื่อนด้วยลิงก์หรือ QR"
+     ],
+     "points": [
+      "เกือบ 900 ข้อ 5 หมวด เส้นทาง 113 ด่าน",
+      "ทุกข้อมีเฉลย คำอธิบาย และที่มา",
+      "ทดสอบความเป็นคนไทย ได้ผลเป็นเปอร์เซ็นต์ไว้แชร์"
+     ]
+    }
+   },
+   "en": {
+    "title": "THAI KNOW-IT-ALL: Hard Thai Trivia Quiz | Beepbloom",
+    "desc": "A hard, funny Thai trivia quiz: nearly 900 questions on language, food, customs, history and folklore, with sources for every answer. Questions are in Thai.",
+    "alt": "Share card for THAI KNOW-IT-ALL, a Thai general-knowledge quiz on Beepbloom",
+    "about": {
+     "h": "About THAI KNOW-IT-ALL",
+     "p": [
+      "A hard, funny general-knowledge quiz for native Thai speakers: nearly 900 questions in 5 categories (language, food and desserts, customs, beliefs and daily life, geography and history, and literature and folklore, from Phra Aphai Mani and Sunthorn Phu to Thai folk tales and regional legends). A 113-stage path runs from Thai Trainee to Thai Sage, with 7–9 fresh questions per stage.",
+      "Every answer comes with an explanation and sources you can open. At the end of a round the Real-Thai meter tells you how Thai you are, in percent. There is a daily challenge with the same set for everyone, a 60-second speed run, a retry mode for your misses and duels with friends by link or QR. Questions are in Thai; the menus can be switched to English."
+     ],
+     "points": [
+      "Nearly 900 questions, 5 categories, 113 stages",
+      "An explanation and sources for every answer",
+      "A shareable Real-Thai percentage"
+     ]
+    }
+   }
+  },
+  "dd": {
+   "th": {
+    "title": "DESK DUEL · เกมปาร์ตี้ออฟฟิศบนมือถือ 10 เกม | Beepbloom",
+    "desc": "เกมปาร์ตี้ออฟฟิศและกิจกรรมทีมบิลดิ้ง ทุกคนเข้าห้องด้วยมือถือตัวเอง สูงสุด 80 คน ไม่ต้องโหลดแอป มี 10 เกมย่อยให้เลือก เปิดจอใหญ่โชว์อันดับได้ เล่นฟรี",
+    "alt": "การ์ดแชร์ DESK DUEL ของ Beepbloom เกมปาร์ตี้ออฟฟิศที่ทุกคนเล่นพร้อมกันบนมือถือ",
+    "about": {
+     "h": "เกี่ยวกับ DESK DUEL",
+     "p": [
+      "เกมปาร์ตี้สำหรับงานเลี้ยงออฟฟิศ ประชุมทีม หรือกิจกรรมทีมบิลดิ้ง คนคุมห้องสร้างห้อง ทุกคนสแกน QR หรือใส่รหัส 6 ตัวเข้าห้องด้วยมือถือตัวเอง ไม่ต้องสมัคร ไม่ต้องโหลดแอป จะเปิดจอใหญ่ (ทีวีหรือโปรเจกเตอร์) ไว้โชว์คำถามและอันดับด้วยก็ได้",
+      "คนคุมห้องเลือกเกมย่อยและจำนวนรอบเอง มี 10 เกม: จำโต๊ะให้ได้ (ของชิ้นไหนหายไป) จับผิดโต๊ะ (แตะจุดที่เปลี่ยน) คิดต่างได้แต้ม (ยิ่งตอบซ้ำคนอื่นน้อยยิ่งได้มาก) เลขน้อยสุดที่ไม่ซ้ำ เสียงส่วนใหญ่ ใกล้สุดชนะ (กะจำนวนลูกอมในโหล) นาฬิกาในใจ (กดหยุดให้ตรงเวลาโดยไม่ดูนาฬิกา) ประมูลลับ ตกปลาเสี่ยงดวง (กลับฝั่งก่อนเรือล่ม) และเป่ายิ้งฉุบ แบบนับตาหรือเอาตัวรอดจนเหลือไม่กี่คน",
+      "ก่อนเริ่มแต่ละเกมมีหน้าอธิบายกติกา ทุกคนได้เล่นครบทุกเกม แต้มรวมสูงสุดชนะ ถ้าเผลอปิดหน้า เปิดลิงก์ห้องเดิมก็กลับมาเล่นต่อได้ แต้มไม่หาย"
+     ],
+     "points": [
+      "ทุกคนเล่นบนมือถือตัวเอง ห้องละสูงสุด 80 คน",
+      "10 เกมย่อย เลือกเกมและจำนวนรอบได้",
+      "จอใหญ่โชว์อันดับ ปิดหน้าแล้วกลับเข้าห้องเดิมได้"
+     ]
+    }
+   },
+   "en": {
+    "title": "DESK DUEL: Office Party Game with 10 Mini-games | Beepbloom",
+    "desc": "A free office party and team-building game: up to 80 players join on their own phones, no app needed. Pick from 10 mini-games and show rankings on a big screen.",
+    "alt": "Beepbloom share card for DESK DUEL, an office party game everyone plays together on their phones.",
+    "about": {
+     "h": "About DESK DUEL",
+     "p": [
+      "A party game for office parties, team meetings and team-building sessions. The host creates a room and everyone joins on their own phone by scanning a QR code or typing a 6-character code. No sign-up, no app. Open a big screen (TV or projector) to show the questions and rankings if you like.",
+      "The host picks the mini-games and how many rounds. There are 10: Spot the Missing (which desk item vanished?), What Changed? (tap the spot that changed), Think Different (fewer matching answers, more points), Lowest Unique, Majority Rules, Closest Guess (count the candy jar), Inner Clock (stop on time without a clock), Secret Bid, Lucky Catch (head home before the boat sinks) and Rock-Paper-Scissors, played for a set number of throws or as survival until a few remain.",
+      "A rules screen comes before each game, everyone plays every round and the highest total wins. Closed the page by accident? Open the room link again and carry on with your score intact."
+     ],
+     "points": [
+      "Everyone plays on their own phone, up to 80 per room",
+      "10 mini-games, choose the games and rounds",
+      "Big-screen rankings, rejoin if you close the page"
+     ]
+    }
+   }
+  },
+  "fi": {
+   "th": {
+    "name": "ตกปลาเสี่ยงดวง",
+    "title": "ตกปลาเสี่ยงดวง · เกมปาร์ตี้บนมือถือ 2–40 คน | Beepbloom",
+    "desc": "เกมปาร์ตี้เสี่ยงดวงสำหรับเพื่อนหรือทั้งออฟฟิศ ทุกคนอยู่ในเรือลำเดียวกัน จะตกต่อหรือรีบกลับฝั่งก่อนเรือล่ม เข้าห้องด้วยมือถือ ลุ้นด้วยกันบนจอใหญ่ เล่นฟรี",
+    "alt": "การ์ดแชร์ ตกปลาเสี่ยงดวง เกมปาร์ตี้เสี่ยงดวงของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ตกปลาเสี่ยงดวง",
+     "p": [
+      "เกมปาร์ตี้แนวเสี่ยงดวงที่ทุกคนออกเรือลำเดียวกัน จอใหญ่จับของขึ้นมาทีละชิ้น ปลาเพิ่มของในเรือให้ทุกคนที่ยังอยู่ ส่วนพายุ รองเท้าเก่า และจระเข้เป็นอุปสรรค",
+      "ทุกตาทุกคนเลือกพร้อมกันบนมือถือว่าจะตกต่อ หรือกลับฝั่งเก็บของเข้ากระเป๋า ถ้าอุปสรรคชนิดเดิมโผล่ครั้งที่สอง เรือล่ม คนที่ยังอยู่ในเรือเสียของทริปนั้น เล่นหลายทริป ใครสะสมได้มากสุดชนะ"
+     ],
+     "points": [
+      "ผู้เล่น 2–40 คน ใช้มือถือตัวเอง ไม่ต้องโหลดแอป",
+      "เกมละราว 5 นาที เปิดจอใหญ่ลุ้นด้วยกันได้",
+      "มีอยู่ใน DESK DUEL เป็นเกมย่อยด้วย"
+     ]
+    }
+   },
+   "en": {
+    "name": "Lucky Catch",
+    "title": "Lucky Catch: Push-Your-Luck Phone Party Game | Beepbloom",
+    "desc": "A push-your-luck party game for 2–40 friends or the whole office. Everyone shares one boat: keep fishing or head home before it sinks. Free, no sign-up.",
+    "alt": "Share card for Lucky Catch, a push-your-luck party game on Beepbloom",
+    "about": {
+     "h": "About Lucky Catch",
+     "p": [
+      "A push-your-luck party game where everyone sets out in the same boat. The big screen reels in one catch at a time: fish add to the haul for everyone still aboard, while storms, old boots and crocodiles are hazards.",
+      "Every turn, everyone chooses on their phone at the same time: keep fishing, or head home and bank the haul. If a hazard of the same kind shows up a second time, the boat sinks and anyone still aboard loses that trip. Play several trips; the biggest total wins."
+     ],
+     "points": [
+      "2–40 players on their own phones, no app needed",
+      "About 5 minutes a game, great on a big screen",
+      "Also available as a DESK DUEL mini-game"
+     ]
+    }
+   }
+  },
+  "tw": {
+   "th": {
+    "name": "ตึกสูงแข่งกัน",
+    "title": "ตึกสูงแข่งกัน · เกมปาร์ตี้สร้างตึก 2–20 คน | Beepbloom",
+    "desc": "เกมปาร์ตี้วางแผนแข่งสร้างตึก ทุกคนแอบเลือกกองวัสดุพร้อมกันบนมือถือ เลือกชนกันต้องแบ่ง สะสมวัสดุให้ครบชุด และรอดแผ่นดินไหว เล่นได้ 2–20 คน เล่นฟรี",
+    "alt": "การ์ดแชร์ ตึกสูงแข่งกัน เกมปาร์ตี้แข่งสร้างตึกของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ตึกสูงแข่งกัน",
+     "p": [
+      "เกมปาร์ตี้แนววางแผนที่ทุกคนแข่งกันสร้างตึกให้สูงที่สุด ทุกรอบจอใหญ่เปิดวัสดุ 3 กอง แต่ละกองมีจำนวนชั้นและวัสดุ 1 ชนิด ทุกคนแอบเลือกกองพร้อมกันบนมือถือ",
+      "กองไหนคนแห่เลือกเยอะ ได้ชั้นน้อยลง ใครเลือกคนเดียวได้โบนัส สะสมกระจก สวน โซลาร์ และเหล็กให้ครบชุดเพื่อแต้มพิเศษ และอย่าลืมเก็บเหล็กไว้ก่อนรอบแผ่นดินไหว"
+     ],
+     "points": [
+      "ผู้เล่น 2–20 คน ใช้มือถือตัวเอง",
+      "เกมละราว 4 นาที จอใหญ่โชว์ตึกของทุกคน",
+      "อ่านใจคนอื่นให้ออก ว่าจะเลือกกองไหน"
+     ]
+    }
+   },
+   "en": {
+    "name": "Tower Race",
+    "title": "Tower Race: Party Building Game for 2–20 Players | Beepbloom",
+    "desc": "A party strategy game for 2–20: secretly pick a pile of materials at once, split it when you clash, collect sets and survive the earthquakes. Free, no sign-up.",
+    "alt": "Share card for Tower Race, a party building game on Beepbloom",
+    "about": {
+     "h": "About Tower Race",
+     "p": [
+      "A party strategy game where everyone races to build the tallest tower. Each round the big screen shows 3 piles, each with some floors and one material, and everyone secretly picks one on their phone.",
+      "Crowded piles give fewer floors and picking alone earns a bonus. Collect glass, garden, solar and steel for set bonuses, and grab steel before the earthquake rounds."
+     ],
+     "points": [
+      "2–20 players on their own phones",
+      "About 4 minutes a game, everyone's skyline on the big screen",
+      "Read the room and guess which pile others will pick"
+     ]
+    }
+   }
+  },
+  "wh": {
+   "th": {
+    "name": "วงล้อสุ่ม",
+    "title": "วงล้อสุ่ม SPIN THE WHEEL · สุ่มชื่อ กินอะไรดี | Beepbloom",
+    "desc": "วงล้อสุ่ม กรอกชื่อหรือกติกาเองได้ 2–40 รายการ หรือเลือกหมวดคำท้า วงเหล้า กินอะไรดี เลข 1–10 ใช่/ไม่ใช่ หมุนลุ้นพร้อมเสียงและไฟ เปิดเต็มจอบนทีวีได้ เล่นฟรี",
+    "alt": "การ์ดแชร์ วงล้อสุ่ม SPIN THE WHEEL ของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ วงล้อสุ่ม",
+     "p": [
+      "วงล้อสุ่มสำหรับปาร์ตี้ ห้องเรียน และออฟฟิศ กรอกชื่อคนหรือกติกาเอง บรรทัดละ 1 รายการ หรือเลือกหมวดสำเร็จรูป แล้วกดหมุน ลูกศรด้านบนชี้ช่องไหนได้ช่องนั้น",
+      "เลือกสีวงล้อได้ 4 แบบ ตั้งความยาวการหมุน และเปิดตัวเลือกตัดตัวที่ได้ออกเพื่อจับฉลากไล่ลำดับ ข้อมูลเก็บในเครื่อง เปิดใหม่ก็ยังอยู่"
+     ],
+     "points": [
+      "กรอกได้ 2–40 รายการ หรือเลือกหมวดสำเร็จรูป",
+      "สุ่มอย่างยุติธรรม ทุกช่องมีโอกาสเท่ากัน",
+      "เปิดเต็มจอบนทีวีได้ เล่นได้แม้ไม่มีเน็ต"
+     ]
+    }
+   },
+   "en": {
+    "name": "Spin the Wheel",
+    "title": "Spin the Wheel: Random Name Picker & What to Eat | Beepbloom",
+    "desc": "A free spin-the-wheel picker: type 2–40 names or rules, or pick dares, drinking, what to eat, 1–10 or yes/no. Lights, sound and full screen for TV. No sign-up.",
+    "alt": "Share card for Spin the Wheel on Beepbloom",
+    "about": {
+     "h": "About Spin the Wheel",
+     "p": [
+      "A wheel picker for parties, classrooms and offices. Type names or rules, one per line, or pick a ready-made category, then spin. Whatever the top pointer lands on wins.",
+      "Choose from 4 wheel colours, set the spin length, and remove each winner to draw an order. Your lists stay on your device."
+     ],
+     "points": [
+      "2–40 items, or ready-made categories",
+      "Fair random pick, every slice has the same chance",
+      "Full screen for the TV, works offline too"
+     ]
+    }
+   }
+  },
+  "ck": {
+   "th": {
+    "name": "ชิงตำแหน่ง",
+    "title": "ชิงตำแหน่ง · เกมบลัฟจับคนโกหก 3–8 คน | Beepbloom",
+    "desc": "เกมบลัฟในราชสำนักของอาณาจักรสมมติ ถือการ์ดตำแหน่งลับบนมือถือตัวเอง อ้างตำแหน่งชิงเบี้ย แฉคู่แข่ง หรือกราบทูลคัดค้านจับคนโกหก ขุนนางคนสุดท้ายที่เหลือชนะ เล่นฟรี",
+    "alt": "การ์ดแชร์ ชิงตำแหน่ง เกมบลัฟราชสำนักของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ชิงตำแหน่ง",
+     "p": [
+      "เกมบลัฟสำหรับ 3–8 คน ฉากเป็นราชสำนักในอาณาจักรสมมติ ทุกคนเป็นขุนนางที่ถือการ์ดตำแหน่งลับ 2 ใบบนมือถือของตัวเอง ได้แก่ เจ้าพระยาคลัง ขุนแผนสายลับ พระโหราธิบดี นายกองทหาร และพระมหาราชครู",
+      "ถึงตาจะอ้างตำแหน่งไหนก็ได้ ไม่ต้องถือการ์ดจริง แต่คนอื่นกดกราบทูลคัดค้านได้ ใครโกหกโดนจับหรือคัดค้านผิดต้องเสียอิทธิพล เสียครบ 2 ใบถูกปลดจากราชการ ขุนนางคนสุดท้ายที่เหลือได้เป็นอัครมหาเสนาบดี"
+     ],
+     "points": [
+      "ผู้เล่น 3–8 คน ใช้มือถือของตัวเอง มีจอกลางให้ดูทั้งราชสำนัก",
+      "เกมละราว 10–15 นาที เลือกเล่นได้ 1–5 เกม",
+      "พระราชโองการสุ่มทุกรอบ และโหมดวงเหล้า (เลือกเปิดได้)"
+     ]
+    }
+   },
+   "en": {
+    "name": "Court of Whispers",
+    "title": "Court of Whispers: Bluffing Game for 3–8 Players | Beepbloom",
+    "desc": "A bluffing game for 3–8 in an imaginary royal court. Hold secret office cards on your phone, claim any office, object to catch liars. Last noble standing wins.",
+    "alt": "Share card for Court of Whispers, a royal-court bluffing game on Beepbloom",
+    "about": {
+     "h": "About Court of Whispers",
+     "p": [
+      "A bluffing game for 3–8 players set in the royal court of an imaginary kingdom. Every noble holds 2 secret office cards on their own phone: Treasurer, Spy, Astrologer, General and Royal Tutor.",
+      "On your turn you may claim any office, whether you hold it or not, but anyone can object. Get caught lying or object wrongly and you lose influence; lose both cards and you are dismissed. The last noble standing becomes Chief Minister."
+     ],
+     "points": [
+      "3–8 players on their own phones, with a big screen for the whole court",
+      "About 10–15 minutes a game, play 1–5 games",
+      "Random royal decrees each round and an optional drinking mode"
+     ]
+    }
+   }
+  },
+  "bn": {
+   "th": {
+    "name": "บิงโกปาร์ตี้",
+    "title": "บิงโกปาร์ตี้ · เล่นบิงโกบนมือถือพร้อมกัน 2–40 คน | Beepbloom",
+    "desc": "บิงโกวงใหญ่บนมือถือ จอใหญ่หมุนออกลูกบอล ทุกคนมีการ์ด 5×5 ของตัวเอง มีเลขรีบแตะให้ทัน ครบแถวก่อนได้ BINGO! เหมาะกับงานเลี้ยง ออฟฟิศ และครอบครัว เล่นฟรี",
+    "alt": "การ์ดแชร์ บิงโกปาร์ตี้ BEEPBLOOM BINGO เกมปาร์ตี้ของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ บิงโกปาร์ตี้",
+     "p": [
+      "บิงโกแบบปาร์ตี้ที่ทุกคนเล่นบนมือถือของตัวเอง ทุกคนได้การ์ด 5×5 (B 1–15 · I 16–30 · N 31–45 · G 46–60 · O 61–75) ช่องกลางฟรี แล้วเปิดจอใหญ่ให้เครื่องหมุนออกลูกบอลทีละลูก",
+      "ใครมีเลขที่ออกต้องแตะช่องนั้นให้ทันเวลา ไม่ทันก็พลาดเลขนั้นไปเลย ครบแถว คอลัมน์ หรือแนวทแยงก่อนได้ BINGO! จบรอบแล้วแจกการ์ดใหม่ คะแนนรวมทุกรอบ"
+     ],
+     "points": [
+      "ผู้เล่น 2–40 คน ใช้มือถือของตัวเอง",
+      "รอบละราว 3–5 นาที เลือกได้ 1–5 รอบ",
+      "ตรวจ BINGO และคิดคะแนนให้อัตโนมัติ"
+     ]
+    }
+   },
+   "en": {
+    "name": "Bingo Party",
+    "title": "Bingo Party: Phone Bingo for 2–40 Players | Beepbloom",
+    "desc": "Big-room bingo on your phones: the big screen spins the cage while everyone plays their own 5×5 card. Tap your number in time and finish a line first. Free.",
+    "alt": "Share card for Bingo Party (BEEPBLOOM BINGO), a party game on Beepbloom",
+    "about": {
+     "h": "About Bingo Party",
+     "p": [
+      "Party bingo where everyone plays on their own phone. Each player gets a 5×5 card (B 1–15 · I 16–30 · N 31–45 · G 46–60 · O 61–75) with a free centre, and the big screen spins the cage one ball at a time.",
+      "Have the number? Tap that square in time or lose it for good. Complete a row, column or diagonal first for BINGO! New cards each round, scores add up."
+     ],
+     "points": [
+      "2–40 players on their own phones",
+      "About 3–5 minutes a round, 1–5 rounds",
+      "BINGO checks and scoring are automatic"
+     ]
+    }
+   }
+  },
+  "kg": {
+   "th": {
+    "name": "ร้านข้าวแกงเปิดใหม่",
+    "title": "ร้านข้าวแกงเปิดใหม่ · เกมการ์ดปาร์ตี้ 2–8 คน | Beepbloom",
+    "desc": "เกมการ์ดปาร์ตี้แนวเลือกแล้วส่งต่อ เก็บเมนูทีละใบแล้วส่งที่เหลือให้คนถัดไป จัดร้านให้ตรงออเดอร์ลูกค้า แกงเขียวหวาน ไข่ดาว ชาเย็น เล่นบนมือถือ 2–8 คน เล่นฟรี",
+    "alt": "การ์ดแชร์ ร้านข้าวแกงเปิดใหม่ เกมการ์ดปาร์ตี้ของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ร้านข้าวแกงเปิดใหม่",
+     "p": [
+      "เกมการ์ดปาร์ตี้ที่ทุกคนเปิดร้านข้าวแกงของตัวเอง ทุกรอบได้การ์ดเมนูในมือ เช่น ข้าวสวย แกงเขียวหวาน มัสมั่น ไข่ดาว น้ำพริก และชาเย็น และมีออเดอร์ลูกค้า 4 ใบให้ทุกคนเห็น",
+      "ทุกตาทุกคนเลือกเก็บ 1 ใบพร้อมกันแล้วส่งที่เหลือให้คนถัดไป จบรอบระบบจับการ์ดมาเสิร์ฟออเดอร์ให้ได้แต้มมากที่สุดอัตโนมัติ เล่น 3 รอบ ร้านไหนขายได้มากสุดชนะ"
+     ],
+     "points": [
+      "ผู้เล่น 2–8 คน การ์ดในมือเป็นความลับ",
+      "เกมละราว 10 นาที มีกลยุทธ์ให้คิด",
+      "คิดคะแนนให้อัตโนมัติ ไม่ต้องจด"
+     ]
+    }
+   },
+   "en": {
+    "name": "Curry Shop",
+    "title": "Curry Shop: Pick-and-Pass Card Game, 2–8 Players | Beepbloom",
+    "desc": "A pick-and-pass party card game for 2–8: keep one Thai dish at a time, pass the rest on and fill customer orders like green curry or Thai iced tea. Free.",
+    "alt": "Share card for Curry Shop, a party card game on Beepbloom",
+    "about": {
+     "h": "About Curry Shop",
+     "p": [
+      "A party card game where everyone runs their own Thai curry-and-rice shop. Each round you get a hand of dishes, such as rice, green curry, massaman, fried egg, chili dip and Thai iced tea, and 4 customer orders are shown to everyone.",
+      "Each turn everyone keeps one card at the same time and passes the rest on. At the end of a round your cards are matched to orders for the most points automatically. Play 3 rounds; the best-selling shop wins."
+     ],
+     "points": [
+      "2–8 players, hands stay secret",
+      "About 10 minutes, with real strategy",
+      "Scoring is automatic, no pen and paper"
+     ]
+    }
+   }
+  },
+  "fr": {
+   "th": {
+    "name": "ใครแอบกินขนมในตู้เย็น",
+    "title": "ใครแอบกินขนมในตู้เย็น · เกมจับผิด 4–15 คน | Beepbloom",
+    "desc": "เกมปาร์ตี้จับผิดสำหรับเพื่อนและออฟฟิศ มีคนแอบกินขนมในตู้เย็น ทุกคนให้คำใบ้ 1 คำแล้วโหวตหาตัวคนกิน คนแอบกินต้องเนียนให้รอด เล่นบนมือถือ 4–15 คน เล่นฟรี",
+    "alt": "การ์ดแชร์ ใครแอบกินขนมในตู้เย็น เกมปาร์ตี้จับผิดของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ใครแอบกินขนมในตู้เย็น",
+     "p": [
+      "เกมปาร์ตี้จับผิดที่เหมาะกับการนั่งเล่นด้วยกัน ทุกรอบมี 1 คนแอบกินขนมในตู้เย็น คนแอบกินรู้แค่หมวด ส่วนคนอื่นรู้ชื่อขนม เช่น ขนมชั้น ทุเรียน ชาเย็น หรือหมูปิ้ง",
+      "ทุกคนพิมพ์คำใบ้ 1 คำโดยไม่บอกชื่อขนม แล้วคุยกันและโหวตหาตัวคนแอบกิน ถ้าจับได้ คนแอบกินยังมีโอกาสรอดถ้าเดาชื่อขนมถูก"
+     ],
+     "points": [
+      "ผู้เล่น 4–15 คน บทบาทเป็นความลับบนมือถือแต่ละคน",
+      "ขนมและอาหารไทยกว่า 40 อย่าง 6 หมวด",
+      "จอใหญ่โชว์คำใบ้และผลโหวต"
+     ]
+    }
+   },
+   "en": {
+    "name": "Fridge Thief",
+    "title": "Fridge Thief: Party Deduction Game, 4–15 Players | Beepbloom",
+    "desc": "A party deduction game for 4–15: someone ate the snack in the fridge. Give one-word clues, then vote out the thief, who must blend in to escape. Free.",
+    "alt": "Share card for Fridge Thief, a party deduction game on Beepbloom",
+    "about": {
+     "h": "About Fridge Thief",
+     "p": [
+      "A party deduction game made for playing in one room. Each round one player secretly ate the snack in the fridge. The thief only knows the category, while everyone else knows the snack, such as layered pandan cake, durian, Thai iced tea or grilled pork skewers.",
+      "Everyone types a one-word clue without naming the snack, then you talk and vote for the thief. If caught, the thief can still escape by guessing the snack."
+     ],
+     "points": [
+      "4–15 players, roles stay secret on each phone",
+      "40+ Thai snacks and dishes in 6 categories",
+      "Clues and votes shown on the big screen"
+     ]
+    }
+   }
+  },
+  "pd": {
+   "th": {
+    "name": "ป๊อกเด้ง",
+    "title": "ป๊อกเด้ง ออนไลน์ เล่นกับเพื่อนบนมือถือ 2–9 คน | Beepbloom",
+    "desc": "ป๊อกเด้งวงเพื่อนบนมือถือ ทุกคนดูไพ่ในมือบนเครื่องตัวเอง เจ้ามือวนกัน เปิดจอกลางลุ้นพร้อมกัน นับแต้มหรือเล่นแบบโทษวงเหล้า ไม่ใช้เงินจริง เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์ ป๊อกเด้ง เกมไพ่วงเพื่อนของ Beepbloom"
+   },
+   "en": {
+    "name": "Pok Deng",
+    "title": "Pok Deng Online: Play with Friends, 2–9 Players | Beepbloom",
+    "desc": "Play Thai Pok Deng with friends: each hand stays on your own phone, the dealer rotates, and the big screen shows the reveal. Points only, no money. Free.",
+    "alt": "Share card for Pok Deng, a Thai card game for friends on Beepbloom"
+   }
+  },
+  "ps": {
+   "th": {
+    "name": "ผสมสิบ",
+    "title": "ผสมสิบ ออนไลน์ ไพ่จับคู่ให้ได้สิบ 2–6 คน | Beepbloom",
+    "desc": "ผสมสิบวงเพื่อนบนมือถือ จั่ว ทิ้ง จับคู่ไพ่ให้ผสมได้สิบครบ 3 คู่ ไพ่ในมือเห็นคนเดียว นับแต้มหรือเล่นแบบโทษวงเหล้า ไม่ใช้เงินจริง เล่นได้ 2–6 คน เล่นฟรี",
+    "alt": "การ์ดแชร์ ผสมสิบ เกมไพ่วงเพื่อนของ Beepbloom"
+   },
+   "en": {
+    "name": "Pasom Sip (Make Ten)",
+    "title": "Pasom Sip (Make Ten) Online, 2–6 Players | Beepbloom",
+    "desc": "Play Thai Pasom Sip (Make Ten) with friends on your phones: draw, discard and make three pairs that add to ten. Hands stay private. Points only, no money. Free.",
+    "alt": "Share card for Pasom Sip (Make Ten), a Thai card game for friends on Beepbloom"
+   }
+  },
+  "sv": {
+   "th": {
+    "name": "สลาฟ",
+    "title": "ไพ่สลาฟ ออนไลน์ เล่นกับเพื่อนบนมือถือ 3–8 คน | Beepbloom",
+    "desc": "ไพ่สลาฟวงเพื่อนบนมือถือ ลงไพ่ให้หมดมือก่อนเป็นคิง หมดทีหลังเป็นสลาฟ รอบต่อไปแลกไพ่ ไพ่ในมือเห็นคนเดียว จอกลางโชว์กองกลาง นับแต้ม ไม่ใช้เงินจริง เล่นฟรี",
+    "alt": "การ์ดแชร์ สลาฟ เกมไพ่วงเพื่อนของ Beepbloom"
+   },
+   "en": {
+    "name": "President",
+    "title": "President Card Game Online, 3–8 Players | Beepbloom",
+    "desc": "Play President (Thai สลาฟ) with friends on your phones: empty your hand first to be President; last out is the Scum and trades cards next round. Free.",
+    "alt": "Share card for President (Thai สลาฟ), a card game for friends on Beepbloom"
+   }
+  },
+  "ke": {
+   "th": {
+    "name": "ไพ่แคง",
+    "title": "ไพ่แคง ออนไลน์ เล่นกับเพื่อนบนมือถือ 2–5 คน | Beepbloom",
+    "desc": "ไพ่แคงวงเพื่อนบนมือถือ จั่ว ทิ้ง ไหล ให้แต้มในมือน้อยที่สุด แล้วกล้าแคงท้าทั้งวง ไพ่ในมือเห็นคนเดียว นับแต้มหรือโทษวงเหล้า ไม่ใช้เงินจริง เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์ ไพ่แคง เกมไพ่วงเพื่อนของ Beepbloom"
+   },
+   "en": {
+    "name": "Kaeng (Thai Rummy)",
+    "title": "Kaeng (Thai Rummy) Card Game Online, 2–5 Players | Beepbloom",
+    "desc": "Play Kaeng (Thai Rummy) with friends on your phones: draw, discard and flow to the lowest hand, then call Kaeng. Hands stay private. Points only. Free.",
+    "alt": "Share card for Kaeng (Thai Rummy), a card game for friends on Beepbloom"
+   }
+  },
+  "pk": {
+   "th": {
+    "name": "โป๊กเกอร์",
+    "title": "โป๊กเกอร์ เท็กซัสโฮลเด็ม เล่นกับเพื่อน 2–9 คน | Beepbloom",
+    "desc": "โป๊กเกอร์เท็กซัสโฮลเด็มวงเพื่อนบนมือถือ ไพ่ในมือเห็นคนเดียว จอกลางโชว์ไพ่กองกลางและกองชิป มีไซด์พอต ชิปเป็นแต้ม ไม่ใช้เงินจริง มีโหมดโทษวงเหล้า เล่นฟรี",
+    "alt": "การ์ดแชร์ โป๊กเกอร์ เกมไพ่วงเพื่อนของ Beepbloom"
+   },
+   "en": {
+    "name": "Texas Hold'em Poker",
+    "title": "Texas Hold'em Poker with Friends, 2–9 Players | Beepbloom",
+    "desc": "No-Limit Texas Hold'em with friends: hole cards stay on your phone, the big screen shows the board, pots and side pots. Chips are points only. Free.",
+    "alt": "Share card for Texas Hold'em Poker, a card game for friends on Beepbloom"
+   }
+  },
+  "ww": {
+   "th": {
+    "title": "ใครคือหมาป่า · เกมหมาป่าบนมือถือ 5–20 คน | Beepbloom",
+    "desc": "เกมหมาป่าบนมือถือของทุกคน แอปเป็นผู้ดำเนินเกม กลางคืนหมาป่าแอบเลือกเหยื่อ กลางวันเสนอชื่อ แก้ตัว แล้วโหวตลับ มีผู้หยั่งรู้ แม่มด นายพราน และอีกหลายบท เล่นฟรี",
+    "alt": "การ์ดแชร์ ใครคือหมาป่า (WHO'S THE WOLF?) เกมหมาป่าบนมือถือของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ใครคือหมาป่า",
+     "p": [
+      "เกมหมาป่าสำหรับวงเพื่อน ครอบครัว และปาร์ตี้ออฟฟิศ 5–20 คน ทุกคนเข้าห้องด้วยมือถือตัวเองผ่าน QR หรือรหัส 6 ตัว ไม่ต้องสมัคร ไม่ต้องโหลดแอป และไม่ต้องมีใครเป็นผู้ดำเนินเกม เพราะแอปเรียกบทกลางคืน จับเวลา และนับโหวตให้ทุกอย่าง",
+      "กลางคืนหมาป่าต้องเลือกเหยื่อให้ตรงกันทั้งฝูง ส่วนคนที่ไม่มีบทกลางคืนก็มีภารกิจแตะดาว ทุกจอจึงดูเหมือนกันหมด กลางวันทุกคนคุยกัน เสนอชื่อ ต้องมีคนรับรอง ผู้ถูกเสนอชื่อได้แก้ตัว แล้วโหวตลับพร้อมกัน เสียงเกินครึ่งคือถูกกำจัด",
+      "มีบทให้เลือก เช่น ผู้หยั่งรู้ ผู้คุ้มกัน แม่มด นายพราน คิวปิด ลูกหมาป่า ลูกครึ่งหมาป่า ผู้ต้องสาป และคนเบื่อโลก แอปจัดชุดบทที่สมดุลตามจำนวนคนให้ คนคุมห้องปรับเองได้ คนที่ตายไม่เปิดบทจนจบเกม แล้วหน้าเฉลยเปิดบททุกคนพร้อมไทม์ไลน์ทุกคืน"
+     ],
+     "points": [
+      "ผู้เล่น 5–20 คน ใช้มือถือของตัวเอง",
+      "แอปเป็นผู้ดำเนินเกม ทุกคนได้เล่น",
+      "เปิดจอใหญ่ได้ หน้าเฉลยมีไทม์ไลน์ทุกคืน"
+     ]
+    }
+   },
+   "en": {
+    "title": "WHO'S THE WOLF? Werewolf Game on Your Phones | Beepbloom",
+    "desc": "A free werewolf party game for 5–20 where the app is the moderator. Wolves hunt at night; by day the village nominates, defends and votes in secret. No sign-up.",
+    "alt": "Beepbloom share card for WHO'S THE WOLF? (ใครคือหมาป่า), a werewolf party game on everyone's phones",
+    "about": {
+     "h": "About WHO'S THE WOLF?",
+     "p": [
+      "A werewolf game for friends, families and office parties of 5 to 20. Everyone joins on their own phone with a QR code or a 6-character code. No sign-up, no app, and nobody has to sit out as moderator: the app calls the night roles, keeps time and counts the votes.",
+      "At night the wolves must agree on a victim as a pack, while players without a night power tap stars, so every screen looks the same. By day everyone talks, someone nominates, another player seconds, the nominee defends, and then everyone votes in secret at once. More than half means out.",
+      "Roles include the Seer, Guardian, Witch, Hunter, Cupid, Wolf Cub, Half-Wolf, Cursed and Gloomy. The app suggests a balanced set for your group size and the host can adjust it. The dead keep their roles secret until the end, when every role is revealed with a night-by-night timeline."
+     ],
+     "points": [
+      "5–20 players on their own phones",
+      "The app is the moderator, so everyone plays",
+      "Optional big screen, full timeline at the end"
+     ]
+    }
+   }
+  },
+  "cc": {
+   "th": {
+    "name": "ไพ่สีป่วน",
+    "title": "ไพ่สีป่วน (COLOR CHAOS) เกมไพ่สีกับเพื่อน 2–10 คน | Beepbloom",
+    "desc": "เกมไพ่สีวงเพื่อนบนมือถือ ลงไพ่ให้สีหรือเลขตรงกัน ใช้ไพ่ข้าม กลับทิศ +2 และไพ่สายรุ้งป่วนคนถัดไป ทิ้งหมดมือก่อนชนะ ไพ่ในมือเห็นคนเดียว ไม่ใช้เงินจริง เล่นฟรี",
+    "alt": "การ์ดแชร์ ไพ่สีป่วน (COLOR CHAOS) เกมไพ่สีวงเพื่อนของ Beepbloom"
+   },
+   "en": {
+    "name": "COLOR CHAOS",
+    "title": "COLOR CHAOS: Color Matching Card Game Online | Beepbloom",
+    "desc": "A color matching card game for 2–10 friends: match the color or number, play Skip, Reverse, +2 and Rainbow cards, and empty your hand first. Free.",
+    "alt": "Share card for COLOR CHAOS, a color matching card game for friends on Beepbloom"
+   }
+  },
+  "fp": {
+   "th": {
+    "name": "ประทัดป่วน",
+    "title": "ประทัดป่วน · เกมการ์ดจั่วหนีประทัด 2–10 คน | Beepbloom",
+    "desc": "เกมการ์ดปาร์ตี้ธีมสงกรานต์และงานวัด ในกองจั่วมีประทัดซ่อนอยู่ จั่วเจอแล้วไม่มีถังน้ำ ตูม! ออกจากรอบ ใช้การ์ดหลบ แอบส่อง ขโมยการ์ด หรือกด ไม่! คนรอดคนสุดท้ายชนะ",
+    "alt": "การ์ดแชร์ ประทัดป่วน เกมการ์ดจั่วหนีประทัดของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ ประทัดป่วน",
+     "p": [
+      "เกมการ์ดปาร์ตี้สำหรับ 2–10 คน การ์ดมี 2 ธีมให้เลือก คือ สงกรานต์สาดน้ำกลางวัน และงานวัดยามค่ำ ทุกคนถือการ์ดลับบนมือถือของตัวเอง ในกองจั่วมีประทัดซ่อนอยู่น้อยกว่าจำนวนคน 1 ลูก จั่วเจอแล้วไม่มีถังน้ำดับ ตูม! ออกจากรอบทันที",
+      "ระหว่างตาใช้การ์ดเอาตัวรอดได้ เช่น หลบไม่ต้องจั่ว โยนให้คนถัดไปเล่น 2 ตา แอบส่อง 3 ใบบนกอง สับกอง หรือลงของกินเป็นคู่เพื่อขโมยการ์ดเพื่อน ทุกคนกด ไม่! ยกเลิกการ์ดที่เพิ่งลงได้ คนรอดคนสุดท้ายชนะรอบ"
+     ],
+     "points": [
+      "ผู้เล่น 2–10 คน ใช้มือถือของตัวเอง มีจอใหญ่ให้ทุกคนลุ้นด้วยกัน",
+      "รอบละราว 5–10 นาที เลือกเล่นได้ 1–5 รอบ",
+      "มีโหมดวงเหล้า (เลือกเปิดได้) ไม่มีเงินจริง แต้มไว้แข่งกันสนุก ๆ"
+     ]
+    }
+   },
+   "en": {
+    "name": "FIRECRACKER PANIC",
+    "title": "FIRECRACKER PANIC: Draw-and-Dodge Card Game | Beepbloom",
+    "desc": "A Songkran party card game (Temple Fair theme too). Draw a hidden firecracker without a Water Bucket and BANG, you're out. Dodge, peek, steal or shout No Way!",
+    "alt": "Share card for FIRECRACKER PANIC, a draw-and-dodge card game on Beepbloom",
+    "about": {
+     "h": "About FIRECRACKER PANIC",
+     "p": [
+      "A party card game for 2–10 players with two card themes to pick from: a sunny Songkran water festival or a night-time temple fair. Everyone holds secret cards on their own phone, and the deck hides one firecracker fewer than the number of players. Draw one without a Water Bucket and BANG, you're out of the round.",
+      "Use cards to survive: Dodge to skip drawing, Pass It On so the next player takes 2 turns, Sneak Peek at the top 3, Shuffle, or play a pair of snacks to steal a friend's card. Anyone can shout No Way! to cancel a play. The last one standing wins the round."
+     ],
+     "points": [
+      "2–10 players on their own phones, with a big screen for everyone to watch",
+      "About 5–10 minutes a round, play 1–5 rounds",
+      "Optional drinking mode, no real money: points are just for bragging rights"
+     ]
+    }
+   }
+  },
+  "mm": {
+   "th": {
+    "name": "จำให้แม่น",
+    "title": "จำให้แม่น MEMORY · เกมจับคู่การ์ด ฝึกความจำ | Beepbloom",
+    "desc": "เกมฝึกความจำ 2 โหมด จับคู่การ์ดภาพเหมือน 3×4 ถึง 6×6 และจำลำดับไฟกับเสียง 4 สี เลือกธีมการ์ดได้ มีชาเลนจ์รายวันและท้าเพื่อน เด็กเล่นได้ เล่นฟรี ไม่ต้องสมัคร",
+    "alt": "การ์ดแชร์ จำให้แม่น MEMORY เกมฝึกความจำของ Beepbloom",
+    "about": {
+     "h": "เกี่ยวกับ จำให้แม่น",
+     "p": [
+      "เกมฝึกความจำเล่นคนเดียว เหมาะทั้งเด็กและผู้ใหญ่ โหมดจับคู่การ์ด เปิดการ์ดคว่ำทีละ 2 ใบหาภาพที่เหมือนกันให้ครบ เลือกได้ 4 ระดับตั้งแต่ 3×4 ถึง 6×6 ยิ่งเปิดน้อยครั้งและเร็วยิ่งได้ดาวมาก",
+      "โหมดจำลำดับ ปุ่ม 4 สีจะกะพริบพร้อมเสียงเป็นลำดับ กดตามให้ถูก ลำดับยาวขึ้นทีละ 1 จนกว่าจะกดผิด ทุกวันมีชาเลนจ์ที่ทุกคนได้โจทย์เดียวกัน และส่งกระดานเดียวกันไปท้าเพื่อนได้"
+     ],
+     "points": [
+      "2 โหมด: จับคู่การ์ด และจำลำดับไฟกับเสียง",
+      "ธีมการ์ด 5 แบบ: ประทัดป่วนสงกรานต์ งานวัด ไพ่ ROUND PAW PARTY มาสคอตต้นกล้า และไอคอน",
+      "เล่นฟรี ไม่ต้องสมัคร เก็บสถิติในเครื่อง เล่นได้แม้ไม่มีเน็ต"
+     ]
+    }
+   },
+   "en": {
+    "name": "Memory",
+    "title": "Memory: Card Matching & Sequence Memory Game | Beepbloom",
+    "desc": "A free memory game with 2 modes: match picture pairs on 3×4 to 6×6 boards, or repeat a growing 4-colour light-and-sound sequence. Daily challenge, no sign-up.",
+    "alt": "Share card for Memory on Beepbloom",
+    "about": {
+     "h": "About Memory",
+     "p": [
+      "A single-player memory game for kids and grown-ups. In Match, flip two face-down cards at a time and find every pair. Choose from 4 sizes, 3×4 up to 6×6. Fewer moves and less time earn more stars.",
+      "In Sequence, four coloured buttons light up with sounds. Repeat the order, and it grows by one each round until you slip. Everyone gets the same daily challenge, and you can send your exact board to a friend."
+     ],
+     "points": [
+      "2 modes: card matching and light-and-sound sequence",
+      "5 card themes: Songkran and Temple Fair firecrackers, ROUND PAW PARTY cards, Sprout mascots and icons",
+      "Free, no sign-up, stats saved on your device, works offline"
+     ]
+    }
+   }
+  }
+ },
+ "hub": {
+  "th": {
+   "eyebrow": "Beepbloom · เกมสั้น เล่นฟรี สนุกได้ทุกวัน",
+   "songSub0": "ดูอีโมจิแล้วทายเพลง 10 ข้อ · ~2 นาที",
+   "enSub0": "ศัพท์และไวยากรณ์อังกฤษ 10 ข้อ · ~3 นาที",
+   "ctaPractice": "ซ้อมอีกรอบ",
+   "allDone": "✓ เคลียร์ครบทุกชาเลนจ์แล้ว สุดยอด!",
+   "streak0": "เล่นวันนี้ เริ่มสตรีคแรกของคุณเลย",
+   "r2": "จบรอบใน 1–3 นาที",
+   "frS": "เลือกได้ 2 แบบ: ดวลควิซด้วยโจทย์ชุดเดียวกัน ต่างคนต่างเล่นได้ภายใน 7 วัน หรือเปิดห้องปาร์ตี้ให้ทุกคนเข้าด้วยมือถือแล้วเล่นพร้อมกันสด ๆ ส่งโค้ด ลิงก์ หรือ QR ให้เพื่อน ไม่ต้องสมัคร",
+   "mkSong": "ดวลทายเพลงชุดเดียวกัน ส่งโค้ดหรือลิงก์ให้เพื่อน",
+   "joinP": "ใส่โค้ด 6 ตัวที่เพื่อนส่งมา เข้าได้ทั้งห้องดวลควิซและห้องปาร์ตี้ทุกเกม",
+   "joinBad": "โค้ดยังไม่ครบ ต้องมี 6 ตัว (A–Z และ 2–9)",
+   "allGames": "คลังเกมและเกมที่กำลังมา",
+   "bdEmpty": "กระดานยังว่างอยู่! เล่นเลย แล้วจองอันดับหนึ่งก่อนใคร",
+   "bdErr": "ตอนนี้โหลดอันดับไม่ขึ้น แต่ทุกเกมยังเล่นได้ปกตินะ",
+   "bdOff": "อันดับจะแสดงบนเว็บไซต์จริง",
+   "misDone": "ภารกิจสำเร็จ! จะเล่นชาเลนจ์อื่นต่อก็ได้นะ",
+   "same": "ทุกคนได้โจทย์ชุดเดียวกัน รอบแรกนับเข้าอันดับ",
+   "dDone": "✓ เล่น Daily แล้ว",
+   "dWait": "Daily รอคุณอยู่",
+   "invText": "ว่างไหม? มาดวลเกมสั้นกันที่ Beepbloom ใครแพ้เลี้ยงชานมนะ 🥤🌸"
+  },
+  "en": {
+   "eyebrow": "Beepbloom · tiny games, daily fun",
+   "ctaPractice": "Play a practice round",
+   "allDone": "✓ Every challenge cleared today. Legend!",
+   "streak0": "Play today to start your first streak",
+   "ctaCont": "Keep sailing",
+   "r2": "Rounds take 1–3 min",
+   "r3": "Always free",
+   "mkSong": "Song duel with the same set. Share a code or link",
+   "mkDf": "Devil Fruit duel. Share a code or link",
+   "joinP": "Enter the 6-character code from your friend. Works for every quiz duel and party room.",
+   "joinBad": "That code is too short. Codes have 6 characters (A–Z, 2–9)",
+   "invText": "Got 3 minutes? Come battle me at Beepbloom. Loser buys the bubble tea 🥤🌸",
+   "allGames": "Library and coming soon",
+   "none": "Games for this category are on the way. Hang tight!",
+   "bdEmpty": "No scores yet! Play now and grab the #1 spot.",
+   "bdErr": "Couldn't load the leaderboard, but every game still works.",
+   "bdOff": "Leaderboards appear on the live site",
+   "misDone": "Mission complete! Feel free to keep playing.",
+   "same": "Same set for everyone. Your first round counts.",
+   "dWait": "Daily ready"
+  }
+ }
+}

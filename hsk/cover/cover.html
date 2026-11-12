@@ -1,0 +1,82 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Fredoka";src:url(fredoka-700.woff) format("woff");font-weight:700}
+@font-face{font-family:"Lilita";src:url(lilita.woff) format("woff")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#140d2c}
+.c{position:relative;width:1280px;height:720px;overflow:hidden;
+  background:radial-gradient(520px 420px at 78% 38%,rgba(255,170,80,.28),transparent 70%),
+             radial-gradient(700px 520px at 18% 30%,rgba(140,100,240,.35),transparent 72%),
+             linear-gradient(170deg,#1b1240 0%,#22164d 45%,#2c1640 100%)}
+/* ฉากหลัง: หน้าต่างพระจันทร์ + ลายฉลุ */
+.moon{position:absolute;left:640px;top:-120px;width:640px;height:640px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,214,140,.22) 0 58%,rgba(255,214,140,.06) 59% 66%,transparent 67%);
+  border:10px solid rgba(255,190,120,.16)}
+.lattice{position:absolute;inset:0;opacity:.09;background-image:
+  linear-gradient(90deg,#fff 2px,transparent 2px),linear-gradient(#fff 2px,transparent 2px);background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(420px 360px at 92% 20%,#000,transparent 75%);mask-image:radial-gradient(420px 360px at 92% 20%,#000,transparent 75%)}
+.star{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(255,255,255,.6)}
+/* โต๊ะ */
+.desk{position:absolute;left:-40px;right:-40px;bottom:-30px;height:150px;background:linear-gradient(180deg,#5a3550 0%,#3b2140 70%);border-radius:40px 40px 0 0;box-shadow:0 -14px 40px rgba(0,0,0,.35)}
+.desk::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(90deg,#7a4a5e,#a8606a,#7a4a5e);border-radius:40px 40px 0 0;opacity:.8}
+/* หนังสือ */
+.book{position:absolute;border-radius:10px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.2),0 8px 18px rgba(0,0,0,.35)}
+.book i{position:absolute;left:18px;right:18px;top:50%;height:6px;margin-top:-3px;background:rgba(255,215,140,.75);border-radius:3px}
+.open{position:absolute;left:820px;bottom:64px;width:400px;height:110px}
+.open .pg{position:absolute;bottom:0;width:210px;height:100px;background:linear-gradient(180deg,#fffaf0,#efe4cf);box-shadow:0 10px 22px rgba(0,0,0,.4)}
+.open .l{left:0;border-radius:16px 4px 4px 22px;transform:skewY(4deg)}
+.open .r{right:0;border-radius:4px 16px 22px 4px;transform:skewY(-4deg)}
+.open .pg b{position:absolute;left:26px;right:26px;height:5px;border-radius:3px;background:#d9cbb0}
+/* ตัวมาสคอต */
+.masc{position:absolute;left:830px;top:170px;width:420px;filter:drop-shadow(0 22px 30px rgba(0,0,0,.45))}
+/* การ์ดตัวอักษรจีน */
+.card{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;width:128px;height:156px;border-radius:22px;
+  background:linear-gradient(180deg,#fffdf6,#f1e7d6);border:6px solid #e9dcc4;box-shadow:0 14px 26px rgba(0,0,0,.4),inset 0 -8px 0 rgba(160,120,80,.12)}
+.card .h{font:900 74px/1 "Noto Sans CJK SC","Noto Sans CJK TC","Noto Sans CJK JP",sans-serif;color:#2a1e55}
+.card .p{margin-top:6px;font:700 22px/1 "Fredoka",sans-serif;color:#c2414b;letter-spacing:.02em}
+/* โคมแดง */
+.lan{position:absolute;width:96px}
+/* ข้อความ */
+.title{position:absolute;left:64px;top:98px;font-family:"Lilita","Fredoka",sans-serif;color:#fffaf2;line-height:.86;letter-spacing:.01em}
+.t1{font-size:172px;display:block;text-shadow:0 8px 0 #c64a54,0 15px 0 #6d2a52,0 26px 34px rgba(0,0,0,.45);-webkit-text-stroke:3px #fff}
+.t1 span{color:#ffd166;text-shadow:0 8px 0 #d8862c,0 15px 0 #6d2a52,0 26px 34px rgba(0,0,0,.45)}
+.t2{font-size:96px;display:block;margin-top:18px;text-shadow:0 7px 0 #8b5cf6,0 13px 0 #3a2470,0 22px 30px rgba(0,0,0,.45)}
+.zh{position:absolute;left:70px;top:404px;font:900 40px/1 "Noto Sans CJK SC","Noto Sans CJK TC",sans-serif;color:#ffc56b;letter-spacing:.18em;text-shadow:0 4px 0 #6d2a52}
+.chips{position:absolute;left:64px;top:462px;display:flex;gap:10px;align-items:center}
+.chip{height:62px;min-width:58px;padding:0 14px;border-radius:16px;display:grid;place-items:center;font:700 34px/1 "Fredoka",sans-serif;color:#fff;
+  box-shadow:inset 0 -6px 0 rgba(0,0,0,.2),0 8px 16px rgba(0,0,0,.3);border:3px solid rgba(255,255,255,.35)}
+.chip.lab{background:#fffaf2;color:#2a1e55;font-size:28px;padding:0 16px}
+.chip.wide{padding:0 18px}
+.cloud{position:absolute;opacity:.9}
+</style></head><body>
+<div class="c">
+  <div class="moon"></div><div class="lattice"></div>
+  <span class="star" style="left:120px;top:60px"></span><span class="star" style="left:560px;top:40px;transform:scale(.7)"></span><span class="star" style="left:620px;top:330px;transform:scale(.6)"></span><span class="star" style="left:430px;top:420px;transform:scale(.5)"></span><span class="star" style="left:1220px;top:520px;transform:scale(.6)"></span>
+  <!-- เมฆมงคล -->
+    <svg class="cloud" style="left:1080px;top:600px" width="180" height="80" viewBox="0 0 150 70"><path d="M20 55c-12 0-16-16-4-20-2-14 16-20 24-10 4-14 26-16 32-2 8-10 26-4 24 10 14 0 18 18 4 22z" fill="none" stroke="#ffc56b" stroke-width="6" stroke-linecap="round" opacity=".35"/></svg>
+  <!-- โคม -->
+  <svg class="lan" style="left:960px;top:-40px;width:82px" viewBox="0 0 96 190"><line x1="48" y1="0" x2="48" y2="36" stroke="#ffcf7a" stroke-width="4"/><rect x="30" y="32" width="36" height="12" rx="4" fill="#ffc56b"/><ellipse cx="48" cy="92" rx="44" ry="52" fill="#e5484d"/><ellipse cx="48" cy="92" rx="44" ry="52" fill="url(#lg)"/><path d="M48 40v104M26 46c-10 30-10 62 0 92M70 46c10 30 10 62 0 92" stroke="#b42f3c" stroke-width="3" fill="none"/><rect x="30" y="140" width="36" height="12" rx="4" fill="#ffc56b"/><path d="M40 152v30M48 152v36M56 152v30" stroke="#ffc56b" stroke-width="4" stroke-linecap="round"/><defs><radialGradient id="lg" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffb37a" stop-opacity=".9"/><stop offset=".6" stop-color="#e5484d" stop-opacity="0"/></radialGradient></defs></svg>
+  <svg class="lan" style="left:1180px;top:-60px;width:70px" viewBox="0 0 96 190"><line x1="48" y1="0" x2="48" y2="36" stroke="#ffcf7a" stroke-width="4"/><rect x="30" y="32" width="36" height="12" rx="4" fill="#ffc56b"/><ellipse cx="48" cy="92" rx="44" ry="52" fill="#e5484d"/><ellipse cx="48" cy="92" rx="44" ry="52" fill="url(#lg)"/><path d="M48 40v104M26 46c-10 30-10 62 0 92M70 46c10 30 10 62 0 92" stroke="#b42f3c" stroke-width="3" fill="none"/><rect x="30" y="140" width="36" height="12" rx="4" fill="#ffc56b"/><path d="M40 152v30M48 152v36M56 152v30" stroke="#ffc56b" stroke-width="4" stroke-linecap="round"/></svg>
+  <!-- โต๊ะ หนังสือ -->
+  <div class="desk"></div>
+  <div class="book" style="left:-20px;bottom:40px;width:330px;height:52px;background:#6b4fd8"><i></i></div>
+  <div class="book" style="left:0px;bottom:90px;width:280px;height:46px;background:#e5484d"><i></i></div>
+  <!-- มาสคอต + หนังสือเปิด + การ์ด -->
+  <img class="masc" src="m_idea@3x.png" alt="">
+  <div class="open"><div class="pg l"><b style="top:24px"></b><b style="top:44px"></b><b style="top:64px;right:70px"></b></div><div class="pg r"><b style="top:24px"></b><b style="top:44px"></b><b style="top:64px;right:60px"></b></div></div>
+  <div class="card" style="left:800px;top:120px;transform:rotate(-12deg) scale(.92)"><span class="h">你</span><span class="p">nǐ</span></div>
+  <div class="card" style="left:1128px;top:190px;transform:rotate(10deg) scale(.92)"><span class="h">好</span><span class="p">hǎo</span></div>
+  <div class="card" style="left:1130px;top:420px;transform:rotate(-6deg) scale(.8)"><span class="h">学</span><span class="p">xué</span></div>
+  <div class="card" style="left:770px;top:380px;transform:rotate(8deg) scale(.78)"><span class="h">汉</span><span class="p">hàn</span></div>
+  <!-- ข้อความ -->
+  <div class="title"><span class="t1">NEW <span>HSK</span></span><span class="t2">VOCAB QUIZ</span></div>
+  <div class="zh">汉语水平考试 · 词汇</div>
+  <div class="chips">
+    <span class="chip lab">HSK</span>
+    <span class="chip" style="background:#3fb68b">1</span><span class="chip" style="background:#35a3c9">2</span><span class="chip" style="background:#4b84e0">3</span>
+    <span class="chip" style="background:#6c6cf0">4</span><span class="chip" style="background:#9061e3">5</span><span class="chip" style="background:#b65bc9">6</span>
+    <span class="chip wide" style="background:linear-gradient(135deg,#e5484d,#f08a3c)">7–9</span>
+  </div>
+</div>
+</body></html>
